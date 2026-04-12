@@ -1,0 +1,49 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Logs and temporary outputs
+*.log
+*.tmp
+*.temp
+tmp/
+**/tmp/
+logs/
+**/logs/
+
+# Experiment outputs
+experiments/
+**/experiments/
+
+# Large local docs / slides
+*.pdf
+*.PDF
+*.ppt
+*.pptx
+
+# Common large binary artifacts
+*.zip
+*.7z
+*.rar
+*.bin
+*.pt
+*.ckpt
+*.pkl
+*.npz

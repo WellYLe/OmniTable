@@ -1,102 +1,402 @@
+"""
+QAQP: Sampler → Judge → Reasoner → Executor pipeline for large-table TableQA.
+"""
 import sys
 import os
 import time
-import copy
 import json
+import re
+import copy
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 autoprep_path = os.path.join(current_dir, '../AutoPrep')
-sys.path.append(autoprep_path)
+if autoprep_path not in sys.path:
+    sys.path.insert(0, autoprep_path)
 
-from src.tools.logger import Logger
-from src.data import TQAData
-from global_values import *
+from .agent.base_agent import Logger, df_to_cotable_old, cal_tokens
+from global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
 
 from .agent.sampler import QAQPSampler
-from .agent.executor import QAQPExecutor
-from .agent.reasoner import QAQPReasoner
 from .agent.judge import QAQPJudge
+from .agent.reasoner import QAQPReasoner
+from .agent.executor import QAQPExecutor
+
 
 class QAQP:
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log', max_reasoning_rounds=4):
+    """
+    Main pipeline orchestrator.
+
+    Flow:
+    1. Sampler: analyze question, compute stats, sample rows, build AQP artifacts
+    2. Judge: evaluate sampling quality (loop back to Sampler if rejected)
+    3. Reasoner: create execution plan with operator tags
+    4. Executor: ReAct loop executing the plan
+    5. Reasoner: check CI, decide to finalize or refine
+    """
+
+    MAX_SAMPLE_RETRIES = 2
+    MAX_REASONING_ROUNDS = 4
+
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log',
+                 ci_threshold=None, benchmark=None, use_fsm=True):
         self.llm_name = llm_name
-        self.logger_root = logger_root
-        self.logger_file = logger_file
-        self.max_reasoning_rounds = max_reasoning_rounds
-        self.reasoner = QAQPReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
+        self.benchmark = benchmark
+        self.use_fsm = use_fsm
         self.sampler = QAQPSampler(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
         self.judge = QAQPJudge(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
-        self.executor = QAQPExecutor(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
+        self.reasoner = QAQPReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
+                                      ci_threshold=ci_threshold, benchmark=benchmark)
+        self.executor = QAQPExecutor(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
+                                      benchmark=benchmark)
         self.logger = Logger(name='QAQP', root=logger_root, log_file=logger_file)
-        self.last_result = None
 
-    def process(self, data: TQAData):
-        self.logger.log_message(msg=f"Processing question: {data.question}")
+    def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False):
+        """
+        Main entry point.
+
+        Args:
+            db_path: Path to SQLite database
+            question: Question string (may include choices appended)
+            choices: List of choice strings [val_A, val_B, val_C, val_D]
+            table_name: Specific table to use (optional)
+
+        Returns:
+            process_log dict (matching AutoTQA's structure)
+        """
+        self.logger.log_message(msg=f'=== QAQP Processing: {question[:100]} ===')
         start_time = time.time()
-        original_data = copy.deepcopy(data)
-        history = []
-        final_answer = None
-        final_execution_result = None
-        for rid in range(self.max_reasoning_rounds):
-            self.logger.log_message(msg=f"--- Reasoning Round {rid + 1}/{self.max_reasoning_rounds} ---")
-            reasoning_plan = self.reasoner.process(copy.deepcopy(original_data), history)
-            self.logger.log_message(msg=f"Reasoning Plan: {json.dumps(reasoning_plan, ensure_ascii=False)}")
-            sampling_package = self.sampler.process(copy.deepcopy(original_data), reasoning_plan=reasoning_plan)
-            sampled_data = sampling_package['sampled_data']
-            judge_result = self.judge.process(
-                original_data=original_data,
-                sampled_data=sampled_data,
-                reasoning_plan=reasoning_plan,
-                sampling_meta=sampling_package.get('sample_profile', {})
-            )
-            self.logger.log_message(msg=f"Judge Result: {json.dumps(judge_result, ensure_ascii=False)}")
-            if judge_result.get('need_adjustment'):
-                reasoning_plan = self.reasoner.refine_plan_on_feedback(reasoning_plan, judge_result=judge_result, execution_result=None)
-                history.append({
-                    'plan': reasoning_plan,
-                    'judge_result': judge_result,
-                    'execution_result': None
-                })
-                continue
-            execution_result = self.executor.process(
-                sampled_data,
-                reasoning_plan=reasoning_plan,
-                sampling_package=sampling_package,
-                original_data=original_data
-            )
-            final_execution_result = execution_result
-            final_answer = execution_result.get('answer') if isinstance(execution_result, dict) else str(execution_result)
-            finish = self.reasoner.should_finalize(execution_result, reasoning_plan)
-            history.append({
-                'plan': reasoning_plan,
-                'judge_result': judge_result,
-                'execution_result': execution_result
-            })
-            if finish and not reasoning_plan.get('should_wait', False):
-                break
-            reasoning_plan = self.reasoner.refine_plan_on_feedback(reasoning_plan, judge_result=judge_result, execution_result=execution_result)
-        if final_answer is None:
-            fallback_data = copy.deepcopy(original_data)
-            fallback_package = self.sampler.process(fallback_data, reasoning_plan={
-                'sampling_method': 'uniform',
-                'sampling_budget_ratio': 0.3,
-                'tool_choice': 'text2code',
-                'aqpp_request': {}
-            })
-            fallback_result = self.executor.process(
-                fallback_package['sampled_data'],
-                reasoning_plan={'tool_choice': 'text2code'},
-                sampling_package=fallback_package,
-                original_data=original_data
-            )
-            final_execution_result = fallback_result
-            final_answer = fallback_result.get('answer') if isinstance(fallback_result, dict) else str(fallback_result)
-        self.last_result = {
-            'history': history,
-            'execution_result': final_execution_result,
-            'answer': final_answer
+
+        # Reset usage accumulators for each agent
+        for agent in (self.sampler, self.judge, self.reasoner, self.executor):
+            agent.gpt.reset_usage()
+
+        self.process_log = {
+            'question': question,
+            'db_path': db_path,
+            'choices': choices,
         }
-        answer = final_answer
-        self.logger.log_message(msg=f"Final Answer: {answer}")
-        self.logger.log_message(msg=f"Time taken: {time.time() - start_time:.2f}s")
-        return answer
+
+        sampling_package = None
+        cur_round = 0
+        best_result = None
+
+        try:
+            if skip_sampling:
+                # ========== Small table: skip Sampler & Judge ==========
+                self.logger.log_message(msg=f'--- Skipping sampling (small table) ---')
+                import sqlite3
+                import pandas as pd
+                conn = sqlite3.connect(db_path)
+                tbl = table_name or 'w'
+                full_df = pd.read_sql(f'SELECT * FROM "{tbl}"', conn)
+                sampling_package = {
+                    'db_path': db_path,
+                    'table_name': tbl,
+                    'conn': conn,
+                    'row_count': len(full_df),
+                    'columns': list(full_df.columns),
+                    'sample_rows': full_df,
+                    'sample_rows_string': '',
+                    'column_stats_summary': '',
+                    'aqp_artifacts': None,
+                }
+                self.process_log['table_name'] = tbl
+                self.process_log['row_count'] = len(full_df)
+                self.process_log['sample_count'] = len(full_df)
+                self.process_log['skip_sampling'] = True
+            else:
+                # ========== Phase 1: Sampling ==========
+                self.logger.log_message(msg=f'--- Phase 1: Sampling ---')
+                sampling_package = self.sampler.process(
+                    db_path=db_path,
+                    question=question,
+                    table_name=table_name,
+                    budget=200
+                )
+
+                self.process_log['table_name'] = sampling_package.get('table_name')
+                self.process_log['row_count'] = sampling_package.get('row_count')
+                self.process_log['sample_count'] = len(sampling_package.get('sample_rows', []))
+
+                # === Log table & question context length (pre/post sampling) ===
+                import pandas as pd
+                _tbl_name = sampling_package.get('table_name', '?')
+                _row_cnt = sampling_package.get('row_count', 0)
+                _col_cnt = len(sampling_package.get('columns', []))
+                _sample_cnt = len(sampling_package.get('sample_rows', []))
+
+                _q_chars = len(question)
+                _q_tokens = cal_tokens(question)
+
+                try:
+                    _conn = sampling_package.get('conn')
+                    if _row_cnt <= 10000:
+                        _full_df = pd.read_sql(f'SELECT * FROM "{_tbl_name}"', _conn)
+                        _full_tbl_str = df_to_cotable_old(_full_df, cut_line=-1)
+                        _full_tbl_chars = len(_full_tbl_str)
+                        _full_tbl_tokens = cal_tokens(_full_tbl_str)
+                    else:
+                        _est_df = pd.read_sql(
+                            f'SELECT * FROM "{_tbl_name}" ORDER BY RANDOM() LIMIT 200', _conn)
+                        _est_str = df_to_cotable_old(_est_df, cut_line=-1)
+                        _avg_row_chars = len(_est_str) / max(len(_est_df), 1)
+                        _full_tbl_chars = int(_avg_row_chars * _row_cnt)
+                        _avg_row_tokens = cal_tokens(_est_str) / max(len(_est_df), 1)
+                        _full_tbl_tokens = int(_avg_row_tokens * _row_cnt)
+                except Exception:
+                    _full_tbl_chars = -1
+                    _full_tbl_tokens = -1
+
+                _sample_str = sampling_package.get('sample_rows_string', '')
+                _col_stats_str = sampling_package.get('column_stats_summary', '')
+                _post_ctx = _sample_str + '\n' + _col_stats_str
+                _post_ctx_chars = len(_post_ctx)
+                _post_ctx_tokens = cal_tokens(_post_ctx)
+
+                self.logger.log_message(
+                    msg=f'[CaseContext] table={_tbl_name}, rows={_row_cnt}, cols={_col_cnt}, sampled_rows={_sample_cnt}\n'
+                        f'  Question       : chars={_q_chars}, tokens={_q_tokens}\n'
+                        f'  Pre-sampling   : chars={_full_tbl_chars}, tokens={_full_tbl_tokens}\n'
+                        f'  Post-sampling  : chars={_post_ctx_chars}, tokens={_post_ctx_tokens}\n'
+                        f'    (sample_rows_str: chars={len(_sample_str)} | col_stats_str: chars={len(_col_stats_str)})'
+                )
+
+                # ========== Phase 2: Judge (with retry loop) ==========
+                self.logger.log_message(msg=f'--- Phase 2: Judge ---')
+                for retry in range(self.MAX_SAMPLE_RETRIES + 1):
+                    judge_result = self.judge.process(sampling_package, question)
+                    self.process_log[f'judge_round_{retry}'] = judge_result
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'Judge round {retry}: approved={judge_result.get("approved")}, '
+                            f'score={judge_result.get("quality_score")}, '
+                            f'reason={judge_result.get("reason")}')
+
+                    if judge_result.get('approved', True):
+                        break
+
+                    if retry < self.MAX_SAMPLE_RETRIES:
+                        self.logger.log_message(msg=f'Judge rejected, re-sampling (retry {retry + 1})...')
+                        suggestion = judge_result.get('suggestion')
+                        sampling_package = self.sampler.resample(sampling_package, suggestion, budget=400)
+                        self.process_log[f'resample_{retry}'] = {
+                            'new_sample_count': len(sampling_package.get('sample_rows', []))
+                        }
+                    else:
+                        self.logger.log_message(msg='Judge still rejected after max retries, proceeding anyway')
+
+            # ========== Phase 3-4: Reasoner → Executor loop ==========
+            best_answer = None
+            best_result = None
+            reasoning_plan = None
+
+            for round_idx in range(self.MAX_REASONING_ROUNDS):
+                self.logger.log_message(msg=f'--- Round {round_idx + 1}: Reasoner → Executor ---')
+                cur_round_record = {}
+
+                # Phase 3: Reasoner
+                if round_idx == 0 or reasoning_plan is None or best_result is None:
+                    reasoning_plan = self.reasoner.process(sampling_package, question, choices, answer_type=answer_type)
+                    cur_round += 1
+                else:
+                    feedback = self._build_feedback(best_result)
+                    reasoning_plan = self.reasoner.modify_plan(
+                        sampling_package, question, reasoning_plan, feedback, choices, answer_type=answer_type
+                    )
+                    cur_round += 1
+
+                cur_round_record['reasoning_plan'] = reasoning_plan
+                self.logger.log_message(line_limit=cut_log, level='debug',
+                    msg=f'Reasoning Plan: {reasoning_plan}')
+
+                # Phase 4: Executor
+                execution_result = self.executor.process(
+                    sampling_package=sampling_package,
+                    question=question,
+                    reasoning_plan=reasoning_plan,
+                    choices=choices,
+                    judge=self.judge,
+                    answer_type=answer_type,
+                    use_fsm=self.use_fsm,
+                )
+
+                cur_round_record['react_records'] = execution_result.get('react_records', [])
+                cur_round_record['answer'] = execution_result.get('answer')
+                cur_round_record['status'] = execution_result.get('status')
+                cur_round_record['point_estimate'] = execution_result.get('point_estimate')
+                cur_round_record['ci_lower'] = execution_result.get('ci_lower')
+                cur_round_record['ci_upper'] = execution_result.get('ci_upper')
+                cur_round_record['sql_traces'] = execution_result.get('sql_traces', [])
+
+                self.process_log[f'round_{round_idx}'] = cur_round_record
+
+                current_answer = execution_result.get('answer')
+                if current_answer:
+                    best_answer = current_answer
+                    best_result = execution_result
+
+                # Phase 5: Check finalization
+                if self.reasoner.should_finalize(execution_result):
+                    self.logger.log_message(msg=f'Finalized at round {round_idx + 1}')
+                    break
+                else:
+                    self.logger.log_message(msg=f'CI too wide or error, refining plan...')
+
+            # ========== Format Final Answer ==========
+            if best_answer is None:
+                best_answer = 'A' if choices else ''  # Fallback
+
+            final_answer = self._format_final_answer(best_answer, best_result, question, choices, answer_type=answer_type)
+
+        except Exception as e:
+            self.logger.log_message(level='error',
+                msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in QAQP】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!')
+            final_answer = 'A' if choices else ''
+            self.process_log['error'] = str(e)
+
+        finally:
+            # Close sampling connection safely
+            if sampling_package and isinstance(sampling_package, dict):
+                conn = sampling_package.get('conn')
+                if conn:
+                    try:
+                        conn.close()
+                    except Exception:
+                        pass
+
+        elapsed = time.time() - start_time
+        self.logger.log_message(msg=f'Final Answer: {final_answer}, Time: {elapsed:.2f}s')
+
+        # ========== Collect usage stats ==========
+        sampler_usage = self.sampler.gpt.get_usage()
+        judge_usage = self.judge.gpt.get_usage()
+        reasoner_usage = self.reasoner.gpt.get_usage()
+        executor_usage = self.executor.gpt.get_usage()
+
+        # Operator timings from last execution_result
+        op_timings = {}
+        if best_result and isinstance(best_result, dict):
+            op_timings = best_result.get('operator_timings', {})
+
+        usage_summary = {
+            'sampler': sampler_usage,
+            'judge': judge_usage,
+            'reasoner': reasoner_usage,
+            'executor': executor_usage,
+            'operator_timings': op_timings,
+            'total_prompt_tokens': sum(u.get('prompt_tokens', 0) for u in [sampler_usage, judge_usage, reasoner_usage, executor_usage]),
+            'total_completion_tokens': sum(u.get('completion_tokens', 0) for u in [sampler_usage, judge_usage, reasoner_usage, executor_usage]),
+            'total_tokens': sum(u.get('total_tokens', 0) for u in [sampler_usage, judge_usage, reasoner_usage, executor_usage]),
+            'total_llm_calls': sum(u.get('llm_calls', 0) for u in [sampler_usage, judge_usage, reasoner_usage, executor_usage]),
+            'total_llm_ms': sum(u.get('llm_total_ms', 0) for u in [sampler_usage, judge_usage, reasoner_usage, executor_usage]),
+            'total_elapsed_s': round(elapsed, 2),
+        }
+
+        self.process_log['final_answer'] = final_answer
+        self.process_log['elapsed_seconds'] = round(elapsed, 2)
+        self.process_log['total_rounds'] = cur_round
+        self.process_log['usage'] = usage_summary
+
+        return self.process_log
+
+    def _build_feedback(self, execution_result):
+        """Build feedback string from execution result for plan modification."""
+        if not isinstance(execution_result, dict):
+            return 'Previous execution failed.'
+
+        parts = []
+        est = execution_result.get('point_estimate')
+        ci_lo = execution_result.get('ci_lower')
+        ci_hi = execution_result.get('ci_upper')
+
+        if est is not None and ci_lo is not None and ci_hi is not None:
+            ci_width = ci_hi - ci_lo
+            parts.append(f'AQP estimate={est:.4f}, CI=[{ci_lo:.4f}, {ci_hi:.4f}], width={ci_width:.4f}')
+            if abs(est) > 1e-9 and ci_width / abs(est) > self.reasoner.ci_threshold:
+                parts.append(f'CI is too wide relative to estimate (ratio={ci_width/abs(est):.4f} > {self.reasoner.ci_threshold}).')
+
+        status = execution_result.get('status', 'ok')
+        if status == 'error':
+            parts.append('Execution encountered errors.')
+
+        records = execution_result.get('react_records', [])
+        for r in records:
+            action_type = r.get('action_type', '')
+            if isinstance(action_type, str) and action_type.endswith('-FAILED'):
+                parts.append(f'{action_type}: {r.get("result", "unknown error")}')
+
+        return ' '.join(parts) if parts else 'Previous round completed but answer may be inaccurate.'
+
+    def _format_final_answer(self, answer, execution_result, question, choices, answer_type='free_form'):
+        """Return a choice letter (MCQ) or raw string (free-form)."""
+        # ── Free-form path (no choices) ──────────────────────────────────────
+        if not choices:
+            if not answer:
+                return ''
+            ans = str(answer).strip()
+
+            # Try to extract from "Answer: XXX" anywhere in the string
+            answer_match = re.search(r'[Aa]nswer\s*[:：]\s*(.+?)(?:\s*```|\s*$)', ans, re.DOTALL)
+            if answer_match:
+                ans = answer_match.group(1).strip()
+
+            # Preserve list literals
+            list_match = re.search(r'\[.*\]', ans, re.DOTALL)
+            if answer_type == 'list' and list_match:
+                return list_match.group(0)
+            if ans.startswith('['):
+                return ans
+
+            # Preserve dict literals
+            dict_match = re.search(r'\{.*\}', ans, re.DOTALL)
+            if dict_match and (answer_type == 'free_form' or '{' in str(question)):
+                return dict_match.group(0)
+
+            # Strip common LLM wrappers
+            for prefix in ('The answer is ', 'Answer: ', 'Answer:', 'ANSWER:',
+                           'Final answer: ', 'Final Answer:'):
+                if ans.lower().startswith(prefix.lower()):
+                    ans = ans[len(prefix):].strip()
+                    break
+
+            # Type-specific normalization as last resort
+            if answer_type == 'bool':
+                low = ans.lower().strip().rstrip('.')
+                if low in ('true', 'yes', '1') or 'true' in low:
+                    return 'True'
+                if low in ('false', 'no', '0') or 'false' in low:
+                    return 'False'
+                if 'unsupported' in low:
+                    return 'Unsupported'
+                if 'supported' in low:
+                    return 'Supported'
+            elif answer_type == 'number':
+                num_match = re.search(r'[-+]?\d[\d,]*\.?\d*', ans.replace(' ', ''))
+                if num_match:
+                    return num_match.group(0).replace(',', '')
+
+            return ans
+
+        # ── MCQ path (choices provided) ─────────────────────────────────────
+        if not answer:
+            return 'A'
+
+        answer_str = str(answer).strip()
+        if len(answer_str) == 1 and answer_str.upper() in 'ABCD':
+            return answer_str.upper()
+
+        match = re.search(r'[Aa]nswer[:\s]*([A-D])', answer_str)
+        if match:
+            return match.group(1).upper()
+
+        match = re.search(r'\b([A-D])\b', answer_str)
+        if match:
+            return match.group(1).upper()
+
+        from .agent.aqp_ops import AQPOperators
+        ci_lo = execution_result.get('ci_lower') if execution_result else None
+        ci_hi = execution_result.get('ci_upper') if execution_result else None
+        result = AQPOperators.match_to_choices(answer_str, choices, ci_lo, ci_hi)
+        if result:
+            return result['choice_letter']
+
+        return 'A'

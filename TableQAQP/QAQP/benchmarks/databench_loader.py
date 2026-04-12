@@ -1,0 +1,151 @@
+"""
+DataBench loader for QAQP.
+
+Loads QA pairs from the cardiffnlp/databench HuggingFace dataset and
+converts the associated Parquet tables to temporary SQLite databases
+compatible with QAQP's process() interface.
+
+Prerequisites:
+    pip install datasets huggingface_hub pandas
+
+Usage example:
+    tasks = load_databench_tasks(
+        split='semeval_dev',
+        limit=50,
+        use_sample=False,
+    )
+"""
+import os
+import sqlite3
+import tempfile
+from typing import Optional
+
+import pandas as pd
+
+
+_SPLITS = {
+    'train':       ('qa',       'train'),
+    'semeval_train': ('semeval', 'train'),
+    'semeval_dev':   ('semeval', 'dev'),
+    'semeval_test':  ('semeval', 'test'),
+}
+
+_HF_REPO = 'cardiffnlp/databench'
+
+
+def _parquet_to_sqlite(df: pd.DataFrame, tmp_dir: str) -> str:
+    """
+    Write a DataFrame into a fresh SQLite database.
+    The table is named 'data' and a view 'w' aliases it for NL2SQL compatibility.
+    Returns the path to the .db file.
+    """
+    db_fd, db_path = tempfile.mkstemp(suffix='.db', dir=tmp_dir)
+    os.close(db_fd)
+    conn = sqlite3.connect(db_path)
+    df.to_sql('data', conn, if_exists='replace', index=False)
+    conn.execute('CREATE VIEW w AS SELECT * FROM data')
+    conn.commit()
+    conn.close()
+    return db_path
+
+
+def _infer_answer_type(answer_raw) -> str:
+    """Infer answer_type from the raw answer value."""
+    if answer_raw is None:
+        return 'free_form'
+    s = str(answer_raw).strip()
+    # Python-style list (e.g. "['a', 'b']")
+    if s.startswith('['):
+        return 'list'
+    # Bool
+    if s.lower() in ('true', 'false'):
+        return 'bool'
+    # Number
+    try:
+        float(s.replace(',', ''))
+        return 'number'
+    except ValueError:
+        pass
+    return 'free_form'
+
+
+def load_databench_tasks(
+    split: str = 'semeval_dev',
+    limit: Optional[int] = None,
+    use_sample: bool = False,
+    tmp_dir: Optional[str] = None,
+    cache_dir: Optional[str] = None,
+) -> list:
+    """
+    Load DataBench questions as QAQP-compatible task dicts.
+
+    Args:
+        split:      One of 'train', 'semeval_train', 'semeval_dev', 'semeval_test'
+        limit:      Max questions to load (None = all)
+        use_sample: If True, use sample.parquet instead of all.parquet
+                    (much smaller, faster, but less realistic)
+        tmp_dir:    Where to write temp SQLite files (None → system temp)
+        cache_dir:  HuggingFace datasets cache directory
+
+    Returns:
+        List of task dicts with keys:
+          task_id, question, answer, qtype, dataset_id,
+          db_path (SQLite path), choices (None), benchmark
+    """
+    assert split in _SPLITS, (
+        f'split must be one of {list(_SPLITS.keys())}'
+    )
+
+    from datasets import load_dataset  # lazy import
+
+    hf_name, hf_split = _SPLITS[split]
+    qa_ds = load_dataset(_HF_REPO, name=hf_name, split=hf_split,
+                         cache_dir=cache_dir)
+
+    if tmp_dir is None:
+        tmp_dir = tempfile.gettempdir()
+    os.makedirs(tmp_dir, exist_ok=True)
+
+    # Cache SQLite paths by dataset_id to avoid re-creating for every question
+    db_cache: dict = {}
+    parquet_variant = 'sample' if use_sample else 'all'
+
+    tasks = []
+    for i, row in enumerate(qa_ds):
+        ds_id   = row['dataset']   # e.g. '001_Forbes'
+        question = row.get('question', '')
+        # 'answer' may be missing in test split
+        answer_raw = row.get('answer', None)
+        answer = [str(answer_raw)] if answer_raw is not None else []
+        answer_type = _infer_answer_type(answer_raw)
+
+        # Build / reuse SQLite for this dataset table
+        if ds_id not in db_cache:
+            parquet_url = (
+                f'hf://datasets/{_HF_REPO}/data/{ds_id}/{parquet_variant}.parquet'
+            )
+            try:
+                df = pd.read_parquet(parquet_url)
+            except Exception as e:
+                print(f'[DataBench] Warning: could not load {parquet_url}: {e}')
+                continue
+            db_cache[ds_id] = _parquet_to_sqlite(df, tmp_dir)
+
+        tasks.append({
+            'task_id':    f'DB-{split}-{i}',
+            'question':   question,
+            'answer':     answer,
+            'qtype':      answer_type,
+            'answer_type': answer_type,
+            'dataset_id': ds_id,
+            'db_path':    db_cache[ds_id],
+            'choices':    None,        # DataBench is free-form
+            'table_name': 'data',
+            'benchmark':  'databench',
+            'split':      split,
+        })
+
+        if limit and len(tasks) >= limit:
+            break
+
+    return tasks

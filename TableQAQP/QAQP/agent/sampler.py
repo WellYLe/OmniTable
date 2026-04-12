@@ -1,190 +1,383 @@
+"""
+QAQPSampler: First agent in the pipeline.
+Analyzes the question, computes column statistics, samples rows, and builds AQP artifacts.
+Works directly on SQLite databases for large tables.
+"""
 import sys
 import os
 import json
-import copy
+import sqlite3
 import math
+import random
 import pandas as pd
+import numpy as np
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-sys.path.append(autoprep_path)
+if autoprep_path not in sys.path:
+    sys.path.insert(0, autoprep_path)
 aqpp_path = os.path.join(current_dir, '../../../aqppp/aqppp')
-sys.path.append(aqpp_path)
+if aqpp_path not in sys.path:
+    sys.path.insert(0, aqpp_path)
 
-from src.model.mula_tabpro.base.base import Agent
-from src.data import TQAData
-from global_values import LLM_NAME
-from ..prompt.sampler_prompt import SAMPLER_PROMPT
-try:
-    from python_aqpp import Precompute, Tool
-except Exception:
-    Precompute = None
-    Tool = None
+from .base_agent import Agent
+from global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
+
+from .aqp_ops import AQPOperators
+from ..prompt.sampler_prompt import DEMO_SAMPLER, QUERY_SAMPLER
+
 
 class QAQPSampler(Agent):
     def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log'):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='sampler')
 
     def _strip_json(self, response: str) -> str:
-        json_str = response
-        if "```json" in response:
-            json_str = response.split("```json")[1].split("```")[0].strip()
-        elif "```" in response:
-            json_str = response.split("```")[1].split("```")[0].strip()
-        return json_str
+        if not isinstance(response, str):
+            return ''
+        raw = response.strip()
+        if "```json" in raw:
+            raw = raw.split("```json", 1)[1].split("```", 1)[0].strip()
+        elif "```" in raw:
+            raw = raw.split("```", 1)[1].split("```", 1)[0].strip()
+        return raw
 
-    def _llm_sample(self, data: TQAData):
-        schema_info = []
-        for col in data.tbl.columns:
-            dtype = str(data.tbl[col].dtype)
-            sample_val = str(data.tbl[col].iloc[0]) if not data.tbl.empty else "N/A"
-            schema_info.append(f"{col} ({dtype}): e.g., {sample_val}")
-        schema_str = "\n".join(schema_info)
-        prompt = SAMPLER_PROMPT.format(table_schema=schema_str, question=data.question)
-        response = self.gpt.query(prompt)
-        self.logger.log_message(msg=f"Sampler Response: {response}")
+    def _get_tables_info(self, conn):
+        """List all tables and their row counts in the database."""
+        cur = conn.cursor()
+        cur.execute("SELECT name FROM sqlite_master WHERE type='table';")
+        tables = [r[0] for r in cur.fetchall()]
+        info = {}
+        for t in tables:
+            try:
+                cur.execute(f'SELECT COUNT(*) FROM "{t}"')
+                row_count = cur.fetchone()[0]
+                cur.execute(f'PRAGMA table_info("{t}")')
+                columns = [(r[1], r[2]) for r in cur.fetchall()]
+                info[t] = {'row_count': row_count, 'columns': columns}
+            except Exception:
+                continue
+        return info
+
+    def _compute_column_stats(self, conn, table_name, columns):
+        """Compute statistics for each column via SQL."""
+        stats = {}
+        cur = conn.cursor()
+        for col_name, col_type in columns:
+            try:
+                col_stats = {}
+                # Basic counts
+                cur.execute(f'SELECT COUNT(*), COUNT(DISTINCT "{col_name}"), '
+                            f'SUM(CASE WHEN "{col_name}" IS NULL THEN 1 ELSE 0 END) '
+                            f'FROM "{table_name}"')
+                total, nunique, null_count = cur.fetchone()
+                col_stats['total'] = total
+                col_stats['nunique'] = nunique
+                col_stats['null_count'] = null_count
+                col_stats['type'] = col_type
+
+                # Numeric stats
+                if col_type in ('INTEGER', 'REAL', 'NUMERIC', 'FLOAT', 'DOUBLE', 'INT', 'BIGINT'):
+                    cur.execute(f'SELECT MIN("{col_name}"), MAX("{col_name}"), '
+                                f'AVG("{col_name}") FROM "{table_name}" '
+                                f'WHERE "{col_name}" IS NOT NULL')
+                    row = cur.fetchone()
+                    if row and row[0] is not None:
+                        col_stats['min'] = row[0]
+                        col_stats['max'] = row[1]
+                        col_stats['mean'] = round(row[2], 4) if row[2] else None
+
+                # Sample values (up to 5)
+                cur.execute(f'SELECT DISTINCT "{col_name}" FROM "{table_name}" '
+                            f'WHERE "{col_name}" IS NOT NULL LIMIT 5')
+                col_stats['sample_values'] = [str(r[0]) for r in cur.fetchall()]
+
+                stats[col_name] = col_stats
+            except Exception as e:
+                stats[col_name] = {'type': col_type, 'error': str(e)}
+        return stats
+
+    def _analyze_question(self, question, schema_str):
+        """Use LLM to analyze the question type and relevant columns."""
+        prompt = DEMO_SAMPLER + '\n\n' + QUERY_SAMPLER.format(
+            schema=schema_str,
+            question=question,
+            error='None'
+        )
+        self.logger.log_message(line_limit=cut_log, level='debug',
+            msg=f'[LLM Request] Caller: Sampler._analyze_question\nQuery Prompt: {prompt[-500:]}')
+        raw = self.gpt.query(prompt)
+        self.logger.log_message(line_limit=False, level='debug',
+            msg=f'[LLM Response]\nSampler Analysis: {raw}')
         try:
-            json_str = self._strip_json(response)
-            result = json.loads(json_str)
-            cols = result.get('columns', [])
-            rows = result.get('row_indices', [])
-            valid_cols = [c for c in cols if c in data.tbl.columns]
-            if not valid_cols:
-                valid_cols = list(data.tbl.columns)
-            data.tbl = data.tbl[valid_cols]
-            if rows:
-                valid_rows = [r for r in rows if 0 <= r < len(data.tbl)]
-                if valid_rows:
-                    data.tbl = data.tbl.iloc[valid_rows]
-            self.logger.log_message(msg=f"Sampled Table Shape: {data.tbl.shape}")
-        except Exception as e:
-            self.logger.log_message(level='error', msg=f"Error in sampler: {e}")
-        return data
-
-    def _infer_numeric_cols(self, table: pd.DataFrame):
-        return list(table.select_dtypes(include=['number']).columns)
-
-    def _build_aqpp_artifacts(self, sampled_tbl: pd.DataFrame, original_rows: int, plan: dict):
-        if Precompute is None or Tool is None:
-            return None
-        aqpp_request = plan.get('aqpp_request', {})
-        target_col = aqpp_request.get('target_column')
-        cond_cols = aqpp_request.get('condition_columns', [])
-        if target_col not in sampled_tbl.columns:
-            return None
-        valid_cond_cols = [c for c in cond_cols if c in sampled_tbl.columns and c != target_col]
-        use_cols = [target_col] + valid_cond_cols
-        if len(use_cols) < 1:
-            return None
-        working = sampled_tbl[use_cols].copy()
-        for c in use_cols:
-            working[c] = pd.to_numeric(working[c], errors='coerce')
-        working = working.dropna().reset_index(drop=True)
-        if len(working) <= 1:
-            return None
-        matrix = [working[target_col].astype(float).tolist()]
-        for c in valid_cond_cols:
-            matrix.append(working[c].astype(float).tolist())
-        if len(matrix[0]) <= 1:
-            return None
-        mtl_points = Tool.trans_sample(matrix)
-        precompute = Precompute('inmem', 'sample', target_col, valid_cond_cols)
-        mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
-        mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
-        small_n = max(1, int(len(working) * 0.3))
-        small_df = working.sample(n=small_n, random_state=42) if len(working) > small_n else working
-        small_matrix = [small_df[target_col].astype(float).tolist()]
-        for c in valid_cond_cols:
-            small_matrix.append(small_df[c].astype(float).tolist())
-        effective_sample_rate = len(working) / max(original_rows, 1)
-        return {
-            'matrix': matrix,
-            'small_matrix': small_matrix,
-            'mtl_points': mtl_points,
-            'mtl_res': mtl_res,
-            'target_column': target_col,
-            'condition_columns': valid_cond_cols,
-            'sample_rate': max(1e-8, float(effective_sample_rate)),
-            'sample_row_num': len(working),
-            'sample_prob': [1.0 / max(len(working), 1)] * len(working),
-            'small_sample_prob': [1.0 / max(len(small_df), 1)] * len(small_df),
-        }
-
-    def _plan_sample(self, data: TQAData, plan: dict):
-        tbl = data.tbl
-        if len(tbl) == 0:
-            package = {
-                'sampled_data': data,
-                'sample_profile': {
-                    'method': plan.get('sampling_method', 'uniform'),
-                    'budget_ratio': float(plan.get('sampling_budget_ratio', 1.0)),
-                    'row_count': 0,
-                    'row_ratio': 0.0,
-                    'selected_columns': list(tbl.columns)
-                },
-                'aqpp_artifacts': None
+            result = json.loads(self._strip_json(raw))
+            return result
+        except Exception:
+            return {
+                'question_type': 'unknown',
+                'relevant_columns': [],
+                'aggregation_column': None,
+                'filter_columns': [],
+                'filter_hint': None,
+                'needs_aqp': False,
+                'sampling_strategy': 'uniform_sample',
+                'explanation': 'Failed to parse LLM analysis'
             }
-            return package
-        method = plan.get('sampling_method', 'uniform')
-        budget_ratio = float(plan.get('sampling_budget_ratio', 0.2))
-        budget_ratio = max(0.01, min(0.95, budget_ratio))
-        aqpp_request = plan.get('aqpp_request', {})
-        target_col = aqpp_request.get('target_column')
-        cond_cols = aqpp_request.get('condition_columns', [])
-        selected_cols = []
-        for col in [target_col] + cond_cols:
-            if col in tbl.columns and col not in selected_cols:
-                selected_cols.append(col)
-        if not selected_cols:
-            numeric_cols = self._infer_numeric_cols(tbl)
-            selected_cols = numeric_cols[:3] if numeric_cols else list(tbl.columns)[:6]
-        if not selected_cols:
-            selected_cols = list(tbl.columns)
-        n = max(1, int(math.ceil(len(tbl) * budget_ratio)))
-        sampled_tbl = tbl
-        if method in ['stratified', 'hybrid'] and len(cond_cols) > 0:
-            strat_col = next((c for c in cond_cols if c in tbl.columns), None)
-            if strat_col is not None:
-                groups = tbl.groupby(strat_col, dropna=False, sort=False)
-                pieces = []
-                for _, grp in groups:
-                    gn = max(1, int(math.ceil(len(grp) * budget_ratio)))
-                    if len(grp) > gn:
-                        pieces.append(grp.sample(n=gn, random_state=42))
-                    else:
-                        pieces.append(grp)
-                if len(pieces) > 0:
-                    sampled_tbl = pd.concat(pieces, axis=0).drop_duplicates().reset_index(drop=True)
-                else:
-                    sampled_tbl = tbl.sample(n=n, random_state=42) if len(tbl) > n else tbl.copy()
-            else:
-                sampled_tbl = tbl.sample(n=n, random_state=42) if len(tbl) > n else tbl.copy()
-        else:
-            sampled_tbl = tbl.sample(n=n, random_state=42) if len(tbl) > n else tbl.copy()
-        sampled_tbl = sampled_tbl[selected_cols].reset_index(drop=True)
-        sampled_data = copy.deepcopy(data)
-        sampled_data.tbl = sampled_tbl
-        aqpp_artifacts = None
-        if method in ['aqpp_precompute', 'hybrid'] or plan.get('tool_choice') == 'aqpp':
-            aqpp_artifacts = self._build_aqpp_artifacts(sampled_tbl, len(tbl), plan)
-        sample_profile = {
-            'method': method,
-            'budget_ratio': budget_ratio,
-            'row_count': len(sampled_tbl),
-            'row_ratio': len(sampled_tbl) / max(len(tbl), 1),
-            'selected_columns': selected_cols
-        }
-        return {
-            'sampled_data': sampled_data,
-            'sample_profile': sample_profile,
-            'aqpp_artifacts': aqpp_artifacts
-        }
 
-    def process(self, data: TQAData, reasoning_plan: dict = None):
-        self.logger.log_message(msg=f"Sampling for question: {data.question}")
-        if reasoning_plan is None:
-            return self._llm_sample(data)
-        package = self._plan_sample(data, reasoning_plan)
-        self.logger.log_message(msg=f"Sampled Table Shape: {package['sampled_data'].tbl.shape}")
-        self.logger.log_message(msg=f"Sample Profile: {json.dumps(package['sample_profile'], ensure_ascii=False)}")
-        return package
+    def _sample_rows(self, conn, table_name, question_analysis, columns, budget=200):
+        """Sample rows based on question analysis with proper stratified sampling."""
+        try:
+            relevant_cols = question_analysis.get('relevant_columns', [])
+            col_names = [c[0] for c in columns]
+            select_cols = [c for c in relevant_cols if c in col_names]
+            if not select_cols:
+                select_cols = col_names[:10]
+
+            cols_sql = ', '.join([f'"{c}"' for c in select_cols])
+            strategy = question_analysis.get('sampling_strategy', 'uniform_sample')
+            filter_hint = question_analysis.get('filter_hint')
+
+            if strategy == 'filter_first' and filter_hint:
+                try:
+                    sql = f'SELECT {cols_sql} FROM "{table_name}" WHERE {filter_hint} LIMIT {budget}'
+                    df = pd.read_sql(sql, conn)
+                    if len(df) > 0:
+                        self.logger.log_message(msg=f'filter_first: got {len(df)} rows')
+                        return df
+                except Exception as e:
+                    self.logger.log_message(level='debug', msg=f'filter_first failed: {e}')
+
+            if strategy == 'stratified_on_filter' and question_analysis.get('filter_columns'):
+                filter_col = question_analysis['filter_columns'][0]
+                if filter_col in col_names:
+                    try:
+                        cur = conn.cursor()
+                        # Get group counts for proportional allocation
+                        cur.execute(f'SELECT "{filter_col}", COUNT(*) as cnt FROM "{table_name}" '
+                                    f'GROUP BY "{filter_col}" ORDER BY cnt DESC LIMIT 50')
+                        groups = cur.fetchall()
+                        total_in_groups = sum(g[1] for g in groups)
+
+                        parts = []
+                        for grp_val, grp_count in groups:
+                            # Weighted budget allocation: proportional to group size
+                            # with a minimum of 3 rows per group to ensure representation
+                            weight = grp_count / max(total_in_groups, 1)
+                            n_alloc = max(3, int(budget * weight))
+                            n = min(n_alloc, grp_count)
+                            sql = (f'SELECT {cols_sql} FROM "{table_name}" '
+                                   f'WHERE "{filter_col}" = ? ORDER BY RANDOM() LIMIT {n}')
+                            part = pd.read_sql(sql, conn, params=[grp_val])
+                            parts.append(part)
+
+                        if parts:
+                            df = pd.concat(parts, ignore_index=True)
+                            self.logger.log_message(msg=f'stratified: {len(groups)} groups, {len(df)} rows')
+                            return df.head(budget)
+                    except Exception as e:
+                        self.logger.log_message(level='debug', msg=f'stratified sampling failed: {e}')
+
+            # Default: uniform random sample
+            sql = f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {budget}'
+            df = pd.read_sql(sql, conn)
+            return df
+        except Exception as e:
+            self.logger.log_message(level='error', msg=f'Sampling error: {e}')
+            sql = f'SELECT * FROM "{table_name}" LIMIT {budget}'
+            return pd.read_sql(sql, conn)
+
+    def _build_schema_string(self, table_name, row_count, columns, column_stats):
+        """Build a schema string for the LLM prompt."""
+        lines = [f'Table: {table_name} ({row_count} rows)', 'Columns:']
+        for col_name, col_type in columns:
+            stat = column_stats.get(col_name, {})
+            parts = [f'  - {col_name} ({col_type})']
+            if 'sample_values' in stat:
+                samples = stat['sample_values'][:3]
+                parts.append(f': e.g., {", ".join(samples)}')
+            lines.append(''.join(parts))
+        return '\n'.join(lines)
+
+    def _build_column_stats_summary(self, column_stats):
+        """Build a compact column stats string for Reasoner."""
+        parts = []
+        for col, stats in column_stats.items():
+            info = f'{col}({stats.get("type", "?")})'
+            if 'min' in stats:
+                info += f', min={stats["min"]}, max={stats["max"]}'
+                if stats.get('mean') is not None:
+                    info += f', mean={stats["mean"]}'
+            if stats.get('nunique'):
+                info += f', {stats["nunique"]} unique'
+            parts.append(info)
+        return '; '.join(parts)
+
+    def _build_sample_rows_string(self, sample_df, max_rows=10):
+        """Build a sample rows string for Reasoner prompt."""
+        lines = []
+        display = sample_df.head(max_rows)
+        for idx, row in display.iterrows():
+            parts = [f'{col}={row[col]}' for col in display.columns]
+            lines.append(f'  row {idx + 1}: {" | ".join(parts)}')
+        if len(sample_df) > max_rows:
+            lines.append(f'  ... ({len(sample_df)} rows total)')
+        return '\n'.join(lines)
+
+    def process(self, db_path, question, table_name=None, budget=200):
+        """
+        Main entry point. Analyze question, compute stats, sample rows, build AQP artifacts.
+
+        Args:
+            db_path: Path to SQLite database file
+            question: The question string
+            table_name: Specific table to use (if None, uses LLM to select or falls back to largest)
+            budget: Number of rows to sample
+
+        Returns:
+            sampling_package dict
+        """
+        self.logger.log_message(msg=f'Sampling for question: {question}')
+
+        conn = sqlite3.connect(db_path)
+        try:
+            # Get table info
+            tables_info = self._get_tables_info(conn)
+            if not tables_info:
+                raise ValueError(f'No tables found in {db_path}')
+
+            # Select main table
+            if table_name and table_name in tables_info:
+                main_table = table_name
+            elif len(tables_info) == 1:
+                main_table = list(tables_info.keys())[0]
+            else:
+                # Multi-table: use LLM to identify the relevant table
+                main_table = self._select_table_via_llm(tables_info, question)
+                if main_table is None:
+                    # Fallback to largest table
+                    main_table = max(tables_info, key=lambda t: tables_info[t]['row_count'])
+
+            tinfo = tables_info[main_table]
+            columns = tinfo['columns']
+            row_count = tinfo['row_count']
+            self.logger.log_message(msg=f'Main table: {main_table}, rows: {row_count}, cols: {len(columns)}')
+
+            # Compute column statistics
+            column_stats = self._compute_column_stats(conn, main_table, columns)
+
+            # Build schema string and analyze question
+            schema_str = self._build_schema_string(main_table, row_count, columns, column_stats)
+            question_analysis = self._analyze_question(question, schema_str)
+            self.logger.log_message(msg=f'Question analysis: {json.dumps(question_analysis, ensure_ascii=False)}')
+
+            # Sample rows
+            sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget)
+            self.logger.log_message(msg=f'Sampled {len(sample_df)} rows')
+
+            # Build AQP artifacts if needed
+            aqp_artifacts = None
+            if question_analysis.get('needs_aqp') and AQPOperators.is_available():
+                agg_col = question_analysis.get('aggregation_column')
+                cond_cols = question_analysis.get('filter_columns', [])
+                if agg_col:
+                    aqp_artifacts = AQPOperators.build_artifacts(
+                        conn, main_table, agg_col, cond_cols, sample_rate=0.1
+                    )
+                    if aqp_artifacts:
+                        self.logger.log_message(msg=f'AQP artifacts built: target={agg_col}, conditions={cond_cols}')
+                    else:
+                        self.logger.log_message(msg='AQP artifact building failed')
+
+            # Build summary strings
+            column_stats_summary = self._build_column_stats_summary(column_stats)
+            sample_rows_string = self._build_sample_rows_string(sample_df)
+
+            package = {
+                'db_path': db_path,
+                'table_name': main_table,
+                'tables_info': tables_info,
+                'row_count': row_count,
+                'columns': columns,
+                'column_stats': column_stats,
+                'column_stats_summary': column_stats_summary,
+                'sample_rows': sample_df,
+                'sample_rows_string': sample_rows_string,
+                'question_analysis': question_analysis,
+                'aqp_artifacts': aqp_artifacts,
+                'conn': conn,  # Keep connection open for executor
+            }
+
+            return package
+
+        except Exception as e:
+            conn.close()
+            self.logger.log_message(level='error', msg=f'Sampler error: {e}')
+            raise
+
+    def _select_table_via_llm(self, tables_info, question):
+        """Use LLM to identify the most relevant table for the question."""
+        tables_desc = []
+        for t, info in tables_info.items():
+            cols = ', '.join([f'{c[0]}({c[1]})' for c in info['columns'][:15]])
+            tables_desc.append(f'- {t}: {info["row_count"]} rows, columns=[{cols}]')
+        tables_str = '\n'.join(tables_desc)
+
+        prompt = (
+            f'Given the following tables in a database, which ONE table is most relevant '
+            f'to answer the question? Output ONLY the table name, nothing else.\n\n'
+            f'Tables:\n{tables_str}\n\n'
+            f'Question: {question}\n\n'
+            f'Table name:'
+        )
+        self.logger.log_message(line_limit=cut_log, level='debug',
+            msg=f'[LLM Request] Caller: Sampler._select_table_via_llm\nQuery Prompt: {prompt}')
+        raw = self.gpt.query(prompt)
+        self.logger.log_message(line_limit=False, level='debug',
+            msg=f'[LLM Response]\nSelected table: {raw}')
+
+        selected = raw.strip().strip('"').strip("'").strip('`')
+        if selected in tables_info:
+            return selected
+        # Try case-insensitive match
+        for t in tables_info:
+            if t.lower() == selected.lower():
+                return t
+        return None
+
+    def resample(self, sampling_package, suggestion, budget=400):
+        """
+        Re-sample based on Judge's suggestion. Rebuilds AQP artifacts if needed.
+        Returns updated sampling_package.
+        """
+        conn = sampling_package['conn']
+        table_name = sampling_package['table_name']
+        columns = sampling_package['columns']
+        question_analysis = sampling_package['question_analysis']
+
+        if isinstance(suggestion, dict):
+            if suggestion.get('switch_strategy'):
+                question_analysis['sampling_strategy'] = suggestion['switch_strategy']
+            if suggestion.get('resample_columns'):
+                question_analysis['filter_columns'] = suggestion['resample_columns']
+            if suggestion.get('increase_budget'):
+                budget = min(budget * 2, 2000)
+
+        sample_df = self._sample_rows(conn, table_name, question_analysis, columns, budget)
+        self.logger.log_message(msg=f'Re-sampled {len(sample_df)} rows')
+
+        sampling_package['sample_rows'] = sample_df
+        sampling_package['sample_rows_string'] = self._build_sample_rows_string(sample_df)
+
+        # Rebuild AQP artifacts with new sample if needed
+        if question_analysis.get('needs_aqp') and AQPOperators.is_available():
+            agg_col = question_analysis.get('aggregation_column')
+            cond_cols = question_analysis.get('filter_columns', [])
+            if agg_col:
+                new_rate = min(0.2, budget / max(sampling_package.get('row_count', 1), 1))
+                aqp_artifacts = AQPOperators.build_artifacts(
+                    conn, table_name, agg_col, cond_cols, sample_rate=new_rate
+                )
+                if aqp_artifacts:
+                    sampling_package['aqp_artifacts'] = aqp_artifacts
+                    self.logger.log_message(msg=f'AQP artifacts rebuilt with sample_rate={new_rate:.3f}')
+
+        return sampling_package

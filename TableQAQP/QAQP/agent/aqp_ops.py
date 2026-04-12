@@ -1,0 +1,372 @@
+"""
+Unified AQP operator wrapper.
+Provides a clean interface to python_aqpp for the QAQP pipeline.
+"""
+import sys
+import os
+import math
+import sqlite3
+import pandas as pd
+import numpy as np
+
+current_dir = os.path.dirname(os.path.abspath(__file__))
+aqpp_path = os.path.join(current_dir, '../../../aqppp/aqppp')
+if aqpp_path not in sys.path:
+    sys.path.insert(0, aqpp_path)
+
+try:
+    from python_aqpp import (
+        Aqpp, Condition, Sampling, StratifiedSampling,
+        Tool, Precompute, Bootstrap, QueryTemplate, Settings
+    )
+    AQPP_AVAILABLE = True
+except Exception:
+    AQPP_AVAILABLE = False
+
+
+class AQPOperators:
+    """Unified interface to all AQP operators from python_aqpp."""
+
+    CI_INDEX = 1.96  # 95% confidence
+
+    @staticmethod
+    def is_available():
+        return AQPP_AVAILABLE
+
+    @staticmethod
+    def build_artifacts(conn_or_df, table_name, target_col, condition_cols=None,
+                        sample_rate=0.1, max_sample_rows=50000):
+        """
+        Build AQP artifacts from a SQLite connection or DataFrame.
+
+        Returns dict with: matrix, small_matrix, mtl_points, mtl_res,
+        sample_rate, sample_row_num, target_column, condition_columns.
+        Returns None if building fails.
+        """
+        if not AQPP_AVAILABLE:
+            return None
+
+        condition_cols = condition_cols or []
+
+        # Load data
+        if isinstance(conn_or_df, pd.DataFrame):
+            df = conn_or_df
+        else:
+            cols = [target_col] + condition_cols
+            cols_sql = ', '.join([f'"{c}"' for c in cols])
+            try:
+                df = pd.read_sql(f'SELECT {cols_sql} FROM "{table_name}"', conn_or_df)
+            except Exception:
+                return None
+
+        # Convert to numeric
+        working = pd.DataFrame()
+        working[target_col] = pd.to_numeric(df[target_col], errors='coerce')
+        valid_cond_cols = []
+        for c in condition_cols:
+            if c in df.columns and c != target_col:
+                series = pd.to_numeric(df[c], errors='coerce')
+                if series.notna().sum() > 1:
+                    working[c] = series
+                    valid_cond_cols.append(c)
+
+        working = working.dropna().reset_index(drop=True)
+        if len(working) <= 1:
+            return None
+
+        # Sample if too large
+        total_rows = len(working)
+        if total_rows > max_sample_rows:
+            working = working.sample(n=max_sample_rows, random_state=42).reset_index(drop=True)
+            effective_rate = max_sample_rows / total_rows * sample_rate
+        else:
+            effective_rate = sample_rate
+
+        # Build column-major matrix
+        matrix = [working[target_col].astype(float).tolist()]
+        for c in valid_cond_cols:
+            matrix.append(working[c].astype(float).tolist())
+
+        if len(matrix[0]) <= 1:
+            return None
+
+        # Build precompute structures
+        try:
+            mtl_points = Tool.trans_sample(matrix)
+            precompute = Precompute('inmem', 'sample', target_col, valid_cond_cols)
+            mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
+            mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
+        except Exception:
+            return None
+
+        # Build small matrix for search
+        small_n = max(2, int(len(working) * 0.3))
+        small_df = working.sample(n=small_n, random_state=42) if len(working) > small_n else working
+        small_matrix = [small_df[target_col].astype(float).tolist()]
+        for c in valid_cond_cols:
+            small_matrix.append(small_df[c].astype(float).tolist())
+
+        return {
+            'matrix': matrix,
+            'small_matrix': small_matrix,
+            'mtl_points': mtl_points,
+            'mtl_res': mtl_res,
+            'target_column': target_col,
+            'condition_columns': valid_cond_cols,
+            'sample_rate': max(1e-8, float(effective_rate)),
+            'sample_row_num': len(working),
+            'total_rows': total_rows,
+        }
+
+    @staticmethod
+    def _build_demands(filter_conditions, condition_columns):
+        """Convert filter dict to Condition list."""
+        demands = []
+        filter_map = {}
+        if isinstance(filter_conditions, list):
+            for item in filter_conditions:
+                if isinstance(item, dict) and 'column' in item:
+                    filter_map[item['column']] = item
+
+        for col in condition_columns:
+            item = filter_map.get(col, {})
+            lb = float(item.get('lb', float('-inf')))
+            ub = float(item.get('ub', float('inf')))
+            demands.append(Condition(lb=lb, ub=ub))
+
+        if not demands and not condition_columns:
+            # No conditions - empty demand list
+            pass
+
+        return demands
+
+    @staticmethod
+    def estimate_sum(artifacts, filter_conditions=None):
+        """
+        Estimate SUM using AQP++.
+        Returns (estimate, ci_lower, ci_upper) or None on error.
+        """
+        if not AQPP_AVAILABLE or not artifacts:
+            return None
+
+        try:
+            demands = AQPOperators._build_demands(
+                filter_conditions or [],
+                artifacts.get('condition_columns', [])
+            )
+            aqpp = Aqpp(
+                sample_row_num=artifacts['sample_row_num'],
+                sample_rate=artifacts['sample_rate'],
+                ci_index=AQPOperators.CI_INDEX
+            )
+            point, ci = aqpp.aqpp_sum_query(
+                0, artifacts['matrix'], artifacts['small_matrix'],
+                artifacts['mtl_points'], artifacts['mtl_res'], demands
+            )
+            return float(point), float(point - ci), float(point + ci)
+        except Exception:
+            return None
+
+    @staticmethod
+    def estimate_count(artifacts, filter_conditions=None):
+        """
+        Estimate COUNT using sampling with ones-vector.
+        Returns (estimate, ci_lower, ci_upper) or None on error.
+        """
+        if not AQPP_AVAILABLE or not artifacts:
+            return None
+
+        try:
+            demands = AQPOperators._build_demands(
+                filter_conditions or [],
+                artifacts.get('condition_columns', [])
+            )
+            matrix = artifacts['matrix']
+            # Replace target column with ones for counting
+            ones_matrix = [[1.0] * len(matrix[0])]
+            for i in range(1, len(matrix)):
+                ones_matrix.append(matrix[i])
+
+            sampler = Sampling(artifacts['sample_rate'], AQPOperators.CI_INDEX)
+            point, ci = sampler.sampling_for_sum_query(ones_matrix, demands)
+            return float(point), float(point - ci), float(point + ci)
+        except Exception:
+            return None
+
+    @staticmethod
+    def estimate_avg(artifacts, filter_conditions=None):
+        """
+        Estimate AVG using SUM/COUNT.
+        Returns (estimate, ci_lower, ci_upper) or None on error.
+        """
+        sum_result = AQPOperators.estimate_sum(artifacts, filter_conditions)
+        count_result = AQPOperators.estimate_count(artifacts, filter_conditions)
+
+        if sum_result is None or count_result is None:
+            return None
+
+        sum_est, sum_lo, sum_hi = sum_result
+        count_est, count_lo, count_hi = count_result
+
+        if abs(count_est) < 1e-9:
+            return None
+
+        avg_est = sum_est / count_est
+        # Propagate CI via ratio uncertainty
+        sum_ci = (sum_hi - sum_lo) / 2
+        count_ci = (count_hi - count_lo) / 2
+        rel_sum = abs(sum_ci) / max(abs(sum_est), 1e-9)
+        rel_count = abs(count_ci) / max(abs(count_est), 1e-9)
+        avg_ci = abs(avg_est) * (rel_sum + rel_count)
+
+        return float(avg_est), float(avg_est - avg_ci), float(avg_est + avg_ci)
+
+    @staticmethod
+    def estimate_bootstrap(sample_data, sample_rate, est_fun='avg',
+                           filter_conditions=None, resample_num=500, ci_level=0.95):
+        """
+        Bootstrap estimation.
+        sample_data: column-major List[List[float]], [0]=target, rest=conditions
+        Returns (estimate, ci_lower, ci_upper) or None on error.
+        """
+        if not AQPP_AVAILABLE:
+            return None
+
+        try:
+            query_condition = []
+            if filter_conditions:
+                conds = []
+                for fc in filter_conditions:
+                    lb = float(fc.get('lb', float('-inf')))
+                    ub = float(fc.get('ub', float('inf')))
+                    conds.append(Condition(lb=lb, ub=ub))
+                query_condition = [conds]
+            else:
+                query_condition = [[]]
+
+            result = Bootstrap.bootstrap_estimator(
+                sample_data,
+                sample_rate=sample_rate,
+                query_condition=query_condition,
+                est_fun=est_fun,
+                resample_num=resample_num,
+                ci_level=ci_level,
+                rand_seed=42
+            )
+            return float(result[0]), float(result[1]), float(result[2])
+        except Exception:
+            return None
+
+    @staticmethod
+    def compute_correlation(data_x, data_y):
+        """Compute Pearson correlation between two lists."""
+        if AQPP_AVAILABLE:
+            try:
+                return float(Tool.compute_correlation(data_x, data_y))
+            except Exception:
+                pass
+        # Fallback to numpy
+        try:
+            x = np.array(data_x, dtype=float)
+            y = np.array(data_y, dtype=float)
+            mask = ~(np.isnan(x) | np.isnan(y))
+            x, y = x[mask], y[mask]
+            if len(x) < 2:
+                return None
+            return float(np.corrcoef(x, y)[0, 1])
+        except Exception:
+            return None
+
+    @staticmethod
+    def match_to_choices(value, choices, ci_lower=None, ci_upper=None, tolerance=0.05):
+        """
+        Match a numeric value (with optional CI) against multiple-choice options.
+
+        Returns dict: {matched_choice, choice_letter, choice_value, distance, within_ci}
+        """
+        if not choices:
+            return None
+
+        # Try to parse choices as numbers
+        numeric_choices = {}
+        for i, c in enumerate(choices):
+            letter = chr(65 + i)
+            try:
+                val = float(str(c).replace(',', '').replace('%', '').strip())
+                numeric_choices[letter] = val
+            except (ValueError, TypeError):
+                numeric_choices[letter] = None
+
+        # If value is numeric and we have numeric choices
+        try:
+            value_float = float(value)
+        except (ValueError, TypeError):
+            # Text matching fallback
+            value_str = str(value).strip().lower()
+            for i, c in enumerate(choices):
+                letter = chr(65 + i)
+                if value_str in str(c).strip().lower() or str(c).strip().lower() in value_str:
+                    return {
+                        'matched_choice': str(c),
+                        'choice_letter': letter,
+                        'choice_value': str(c),
+                        'distance': 0,
+                        'within_ci': True
+                    }
+            return None
+
+        best_letter = None
+        best_distance = float('inf')
+        best_within_ci = False
+
+        for letter, num_val in numeric_choices.items():
+            if num_val is None:
+                continue
+            distance = abs(value_float - num_val)
+
+            within_ci = True
+            if ci_lower is not None and ci_upper is not None:
+                within_ci = ci_lower <= num_val <= ci_upper
+
+            # Use tolerance band
+            tol_band = max(abs(value_float * tolerance), 1.0)
+            if ci_lower is not None and ci_upper is not None:
+                tol_band = max(tol_band, (ci_upper - ci_lower) / 2)
+
+            if distance < best_distance:
+                best_distance = distance
+                best_letter = letter
+                best_within_ci = within_ci
+
+        if best_letter is None:
+            return None
+
+        idx = ord(best_letter) - 65
+        return {
+            'matched_choice': str(choices[idx]),
+            'choice_letter': best_letter,
+            'choice_value': numeric_choices[best_letter],
+            'distance': best_distance,
+            'within_ci': best_within_ci
+        }
+
+    @staticmethod
+    def fuzzy_score(value, correct_value, tolerance=0.05):
+        """
+        Compute a continuous score [0, 1] instead of binary 0/1.
+        Score = 1.0 if exact match, decreases linearly within tolerance band.
+        """
+        try:
+            v = float(value)
+            c = float(correct_value)
+            if abs(c) < 1e-9:
+                return 1.0 if abs(v) < 1e-9 else 0.0
+            rel_err = abs(v - c) / abs(c)
+            if rel_err <= tolerance:
+                return 1.0
+            elif rel_err <= tolerance * 3:
+                return max(0.0, 1.0 - (rel_err - tolerance) / (tolerance * 2))
+            else:
+                return 0.0
+        except (ValueError, TypeError):
+            return 1.0 if str(value).strip() == str(correct_value).strip() else 0.0

@@ -1,178 +1,858 @@
+"""
+QAQPExecutor: ReAct loop with expanded operator set.
+Executes reasoning plan step-by-step using NL2SQL, NL2Code, AQP, and other operators.
+Matches AutoTQA's Engineer + Executor pattern with AQP extensions.
+"""
 import sys
 import os
 import json
+import re
+import copy
+import time
+import sqlite3
 import pandas as pd
+import numpy as np
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-sys.path.append(autoprep_path)
-aqpp_path = os.path.join(current_dir, '../../../aqppp/aqppp')
-sys.path.append(aqpp_path)
+if autoprep_path not in sys.path:
+    sys.path.insert(0, autoprep_path)
 
-from src.model.mula_tabpro.base.base import Agent
-from src.data import TQAData
-from global_values import LLM_NAME
-from ..prompt.executor_prompt import EXECUTOR_PROMPT
-try:
-    from python_aqpp import Aqpp, Condition, Sampling
-except Exception:
-    Aqpp = None
-    Condition = None
-    Sampling = None
+from .base_agent import Agent, cal_tokens, df_to_cotable_old, parse_any_string
+from global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTPUT_LIMIT, MAX_ERR_RAISE_CNT, cut_log
+
+from .aqp_ops import AQPOperators
+from .fsm_router import FSMRouter, FSMState
+from ..prompt.executor_prompt import (
+    QUERY_EXECUTOR, QUERY_REACT_EXECUTOR,
+    QUERY_SQL, QUERY_CODE
+)
+from ..prompt.prompt_dispatch import get_prompts
+
+
+def execute_code_from_string(code_string, df, glo=None, loc=None):
+    """
+    Execute Python code string with df in scope (matching AutoTQA's version).
+    The code should produce a result in the local variable 'df'.
+    """
+    if glo is None:
+        glo = {}
+    if loc is None:
+        loc = {}
+    try:
+        loc['df'] = df
+        loc['pd'] = pd
+        loc['np'] = np
+        exec(code_string, glo, loc)
+        result = loc.get('df', df)
+        # Handle duplicate column names (matching AutoTQA)
+        if isinstance(result, pd.DataFrame):
+            for i in range(len(result.columns)):
+                cur_col = result.columns[i]
+                idx = 1
+                for j in range(i + 1, len(result.columns)):
+                    comp_col = result.columns[j]
+                    if str(cur_col).lower() == str(comp_col).lower():
+                        new_col = f'{cur_col}_{idx}'
+                        result.rename(columns={comp_col: new_col}, inplace=True)
+                        idx += 1
+        return result
+    except Exception as e:
+        raise ValueError(f"Error executing code: {e}")
+
+
+def post_process_sql(sql, df, table_name=None):
+    """
+    Post-process SQL to fix table and column name references.
+    Simplified version of AutoTQA's post_process_sql:
+    - Replaces table references to use actual table name (quoted)
+    - Fixes column names with backtick quoting
+    """
+    if not sql:
+        return sql, []
+
+    # Determine target table reference for SQL
+    target_table = f'"{table_name}"' if table_name else '"w"'
+
+    # Replace common table references: FROM <anything> → FROM "actual_table"
+    # Handle: FROM w, FROM table_name, FROM `w`, FROM "w", etc.
+    sql = re.sub(r'\bFROM\s+[`"\']?(\w+)[`"\']?', f'FROM {target_table}', sql, flags=re.IGNORECASE)
+    sql = re.sub(r'\bJOIN\s+[`"\']?(\w+)[`"\']?', f'JOIN {target_table}', sql, flags=re.IGNORECASE)
+    sql = re.sub(r'\bINTO\s+[`"\']?(\w+)[`"\']?', f'INTO {target_table}', sql, flags=re.IGNORECASE)
+
+    # Fix column name matching: try to match LLM-generated column names to actual columns
+    matched_headers = []
+    if df is not None:
+        all_headers = list(df.columns)
+        all_headers.sort(key=lambda x: len(str(x)), reverse=True)
+
+        for header in all_headers:
+            header_str = str(header)
+            if header_str in sql:
+                matched_headers.append(header_str)
+                # Quote unquoted column names
+                pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
+                replacement = f'`{header_str}`'
+                # Only replace if not already quoted
+                if f'`{header_str}`' not in sql and f'"{header_str}"' not in sql:
+                    sql = re.sub(pattern, replacement, sql)
+
+    return sql, matched_headers
+
 
 class QAQPExecutor(Agent):
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log'):
+    MAX_REACT_ROUND = 10
+
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log', benchmark=None):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='executor')
+        self.benchmark = benchmark
 
-    def _serialize_table(self, data: TQAData) -> str:
+    def _get_table_str(self, df, cut_line=None):
+        """Convert DataFrame to the cotable format for prompts."""
+        if cut_line is None:
+            cut_line = DEFAULT_ROW_CUT
         try:
-            return data.serialize_without_label(mode=3)
+            return df_to_cotable_old(df, cut_line)
         except Exception:
-            return data.tbl.to_markdown(index=False) if hasattr(data.tbl, 'to_markdown') else data.tbl.to_string()
+            return df.head(cut_line).to_string()
 
-    def _execute_with_llm(self, data: TQAData, mode: str):
-        table_str = self._serialize_table(data)
-        if mode == 'text2sql':
+    def _parse_engineer_plan(self, out):
+        """Parse the engineering plan output to get operator and description."""
+        engineer_plan = parse_any_string(out, hard_replace='Engineering Plan:')
+        engineer_plan = engineer_plan.replace('```', '')
+        if len(engineer_plan) > 0 and engineer_plan[-1] == '.':
+            engineer_plan = engineer_plan[:-1]
+        engineer_plan = engineer_plan.strip()
+
+        # Detect operator from plan text (expanded set beyond AutoTQA)
+        text_upper = engineer_plan.upper()
+        if '[FINISH]' in text_upper:
+            return '[FINISH]', engineer_plan
+        elif 'AQP-SUM' in text_upper:
+            return 'AQP-SUM', engineer_plan
+        elif 'AQP-AVG' in text_upper:
+            return 'AQP-AVG', engineer_plan
+        elif 'AQP-COUNT' in text_upper:
+            return 'AQP-COUNT', engineer_plan
+        elif 'AQP-BOOTSTRAP' in text_upper:
+            return 'AQP-BOOTSTRAP', engineer_plan
+        elif 'CORRELATION' in text_upper:
+            return 'CORRELATION', engineer_plan
+        elif 'CHOICE-MATCH' in text_upper:
+            return 'CHOICE-MATCH', engineer_plan
+        elif 'VERIFY' in text_upper:
+            return 'VERIFY', engineer_plan
+        elif 'NL2SQL' in text_upper or 'SQL' in text_upper:
+            return 'NL2SQL', engineer_plan
+        elif 'NL2CODE' in text_upper or 'PYTHON' in text_upper:
+            return 'NL2Code', engineer_plan
+        else:
+            # Default to NL2SQL for unknown
+            return 'NL2SQL', engineer_plan
+
+    def _exe_sql(self, sql, conn):
+        """Execute SQL on the given connection and return result DataFrame."""
+        start_time = time.time()
+        try:
+            result = pd.read_sql(sql, conn)
+            exec_time_ms = (time.time() - start_time) * 1000
+            self.logger.log_message(level='debug',
+                msg=f'SQL executed in {exec_time_ms:.1f}ms, result rows={len(result)}')
+            return result
+        except Exception as e:
+            raise ValueError(f'SQL execution error: {e}\nSQL: {sql}')
+
+    def _exe_code(self, code, df):
+        """Execute Python code on DataFrame (matching AutoTQA's pattern)."""
+        code = "import pandas as pd\nimport numpy as np\nimport re\n" + code
+        result = execute_code_from_string(code, df)
+        return result
+
+    def _extract_filter_from_plan(self, plan_text, aqp_artifacts):
+        """Extract filter conditions from plan text for AQP operators."""
+        filters = []
+        cond_cols = aqp_artifacts.get('condition_columns', [])
+
+        for col in cond_cols:
+            # Look for patterns like "column = 'value'" or "column = value"
+            pattern = rf"{re.escape(col)}\s*=\s*['\"]?([^'\"]+)['\"]?"
+            match = re.search(pattern, plan_text, re.IGNORECASE)
+            if match:
+                val = match.group(1).strip()
+                try:
+                    val_float = float(val)
+                    filters.append({'column': col, 'lb': val_float, 'ub': val_float})
+                except ValueError:
+                    pass
+
+            # Also look for range patterns: "column between X and Y"
+            range_pattern = rf"{re.escape(col)}\s+between\s+([0-9.]+)\s+and\s+([0-9.]+)"
+            match = re.search(range_pattern, plan_text, re.IGNORECASE)
+            if match:
+                try:
+                    lb = float(match.group(1))
+                    ub = float(match.group(2))
+                    filters.append({'column': col, 'lb': lb, 'ub': ub})
+                except ValueError:
+                    pass
+
+        return filters if filters else None
+
+    def _extract_answer_from_plan(self, plan_text, choices=None, answer_type='free_form'):
+        """Try to extract answer from [FINISH] plan text."""
+        if choices:
+            # MCQ: extract choice letter
+            match = re.search(r'[Aa]nswer[:\s]+([A-D])', plan_text)
+            if match:
+                return match.group(1).upper()
+            match = re.search(r'answer\s+is\s+([A-D])', plan_text, re.IGNORECASE)
+            if match:
+                return match.group(1).upper()
+            return None
+        else:
+            # Free-form: first try to extract from "Answer: XXX" pattern anywhere in text
+            text = re.sub(r'\[FINISH\]', '', plan_text, flags=re.IGNORECASE).strip()
+
+            # Try to grab the value after the LAST "Answer:" / "Answer :" in the text
+            answer_match = re.search(
+                r'[Aa]nswer\s*[:：]\s*(.+?)(?:\s*```|\s*$)', text, re.DOTALL
+            )
+            if answer_match:
+                text = answer_match.group(1).strip()
+            else:
+                # Fallback: strip common prefixes from the start
+                for prefix in ('The answer is ', 'Final answer: ', 'Final Answer:'):
+                    if text.lower().startswith(prefix.lower()):
+                        text = text[len(prefix):].strip()
+                        break
+
+            if not text:
+                return None
+
+            # Normalize by answer_type
+            if answer_type == 'bool':
+                # Search anywhere in text for True/False keywords
+                low = text.lower().strip().rstrip('.')
+                if low in ('true', 'yes', '1', 'supported'):
+                    return 'True'
+                if low in ('false', 'no', '0', 'unsupported'):
+                    return 'False'
+                # If the extracted text still has noise, scan for keywords
+                if 'true' in low:
+                    return 'True'
+                if 'false' in low:
+                    return 'False'
+                if 'supported' in low and 'unsupported' not in low:
+                    return 'Supported'
+                if 'unsupported' in low:
+                    return 'Unsupported'
+            elif answer_type == 'number':
+                num_match = re.search(r'[-+]?\d[\d,]*\.?\d*', text.replace(' ', ''))
+                if num_match:
+                    return num_match.group(0).replace(',', '')
+            elif answer_type == 'list':
+                list_match = re.search(r'\[.*\]', text, re.DOTALL)
+                if list_match:
+                    return list_match.group(0)
+            return text
+
+    def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None):
+        """Build initial ReAct prompt."""
+        bm = benchmark or self.benchmark
+        prompts = get_prompts(bm)
+        DEMO_EXECUTOR = prompts['demo_executor']
+
+        table_str = self._get_table_str(working_df)
+        prompt = DEMO_EXECUTOR + '\n\n' + QUERY_EXECUTOR.format(
+            title=table_name,
+            table=table_str,
+            question=question,
+            choices=choices_str,
+            answer_type=answer_type,
+            aqp_available=aqp_str,
+            reasoning_plan=reasoning_plan,
+            error='None'
+        )
+        return prompt
+
+    def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True):
+        """
+        Main ReAct execution loop.
+
+        Args:
+            sampling_package: Output from Sampler
+            question: The question string
+            reasoning_plan: Text plan from Reasoner
+            choices: List of choice strings [A, B, C, D]
+            judge: Optional QAQPJudge for mid-execution checks
+
+        Returns:
+            execution_result dict
+        """
+        self.logger.log_message(msg=f'Executor starting for: {question}')
+
+        db_path = sampling_package.get('db_path')
+        table_name = sampling_package.get('table_name', 'w')
+        aqp_artifacts = sampling_package.get('aqp_artifacts')
+        sample_df = sampling_package.get('sample_rows')
+        conn = sampling_package.get('conn')  # Use the existing connection from Sampler
+
+        # Working DataFrame (starts from sample, updated by NL2SQL/NL2Code)
+        working_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
+
+        # Format choices string
+        choices_str = ''
+        if choices:
+            choices_str = '  '.join([f'{chr(65 + i)}) {c}' for i, c in enumerate(choices)])
+
+        aqp_str = 'Yes' if aqp_artifacts else 'No'
+
+        # Build initial prompt
+        bm = benchmark or self.benchmark
+        prompt = self._build_initial_prompt(
+            table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm
+        )
+
+        react_records = []
+        last_result = None
+        final_answer = None
+        final_ci = None
+        cur_operator = None
+        sql_traces = []
+        operator_timings = {
+            'sql_ms': 0.0, 'code_ms': 0.0, 'aqp_ms': 0.0,
+            'bootstrap_ms': 0.0, 'correlation_ms': 0.0,
+            'choice_match_ms': 0.0, 'verify_ms': 0.0,
+        }
+
+        # ── FSM Router: replaces LLM-driven operator selection ─────
+        router = None
+        if use_fsm:
+            router = FSMRouter(
+                token_budget=token_budget,
+                target_epsilon=0.05,
+                has_aqp=bool(aqp_artifacts),
+                has_choices=bool(choices),
+                llm_client=self.gpt,  # Pass LLM client for question classification
+            )
+
+        for step in range(self.MAX_REACT_ROUND):
+            if use_fsm and (router.state == FSMState.TERMINAL or router.remaining_budget <= 0):
+                break
+
+            self.err_raise_cnt = 0
+            self.last_log = None
+            comein_prompt = copy.deepcopy(prompt)
+            record = {}
+            error_bound = 1.0 if use_fsm else None
+            actual_cost = 0 if use_fsm else None
+
+            try:
+                # Check token limit
+                if cal_tokens(prompt) > MAX_INPUT_LIMIT - MAX_OUTPUT_LIMIT:
+                    self.logger.log_message(msg='Prompt too long, truncating...')
+                    break
+
+                # ── Operator selection: FSM or LLM-driven ──
+                if use_fsm:
+                    operator = router.select_operator(question, {
+                        'aqp_artifacts': aqp_artifacts,
+                        'working_df': working_df,
+                        'last_result': last_result,
+                    })
+                    self.logger.log_message(level='debug',
+                        msg=f'[FSM] State={router.state.value}, Selected operator={operator}, '
+                            f'Budget remaining={router.remaining_budget}')
+
+                    if operator is None or operator == 'Fallback_to_Direct_Answer':
+                        break
+
+                    # For LLM-based operators, still ask LLM to generate plan text
+                    if operator in ('NL2SQL', 'NL2Code'):
+                        plan_query = prompt.replace(
+                            'Engineering Plan:',
+                            f'Use {operator} to solve this step. Only Output One Sub-plan.\nEngineering Plan:'
+                        )
+                        plan_out = self.gpt.query(plan_query)
+                        _, engineer_plan = self._parse_engineer_plan(plan_out)
+                        actual_cost += cal_tokens(plan_out)
+                    else:
+                        engineer_plan = f'Use {operator} operator'
+                else:
+                    # Original LLM-driven operator selection
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'[LLM Request] Caller: Executor.process(plan) Step {step + 1}\n'
+                            f'Query Prompt: {prompt.split(chr(10) + chr(10))[-1][:500]}')
+
+                    plan_out = self.gpt.query(
+                        prompt.replace('Engineering Plan:',
+                                       'Only Output One Sub-plan of the Engineering Plan. DO NOT OUTPUT SQL or PYTHON or ANYTHING ELSE!\nEngineering Plan:')
+                    )
+                    self.logger.log_message(line_limit=False, level='debug',
+                        msg=f'[LLM Response]\nOutputed Engineer Plan: {plan_out}')
+
+                    operator, engineer_plan = self._parse_engineer_plan(plan_out)
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'Operator: {operator}, Engineer Plan: {engineer_plan}')
+
+                input_tbl_str = self._get_table_str(working_df)
+
+                record['step'] = step + 1
+                record['input_table'] = input_tbl_str
+                record['engineer_plan'] = engineer_plan
+                record['operator'] = operator
+
+                if operator == '[FINISH]':
+                    record['action_type'] = 'END'
+                    record['action'] = 'END'
+                    record['output_table'] = 'As_Before'
+                    extracted = self._extract_answer_from_plan(engineer_plan, choices=choices, answer_type=answer_type)
+                    if extracted:
+                        final_answer = extracted
+                    react_records.append(record)
+                    break
+
+                elif operator == 'NL2SQL':
+                    prompt = prompt + f' ```{engineer_plan}```'
+                    prompt = prompt + '\n' + 'SQL:'
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'[LLM Request] Caller: Executor.process(NL2SQL)\n'
+                            f'Query Prompt: {prompt.split(chr(10) + chr(10))[-1][:500]}\nSQL:')
+
+                    sql_out = self.gpt.query(
+                        prompt.replace('SQL:', 'Only Output the SQL, DO NOT OUTPUT ENGINEER PLAN or ANYTHING ELSE!\nSQL:')
+                    )
+                    self.logger.log_message(line_limit=False, level='debug',
+                        msg=f'[LLM Response]\nSQL: {sql_out}')
+                    sql = parse_any_string(sql_out, code_type='SQL')
+
+                    # Post-process SQL: fix table/column names for original DB
+                    sql, matched_headers = post_process_sql(sql, working_df, table_name)
+
+                    # Execute on the ORIGINAL database connection (not in-memory copy)
+                    start_time_sql = time.time()
+                    working_df = self._exe_sql(sql, conn)
+                    exec_time_ms = (time.time() - start_time_sql) * 1000
+                    operator_timings['sql_ms'] += exec_time_ms
+
+                    sql_traces.append({
+                        'sql': sql,
+                        'exec_time_ms': exec_time_ms,
+                        'is_approximate': False,
+                        'relative_error': 0.0,
+                        'ans': working_df.to_dict() if not working_df.empty else None
+                    })
+
+                    output_tbl_str = self._get_table_str(working_df)
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'tbl: {output_tbl_str}')
+
+                    record['action_type'] = 'SQL'
+                    record['action'] = sql
+                    record['output_table'] = output_tbl_str
+
+                    prompt = prompt + f' ```{sql}```'
+                    prev_result = f'Get new table after invoke the Executor(NL2SQL) tool:\n/*\n{output_tbl_str}\n*/'
+                    prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error=str(self.last_log)
+                    )
+                    if use_fsm:
+                        error_bound = 0.0  # exact SQL query
+                        actual_cost += cal_tokens(sql_out)
+
+                elif operator == 'NL2Code':
+                    prompt = prompt + f' ```{engineer_plan}```'
+                    prompt = prompt + '\n' + 'Python:'
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'[LLM Request] Caller: Executor.process(NL2Code)\n'
+                            f'Query Prompt: {prompt.split(chr(10) + chr(10))[-1][:500]}\nPython:')
+
+                    code_out = self.gpt.query(
+                        prompt.replace('Python:', 'Only Output the Python, DO NOT OUTPUT ENGINEER PLAN or ANYTHING ELSE!\nPython:')
+                    )
+                    self.logger.log_message(line_limit=False, level='debug',
+                        msg=f'[LLM Response]\nPython: {code_out}')
+                    code = parse_any_string(code_out, code_type='Python')
+
+                    _t0_code = time.time()
+                    working_df = self._exe_code(code, working_df)
+                    operator_timings['code_ms'] += (time.time() - _t0_code) * 1000
+
+                    # If NL2Code produced a non-DataFrame (list, scalar, etc.),
+                    # treat it as the final answer directly
+                    if not isinstance(working_df, pd.DataFrame):
+                        non_df_result = working_df
+                        # Restore working_df to last valid DataFrame for safety
+                        working_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
+                        # Format the result as final answer
+                        if isinstance(non_df_result, list):
+                            final_answer = str(non_df_result)
+                        elif isinstance(non_df_result, dict):
+                            final_answer = str(non_df_result)
+                        else:
+                            final_answer = str(non_df_result)
+                        record['action_type'] = 'Python'
+                        record['action'] = code
+                        record['output_table'] = str(non_df_result)
+                        react_records.append(record)
+                        break
+
+                    output_tbl_str = self._get_table_str(working_df)
+                    self.logger.log_message(line_limit=cut_log, level='debug',
+                        msg=f'tbl: {output_tbl_str}')
+
+                    record['action_type'] = 'Python'
+                    record['action'] = code
+                    record['output_table'] = output_tbl_str
+
+                    prompt = prompt + f' ```{code}```'
+                    prev_result = f'Get new table after invoke the Executor(NL2Code) tool:\n/*\n{output_tbl_str}\n*/'
+                    prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error=str(self.last_log)
+                    )
+                    if use_fsm:
+                        error_bound = 0.0  # exact code execution
+                        actual_cost += cal_tokens(code_out)
+
+                elif operator.startswith('AQP-') and operator != 'AQP-BOOTSTRAP':
+                    agg_type = operator.split('-')[1].lower()  # sum, avg, count
+                    filters = self._extract_filter_from_plan(engineer_plan, aqp_artifacts or {})
+
+                    aqp_result = None
+                    _t0_aqp = time.time()
+                    if aqp_artifacts:
+                        if agg_type == 'sum':
+                            aqp_result = AQPOperators.estimate_sum(aqp_artifacts, filters)
+                        elif agg_type == 'avg':
+                            aqp_result = AQPOperators.estimate_avg(aqp_artifacts, filters)
+                        elif agg_type == 'count':
+                            aqp_result = AQPOperators.estimate_count(aqp_artifacts, filters)
+
+                    if aqp_result:
+                        operator_timings['aqp_ms'] += (time.time() - _t0_aqp) * 1000
+                        est, ci_lo, ci_hi = aqp_result
+                        result_str = json.dumps({
+                            'estimate': round(est, 4),
+                            'ci_lower': round(ci_lo, 4),
+                            'ci_upper': round(ci_hi, 4)
+                        })
+                        last_result = {'estimate': est, 'ci_lower': ci_lo, 'ci_upper': ci_hi}
+                        final_ci = (ci_lo, ci_hi)
+                        self.logger.log_message(level='debug',
+                            msg=f'AQP-{agg_type.upper()} result: {result_str}')
+
+                        record['action_type'] = f'AQP-{agg_type.upper()}'
+                        record['action'] = f'AQP-{agg_type.upper()}(filters={filters})'
+                        record['result'] = result_str
+
+                        prev_result = f'AQP-{agg_type.upper()} Result: {result_str}'
+                        prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                            prev_result=prev_result,
+                            question=question,
+                            choices=choices_str,
+                            answer_type=answer_type,
+                            reasoning_plan=reasoning_plan,
+                            error='None'
+                        )
+                        # Compute error_bound from CI width
+                        if use_fsm:
+                            error_bound = abs(ci_hi - ci_lo) / max(abs(est), 1e-9)
+                            actual_cost += 50
+                    else:
+                        self.logger.log_message(msg=f'AQP failed, falling back to NL2SQL')
+                        record['action_type'] = f'AQP-{agg_type.upper()}-FAILED'
+                        record['result'] = 'AQP not available, suggesting NL2SQL fallback'
+                        if use_fsm:
+                            error_bound = 1.0  # failed → high uncertainty
+
+                        prev_result = f'AQP-{agg_type.upper()} failed. Please use NL2SQL instead.'
+                        prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                            prev_result=prev_result,
+                            question=question,
+                            choices=choices_str,
+                            answer_type=answer_type,
+                            reasoning_plan=reasoning_plan,
+                            error='AQP not available'
+                        )
+
+                elif operator == 'AQP-BOOTSTRAP':
+                    _t0_boot = time.time()
+                    if aqp_artifacts:
+                        matrix = aqp_artifacts.get('matrix', [])
+                        sr = aqp_artifacts.get('sample_rate', 0.1)
+                        filters = self._extract_filter_from_plan(engineer_plan, aqp_artifacts)
+                        result = AQPOperators.estimate_bootstrap(
+                            matrix, sr, est_fun='avg', filter_conditions=filters
+                        )
+                        if result:
+                            est, ci_lo, ci_hi = result
+                            result_str = json.dumps({
+                                'estimate': round(est, 4),
+                                'ci_lower': round(ci_lo, 4),
+                                'ci_upper': round(ci_hi, 4)
+                            })
+                            last_result = {'estimate': est, 'ci_lower': ci_lo, 'ci_upper': ci_hi}
+                            final_ci = (ci_lo, ci_hi)
+                            record['action_type'] = 'BOOTSTRAP'
+                            record['action'] = f'BOOTSTRAP(filters={filters})'
+                            record['result'] = result_str
+                            if use_fsm:
+                                error_bound = abs(ci_hi - ci_lo) / max(abs(est), 1e-9)
+                        else:
+                            record['action_type'] = 'BOOTSTRAP-FAILED'
+                            record['result'] = 'Bootstrap estimation failed'
+                            if use_fsm:
+                                error_bound = 1.0
+                    else:
+                        record['action_type'] = 'BOOTSTRAP-FAILED'
+                        record['result'] = 'No AQP artifacts'
+                        if use_fsm:
+                            error_bound = 1.0
+                    if use_fsm:
+                        actual_cost += 80
+                    operator_timings['bootstrap_ms'] += (time.time() - _t0_boot) * 1000
+
+                    prev_result = f'Bootstrap Result: {record.get("result", "N/A")}'
+                    prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error='None'
+                    )
+
+                elif operator == 'CORRELATION':
+                    _t0_corr = time.time()
+                    numeric_cols = list(working_df.select_dtypes(include=['number']).columns)
+                    if len(numeric_cols) >= 2:
+                        col_x, col_y = numeric_cols[0], numeric_cols[1]
+                        data_x = working_df[col_x].dropna().tolist()
+                        data_y = working_df[col_y].dropna().tolist()
+                        min_len = min(len(data_x), len(data_y))
+                        corr = AQPOperators.compute_correlation(data_x[:min_len], data_y[:min_len])
+                        result_str = json.dumps({
+                            'correlation': round(corr, 4) if corr is not None else None,
+                            'columns': [col_x, col_y]
+                        })
+                        last_result = {'correlation': corr}
+                        record['action_type'] = 'CORRELATION'
+                        record['action'] = f'CORRELATION({col_x}, {col_y})'
+                        record['result'] = result_str
+                    else:
+                        record['action_type'] = 'CORRELATION-FAILED'
+                        record['result'] = 'Need at least 2 numeric columns'
+
+                    prev_result = f'CORRELATION Result: {record.get("result", "N/A")}'
+                    operator_timings['correlation_ms'] += (time.time() - _t0_corr) * 1000
+                    prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error='None'
+                    )
+                    if use_fsm:
+                        error_bound = 0.1 if corr is not None else 1.0
+                        actual_cost += 50
+
+                elif operator == 'CHOICE-MATCH':
+                    if last_result and choices:
+                        value = None
+                        ci_lo, ci_hi = None, None
+                        if 'estimate' in last_result:
+                            value = last_result['estimate']
+                            ci_lo = last_result.get('ci_lower')
+                            ci_hi = last_result.get('ci_upper')
+                        elif 'correlation' in last_result:
+                            value = last_result['correlation']
+                        elif working_df is not None and len(working_df) == 1:
+                            value = str(working_df.iloc[0, 0])
+
+                        if value is not None:
+                            match_result = AQPOperators.match_to_choices(
+                                value, choices, ci_lo, ci_hi
+                            )
+                            if match_result:
+                                final_answer = match_result['choice_letter']
+                                result_str = json.dumps(match_result, default=str)
+                                record['action_type'] = 'CHOICE-MATCH'
+                                record['action'] = f'CHOICE-MATCH(value={value})'
+                                record['result'] = result_str
+                            else:
+                                record['action_type'] = 'CHOICE-MATCH-FAILED'
+                                record['result'] = 'No match found'
+                        else:
+                            record['action_type'] = 'CHOICE-MATCH-FAILED'
+                            record['result'] = 'No value to match'
+                    else:
+                        record['action_type'] = 'CHOICE-MATCH-FAILED'
+                        record['result'] = 'No previous result or choices'
+
+                    prev_result = f'CHOICE-MATCH Result: {record.get("result", "N/A")}'
+                    prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error='None'
+                    )
+                    if use_fsm:
+                        error_bound = 0.0 if final_answer else 0.5
+                        actual_cost += 30
+
+                elif operator == 'VERIFY':
+                    record['action_type'] = 'VERIFY'
+                    record['action'] = 'VERIFY'
+                    record['result'] = 'Verification step (using NL2SQL fallback)'
+
+                    prev_result = 'VERIFY: Please re-compute using NL2SQL to verify the previous result.'
+                    prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                        prev_result=prev_result,
+                        question=question,
+                        choices=choices_str,
+                        answer_type=answer_type,
+                        reasoning_plan=reasoning_plan,
+                        error='None'
+                    )
+                    if use_fsm:
+                        error_bound = 0.3  # verification reduces uncertainty
+                        actual_cost += 800
+
+                else:
+                    raise ValueError(f'Unknown operator: {operator}')
+
+                # Mid-execution judge check
+                if judge and record.get('action_type') not in ('END', None):
+                    judge_result = judge.judge_execution(
+                        step_description=engineer_plan,
+                        step_result=record.get('result', record.get('output_table', '')),
+                        question=question,
+                        plan=reasoning_plan
+                    )
+                    record['judge'] = judge_result
+                    if not judge_result.get('step_ok', True):
+                        self.logger.log_message(level='debug',
+                            msg=f'Judge flagged step: {judge_result.get("issue")}')
+
+                # ── FSM transition based on execution feedback ─────
+                if use_fsm:
+                    record['fsm_state'] = router.state.value
+                    record['error_bound'] = error_bound
+                    record['token_cost'] = actual_cost
+                    router.transition(
+                        result={'is_error': False},
+                        error_bound=error_bound,
+                        actual_cost=actual_cost,
+                    )
+
+            except Exception as e:
+                prompt = comein_prompt
+                self.logger.log_message(level='error', msg=f'Step {step + 1} error: {e}')
+                record['action_type'] = 'ERROR'
+                record['error'] = str(e)
+
+                self._record_error_raise(e)
+                if self.err_raise_cnt == 0:
+                    # Was reset by _record_error_raise exceeding max
+                    react_records.append(record)
+                    break
+
+                # Add error to prompt for self-correction
+                prev_result = f'Error in previous step: {str(e)}'
+                prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
+                    prev_result=prev_result,
+                    question=question,
+                    choices=choices_str,
+                    answer_type=answer_type,
+                    reasoning_plan=reasoning_plan,
+                    error=str(e)
+                )
+                # FSM: error → Refinement state
+                if use_fsm:
+                    router.transition(
+                        result={'is_error': True, 'error': str(e)},
+                        error_bound=1.0,
+                        actual_cost=100,
+                    )
+
+            react_records.append(record)
+
+        # Build final result
+        if final_answer is None and working_df is not None and len(working_df) > 0:
+            if choices:
+                first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
+                match_result = AQPOperators.match_to_choices(first_val, choices)
+                if match_result:
+                    final_answer = match_result['choice_letter']
+            else:
+                # Free-form: take the first cell value as the answer
+                first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
+                final_answer = first_val
+
+        if final_answer is None:
+            final_answer = self._direct_answer(question, working_df, choices)
+
+        execution_result = {
+            'answer': final_answer,
+            'status': 'ok',
+            'react_records': react_records,
+            'sql_traces': sql_traces,
+            'operator_timings': operator_timings,
+            'point_estimate': last_result.get('estimate') if last_result else None,
+            'ci_lower': final_ci[0] if final_ci else None,
+            'ci_upper': final_ci[1] if final_ci else None,
+            'matched_choice': None,
+        }
+
+        self.logger.log_message(msg=f'Executor final answer: {final_answer}')
+        return execution_result
+
+    def _direct_answer(self, question, df, choices):
+        """Last resort: ask LLM to directly answer from available data."""
+        table_str = self._get_table_str(df) if df is not None and len(df) > 0 else 'No data available'
+
+        if choices:
+            choices_str = '\n'.join([f'{chr(65 + i)}) {c}' for i, c in enumerate(choices)])
             prompt = (
-                "You are a text-to-sql analyst.\n"
-                "Given a table and question, provide concise SQL-like reasoning and final answer.\n\n"
-                f"Table:\n{table_str}\n\nQuestion:\n{data.question}\n\nAnswer:"
+                f'Based on the following data, answer the question. '
+                f'Output ONLY the choice letter (A, B, C, or D).\n\n'
+                f'Data:\n{table_str}\n\n'
+                f'Question: {question}\n'
+                f'Choices:\n{choices_str}\n\n'
+                f'Answer:'
             )
         else:
-            prompt = EXECUTOR_PROMPT.format(table_content=table_str, question=data.question)
-        answer = self.gpt.query(prompt)
-        return {
-            'status': 'ok',
-            'tool': mode,
-            'answer': answer,
-            'point_estimate': None,
-            'ci': None,
-            'confidence_interval': None,
-            'raw_output': answer
-        }
+            prompt = (
+                f'Based on the following data, answer the question directly.\n'
+                f'Output ONLY the answer value with no explanation.\n'
+                f'- Boolean question: output True or False\n'
+                f'- Numeric question: output the number only\n'
+                f'- List question: output a Python list literal e.g. [\'a\', \'b\']\n'
+                f'- Other: output the string value only\n\n'
+                f'Data:\n{table_str}\n\n'
+                f'Question: {question}\n'
+                f'Answer:'
+            )
+        self.logger.log_message(line_limit=cut_log, level='debug',
+            msg=f'[LLM Request] Caller: Executor._direct_answer\nQuery Prompt: {prompt[:500]}')
+        raw = self.gpt.query(prompt)
+        self.logger.log_message(line_limit=False, level='debug',
+            msg=f'[LLM Response]\nDirect answer: {raw}')
 
-    def _build_demands(self, aqpp_request: dict, condition_columns):
-        demands = []
-        filter_map = {}
-        for item in aqpp_request.get('filters', []):
-            if isinstance(item, dict) and item.get('column') in condition_columns:
-                filter_map[item['column']] = item
-        for col in condition_columns:
-            item = filter_map.get(col, {})
-            lb = item.get('lb', float('-inf'))
-            ub = item.get('ub', float('inf'))
-            try:
-                lb = float(lb)
-            except Exception:
-                lb = float('-inf')
-            try:
-                ub = float(ub)
-            except Exception:
-                ub = float('inf')
-            demands.append(Condition(lb=lb, ub=ub))
-        return demands
-
-    def _run_count(self, matrix, demands, sample_rate, ci_index):
-        ones_matrix = [[1.0] * len(matrix[0])]
-        for ci in range(1, len(matrix)):
-            ones_matrix.append(matrix[ci])
-        count_est, count_ci = Sampling(sample_rate, ci_index).sampling_for_sum_query(ones_matrix, demands)
-        return count_est, count_ci
-
-    def _execute_aqpp(self, data: TQAData, sampling_package: dict, reasoning_plan: dict):
-        if Aqpp is None or Condition is None or Sampling is None:
-            return {
-                'status': 'error',
-                'tool': 'aqpp',
-                'answer': 'aqpp package import failed',
-                'point_estimate': None,
-                'ci': None,
-                'confidence_interval': None,
-                'raw_output': None
-            }
-        artifacts = sampling_package.get('aqpp_artifacts') if isinstance(sampling_package, dict) else None
-        if not isinstance(artifacts, dict):
-            return {
-                'status': 'error',
-                'tool': 'aqpp',
-                'answer': 'missing aqpp artifacts',
-                'point_estimate': None,
-                'ci': None,
-                'confidence_interval': None,
-                'raw_output': None
-            }
-        matrix = artifacts.get('matrix')
-        small_matrix = artifacts.get('small_matrix')
-        mtl_points = artifacts.get('mtl_points')
-        mtl_res = artifacts.get('mtl_res')
-        sample_rate = float(artifacts.get('sample_rate', 0.2))
-        sample_row_num = int(artifacts.get('sample_row_num', len(matrix[0]) if matrix else 0))
-        if not matrix or len(matrix) == 0 or len(matrix[0]) == 0:
-            return {
-                'status': 'error',
-                'tool': 'aqpp',
-                'answer': 'empty matrix for aqpp',
-                'point_estimate': None,
-                'ci': None,
-                'confidence_interval': None,
-                'raw_output': None
-            }
-        aqpp_request = reasoning_plan.get('aqpp_request', {})
-        agg = str(aqpp_request.get('agg', 'sum')).lower()
-        condition_columns = artifacts.get('condition_columns', [])
-        demands = self._build_demands(aqpp_request, condition_columns)
-        ci_index = 1.96
-        aqpp_model = Aqpp(sample_row_num=sample_row_num, sample_rate=max(sample_rate, 1e-8), ci_index=ci_index)
-        if agg == 'count':
-            point, ci = self._run_count(matrix, demands, max(sample_rate, 1e-8), ci_index)
-        elif agg == 'avg':
-            sum_point, sum_ci = aqpp_model.aqpp_sum_query(0, matrix, small_matrix, mtl_points, mtl_res, demands)
-            count_point, count_ci = self._run_count(matrix, demands, max(sample_rate, 1e-8), ci_index)
-            if abs(count_point) < 1e-9:
-                return {
-                    'status': 'error',
-                    'tool': 'aqpp',
-                    'answer': 'count estimate is zero',
-                    'point_estimate': None,
-                    'ci': None,
-                    'confidence_interval': None,
-                    'raw_output': None
-                }
-            point = sum_point / count_point
-            rel_sum = abs(sum_ci) / max(abs(sum_point), 1e-9)
-            rel_count = abs(count_ci) / max(abs(count_point), 1e-9)
-            ci = abs(point) * (rel_sum + rel_count)
-        else:
-            point, ci = aqpp_model.aqpp_sum_query(0, matrix, small_matrix, mtl_points, mtl_res, demands)
-        interval = [point - ci, point + ci]
-        answer = f"{agg}={point:.6g}, ci={ci:.6g}, interval=[{interval[0]:.6g}, {interval[1]:.6g}]"
-        return {
-            'status': 'ok',
-            'tool': 'aqpp',
-            'answer': answer,
-            'point_estimate': float(point),
-            'ci': float(ci),
-            'confidence_interval': interval,
-            'raw_output': {
-                'agg': agg,
-                'point': float(point),
-                'ci': float(ci),
-                'interval': interval
-            }
-        }
-
-    def process(self, data: TQAData, reasoning_plan: dict = None, sampling_package: dict = None, original_data: TQAData = None):
-        self.logger.log_message(msg=f"Executing for question: {data.question}")
-        if reasoning_plan is None:
-            answer = self.gpt.query(EXECUTOR_PROMPT.format(table_content=self._serialize_table(data), question=data.question))
-            self.logger.log_message(msg=f"Executor Answer: {answer}")
-            return answer
-        tool_choice = reasoning_plan.get('tool_choice', 'text2code')
-        if tool_choice == 'aqpp':
-            result = self._execute_aqpp(data, sampling_package or {}, reasoning_plan)
-        elif tool_choice == 'text2sql':
-            result = self._execute_with_llm(data, 'text2sql')
-        else:
-            result = self._execute_with_llm(data, 'text2code')
-        self.logger.log_message(msg=f"Executor Result: {json.dumps(result, ensure_ascii=False)}")
-        return result
+        match = re.search(r'([A-D])', raw)
+        if match:
+            return match.group(1)
+        return raw.strip()[:1] if raw else 'A'

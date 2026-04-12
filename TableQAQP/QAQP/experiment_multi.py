@@ -1,0 +1,504 @@
+"""
+Unified QAQP Experiment Script — supports TQA-Bench, LongTableBench, DataBench, and WikiTQ.
+
+Usage:
+    # TQA-Bench (original)
+    python experiment_multi.py --benchmark tqa --scale 32k --samples 50
+
+    # LongTableBench
+    python experiment_multi.py --benchmark ltb --ltb_root "C:/Users/11326/Desktop/Data agent/LongTableBench" --split single --scale 32k --samples 50
+
+    # DataBench (requires: pip install datasets)
+    python experiment_multi.py --benchmark databench --samples 50
+    python experiment_multi.py --benchmark databench --databench_split semeval_dev --samples 100
+
+    # WikiTQ
+    python experiment_multi.py --benchmark wikitq --samples 50
+
+    # Disable FSM router
+    python experiment_multi.py --benchmark tqa --scale 32k --no-fsm
+"""
+import os
+import sys
+import json
+import time
+import re
+import argparse
+import traceback
+from datetime import datetime
+
+try:
+    from tqdm import tqdm
+except ImportError:
+    def tqdm(iterable, **kwargs):
+        return iterable
+
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+try:
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+PROJECT_ROOT = os.path.dirname(CURRENT_DIR)
+AUTOPREP_PATH = os.path.join(PROJECT_ROOT, 'AutoPrep')
+AQPP_PATH = os.path.join(PROJECT_ROOT, 'aqppp', 'aqppp')
+
+for _p in [AUTOPREP_PATH, PROJECT_ROOT, AQPP_PATH, CURRENT_DIR]:
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+
+from global_values import LLM_NAME
+from QAQP.qaqp import QAQP
+
+# ---------------------------------------------------------------------------
+# Benchmark loaders
+# ---------------------------------------------------------------------------
+
+def load_tqabench_tasks(scale='32k', limit=50, qtype_filter=None):
+    """Load tasks from TQA-Bench (mirrors experiment.py exactly)."""
+    import sqlite3
+    TQABENCH_ROOT = os.path.join(os.path.dirname(PROJECT_ROOT), 'TQA-Bench')
+    task_db_path = os.path.join(TQABENCH_ROOT, 'symDataset', 'tasks', 'TableQA', 'dataset.sqlite')
+    scaled_db_root = os.path.join(TQABENCH_ROOT, 'symDataset', 'scaledDB')
+
+    if not os.path.exists(task_db_path):
+        raise FileNotFoundError(f'TQA-Bench task DB not found: {task_db_path}')
+
+    conn = sqlite3.connect(task_db_path)
+    cur = conn.cursor()
+    cur.execute("SELECT name FROM sqlite_master WHERE type='table';")
+    tables = [r[0] for r in cur.fetchall()]
+
+    tasks = []
+    for db_name in tables:
+        query = f'SELECT * FROM "{db_name}" WHERE scale=?'
+        params = [scale]
+        cur.execute(query, params)
+        rows = cur.fetchall()
+
+        for row in rows:
+            # schema: scale, dbIdx, sampleIdx, questionIdx, qtype, question, rightIdx, A, B, C, D
+            row_scale, dbIdx, sampleIdx, questionIdx, qtype, question, rightIdx = row[0:7]
+            choices = list(row[7:11])
+
+            if qtype_filter and qtype != qtype_filter:
+                continue
+
+            db_path = os.path.join(scaled_db_root, row_scale, db_name, f'{dbIdx}.sqlite')
+            if not os.path.exists(db_path):
+                continue
+
+            try:
+                right_letter = chr(65 + int(str(rightIdx)[0]))
+            except (ValueError, IndexError):
+                right_letter = 'A'
+
+            task_id = f'{db_name}_{row_scale}_{dbIdx}_{sampleIdx}_{questionIdx}'
+            tasks.append({
+                'benchmark':    'tqa',
+                'task_id':      task_id,
+                'db_name':      db_name,
+                'scale':        row_scale,
+                'dbIdx':        dbIdx,
+                'sampleIdx':    sampleIdx,
+                'questionIdx':  questionIdx,
+                'qtype':        qtype,
+                'question':     question,
+                'rightIdx':     rightIdx,
+                'answer':       right_letter,
+                'answer_type':  'choice',
+                'choices':      choices,
+                'db_path':      db_path,
+                'table_name':   None,
+            })
+
+            if len(tasks) >= limit:
+                conn.close()
+                return tasks
+
+    conn.close()
+    return tasks
+
+
+def load_ltb_tasks(ltb_root, split='single', scale='32k', limit=50):
+    """Load tasks from LongTableBench.
+
+    Args:
+        split: 'single' or 'multi' (table kind)
+        scale: '32k' or '16k'
+    """
+    sys.path.insert(0, CURRENT_DIR)
+    from QAQP.benchmarks.longtablebench_loader import load_longtablebench_tasks
+    return load_longtablebench_tasks(
+        ltb_root=ltb_root,
+        split=scale,   # loader's 'split' param = scale (32k/16k)
+        kind=split,    # loader's 'kind' param = single/multi
+        limit=limit,
+    )
+
+
+def load_db_tasks(split='semeval_dev', limit=50, cache_dir=None):
+    """Load tasks from DataBench (HuggingFace cardiffnlp/databench)."""
+    sys.path.insert(0, CURRENT_DIR)
+    from QAQP.benchmarks.databench_loader import load_databench_tasks
+    return load_databench_tasks(split=split, limit=limit, cache_dir=cache_dir)
+
+
+def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
+    """Load tasks from WikiTableQuestions."""
+    sys.path.insert(0, CURRENT_DIR)
+    from QAQP.benchmarks.wikitq_loader import load_wikitq_tasks
+    return load_wikitq_tasks(wikitq_root=wikitq_root, split=split, limit=limit)
+
+
+# ---------------------------------------------------------------------------
+# Evaluation helpers
+# ---------------------------------------------------------------------------
+
+def normalize_answer(ans):
+    """Lowercase, strip, remove trailing punctuation for comparison."""
+    if ans is None:
+        return ''
+    return str(ans).strip().lower().rstrip('.')
+
+
+def _parse_list_answer(s):
+    """Try to parse a Python-list-string like "['a', 'b']". Returns list or None."""
+    import ast
+    try:
+        v = ast.literal_eval(str(s).strip())
+        if isinstance(v, (list, tuple)):
+            return [str(x).strip() for x in v]
+    except Exception:
+        pass
+    return None
+
+
+def check_correct(pred, gold, answer_type='choice'):
+    """
+    Check if prediction matches gold answer.
+    answer_type: 'choice' (A/B/C/D) | 'free_form' | 'bool' | 'number' | 'list'
+    gold may be a list (LTB / DataBench); we accept if pred matches ANY element.
+    """
+    if isinstance(gold, list):
+        return any(check_correct(pred, g, answer_type) for g in gold)
+    pred_n = normalize_answer(pred)
+    gold_n = normalize_answer(gold)
+
+    if answer_type == 'choice':
+        return pred_n == gold_n
+
+    if answer_type == 'list':
+        # gold is stored as a Python-list-string e.g. "['a','b']"
+        gold_list = _parse_list_answer(gold)
+        pred_list = _parse_list_answer(pred)
+        if gold_list is not None and pred_list is not None:
+            return sorted([x.lower() for x in pred_list]) == sorted([x.lower() for x in gold_list])
+        # fallback: normalized string comparison
+        return normalize_answer(pred) == normalize_answer(gold)
+
+    if answer_type == 'bool':
+        TRUE_SET = {'true', 'yes', '1', 'supported'}
+        FALSE_SET = {'false', 'no', '0', 'unsupported'}
+        pred_bool = pred_n in TRUE_SET
+        gold_bool = gold_n in TRUE_SET
+        if gold_n in TRUE_SET or gold_n in FALSE_SET:
+            return pred_bool == gold_bool
+        return pred_n == gold_n
+
+    if answer_type == 'number':
+        try:
+            p = float(pred_n.replace(',', ''))
+            g = float(gold_n.replace(',', ''))
+            if g == 0:
+                return abs(p - g) < 1e-6
+            return abs(p - g) / abs(g) < 0.05  # 5% tolerance
+        except Exception:
+            return pred_n == gold_n
+
+    if answer_type == 'list':
+        # Parse both pred and gold as Python lists, compare as sorted sets
+        pred_list = _parse_list_answer(pred)
+        gold_list = _parse_list_answer(gold)
+        if pred_list is not None and gold_list is not None:
+            return sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_list)
+        # Fallback: element-wise after splitting on comma
+        pred_parts = [x.strip().lower() for x in str(pred).strip('[]').split(',')]
+        gold_parts = [x.strip().lower().strip("'\"") for x in str(gold).strip('[]').split(',')]
+        return sorted(pred_parts) == sorted(gold_parts)
+
+    # free_form: exact string match after normalization
+    return pred_n == gold_n
+
+
+# ---------------------------------------------------------------------------
+# Core experiment runner
+# ---------------------------------------------------------------------------
+
+def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True):
+    os.makedirs(output_dir, exist_ok=True)
+    timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
+    benchmark_name = tasks[0]['benchmark'] if tasks else 'unknown'
+    jsonl_path = os.path.join(output_dir, f'{benchmark_name}_results_{timestamp}.jsonl')
+    summary_path = os.path.join(output_dir, f'{benchmark_name}_summary_{timestamp}.md')
+
+    qaqp = QAQP(llm_name=LLM_NAME,
+                logger_root=os.path.join(output_dir, 'logs'),
+                logger_file=f'{benchmark_name}_{timestamp}.log',
+                benchmark=benchmark_name,
+                use_fsm=use_fsm)
+
+    results = []
+    correct = 0
+    total = 0
+    errors = 0
+
+    for task in tqdm(tasks, desc=f'Running {benchmark_name}'):
+        task_id = task['task_id']
+        question = task['question']
+        choices = task.get('choices')        # None for free-form benchmarks
+        gold = task['answer']
+        answer_type = task.get('answer_type', 'free_form')
+        db_path = task['db_path']
+        table_name = task.get('table_name')
+
+        if debug:
+            print(f'\n[{task_id}] {question[:100]}')
+            print(f'  choices={choices}  gold={gold}  answer_type={answer_type}')
+
+        pred = None
+        process_log = {}
+        attempt_errors = []
+        skip_sampling = task.get('skip_sampling', False)
+
+        for attempt in range(max_retries):
+            try:
+                process_log = qaqp.process(
+                    db_path=db_path,
+                    question=question,
+                    choices=choices,
+                    table_name=table_name,
+                    answer_type=answer_type,
+                    skip_sampling=skip_sampling,
+                )
+                pred = process_log.get('final_answer', '')
+                break
+            except Exception as e:
+                tb = traceback.format_exc()
+                attempt_errors.append(tb)
+                if debug:
+                    print(f'  [attempt {attempt+1} error] {e}')
+                time.sleep(1)
+
+        if pred is None:
+            pred = ''
+            errors += 1
+
+        is_correct = check_correct(pred, gold, answer_type)
+        if is_correct:
+            correct += 1
+        total += 1
+
+        record = {
+            'task_id': task_id,
+            'question': question,
+            'choices': choices,
+            'gold': gold,
+            'pred': pred,
+            'correct': is_correct,
+            'answer_type': answer_type,
+            'db_path': db_path,
+            'attempt_errors': attempt_errors,
+            'qtype': task.get('qtype', ''),
+            'elapsed_seconds': process_log.get('elapsed_seconds'),
+            'usage': process_log.get('usage'),
+        }
+        results.append(record)
+
+        with open(jsonl_path, 'a', encoding='utf-8') as f:
+            f.write(json.dumps(record, ensure_ascii=False) + '\n')
+
+        if debug:
+            status = 'CORRECT' if is_correct else 'WRONG'
+            print(f'  pred={repr(pred)}  gold={repr(gold)}  [{status}]')
+
+    # Per-qtype breakdown
+    qtype_stats = {}
+    for r in results:
+        qt = r.get('qtype') or 'all'
+        qtype_stats.setdefault(qt, {'correct': 0, 'total': 0})
+        qtype_stats[qt]['total'] += 1
+        if r['correct']:
+            qtype_stats[qt]['correct'] += 1
+
+    overall_acc = correct / total if total > 0 else 0
+    valid_total = total - errors
+    valid_acc = correct / valid_total if valid_total > 0 else 0
+
+    summary_lines = [
+        f'# QAQP Experiment — {benchmark_name}',
+        f'**Date**: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}',
+        f'**LLM**: {LLM_NAME}',
+        '',
+        '## Overall Results',
+        f'- Total tasks: {total}',
+        f'- Correct: {correct}',
+        f'- Errors (no pred): {errors}',
+        f'- Overall accuracy: {overall_acc:.2%}',
+        f'- Valid accuracy (excl. errors): {valid_acc:.2%}',
+        '',
+        '## Per Question-Type Breakdown',
+    ]
+    for qt, s in sorted(qtype_stats.items()):
+        acc = s['correct'] / s['total'] if s['total'] > 0 else 0
+        summary_lines.append(f'- {qt}: {s["correct"]}/{s["total"]} = {acc:.2%}')
+
+    # ── Token & timing summary ──
+    agg_usage = {
+        'total_prompt_tokens': 0, 'total_completion_tokens': 0,
+        'total_tokens': 0, 'total_llm_calls': 0, 'total_llm_ms': 0,
+        'total_elapsed_s': 0,
+        'sampler': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'judge': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'reasoner': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'executor': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+    }
+    for r in results:
+        u = r.get('usage')
+        if not u:
+            continue
+        for k in ('total_prompt_tokens', 'total_completion_tokens', 'total_tokens',
+                  'total_llm_calls', 'total_llm_ms', 'total_elapsed_s'):
+            agg_usage[k] += u.get(k, 0) or 0
+        for phase in ('sampler', 'judge', 'reasoner', 'executor'):
+            pu = u.get(phase, {})
+            for pk in ('prompt_tokens', 'completion_tokens', 'llm_calls', 'llm_total_ms'):
+                agg_usage[phase][pk] += pu.get(pk, 0) or 0
+
+    summary_lines.extend([
+        '',
+        '## Token & Timing Summary',
+        f'- Total prompt tokens: {agg_usage["total_prompt_tokens"]:,}',
+        f'- Total completion tokens: {agg_usage["total_completion_tokens"]:,}',
+        f'- Total tokens: {agg_usage["total_tokens"]:,}',
+        f'- Total LLM calls: {agg_usage["total_llm_calls"]}',
+        f'- Total LLM time: {agg_usage["total_llm_ms"]/1000:.1f}s',
+        f'- Total elapsed: {agg_usage["total_elapsed_s"]:.1f}s',
+        '',
+        '### Per-Phase Breakdown',
+    ])
+    for phase in ('sampler', 'judge', 'reasoner', 'executor'):
+        pu = agg_usage[phase]
+        summary_lines.append(
+            f'- {phase}: prompt_tok={pu["prompt_tokens"]:,}  '
+            f'compl_tok={pu["completion_tokens"]:,}  '
+            f'calls={pu["llm_calls"]}  '
+            f'llm_time={pu["llm_total_ms"]/1000:.1f}s'
+        )
+
+    summary_text = '\n'.join(summary_lines)
+    with open(summary_path, 'w', encoding='utf-8') as f:
+        f.write(summary_text)
+
+    print('\n' + summary_text)
+    print(f'\nResults saved to: {jsonl_path}')
+    print(f'Summary saved to: {summary_path}')
+    return results
+
+
+# ---------------------------------------------------------------------------
+# CLI
+# ---------------------------------------------------------------------------
+
+def parse_args():
+    p = argparse.ArgumentParser(description='QAQP unified experiment runner')
+    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq'], required=True,
+                   help='Which benchmark to run')
+    # TQA-Bench
+    p.add_argument('--scale', default='32k',
+                   help='Table scale for TQA/LTB (e.g. 32k, 16k)')
+    p.add_argument('--qtype', default=None,
+                   help='Filter by question type (TQA only)')
+    # LongTableBench
+    p.add_argument('--ltb_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/LongTableBench',
+                   help='Root directory of LongTableBench')
+    p.add_argument('--split', default='single', choices=['single', 'multi'],
+                   help='LongTableBench split (single/multi table)')
+    # DataBench
+    p.add_argument('--databench_split', default='semeval_dev',
+                   choices=['train', 'semeval_train', 'semeval_dev', 'semeval_test'],
+                   help='DataBench split to use')
+    p.add_argument('--databench_cache', default=None,
+                   help='HuggingFace cache dir (optional)')
+    # WikiTQ
+    p.add_argument('--wikitq_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions',
+                   help='Root directory of WikiTableQuestions')
+    p.add_argument('--wikitq_split', default='unseen', choices=['unseen', 'seen'],
+                   help='WikiTQ split (unseen/seen tables)')
+    # Common
+    p.add_argument('--samples', type=int, default=50,
+                   help='Max number of tasks to run')
+    p.add_argument('--output_dir', default='experiments/qaqp_multi',
+                   help='Output directory')
+    p.add_argument('--no-fsm', action='store_true',
+                   help='Disable FSM router (use LLM-driven operator selection)')
+    p.add_argument('--debug', action='store_true')
+    return p.parse_args()
+
+
+if __name__ == '__main__':
+    args = parse_args()
+
+    use_fsm = not getattr(args, 'no_fsm', False)
+    print(f'Benchmark : {args.benchmark}')
+    print(f'Samples   : {args.samples}')
+    print(f'FSM       : {"ON" if use_fsm else "OFF"}')
+    print(f'Output    : {args.output_dir}')
+
+    if args.benchmark == 'tqa':
+        tasks = load_tqabench_tasks(
+            scale=args.scale,
+            limit=args.samples,
+            qtype_filter=args.qtype,
+        )
+    elif args.benchmark == 'ltb':
+        tasks = load_ltb_tasks(
+            ltb_root=args.ltb_root,
+            split=args.split,
+            scale=args.scale,
+            limit=args.samples,
+        )
+    elif args.benchmark == 'databench':
+        tasks = load_db_tasks(
+            split=args.databench_split,
+            limit=args.samples,
+            cache_dir=args.databench_cache,
+        )
+    elif args.benchmark == 'wikitq':
+        tasks = load_wikitq_tasks_wrapper(
+            wikitq_root=args.wikitq_root,
+            split=args.wikitq_split,
+            limit=args.samples,
+        )
+
+    print(f'Loaded {len(tasks)} tasks.')
+    if not tasks:
+        print('No tasks found. Check benchmark path / HuggingFace connectivity.')
+        sys.exit(1)
+
+    from collections import Counter
+    qtypes = Counter(t.get('qtype', 'N/A') for t in tasks)
+    print('Question types:', dict(qtypes))
+
+    run_experiment(
+        tasks,
+        output_dir=args.output_dir,
+        debug=args.debug,
+        use_fsm=use_fsm,
+    )

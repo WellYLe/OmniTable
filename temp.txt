@@ -1,0 +1,91 @@
+
+  你方案里提到的不是一个单独的 router 组件，而是一套 FSM 驱动的反馈路由机制（Section 3.2），核心包含：
+
+  1. 4 状态 FSM：Exploration → Hypothesis → Verification → Refinement，状态转移由执行反馈（error bound）和剩余 token 预算共同驱动
+  2. 算子选择器：每次状态转移前，用 Score(a) = InformationGain / (α·TokenCost + β·Latency) 的收益-代价模型选最优算子
+  3. 预算感知调度：token 预算作为硬约束，超支算子直接剪枝，预算耗尽时强制降级到 direct answer
+
+  对比你现有代码的差距
+
+  你现在的架构是 线性流水线：Sampler → Judge → Reasoner → Executor，Executor 内部是一个简单的 ReAct
+  循环（executor.py:304-649），用关键词匹配做算子分发（_parse_engineer_plan），没有状态机、没有预算约束、没有收益评估。
+
+  建议在哪里引入 Router，怎么实现
+
+  最自然的切入点是 替换 QAQPExecutor 的 ReAct 循环，把它改造成 FSM 调度器。具体来说：
+
+  1. 新建 fsm_router.py，实现 FSM 状态机 + 算子路由：
+
+  class FSMState(Enum):
+      EXPLORATION = "Exploration"
+      HYPOTHESIS = "Hypothesis"
+      VERIFICATION = "Verification"
+      REFINEMENT = "Refinement"
+      TERMINAL = "Terminal"
+
+  class FSMRouter:
+      # 每个状态允许的算子集合
+      STATE_OPERATORS = {
+          FSMState.EXPLORATION: ["GetQuantiles", "GetTopK", "NL2SQL"],
+          FSMState.HYPOTHESIS: ["NL2SQL", "NL2Code", "AQP-SUM", "AQP-AVG", "AQP-COUNT"],
+          FSMState.VERIFICATION: ["AQP-SUM", "AQP-AVG", "AQP-COUNT", "AQP-BOOTSTRAP", "VERIFY"],
+          FSMState.REFINEMENT: ["NL2SQL", "NL2Code", "RESAMPLE"],
+      }
+
+      def __init__(self, token_budget, target_epsilon=0.05):
+          self.state = FSMState.EXPLORATION
+          self.remaining_budget = token_budget
+          self.target_epsilon = target_epsilon
+          self.context_memory = []
+
+      def select_operator(self, query, table_info):
+          """基于收益-代价模型选最优算子"""
+          candidates = self.STATE_OPERATORS[self.state]
+          best_op, max_score = None, -1
+          for op in candidates:
+              cost = self._estimate_token_cost(op)
+              if cost > self.remaining_budget:
+                  continue  # 预算剪枝
+              score = self._evaluate_cost_benefit(op, query, table_info)
+              if score > max_score:
+                  max_score, best_op = score, op
+          return best_op or "Fallback_to_Direct_Answer"
+
+      def transition(self, result, error_bound, actual_cost):
+          """根据执行反馈做状态转移"""
+          self.remaining_budget -= actual_cost
+          self.context_memory.append((self.state, result, error_bound))
+
+          if error_bound <= self.target_epsilon:
+              self.state = FSMState.TERMINAL
+          elif result.get("is_error"):
+              self.state = FSMState.REFINEMENT
+          else:
+              # 正常转移逻辑
+              transitions = {
+                  FSMState.EXPLORATION: FSMState.HYPOTHESIS,
+                  FSMState.HYPOTHESIS: FSMState.VERIFICATION,
+                  FSMState.VERIFICATION: FSMState.TERMINAL,
+                  FSMState.REFINEMENT: FSMState.VERIFICATION,
+              }
+              self.state = transitions.get(self.state, FSMState.TERMINAL)
+
+  2. 改造 QAQPExecutor.process()，用 FSMRouter 替代现有的 ReAct 循环：
+
+  def process(self, sampling_package, question, ..., token_budget=10000):
+      router = FSMRouter(token_budget)
+
+      while router.state != FSMState.TERMINAL and router.remaining_budget > 0:
+          op = router.select_operator(question, sampling_package)
+          result, cost, error_bound = self._execute_operator(op, ...)
+          router.transition(result, error_bound, cost)
+
+      return self._generate_final_answer(router.context_memory)
+
+  3. 关键改动点：
+  - executor.py 的 _parse_engineer_plan（line 126）→ 不再需要，由 FSMRouter 决定算子
+  - executor.py 的主循环（line 304-649 的 if/elif 链）→ 抽成 _execute_operator() 方法，按算子名分发
+  - aqp_ops.py → 让每个 AQP 算子返回 error_bound，作为 FSM 转移的反馈信号
+  - QAQPJudge → 可以复用到 Refinement 状态中，判断是否需要重采样
+
+  这样做的好处是改动集中在 Executor 层，Sampler/Judge/Reasoner 基本不用动，风险可控。你觉得这个方向合理吗？需要我直接开始实现吗？

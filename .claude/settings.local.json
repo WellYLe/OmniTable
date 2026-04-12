@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import json; d=json.load\\(open\\(''/c/Users/11326/Desktop/Data agent/TQA-Bench/dataset/task/tableQA/task.json'',''r''\\)\\); print\\(type\\(d\\)\\); print\\(len\\(d\\)\\); import json as j; print\\(j.dumps\\(d[0], indent=2\\)\\)\")",
+      "Bash(python -c \"import json; d=json.load\\(open\\(''C:/Users/11326/Desktop/Data agent/TQA-Bench/dataset/task/tableQA/task.json'',''r''\\)\\); print\\(type\\(d\\)\\); print\\(len\\(d\\)\\); print\\(json.dumps\\(d[0], indent=2\\)\\)\")",
+      "Bash(python:*)",
+      "Bash(python3 -c \"import json; data=json.load\\(open\\(''C:/Users/11326/Desktop/Data agent/TQA-Bench/dataset/task/tableQA/task.json'',''r'',encoding=''utf-8''\\)\\); print\\(json.dumps\\(data[:3], indent=2, ensure_ascii=False\\)\\)\")",
+      "Bash(pip install:*)",
+      "Bash(sed -n '50,65p' QAQP/experiment.py)",
+      "Bash(sed -n '178,205p' QAQP/experiment.py)",
+      "Bash(find \"/c/Users/11326/Desktop/Data agent/TableQAQP/QAQP/prompt\" -type f -exec ls -lh {} \\\\;)",
+      "Bash(find \"C:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/prompt\" -type f -exec ls -lh {} \\\\;)",
+      "Bash(find \"/c/Users/11326/Desktop/Data agent/TableQAQP/QAQP/agent\" -type f -exec ls -lh {} \\\\;)",
+      "Bash(find \"C:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/agent\" -type f -exec ls -lh {} \\\\;)",
+      "Bash(find \"/c/Users/11326/Desktop/Data agent/TableQAQP/QAQP/benchmarks\" -exec ls -ldh {} \\\\;)",
+      "Bash(find \"C:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/benchmarks\" -exec ls -ldh {} \\\\;)",
+      "Bash(ls:*)",
+      "Bash(python3:*)",
+      "mcp__ide__getDiagnostics"
+    ]
+  }
+}

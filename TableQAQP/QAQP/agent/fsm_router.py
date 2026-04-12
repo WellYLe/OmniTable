@@ -1,0 +1,306 @@
+"""
+FSM-driven feedback router for QAQP Executor.
+Replaces the LLM-driven operator selection with a 4-state FSM
+that uses cost-benefit scoring and budget-aware scheduling.
+
+States: Exploration -> Hypothesis -> Verification -> Refinement (loop) -> Terminal
+"""
+from enum import Enum
+import re
+from .cost_latency_estimator import CostLatencyEstimator
+from .llm_question_classifier import LLMQuestionClassifier
+
+
+class FSMState(Enum):
+    EXPLORATION = "Exploration"
+    HYPOTHESIS = "Hypothesis"
+    VERIFICATION = "Verification"
+    REFINEMENT = "Refinement"
+    TERMINAL = "Terminal"
+
+
+class FSMRouter:
+    """
+    FSM-driven operator router with budget-aware scheduling.
+
+    Control flow:
+        1. select_operator() — pick best operator for current state via
+           Score(a) = InformationGain / (alpha * TokenCost + beta * Latency)
+        2. Caller executes the operator, gets result + error_bound
+        3. transition() — move to next state based on feedback
+    """
+
+    # Allowed operators per state
+    STATE_OPERATORS = {
+        FSMState.EXPLORATION: ["NL2SQL", "NL2Code"],
+        FSMState.HYPOTHESIS: [
+            "NL2SQL", "NL2Code",
+            "AQP-SUM", "AQP-AVG", "AQP-COUNT",
+        ],
+        FSMState.VERIFICATION: [
+            "AQP-SUM", "AQP-AVG", "AQP-COUNT",
+            "AQP-BOOTSTRAP", "VERIFY", "CHOICE-MATCH",
+        ],
+        FSMState.REFINEMENT: ["NL2SQL", "NL2Code"],
+    }
+
+    # Cost-benefit hyper-parameters
+    ALPHA = 1.0   # weight for token cost
+    BETA = 0.5    # weight for latency
+
+    def __init__(self, token_budget, target_epsilon=0.05,
+                 has_aqp=False, has_choices=False, llm_client=None):
+        self.state = FSMState.EXPLORATION
+        self.remaining_budget = token_budget
+        self.target_epsilon = target_epsilon
+        self.has_aqp = has_aqp
+        self.has_choices = has_choices
+        self.context_memory = []   # [(state, result, error_bound), ...]
+        self.step_count = 0
+
+        # Initialize cost/latency estimator
+        self.estimator = CostLatencyEstimator()
+
+        # Initialize LLM question classifier (if LLM client provided)
+        self.llm_classifier = None
+        if llm_client is not None:
+            self.llm_classifier = LLMQuestionClassifier(llm_client)
+
+        # Cache for dynamic cost calculation
+        self._question_length = 0
+        self._table_size = 0
+        self._question_type = None
+
+    # ── Dynamic cost estimation ────────────────────────────────────
+    def _estimate_token_cost(self, operator, query, table_info):
+        """
+        Dynamically estimate token cost using CostLatencyEstimator.
+        """
+        # Extract context information
+        question_len = len(query) if isinstance(query, str) else 100
+
+        if table_info:
+            working_df = table_info.get('working_df')
+            if working_df is not None and hasattr(working_df, 'shape'):
+                row_count, col_count = working_df.shape
+            else:
+                row_count, col_count = 1000, 10
+
+            aqp_artifacts = table_info.get('aqp_artifacts')
+            if aqp_artifacts:
+                row_count = aqp_artifacts.get('total_rows', row_count)
+                sample_rows = aqp_artifacts.get('sample_row_num', int(row_count * 0.1))
+                sample_size = (sample_rows, col_count)
+            else:
+                sample_size = (int(row_count * 0.1), col_count)
+        else:
+            row_count, col_count = 1000, 10
+            sample_size = (100, 10)
+
+        # Build context for estimator
+        context = {
+            'question_len': question_len,
+            'col_count': col_count,
+            'row_count': row_count,
+            'sample_size': sample_size,
+        }
+
+        # Get cost and latency from estimator
+        cost, latency = self.estimator.get_cost_latency(operator, context)
+        return cost, latency
+
+    def _detect_question_type(self, query):
+        """
+        Detect question type from query text.
+
+        Uses LLM classifier if available (accurate but costs ~200 tokens),
+        otherwise falls back to rule-based classification.
+
+        Returns:
+            'aggregation': SUM/AVG/COUNT/MAX/MIN questions
+            'filter': WHERE/FILTER questions
+            'join': multi-table questions
+            'complex': complex logic (GROUP BY, nested queries)
+            'unknown': cannot determine
+        """
+        if not isinstance(query, str):
+            return 'unknown'
+
+        # Use LLM classifier if available (more accurate)
+        if self.llm_classifier is not None:
+            return self.llm_classifier.classify(query)
+
+        # Fallback to rule-based classification
+        query_lower = query.lower()
+
+        # Aggregation keywords (with context)
+        agg_patterns = [
+            r'\b(sum|total|average|mean|avg|count|maximum|minimum|max|min)\s+(of|for)?\s+\w+',
+            r'how many\s+\w+',
+            r'what is the\s+(sum|total|average|count|max|min)',
+            r'calculate\s+the\s+(sum|total|average)',
+        ]
+        for pattern in agg_patterns:
+            if re.search(pattern, query_lower):
+                return 'aggregation'
+
+        # Filter keywords
+        filter_keywords = ['where', 'which', 'find', 'list', 'show']
+        if any(kw in query_lower for kw in filter_keywords):
+            return 'filter'
+
+        # Join keywords
+        join_keywords = ['join', 'combine', 'merge', 'both', 'and']
+        if any(kw in query_lower for kw in join_keywords):
+            return 'join'
+
+        # Complex keywords
+        complex_keywords = ['group by', 'order by', 'having', 'nested', 'subquery', 'rank', 'top']
+        if any(kw in query_lower for kw in complex_keywords):
+            return 'complex'
+
+        return 'unknown'
+
+    def _compute_information_gain(self, operator, query, table_info):
+        """
+        Dynamically compute information gain based on:
+        1. Current FSM state
+        2. Question type (aggregation vs filter vs join)
+        3. Operator capability
+        4. Context (has_aqp, has_choices)
+        """
+        question_type = self._detect_question_type(query)
+
+        # ── Base information gain by state ──
+        base_gain = {
+            FSMState.EXPLORATION: {
+                "NL2SQL": 0.9, "NL2Code": 0.7,
+            },
+            FSMState.HYPOTHESIS: {
+                "NL2SQL": 0.7, "NL2Code": 0.6,
+                "AQP-SUM": 0.8, "AQP-AVG": 0.8, "AQP-COUNT": 0.8,
+            },
+            FSMState.VERIFICATION: {
+                "AQP-SUM": 0.6, "AQP-AVG": 0.6, "AQP-COUNT": 0.6,
+                "AQP-BOOTSTRAP": 0.9, "VERIFY": 0.7,
+                "CHOICE-MATCH": 0.5,
+            },
+            FSMState.REFINEMENT: {
+                "NL2SQL": 0.9, "NL2Code": 0.8,
+            },
+        }
+
+        gain = base_gain.get(self.state, {}).get(operator, 0.3)
+
+        # ── Question-type-aware boost ──
+        if question_type == 'aggregation':
+            # Aggregation questions: strongly prefer AQP
+            if operator.startswith('AQP-'):
+                gain *= 1.5  # 50% boost for AQP on aggregation
+            elif operator in ('NL2SQL', 'NL2Code'):
+                gain *= 0.7  # 30% penalty for LLM on aggregation
+
+        elif question_type == 'filter':
+            # Filter questions: SQL is better than AQP
+            if operator == 'NL2SQL':
+                gain *= 1.3
+            elif operator.startswith('AQP-'):
+                gain *= 0.6  # AQP not good at filtering
+
+        elif question_type == 'join':
+            # Join questions: must use SQL/Code
+            if operator in ('NL2SQL', 'NL2Code'):
+                gain *= 1.4
+            elif operator.startswith('AQP-'):
+                gain *= 0.3  # AQP cannot handle joins
+
+        elif question_type == 'complex':
+            # Complex questions: prefer Python for flexibility
+            if operator == 'NL2Code':
+                gain *= 1.3
+            elif operator.startswith('AQP-'):
+                gain *= 0.5
+
+        # ── State-specific adjustments ──
+        if self.state == FSMState.HYPOTHESIS and question_type == 'aggregation':
+            # In hypothesis stage + aggregation: AQP is king
+            if operator.startswith('AQP-'):
+                gain *= 1.3  # additional boost
+
+        if self.state == FSMState.VERIFICATION:
+            # In verification stage: prefer Bootstrap for uncertainty reduction
+            if operator == 'AQP-BOOTSTRAP':
+                gain *= 1.2
+
+        # Clamp to [0, 1]
+        return min(1.0, gain)
+
+    # ── operator selection ─────────────────────────────────────────
+    def select_operator(self, query, table_info=None):
+        """Pick the highest-scoring affordable operator for current state."""
+        if self.state == FSMState.TERMINAL:
+            return None
+
+        candidates = self.STATE_OPERATORS.get(self.state, [])
+        best_op, best_score = None, -1
+
+        for op in candidates:
+            # Skip AQP operators when artifacts unavailable
+            if op.startswith("AQP-") and not self.has_aqp:
+                continue
+            # Skip CHOICE-MATCH when no choices
+            if op == "CHOICE-MATCH" and not self.has_choices:
+                continue
+
+            # Dynamic cost and latency estimation
+            cost, latency = self._estimate_token_cost(op, query, table_info)
+            if cost > self.remaining_budget:
+                continue  # budget pruning
+
+            # Dynamic information gain
+            ig = self._compute_information_gain(op, query, table_info)
+
+            # Cost-benefit score with separate cost and latency weights
+            score = ig / (self.ALPHA * cost + self.BETA * latency)
+
+            if score > best_score:
+                best_score, best_op = score, op
+
+        return best_op or "Fallback_to_Direct_Answer"
+
+    # ── state transition ───────────────────────────────────────────
+    def transition(self, result, error_bound, actual_cost):
+        """
+        Advance FSM based on execution feedback.
+
+        Args:
+            result: dict with at least 'is_error' key
+            error_bound: relative error (0 = exact, 1 = unknown)
+            actual_cost: tokens consumed by this step
+        """
+        self.remaining_budget -= actual_cost
+        self.step_count += 1
+        self.context_memory.append((self.state, result, error_bound))
+
+        # ── terminal conditions ────────────────────────────────────
+        if error_bound <= self.target_epsilon:
+            self.state = FSMState.TERMINAL
+            return
+        if self.remaining_budget <= 0:
+            self.state = FSMState.TERMINAL
+            return
+
+        # ── error → refinement ─────────────────────────────────────
+        is_error = isinstance(result, dict) and result.get("is_error")
+        if is_error:
+            self.state = FSMState.REFINEMENT
+            return
+
+        # ── normal forward transitions ─────────────────────────────
+        forward = {
+            FSMState.EXPLORATION: FSMState.HYPOTHESIS,
+            FSMState.HYPOTHESIS: FSMState.VERIFICATION,
+            FSMState.VERIFICATION: FSMState.TERMINAL,
+            FSMState.REFINEMENT: FSMState.VERIFICATION,
+        }
+        self.state = forward.get(self.state, FSMState.TERMINAL)
