@@ -16,7 +16,11 @@
       "Bash(find \"C:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/benchmarks\" -exec ls -ldh {} \\\\;)",
       "Bash(ls:*)",
       "Bash(python3:*)",
-      "mcp__ide__getDiagnostics"
+      "mcp__ide__getDiagnostics",
+      "Bash(conda env:*)",
+      "Bash(conda run:*)",
+      "Bash(PYTHONIOENCODING=utf-8 \"/c/Users/11326/miniconda3/envs/qaqp/python.exe\" experiment_autotqa.py --benchmark tqa --scale 32k --samples 2 --debug)",
+      "Bash(/c/Users/11326/miniconda3/envs/qaqp/python.exe -c ':*)"
     ]
   }
 }

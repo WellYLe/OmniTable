@@ -222,6 +222,8 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
             'answer_type': answer_type,
             'attempt_errors': attempt_errors,
             'qtype': task.get('qtype', ''),
+            'elapsed_seconds': process_log.get('elapsed_seconds'),
+            'usage': process_log.get('usage'),
         }
         results.append(record)
 
@@ -263,6 +265,49 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
         acc = s['correct'] / s['total'] if s['total'] > 0 else 0
         summary_lines.append(f'- {qt}: {s["correct"]}/{s["total"]} = {acc:.2%}')
 
+    # ── Token & timing summary ──
+    agg_usage = {
+        'total_prompt_tokens': 0, 'total_completion_tokens': 0,
+        'total_tokens': 0, 'total_llm_calls': 0, 'total_llm_ms': 0,
+        'total_elapsed_s': 0,
+        'planner': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'engineer': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'critic': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+        'user': {'prompt_tokens': 0, 'completion_tokens': 0, 'llm_calls': 0, 'llm_total_ms': 0},
+    }
+    for r in results:
+        u = r.get('usage')
+        if not u:
+            continue
+        for k in ('total_prompt_tokens', 'total_completion_tokens', 'total_tokens',
+                  'total_llm_calls', 'total_llm_ms', 'total_elapsed_s'):
+            agg_usage[k] += u.get(k, 0) or 0
+        for phase in ('planner', 'engineer', 'critic', 'user'):
+            pu = u.get(phase, {})
+            for pk in ('prompt_tokens', 'completion_tokens', 'llm_calls', 'llm_total_ms'):
+                agg_usage[phase][pk] += pu.get(pk, 0) or 0
+
+    summary_lines.extend([
+        '',
+        '## Token & Timing Summary',
+        f'- Total prompt tokens: {agg_usage["total_prompt_tokens"]:,}',
+        f'- Total completion tokens: {agg_usage["total_completion_tokens"]:,}',
+        f'- Total tokens: {agg_usage["total_tokens"]:,}',
+        f'- Total LLM calls: {agg_usage["total_llm_calls"]}',
+        f'- Total LLM time: {agg_usage["total_llm_ms"]/1000:.1f}s',
+        f'- Total elapsed: {agg_usage["total_elapsed_s"]:.1f}s',
+        '',
+        '### Per-Phase Breakdown',
+    ])
+    for phase in ('planner', 'engineer', 'critic', 'user'):
+        pu = agg_usage[phase]
+        summary_lines.append(
+            f'- {phase}: prompt_tok={pu["prompt_tokens"]:,}  '
+            f'compl_tok={pu["completion_tokens"]:,}  '
+            f'calls={pu["llm_calls"]}  '
+            f'llm_time={pu["llm_total_ms"]/1000:.1f}s'
+        )
+
     summary_text = '\n'.join(summary_lines)
     with open(summary_path, 'w', encoding='utf-8') as f:
         f.write(summary_text)
@@ -294,13 +339,13 @@ def parse_args():
                    help='LongTableBench split (single/multi table)')
     # DataBench
     p.add_argument('--databench_split', default='semeval_dev',
-                   choices=['all_qa', 'semeval_train', 'semeval_dev', 'semeval_test'],
+                   choices=['train', 'semeval_train', 'semeval_dev', 'semeval_test'],
                    help='DataBench split to use')
     p.add_argument('--databench_cache', default=None,
                    help='HuggingFace cache dir (optional)')
     # Common
-    p.add_argument('--samples', type=int, default=50,
-                   help='Max number of tasks to load')
+    p.add_argument('--samples', type=int, default=999999,
+                   help='Max number of tasks to load (default: 999999 = all)')
     p.add_argument('--start_idx', type=int, default=0,
                    help='Start index (0-based, inclusive)')
     p.add_argument('--end_idx', type=int, default=None,
