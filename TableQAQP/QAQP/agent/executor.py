@@ -23,6 +23,7 @@ from global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTPUT
 
 from .aqp_ops import AQPOperators
 from .fsm_router import FSMRouter, FSMState
+from .fsm_stats import FSMStats
 from ..prompt.executor_prompt import (
     QUERY_EXECUTOR, QUERY_REACT_EXECUTOR,
     QUERY_SQL, QUERY_CODE
@@ -90,12 +91,13 @@ def post_process_sql(sql, df, table_name=None):
             header_str = str(header)
             if header_str in sql:
                 matched_headers.append(header_str)
-                # Quote unquoted column names
-                pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
-                replacement = f'`{header_str}`'
+                # Skip if column name itself contains backticks (would break quoting)
+                if '`' in header_str:
+                    continue
                 # Only replace if not already quoted
                 if f'`{header_str}`' not in sql and f'"{header_str}"' not in sql:
-                    sql = re.sub(pattern, replacement, sql)
+                    pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
+                    sql = re.sub(pattern, f'`{header_str}`', sql)
 
     return sql, matched_headers
 
@@ -256,13 +258,21 @@ class QAQPExecutor(Agent):
                     return list_match.group(0)
             return text
 
-    def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None):
+    def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None, tables_info=None):
         """Build initial ReAct prompt."""
         bm = benchmark or self.benchmark
         prompts = get_prompts(bm)
         DEMO_EXECUTOR = prompts['demo_executor']
 
         table_str = self._get_table_str(working_df)
+
+        # Add multi-table schema hint if multiple tables exist
+        multi_table_hint = ''
+        if tables_info and len(tables_info) > 1:
+            multi_table_hint = '\nAvailable tables and columns:\n' + '\n'.join(
+                f'  {t}: {list(info["columns"].keys()) if isinstance(info["columns"], dict) else info["columns"]}' for t, info in tables_info.items()
+            ) + '\n'
+
         prompt = DEMO_EXECUTOR + '\n\n' + QUERY_EXECUTOR.format(
             title=table_name,
             table=table_str,
@@ -272,10 +282,10 @@ class QAQPExecutor(Agent):
             aqp_available=aqp_str,
             reasoning_plan=reasoning_plan,
             error='None'
-        )
+        ) + multi_table_hint
         return prompt
 
-    def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True):
+    def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None):
         """
         Main ReAct execution loop.
 
@@ -309,8 +319,9 @@ class QAQPExecutor(Agent):
 
         # Build initial prompt
         bm = benchmark or self.benchmark
+        tables_info = sampling_package.get('tables_info', {})
         prompt = self._build_initial_prompt(
-            table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm
+            table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm, tables_info=tables_info
         )
 
         react_records = []
@@ -333,7 +344,8 @@ class QAQPExecutor(Agent):
                 target_epsilon=0.05,
                 has_aqp=bool(aqp_artifacts),
                 has_choices=bool(choices),
-                llm_client=self.gpt,  # Pass LLM client for question classification
+                llm_client=self.gpt,
+                fsm_stats=fsm_stats,
             )
 
         for step in range(self.MAX_REACT_ROUND):
@@ -359,7 +371,7 @@ class QAQPExecutor(Agent):
                         'aqp_artifacts': aqp_artifacts,
                         'working_df': working_df,
                         'last_result': last_result,
-                    })
+                    }, reasoning_plan=reasoning_plan)
                     self.logger.log_message(level='debug',
                         msg=f'[FSM] State={router.state.value}, Selected operator={operator}, '
                             f'Budget remaining={router.remaining_budget}')
@@ -462,7 +474,14 @@ class QAQPExecutor(Agent):
                         error=str(self.last_log)
                     )
                     if use_fsm:
-                        error_bound = 0.0  # exact SQL query
+                        if working_df.empty:
+                            error_bound = 0.8
+                        elif len(working_df) <= 10:
+                            error_bound = 0.0  # small result = likely final answer
+                        elif len(working_df) > 1000:
+                            error_bound = 0.2
+                        else:
+                            error_bound = 0.1  # intermediate result
                         actual_cost += cal_tokens(sql_out)
 
                 elif operator == 'NL2Code':
@@ -521,7 +540,14 @@ class QAQPExecutor(Agent):
                         error=str(self.last_log)
                     )
                     if use_fsm:
-                        error_bound = 0.0  # exact code execution
+                        if working_df.empty:
+                            error_bound = 0.8
+                        elif len(working_df) <= 10:
+                            error_bound = 0.0
+                        elif len(working_df) > 1000:
+                            error_bound = 0.2
+                        else:
+                            error_bound = 0.1
                         actual_cost += cal_tokens(code_out)
 
                 elif operator.startswith('AQP-') and operator != 'AQP-BOOTSTRAP':
@@ -756,6 +782,7 @@ class QAQPExecutor(Agent):
                         result={'is_error': False},
                         error_bound=error_bound,
                         actual_cost=actual_cost,
+                        operator=operator,
                     )
 
             except Exception as e:
@@ -770,8 +797,17 @@ class QAQPExecutor(Agent):
                     react_records.append(record)
                     break
 
-                # Add error to prompt for self-correction
-                prev_result = f'Error in previous step: {str(e)}'
+                # Add error to prompt for self-correction, include schema to help LLM fix column names
+                tables_info = sampling_package.get('tables_info', {})
+                if tables_info:
+                    schema_hint = 'Available tables and columns:\n' + '\n'.join(
+                        f'  {t}: {list(info["columns"].keys()) if isinstance(info["columns"], dict) else info["columns"]}' for t, info in tables_info.items()
+                    )
+                elif working_df is not None and len(working_df.columns) > 0:
+                    schema_hint = f'Available columns in {table_name}: {list(working_df.columns)}'
+                else:
+                    schema_hint = ''
+                prev_result = f'Error in previous step: {str(e)}\n{schema_hint}'
                 prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
                     prev_result=prev_result,
                     question=question,
@@ -786,6 +822,7 @@ class QAQPExecutor(Agent):
                         result={'is_error': True, 'error': str(e)},
                         error_bound=1.0,
                         actual_cost=100,
+                        operator=operator,
                     )
 
             react_records.append(record)
@@ -797,11 +834,12 @@ class QAQPExecutor(Agent):
                 match_result = AQPOperators.match_to_choices(first_val, choices)
                 if match_result:
                     final_answer = match_result['choice_letter']
-            else:
-                # Free-form: take the first cell value as the answer
+            elif not use_fsm:
+                # Non-FSM: take the first cell value directly
                 first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
                 final_answer = first_val
 
+        # FSM mode: always use LLM to format/interpret the final answer
         if final_answer is None:
             final_answer = self._direct_answer(question, working_df, choices)
 
@@ -818,6 +856,11 @@ class QAQPExecutor(Agent):
         }
 
         self.logger.log_message(msg=f'Executor final answer: {final_answer}')
+
+        # Export FSM stats after case ends
+        if use_fsm and router:
+            router.export_stats(total_rounds=len(react_records))
+
         return execution_result
 
     def _direct_answer(self, question, df, choices):
@@ -835,13 +878,15 @@ class QAQPExecutor(Agent):
                 f'Answer:'
             )
         else:
+            wants_dict = any(kw in question.lower() for kw in ('dict', 'full row', 'entire row'))
+            row_hint = '- Row/dict question: output the full row as a Python dict\n' if wants_dict else '- Other: output the specific field value only, NOT the entire row or dict\n'
             prompt = (
                 f'Based on the following data, answer the question directly.\n'
                 f'Output ONLY the answer value with no explanation.\n'
                 f'- Boolean question: output True or False\n'
                 f'- Numeric question: output the number only\n'
                 f'- List question: output a Python list literal e.g. [\'a\', \'b\']\n'
-                f'- Other: output the string value only\n\n'
+                f'{row_hint}\n'
                 f'Data:\n{table_str}\n\n'
                 f'Question: {question}\n'
                 f'Answer:'
@@ -852,7 +897,9 @@ class QAQPExecutor(Agent):
         self.logger.log_message(line_limit=False, level='debug',
             msg=f'[LLM Response]\nDirect answer: {raw}')
 
-        match = re.search(r'([A-D])', raw)
-        if match:
-            return match.group(1)
-        return raw.strip()[:1] if raw else 'A'
+        if choices:
+            match = re.search(r'([A-D])', raw)
+            if match:
+                return match.group(1)
+            return raw.strip()[:1] if raw else 'A'
+        return raw.strip()

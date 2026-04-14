@@ -148,6 +148,13 @@ def load_db_tasks(split='semeval_dev', limit=50, cache_dir=None):
     return load_databench_tasks(split=split, limit=limit, cache_dir=cache_dir)
 
 
+def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50):
+    """Load tasks from TPC-H benchmark."""
+    sys.path.insert(0, CURRENT_DIR)
+    from QAQP.benchmarks.tpch_loader import load_tpch_tasks
+    return load_tpch_tasks(tpch_root=tpch_root, db_path=db_path, limit=limit)
+
+
 def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
     """Load tasks from WikiTableQuestions."""
     sys.path.insert(0, CURRENT_DIR)
@@ -176,6 +183,52 @@ def _parse_list_answer(s):
     except Exception:
         pass
     return None
+
+
+def check_correct_tpch(pred, gold):
+    """
+    TPC-H evaluation: accept if either
+      (a) the point estimate is within 5% of gold, OR
+      (b) gold falls inside the returned CI [ci_lower, ci_upper].
+    pred may be a plain number string, or a dict with keys
+    'point', 'ci_lower', 'ci_upper' (as returned by AQP ops).
+    """
+    try:
+        g = float(str(gold).replace(',', ''))
+    except Exception:
+        return False
+
+    # pred is a dict with CI info
+    if isinstance(pred, dict):
+        point = pred.get('point') or pred.get('estimate')
+        ci_lower = pred.get('ci_lower')
+        ci_upper = pred.get('ci_upper')
+        if point is not None:
+            try:
+                p = float(point)
+                if g == 0:
+                    if abs(p - g) < 1e-6:
+                        return True
+                elif abs(p - g) / abs(g) < 0.05:
+                    return True
+            except Exception:
+                pass
+        if ci_lower is not None and ci_upper is not None:
+            try:
+                if float(ci_lower) <= g <= float(ci_upper):
+                    return True
+            except Exception:
+                pass
+        return False
+
+    # pred is a plain string/number
+    try:
+        p = float(str(pred).replace(',', ''))
+        if g == 0:
+            return abs(p - g) < 1e-6
+        return abs(p - g) / abs(g) < 0.05
+    except Exception:
+        return False
 
 
 def check_correct(pred, gold, answer_type='choice'):
@@ -239,16 +292,18 @@ def check_correct(pred, gold, answer_type='choice'):
 # Core experiment runner
 # ---------------------------------------------------------------------------
 
-def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True):
+def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, run_tag=''):
     os.makedirs(output_dir, exist_ok=True)
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     benchmark_name = tasks[0]['benchmark'] if tasks else 'unknown'
-    jsonl_path = os.path.join(output_dir, f'{benchmark_name}_results_{timestamp}.jsonl')
-    summary_path = os.path.join(output_dir, f'{benchmark_name}_summary_{timestamp}.md')
+    fsm_tag = 'fsm' if use_fsm else 'nofsm'
+    name = f'{benchmark_name}_{run_tag}_{fsm_tag}_{timestamp}' if run_tag else f'{benchmark_name}_{fsm_tag}_{timestamp}'
+    jsonl_path = os.path.join(output_dir, f'{name}_results.jsonl')
+    summary_path = os.path.join(output_dir, f'{name}_summary.md')
 
     qaqp = QAQP(llm_name=LLM_NAME,
                 logger_root=os.path.join(output_dir, 'logs'),
-                logger_file=f'{benchmark_name}_{timestamp}.log',
+                logger_file=f'{name}.log',
                 benchmark=benchmark_name,
                 use_fsm=use_fsm)
 
@@ -298,7 +353,10 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True):
             pred = ''
             errors += 1
 
-        is_correct = check_correct(pred, gold, answer_type)
+        if benchmark_name == 'tpch':
+            is_correct = check_correct_tpch(pred, gold)
+        else:
+            is_correct = check_correct(pred, gold, answer_type)
         if is_correct:
             correct += 1
         total += 1
@@ -416,7 +474,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True):
 
 def parse_args():
     p = argparse.ArgumentParser(description='QAQP unified experiment runner')
-    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq'], required=True,
+    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'tpch'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench
     p.add_argument('--scale', default='32k',
@@ -435,6 +493,13 @@ def parse_args():
                    help='DataBench split to use')
     p.add_argument('--databench_cache', default=None,
                    help='HuggingFace cache dir (optional)')
+    # TPC-H
+    p.add_argument('--tpch_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/TPCH',
+                   help='Root directory of TPC-H (contains table/ and answers/)')
+    p.add_argument('--tpch_db',
+                   default=r'C:/Users/11326/Desktop/Data agent/TPCH/tpch.db',
+                   help='Path to tpch.db (created by setup_tpch_db)')
     # WikiTQ
     p.add_argument('--wikitq_root',
                    default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions',
@@ -444,6 +509,8 @@ def parse_args():
     # Common
     p.add_argument('--samples', type=int, default=50,
                    help='Max number of tasks to run')
+    p.add_argument('--offset', type=int, default=0,
+                   help='Skip first N tasks (resume from task N+1)')
     p.add_argument('--output_dir', default='experiments/qaqp_multi',
                    help='Output directory')
     p.add_argument('--no-fsm', action='store_true',
@@ -456,36 +523,55 @@ if __name__ == '__main__':
     args = parse_args()
 
     use_fsm = not getattr(args, 'no_fsm', False)
+    offset = args.offset
+    total_needed = args.offset + args.samples
     print(f'Benchmark : {args.benchmark}')
-    print(f'Samples   : {args.samples}')
+    print(f'Samples   : {args.samples} (offset={offset})')
     print(f'FSM       : {"ON" if use_fsm else "OFF"}')
     print(f'Output    : {args.output_dir}')
 
     if args.benchmark == 'tqa':
         tasks = load_tqabench_tasks(
             scale=args.scale,
-            limit=args.samples,
+            limit=total_needed,
             qtype_filter=args.qtype,
         )
+        run_tag = f'scale{args.scale}'
     elif args.benchmark == 'ltb':
         tasks = load_ltb_tasks(
             ltb_root=args.ltb_root,
             split=args.split,
             scale=args.scale,
-            limit=args.samples,
+            limit=total_needed,
         )
+        run_tag = f'scale{args.scale}_{args.split}'
     elif args.benchmark == 'databench':
         tasks = load_db_tasks(
             split=args.databench_split,
-            limit=args.samples,
+            limit=total_needed,
             cache_dir=args.databench_cache,
         )
+        run_tag = args.databench_split
+    elif args.benchmark == 'tpch':
+        tasks = load_tpch_tasks_wrapper(
+            tpch_root=args.tpch_root,
+            db_path=args.tpch_db,
+            limit=total_needed,
+        )
+        run_tag = 'tpch'
     elif args.benchmark == 'wikitq':
         tasks = load_wikitq_tasks_wrapper(
             wikitq_root=args.wikitq_root,
             split=args.wikitq_split,
-            limit=args.samples,
+            limit=total_needed,
         )
+        run_tag = args.wikitq_split
+
+    tasks = tasks[offset:]
+    if args.samples:
+        tasks = tasks[:args.samples]
+    if offset:
+        run_tag = f'{run_tag}_from{offset}'
 
     print(f'Loaded {len(tasks)} tasks.')
     if not tasks:
@@ -501,4 +587,5 @@ if __name__ == '__main__':
         output_dir=args.output_dir,
         debug=args.debug,
         use_fsm=use_fsm,
+        run_tag=run_tag,
     )

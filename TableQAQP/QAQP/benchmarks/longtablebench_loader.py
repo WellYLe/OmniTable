@@ -30,10 +30,13 @@ def _csvs_to_sqlite(csv_dir: str, highlighted: list, tmp_dir: str) -> str:
     os.close(db_fd)
     conn = sqlite3.connect(db_path)
     primary_table = None
+    _RESERVED = {'sqlite_sequence', 'sqlite_stat1', 'sqlite_stat2', 'sqlite_stat3', 'sqlite_stat4'}
     for fname in os.listdir(csv_dir):
         if not fname.endswith('.csv'):
             continue
-        tname = fname[:-4]  # strip .csv
+        tname = fname[:-4]
+        if tname.lower() in _RESERVED:
+            continue
         try:
             df = pd.read_csv(os.path.join(csv_dir, fname), encoding='utf-8', low_memory=False)
         except UnicodeDecodeError:
@@ -115,12 +118,16 @@ def load_longtablebench_tasks(
         highlighted = q.get('highlighted_table', [])
         db_path = _csvs_to_sqlite(csv_dir, highlighted, tmp_dir)
 
+        # BCF answers are ID lists — use list comparison (order-insensitive)
+        answer_type = 'list' if qtype.upper() == 'BCF' else 'free_form'
+
         tasks.append({
             'task_id':          f'LTB-{q["question_id"]}',
             'question_id':      q['question_id'],
             'question':         q['question'],
             'answer':           q['answer'],          # list of ground-truth strings
             'qtype':            qtype,
+            'answer_type':      answer_type,
             'is_multi_table':   q.get('is_multi_table', False),
             'highlighted_table': highlighted,
             'db_path':          db_path,

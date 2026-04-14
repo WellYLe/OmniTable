@@ -9,6 +9,7 @@ from enum import Enum
 import re
 from .cost_latency_estimator import CostLatencyEstimator
 from .llm_question_classifier import LLMQuestionClassifier
+from .fsm_stats import FSMStats
 
 
 class FSMState(Enum):
@@ -49,7 +50,7 @@ class FSMRouter:
     BETA = 0.5    # weight for latency
 
     def __init__(self, token_budget, target_epsilon=0.05,
-                 has_aqp=False, has_choices=False, llm_client=None):
+                 has_aqp=False, has_choices=False, llm_client=None, fsm_stats=None):
         self.state = FSMState.EXPLORATION
         self.remaining_budget = token_budget
         self.target_epsilon = target_epsilon
@@ -57,6 +58,7 @@ class FSMRouter:
         self.has_choices = has_choices
         self.context_memory = []   # [(state, result, error_bound), ...]
         self.step_count = 0
+        self.step_records = []     # for stats export after case ends
 
         # Initialize cost/latency estimator
         self.estimator = CostLatencyEstimator()
@@ -65,6 +67,9 @@ class FSMRouter:
         self.llm_classifier = None
         if llm_client is not None:
             self.llm_classifier = LLMQuestionClassifier(llm_client)
+
+        # Cross-case statistics
+        self.fsm_stats = fsm_stats  # FSMStats instance or None
 
         # Cache for dynamic cost calculation
         self._question_length = 0
@@ -236,7 +241,7 @@ class FSMRouter:
         return min(1.0, gain)
 
     # ── operator selection ─────────────────────────────────────────
-    def select_operator(self, query, table_info=None):
+    def select_operator(self, query, table_info=None, reasoning_plan=None):
         """Pick the highest-scoring affordable operator for current state."""
         if self.state == FSMState.TERMINAL:
             return None
@@ -260,6 +265,16 @@ class FSMRouter:
             # Dynamic information gain
             ig = self._compute_information_gain(op, query, table_info)
 
+            # Boost IG if Reasoner plan recommends this operator
+            if reasoning_plan and op.lower() in reasoning_plan.lower():
+                ig = min(1.0, ig * 1.2)
+
+            # Blend with historical gain if enough samples
+            if self.fsm_stats:
+                hist = self.fsm_stats.get_historical_gain(self.state.value, op)
+                if hist is not None:
+                    ig = 0.6 * ig + 0.4 * hist
+
             # Cost-benefit score with separate cost and latency weights
             score = ig / (self.ALPHA * cost + self.BETA * latency)
 
@@ -269,7 +284,7 @@ class FSMRouter:
         return best_op or "Fallback_to_Direct_Answer"
 
     # ── state transition ───────────────────────────────────────────
-    def transition(self, result, error_bound, actual_cost):
+    def transition(self, result, error_bound, actual_cost, operator=None):
         """
         Advance FSM based on execution feedback.
 
@@ -277,10 +292,22 @@ class FSMRouter:
             result: dict with at least 'is_error' key
             error_bound: relative error (0 = exact, 1 = unknown)
             actual_cost: tokens consumed by this step
+            operator: operator used in this step (for stats)
         """
+        prev_error_bound = self.context_memory[-1][2] if self.context_memory else 1.0
         self.remaining_budget -= actual_cost
         self.step_count += 1
         self.context_memory.append((self.state, result, error_bound))
+
+        # Record step for stats export
+        if operator:
+            self.step_records.append({
+                'fsm_state': self.state.value,
+                'operator': operator,
+                'prev_error_bound': prev_error_bound,
+                'error_bound': error_bound,
+                'token_cost': actual_cost,
+            })
 
         # ── terminal conditions ────────────────────────────────────
         if error_bound <= self.target_epsilon:
@@ -304,3 +331,10 @@ class FSMRouter:
             FSMState.REFINEMENT: FSMState.VERIFICATION,
         }
         self.state = forward.get(self.state, FSMState.TERMINAL)
+
+    # ── stats export ───────────────────────────────────────────────
+    def export_stats(self, total_rounds, max_rounds=10):
+        """Call after a case ends to update cross-case statistics."""
+        if self.fsm_stats and self.step_records:
+            self.fsm_stats.update(self.step_records, total_rounds, max_rounds)
+            self.fsm_stats.save()

@@ -20,7 +20,10 @@
       "Bash(conda env:*)",
       "Bash(conda run:*)",
       "Bash(PYTHONIOENCODING=utf-8 \"/c/Users/11326/miniconda3/envs/qaqp/python.exe\" experiment_autotqa.py --benchmark tqa --scale 32k --samples 2 --debug)",
-      "Bash(/c/Users/11326/miniconda3/envs/qaqp/python.exe -c ':*)"
+      "Bash(/c/Users/11326/miniconda3/envs/qaqp/python.exe -c ':*)",
+      "Bash(xargs grep:*)",
+      "Bash(awk -F'[ s]' '{sum+=$2; n++} END {print \"new avg:\", sum/n\"s, n\" tasks\"}')",
+      "Bash(awk -F'[ s]' '{sum+=$2; n++} END {print \"old avg:\", sum/n\"s, n\" tasks\"}')"
     ]
   }
 }

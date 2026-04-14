@@ -248,8 +248,9 @@ class QAQP:
             final_answer = self._format_final_answer(best_answer, best_result, question, choices, answer_type=answer_type)
 
         except Exception as e:
+            import traceback as _tb
             self.logger.log_message(level='error',
-                msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in QAQP】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!')
+                msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in QAQP】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n{_tb.format_exc()}')
             final_answer = 'A' if choices else ''
             self.process_log['error'] = str(e)
 

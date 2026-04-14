@@ -96,4 +96,27 @@ col : attacking_work_rate
 */
 Question: There exists an attacking work rate for Franco Zennaro. Output 'Supported' or 'Unsupported'.
 Choices: (none)
-Engineering Plan: ```2. Suggested to invoke: [FINISH]. Answer: Unsupported```"""
+Engineering Plan: ```2. Suggested to invoke: [FINISH]. Answer: Unsupported```
+
+Title: tennis_matches
+/*
+col : match_id | loser_name | loser_rank
+row 1 : 1 | Player A | None
+row 2 : 2 | Player B | None
+row 3 : 3 | Player C | None
+*/
+Question: Find the highest rank of losers in all matches.
+Choices: (none)
+Reasoning Plan: ```1. Query for MIN(loser_rank) to find the best (highest) rank. Operator: NL2SQL
+2. If result is NULL (all values are NULL), output 'None'; otherwise output the value. Operator: [FINISH]```
+Engineering Plan: ```1. Query for the minimum loser_rank. Suggested to invoke: Executor(NL2SQL)```
+SQL: ```SELECT MIN(loser_rank) FROM w;```
+
+Get new table after invoke the Executor(NL2SQL) tool:
+/*
+col : MIN(loser_rank)
+row 1 : None
+*/
+Question: Find the highest rank of losers in all matches.
+Choices: (none)
+Engineering Plan: ```2. The result is NULL — all loser_rank values are NULL. Suggested to invoke: [FINISH]. Answer: None```"""

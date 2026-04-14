@@ -1,0 +1,8 @@
+        supp_nation        |        cust_nation        | l_year |    revenue     
+---------------------------+---------------------------+--------+----------------
+ FRANCE                    | GERMANY                   |   1995 | 109279465.4672
+ FRANCE                    | GERMANY                   |   1996 | 109266166.6152
+ GERMANY                   | FRANCE                    |   1995 | 105063493.3394
+ GERMANY                   | FRANCE                    |   1996 | 105041098.0448
+(4 rows)
+Time: 6872.004 ms (00:06.872)
