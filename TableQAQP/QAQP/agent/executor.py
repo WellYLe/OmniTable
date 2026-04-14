@@ -75,10 +75,9 @@ def post_process_sql(sql, df, table_name=None):
     # Determine target table reference for SQL
     target_table = f'"{table_name}"' if table_name else '"w"'
 
-    # Replace common table references: FROM <anything> → FROM "actual_table"
+    # Replace only the main table reference in FROM clause (not JOIN targets)
     # Handle: FROM w, FROM table_name, FROM `w`, FROM "w", etc.
-    sql = re.sub(r'\bFROM\s+[`"\']?(\w+)[`"\']?', f'FROM {target_table}', sql, flags=re.IGNORECASE)
-    sql = re.sub(r'\bJOIN\s+[`"\']?(\w+)[`"\']?', f'JOIN {target_table}', sql, flags=re.IGNORECASE)
+    sql = re.sub(r'\bFROM\s+[`"\']?(\w+)[`"\']?', f'FROM {target_table}', sql, flags=re.IGNORECASE, count=1)
     sql = re.sub(r'\bINTO\s+[`"\']?(\w+)[`"\']?', f'INTO {target_table}', sql, flags=re.IGNORECASE)
 
     # Fix column name matching: try to match LLM-generated column names to actual columns

@@ -26,6 +26,13 @@ from .reasoner_prompt_databench import (
 )
 from .executor_prompt_databench import DEMO_EXECUTOR_DB
 
+# ── WikiTQ ──────────────────────────────────────────────────────────────────
+from .reasoner_prompt_wikitq import (
+    DEMO_REASONER_WIKITQ,
+    DEMO_MODIFY_REASONER_WIKITQ,
+)
+from .executor_prompt_wikitq import DEMO_EXECUTOR_WIKITQ
+
 # ── Query templates (shared across all benchmarks) ──────────────────────────
 from .reasoner_prompt import QUERY_REASONER, QUERY_MODIFY_REASONER
 from .executor_prompt import (
@@ -49,6 +56,11 @@ _REGISTRY = {
         'demo_modify_reasoner': DEMO_MODIFY_REASONER_DB,
         'demo_executor': DEMO_EXECUTOR_DB,
     },
+    'wikitq': {
+        'demo_reasoner': DEMO_REASONER_WIKITQ,
+        'demo_modify_reasoner': DEMO_MODIFY_REASONER_WIKITQ,
+        'demo_executor': DEMO_EXECUTOR_WIKITQ,
+    },
 }
 
 
@@ -68,5 +80,5 @@ def get_prompts(benchmark: str) -> dict:
     elif key in ('tqa', 'tqabench', 'tqa-bench'):
         key = 'tqa'
     elif key in ('wikitq', 'wiki_tq', 'wikitablequestions'):
-        key = 'tqa'  # WikiTQ reuses TQA prompts (both are table QA)
+        key = 'wikitq'
     return _REGISTRY.get(key, _REGISTRY['tqa'])

@@ -23,7 +23,18 @@
       "Bash(/c/Users/11326/miniconda3/envs/qaqp/python.exe -c ':*)",
       "Bash(xargs grep:*)",
       "Bash(awk -F'[ s]' '{sum+=$2; n++} END {print \"new avg:\", sum/n\"s, n\" tasks\"}')",
-      "Bash(awk -F'[ s]' '{sum+=$2; n++} END {print \"old avg:\", sum/n\"s, n\" tasks\"}')"
+      "Bash(awk -F'[ s]' '{sum+=$2; n++} END {print \"old avg:\", sum/n\"s, n\" tasks\"}')",
+      "WebSearch",
+      "Bash(head -5 MetaGPT/setup.py)",
+      "Bash(head -5 MetaGPT/pyproject.toml)",
+      "Bash(pip show:*)",
+      "Bash(sqlite3 TPCH/tpch.db \"SELECT name FROM sqlite_master WHERE type IN \\('table','view'\\) ORDER BY name;\")",
+      "Bash(sqlite3 TPCH/tpch.db ':*)",
+      "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(lineitem\\);\")",
+      "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(orders\\);\")",
+      "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(part\\);\")",
+      "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(partsupp\\);\")",
+      "Bash(sqlite3 TPCH/tpch.db \"SELECT sql FROM sqlite_master WHERE type='view' ORDER BY name;\")"
     ]
   }
 }

@@ -50,7 +50,7 @@ class QAQP:
                                       benchmark=benchmark)
         self.logger = Logger(name='QAQP', root=logger_root, log_file=logger_file)
 
-    def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False):
+    def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False, budget=200, aqp_max_rows=50000):
         """
         Main entry point.
 
@@ -111,7 +111,8 @@ class QAQP:
                     db_path=db_path,
                     question=question,
                     table_name=table_name,
-                    budget=200
+                    budget=budget,
+                    aqp_max_rows=aqp_max_rows,
                 )
 
                 self.process_log['table_name'] = sampling_package.get('table_name')

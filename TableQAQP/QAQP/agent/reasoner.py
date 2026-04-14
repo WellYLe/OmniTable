@@ -57,6 +57,14 @@ class QAQPReasoner(Agent):
         sample_rows = sampling_package.get('sample_rows_string', '')
         aqp_artifacts = sampling_package.get('aqp_artifacts')
 
+        # Build database schema string from tables_info
+        tables_info = sampling_package.get('tables_info', {})
+        schema_lines = []
+        for tname, tinfo in tables_info.items():
+            cols = ', '.join(f"{c[0]}({c[1]})" for c in tinfo.get('columns', [])[:20])
+            schema_lines.append(f"  - {tname} ({tinfo.get('row_count', '?')} rows): {cols}")
+        database_schema = '\n'.join(schema_lines) if schema_lines else f'  - {title}'
+
         # Format choices
         choices_str = ''
         if choices:
@@ -71,6 +79,7 @@ class QAQPReasoner(Agent):
 
         prompt = DEMO_REASONER + '\n\n' + QUERY_REASONER.format(
             title=title,
+            database_schema=database_schema,
             column_stats=column_stats,
             sample_rows=sample_rows,
             question=question,

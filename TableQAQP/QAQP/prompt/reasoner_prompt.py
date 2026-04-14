@@ -165,7 +165,9 @@ Reasoning Plan: ```1. Query top 3 rows ordered by retweets DESC, retrieve author
 QUERY_REASONER = """Here is the table info and question. Please generate the Reasoning Plan with operator tags.
 
 Title: {title}
-Column Stats: {column_stats}
+Database Schema (all available tables):
+{database_schema}
+Column Stats (main table): {column_stats}
 Sample Rows:
 {sample_rows}
 

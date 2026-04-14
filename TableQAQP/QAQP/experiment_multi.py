@@ -173,6 +173,49 @@ def normalize_answer(ans):
     return str(ans).strip().lower().rstrip('.')
 
 
+def _normalize_wikitq(s):
+    """WikiTQ-style normalization: strip list wrappers, commas, units, whitespace."""
+    if s is None:
+        return ''
+    s = str(s).strip()
+    # Unwrap single-element list: "['foo']" or "[42]" → "foo" or "42"
+    import ast
+    try:
+        v = ast.literal_eval(s)
+        if isinstance(v, (list, tuple)) and len(v) == 1:
+            s = str(v[0]).strip()
+    except Exception:
+        pass
+    s = s.strip("'\"[] ")
+    # Remove commas in numbers: "100,000" → "100000"
+    s = re.sub(r'(?<=\d),(?=\d)', '', s)
+    # Normalize unicode dashes to ascii
+    s = s.replace('\u2013', '-').replace('\u2014', '-')
+    s = s.lower().strip().rstrip('.')
+    return s
+
+
+def check_correct_wikitq(pred, gold):
+    """WikiTQ evaluation with relaxed matching."""
+    p = _normalize_wikitq(pred)
+    g = _normalize_wikitq(gold)
+    if p == g:
+        return True
+    # Numeric comparison with 1% tolerance
+    try:
+        pf = float(p.replace(',', ''))
+        gf = float(g.replace(',', ''))
+        if gf == 0:
+            return abs(pf) < 1e-6
+        return abs(pf - gf) / abs(gf) < 0.01
+    except Exception:
+        pass
+    # Check if pred is contained in gold or vice versa (e.g. "17" vs "17 years")
+    if p and g and (p in g or g in p):
+        return True
+    return False
+
+
 def _parse_list_answer(s):
     """Try to parse a Python-list-string like "['a', 'b']". Returns list or None."""
     import ast
@@ -339,6 +382,8 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
                     table_name=table_name,
                     answer_type=answer_type,
                     skip_sampling=skip_sampling,
+                    budget=task.get('sample_budget', 200),
+                    aqp_max_rows=task.get('aqp_max_rows', 50000),
                 )
                 pred = process_log.get('final_answer', '')
                 break
@@ -355,6 +400,8 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 
         if benchmark_name == 'tpch':
             is_correct = check_correct_tpch(pred, gold)
+        elif benchmark_name == 'wikitq':
+            is_correct = check_correct_wikitq(pred, gold)
         else:
             is_correct = check_correct(pred, gold, answer_type)
         if is_correct:

@@ -222,7 +222,7 @@ class QAQPSampler(Agent):
             lines.append(f'  ... ({len(sample_df)} rows total)')
         return '\n'.join(lines)
 
-    def process(self, db_path, question, table_name=None, budget=200):
+    def process(self, db_path, question, table_name=None, budget=200, aqp_max_rows=50000):
         """
         Main entry point. Analyze question, compute stats, sample rows, build AQP artifacts.
 
@@ -245,8 +245,22 @@ class QAQPSampler(Agent):
                 raise ValueError(f'No tables found in {db_path}')
 
             # Select main table
-            if table_name and table_name in tables_info:
+            if table_name:
                 main_table = table_name
+                # Get columns and row count directly for the specified table/view
+                cur = conn.cursor()
+                cur.execute(f'SELECT COUNT(*) FROM "{main_table}"')
+                row_count = cur.fetchone()[0]
+                cur.execute(f'PRAGMA table_info("{main_table}")')
+                pragma_rows = cur.fetchall()
+                if not pragma_rows:
+                    # view: use table_xinfo or fallback via SELECT
+                    tmp_df = pd.read_sql(f'SELECT * FROM "{main_table}" LIMIT 1', conn)
+                    columns = [(c, 'TEXT') for c in tmp_df.columns]
+                else:
+                    columns = [(r[1], r[2] if r[2] else 'TEXT') for r in pragma_rows]
+                tinfo = {'row_count': row_count, 'columns': columns}
+                tables_info[main_table] = tinfo
             elif len(tables_info) == 1:
                 main_table = list(tables_info.keys())[0]
             else:
@@ -278,9 +292,12 @@ class QAQPSampler(Agent):
             if question_analysis.get('needs_aqp') and AQPOperators.is_available():
                 agg_col = question_analysis.get('aggregation_column')
                 cond_cols = question_analysis.get('filter_columns', [])
-                if agg_col:
+                col_names = [c[0] for c in columns]
+                # Only build AQP if aggregation_column actually exists in the table
+                if agg_col and agg_col in col_names:
                     aqp_artifacts = AQPOperators.build_artifacts(
-                        conn, main_table, agg_col, cond_cols, sample_rate=0.1
+                        conn, main_table, agg_col, cond_cols, sample_rate=0.1,
+                        max_sample_rows=aqp_max_rows
                     )
                     if aqp_artifacts:
                         self.logger.log_message(msg=f'AQP artifacts built: target={agg_col}, conditions={cond_cols}')
@@ -371,7 +388,8 @@ class QAQPSampler(Agent):
         if question_analysis.get('needs_aqp') and AQPOperators.is_available():
             agg_col = question_analysis.get('aggregation_column')
             cond_cols = question_analysis.get('filter_columns', [])
-            if agg_col:
+            col_names = [c[0] for c in columns]
+            if agg_col and agg_col in col_names:
                 new_rate = min(0.2, budget / max(sampling_package.get('row_count', 1), 1))
                 aqp_artifacts = AQPOperators.build_artifacts(
                     conn, table_name, agg_col, cond_cols, sample_rate=new_rate
