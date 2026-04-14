@@ -89,6 +89,15 @@ class QAQP:
                 conn = sqlite3.connect(db_path)
                 tbl = table_name or 'w'
                 full_df = pd.read_sql(f'SELECT * FROM "{tbl}"', conn)
+
+                # Build column stats & sample rows so Reasoner can see table structure
+                cur = conn.cursor()
+                cur.execute(f'PRAGMA table_info("{tbl}")')
+                columns_info = [(r[1], r[2]) for r in cur.fetchall()]
+                col_stats = self.sampler._compute_column_stats(conn, tbl, columns_info)
+                col_stats_str = self.sampler._build_column_stats_summary(col_stats)
+                sample_rows_str = self.sampler._build_sample_rows_string(full_df, max_rows=10)
+
                 sampling_package = {
                     'db_path': db_path,
                     'table_name': tbl,
@@ -96,8 +105,8 @@ class QAQP:
                     'row_count': len(full_df),
                     'columns': list(full_df.columns),
                     'sample_rows': full_df,
-                    'sample_rows_string': '',
-                    'column_stats_summary': '',
+                    'sample_rows_string': sample_rows_str,
+                    'column_stats_summary': col_stats_str,
                     'aqp_artifacts': None,
                 }
                 self.process_log['table_name'] = tbl

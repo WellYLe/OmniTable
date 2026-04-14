@@ -213,6 +213,20 @@ def check_correct_wikitq(pred, gold):
     # Check if pred is contained in gold or vice versa (e.g. "17" vs "17 years")
     if p and g and (p in g or g in p):
         return True
+    # WikiTQ gold uses '|' as list separator — match against Python list preds
+    gold_str = str(gold).strip() if gold else ''
+    if '|' in gold_str:
+        gold_items = sorted([x.strip().lower() for x in gold_str.split('|')])
+        pred_items = _parse_list_answer(pred)
+        if pred_items is not None:
+            pred_sorted = sorted([x.lower().strip() for x in pred_items])
+            if pred_sorted == gold_items:
+                return True
+        # Also try normalizing pred as pipe-separated
+        if '|' in str(pred):
+            pred_pipe = sorted([x.strip().lower() for x in str(pred).split('|')])
+            if pred_pipe == gold_items:
+                return True
     return False
 
 

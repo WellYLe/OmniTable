@@ -97,7 +97,34 @@ Choices: (none)
 AQP Available: No
 
 Reasoning Plan: ```1. Query for the city with the maximum Population. Operator: NL2SQL
-2. Output the city name. Operator: [FINISH]```"""
+2. Output the city name. Operator: [FINISH]```
+
+Title: csv/206-csv/410
+Column Stats: Tournament(TEXT, 15 rows), 2004(TEXT), 2005(TEXT), 2006(TEXT), 2007(TEXT), 2008(TEXT), 2009(TEXT)
+Sample Rows:
+  row 1: Tournament=Australian Open | 2004=2R | 2005=1R | 2006=3R | 2007=QF | 2008=4R | 2009=SF
+  row 2: Tournament=Year End Ranking | 2004=45 | 2005=30 | 2006=18 | 2007=12 | 2008=8 | 2009=5
+
+Question: What was the year end ranking in 2006?
+Choices: (none)
+AQP Available: No
+
+Reasoning Plan: ```1. IMPORTANT: Years are COLUMN NAMES, not row values. Query the row where Tournament='Year End Ranking' and retrieve the value from column "2006". Operator: NL2SQL
+2. Output the ranking value. Operator: [FINISH]```
+
+Title: csv/207-csv/520
+Column Stats: Year(TEXT, 30 rows), Team(TEXT, 10 unique), Competition(TEXT), Result(TEXT)
+Sample Rows:
+  row 1: Year=1936 | Team=New York Americans | Competition=National Cup | Result=Winner
+  row 2: Year=1939/40 | Team=New York Americans | Competition=National Cup | Result=Winner
+
+Question: How long did it take for the team to win the National Cup after 1936?
+Choices: (none)
+AQP Available: No
+
+Reasoning Plan: ```1. Find all years where the team won the National Cup. Operator: NL2SQL
+2. Identify the first win after 1936 and compute the time difference in years. Operator: NL2Code
+3. Output the duration (e.g. "3 years"). Operator: [FINISH]```"""
 
 
 DEMO_MODIFY_REASONER_WIKITQ = """You are an agent to revise the reasoning plan based on execution feedback.
