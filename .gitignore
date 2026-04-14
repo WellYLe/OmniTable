@@ -47,3 +47,4 @@ experiments/
 *.ckpt
 *.pkl
 *.npz
+TableZoomer
