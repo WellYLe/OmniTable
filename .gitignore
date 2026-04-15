@@ -48,3 +48,4 @@ experiments/
 *.pkl
 *.npz
 TableZoomer
+TPCH

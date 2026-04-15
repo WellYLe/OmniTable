@@ -1,8 +1,0 @@
-CREATE VIEW
- s_suppkey |          s_name           |     s_address     |     s_phone     | total_revenue 
------------+---------------------------+-------------------+-----------------+---------------
-      8449 | Supplier#000008449        | Wp34zim9qYFbVctdW | 20-469-856-8873 |  3545254.4174
-(1 row)
-
-DROP VIEW
-Time: 13529.079 ms (00:13.529)

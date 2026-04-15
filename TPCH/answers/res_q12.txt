@@ -1,7 +1,0 @@
- l_shipmode | high_line_count | low_line_count 
-------------+-----------------+----------------
- MAIL       |           12404 |          18648
- SHIP       |           12400 |          18524
-(2 rows)
-
-Time: 6215.450 ms (00:06.215)
