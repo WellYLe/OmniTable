@@ -475,12 +475,12 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) <= 10:
-                            error_bound = 0.0  # small result = likely final answer
+                        elif len(working_df) == 1 and len(working_df.columns) == 1:
+                            error_bound = 0.0  # single scalar = likely final answer
                         elif len(working_df) > 1000:
                             error_bound = 0.2
                         else:
-                            error_bound = 0.1  # intermediate result
+                            error_bound = 0.1  # intermediate result, keep going
                         actual_cost += cal_tokens(sql_out)
 
                 elif operator == 'NL2Code':
@@ -541,8 +541,8 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) <= 10:
-                            error_bound = 0.0
+                        elif len(working_df) == 1 and len(working_df.columns) == 1:
+                            error_bound = 0.0  # single scalar = likely final answer
                         elif len(working_df) > 1000:
                             error_bound = 0.2
                         else:
@@ -759,19 +759,6 @@ class QAQPExecutor(Agent):
                 else:
                     raise ValueError(f'Unknown operator: {operator}')
 
-                # Mid-execution judge check
-                if judge and record.get('action_type') not in ('END', None):
-                    judge_result = judge.judge_execution(
-                        step_description=engineer_plan,
-                        step_result=record.get('result', record.get('output_table', '')),
-                        question=question,
-                        plan=reasoning_plan
-                    )
-                    record['judge'] = judge_result
-                    if not judge_result.get('step_ok', True):
-                        self.logger.log_message(level='debug',
-                            msg=f'Judge flagged step: {judge_result.get("issue")}')
-
                 # ── FSM transition based on execution feedback ─────
                 if use_fsm:
                     record['fsm_state'] = router.state.value
@@ -826,6 +813,22 @@ class QAQPExecutor(Agent):
 
             react_records.append(record)
 
+        # One-shot judge check before final answer extraction
+        judge_hint = None
+        if judge and working_df is not None and len(working_df) > 0:
+            previous_context = str([r.get('action') for r in react_records[-3:]])
+            judge_result = judge.judge_execution(
+                step_description='Final answer extraction',
+                step_result=self._get_table_str(working_df),
+                question=question,
+                plan=reasoning_plan,
+                previous_context=previous_context
+            )
+            if not judge_result.get('step_ok', True):
+                self.logger.log_message(level='debug',
+                    msg=f'Judge flagged final result: {judge_result.get("issue")}')
+                judge_hint = judge_result.get('suggestion')
+
         # Build final result
         if final_answer is None and working_df is not None and len(working_df) > 0:
             if choices:
@@ -840,7 +843,7 @@ class QAQPExecutor(Agent):
 
         # FSM mode: always use LLM to format/interpret the final answer
         if final_answer is None:
-            final_answer = self._direct_answer(question, working_df, choices)
+            final_answer = self._direct_answer(question, working_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
         execution_result = {
             'answer': final_answer,
@@ -862,7 +865,7 @@ class QAQPExecutor(Agent):
 
         return execution_result
 
-    def _direct_answer(self, question, df, choices):
+    def _direct_answer(self, question, df, choices, judge_hint=None, answer_type='free_form'):
         """Last resort: ask LLM to directly answer from available data."""
         table_str = self._get_table_str(df) if df is not None and len(df) > 0 else 'No data available'
 
@@ -877,19 +880,35 @@ class QAQPExecutor(Agent):
                 f'Answer:'
             )
         else:
-            wants_dict = any(kw in question.lower() for kw in ('dict', 'full row', 'entire row'))
-            row_hint = '- Row/dict question: output the full row as a Python dict\n' if wants_dict else '- Other: output the specific field value only, NOT the entire row or dict\n'
+            # Build type-specific instruction based on answer_type
+            type_hints = {
+                'bool': '- This is a yes/no question: output True or False only\n',
+                'number': '- This is a numeric question: output the number only (no units, no explanation)\n',
+                'list': '- This is a list question: output a Python list literal e.g. [\'a\', \'b\']\n',
+            }
+            q_lower = question.lower()
+            if answer_type in type_hints:
+                type_hint = type_hints[answer_type]
+            elif any(kw in q_lower for kw in ('how many', 'how much', 'what number', 'count', 'total', 'sum', 'average')):
+                type_hint = '- This is a numeric question: output the number only\n'
+            elif any(kw in q_lower for kw in ('how long', 'how far', 'how old', 'how often')):
+                type_hint = '- Output a specific value (e.g. "17 years", "3 times") — NOT True/False\n'
+            elif any(kw in q_lower for kw in ('is ', 'are ', 'was ', 'were ', 'did ', 'does ', 'do ')):
+                type_hint = '- This may be a yes/no question: output True or False if applicable\n'
+            else:
+                wants_dict = any(kw in q_lower for kw in ('dict', 'full row', 'entire row'))
+                type_hint = '- Row/dict question: output the full row as a Python dict\n' if wants_dict else '- Other: output the specific field value only, NOT the entire row or dict\n'
+
             prompt = (
                 f'Based on the following data, answer the question directly.\n'
                 f'Output ONLY the answer value with no explanation.\n'
-                f'- Boolean question: output True or False\n'
-                f'- Numeric question: output the number only\n'
-                f'- List question: output a Python list literal e.g. [\'a\', \'b\']\n'
-                f'{row_hint}\n'
+                f'{type_hint}\n'
                 f'Data:\n{table_str}\n\n'
                 f'Question: {question}\n'
                 f'Answer:'
             )
+        if judge_hint:
+            prompt = f'Note from quality check: {judge_hint}\n\n' + prompt
         self.logger.log_message(line_limit=cut_log, level='debug',
             msg=f'[LLM Request] Caller: Executor._direct_answer\nQuery Prompt: {prompt[:500]}')
         raw = self.gpt.query(prompt)

@@ -255,7 +255,14 @@ class QAQP:
             if best_answer is None:
                 best_answer = 'A' if choices else ''  # Fallback
 
-            final_answer = self._format_final_answer(best_answer, best_result, question, choices, answer_type=answer_type)
+            final_answer = self._format_final_answer(
+                best_answer,
+                best_result,
+                question,
+                choices,
+                answer_type=answer_type,
+                sampling_package=sampling_package,
+            )
 
         except Exception as e:
             import traceback as _tb
@@ -337,8 +344,21 @@ class QAQP:
 
         return ' '.join(parts) if parts else 'Previous round completed but answer may be inaccurate.'
 
-    def _format_final_answer(self, answer, execution_result, question, choices, answer_type='free_form'):
+    def _format_final_answer(self, answer, execution_result, question, choices, answer_type='free_form', sampling_package=None):
         """Return a choice letter (MCQ) or raw string (free-form)."""
+        if isinstance(execution_result, dict):
+            try:
+                formatted = self.reasoner.format_answer(
+                    execution_result=execution_result,
+                    question=question,
+                    choices=choices,
+                    sampling_package=sampling_package,
+                    answer_type=answer_type,
+                )
+                if formatted:
+                    answer = formatted
+            except Exception as e:
+                self.logger.log_message(level='warning', msg=f'Reasoner.format_answer failed, fallback to legacy formatter: {e}')
         # ── Free-form path (no choices) ──────────────────────────────────────
         if not choices:
             if not answer:

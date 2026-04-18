@@ -1,16 +1,29 @@
 """
-TableZoomer on DataBench — using QAQP experiment framework for evaluation.
+TableZoomer experiment runner — supports DataBench, WikiTQ, TQA-Bench, LongTableBench.
 
 Usage:
-    python experiment_tablezoomer.py --samples 50
-    python experiment_tablezoomer.py --databench_split semeval_dev --samples 100
-    python experiment_tablezoomer.py --databench_split semeval_dev --samples 50 --offset 20
-    python experiment_tablezoomer.py --vote --vote_k 3 --samples 50
+    # DataBench (original)
+    python experiment_tablezoomer.py --benchmark databench --samples 50
+    python experiment_tablezoomer.py --benchmark databench --databench_split semeval_dev --samples 100
+
+    # WikiTableQuestions
+    python experiment_tablezoomer.py --benchmark wikitq --samples 50
+
+    # TQA-Bench
+    python experiment_tablezoomer.py --benchmark tqabench --scale 32k --samples 50
+
+    # LongTableBench
+    python experiment_tablezoomer.py --benchmark ltb --ltb_root "C:/Users/11326/Desktop/Data agent/LongTableBench" --split single --scale 32k --samples 50
+
+    # Voting
+    python experiment_tablezoomer.py --benchmark databench --vote --vote_k 3 --samples 50
 """
 import os
+import re
 import sys
 import json
 import time
+import sqlite3
 import tempfile
 import argparse
 import traceback
@@ -45,11 +58,277 @@ for _p in [TABLEZOOMER_ROOT, METAGPT_PATH, CURRENT_DIR, PROJECT_ROOT]:
         sys.path.insert(0, _p)
 
 # Reuse QAQP evaluation helpers
-from experiment_multi import check_correct, normalize_answer
+from experiment_multi import check_correct, normalize_answer, check_correct_wikitq
 
 # TableZoomer
 from table_agent import TableZoomer
 from postprocess import response_format
+
+
+# ---------------------------------------------------------------------------
+# Per-dataset prompt examples
+# ---------------------------------------------------------------------------
+
+# Marker in code_generate_prompt that separates guidelines from examples
+_EXAMPLES_MARKER = '#### Examples'
+
+# Dataset-specific few-shot examples to inject into code_generate_prompt
+_DATASET_EXAMPLES = {
+    'databench': '''#### Examples
+**User Query**: Which label has the highest number of products?
+**Response**: {
+    "code_thought": "Parse the labels_en column, explode into individual labels, count occurrences, find the max.",
+    "code": "import pandas as pd\\n\\ndef parse_labels(s):\\n    if s == '[]':\\n        return []\\n    return [label.strip() for label in s.strip('[]').split(',')]\\n\\ndf = pd.read_csv('all.csv')\\nlabels = df['labels_en'].apply(parse_labels).explode()\\nlabel_counts = labels.value_counts()\\nmost_common_label = label_counts.idxmax()\\nprint('label with highest products:', most_common_label)"
+}
+
+**User Query**: Is the average rating above 4.0?
+**Response**: {
+    "code_thought": "Compute mean of rating column, compare to 4.0, output True or False.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('all.csv')\\nresult = df['rating'].mean() > 4.0\\nprint('above 4.0:', result)"
+}''',
+
+    'wikitq': '''#### Examples
+**User Query**: What is the total number of medals won by the United States?
+**Response**: {
+    "code_thought": "Filter rows where country contains 'United States', sum the medals column.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\nus = df[df['Country'].str.contains('United States', case=False, na=False, regex=False)]\\ntotal = us['Total'].sum()\\nprint('Total medals:', total)"
+}
+
+**User Query**: Which player scored the most points in the final round?
+**Response**: {
+    "code_thought": "Sort by points descending, take the first row, extract player name.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\nsorted_df = df.sort_values(by='Points', ascending=False, kind='mergesort')\\nprint('Top scorer:', sorted_df.iloc[0]['Player'])"
+}''',
+
+    'tqabench': '''#### Examples
+**User Query**: Which of the following best describes the average salary? A) Below 50000 B) Between 50000 and 70000 C) Between 70000 and 90000 D) Above 90000
+**Response**: {
+    "code_thought": "Compute mean salary, then determine which range it falls into and output the matching letter.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\navg = df['salary'].mean()\\nif avg < 50000:\\n    ans = 'A'\\nelif avg < 70000:\\n    ans = 'B'\\nelif avg < 90000:\\n    ans = 'C'\\nelse:\\n    ans = 'D'\\nprint('Answer:', ans)"
+}
+
+**User Query**: How many distinct departments are there? A) 3 B) 5 C) 7 D) 10
+**Response**: {
+    "code_thought": "Count distinct values in department column, match to the closest choice.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\ncount = df['department'].nunique()\\nprint('Distinct departments:', count)"
+}''',
+
+    'ltb': '''#### Examples
+**User Query**: What is the name of the student with the highest GPA?
+**Response**: {
+    "code_thought": "Sort by GPA descending, return the student name from the first row.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\nsorted_df = df.sort_values(by='GPA', ascending=False, kind='mergesort')\\nprint('Top student:', sorted_df.iloc[0]['name'])"
+}
+
+**User Query**: List all project IDs that have a budget over 100000.
+**Response**: {
+    "code_thought": "Filter rows where budget > 100000, extract project_id column as a list.",
+    "code": "import pandas as pd\\ndf = pd.read_csv('file_path')\\nresult = df[df['budget'] > 100000]['project_id'].tolist()\\nprint('Project IDs:', result)"
+}''',
+}
+
+# Dataset-specific final_answer_prompt suffix rules
+_FINAL_ANSWER_FACT_CHECK_RULE = '3. query is a fact-checking problem, please only contain "1" which means the query is right else "0".'
+_FINAL_ANSWER_CHOICE_RULE = '3. If the query is a multiple-choice problem, output only the letter (A, B, C, or D) of the correct option.'
+_FINAL_ANSWER_FREE_RULE = '3. For list answers, output a Python list like [\'item1\', \'item2\']. For numeric answers, output the number only.'
+
+
+def _patch_prompts(pipe, benchmark):
+    """Replace dataset-specific examples in code_generate_prompt and adjust final_answer rule."""
+    examples_block = _DATASET_EXAMPLES.get(benchmark, _DATASET_EXAMPLES['databench'])
+
+    # Replace everything from #### Examples onward in code_generate_prompt
+    cg = pipe.code_generate_prompt
+    marker_idx = cg.find(_EXAMPLES_MARKER)
+    if marker_idx != -1:
+        # Keep everything before the marker, then inject dataset examples + closing line
+        before = cg[:marker_idx]
+        # Preserve the "Let's begin!" section that follows examples if present
+        lets_begin = "\n\n### Let's begin!"
+        begin_idx = cg.find(lets_begin)
+        after = cg[begin_idx:] if begin_idx != -1 else ''
+        pipe.code_generate_prompt = before + examples_block + '\n' + after
+
+    # Patch final_answer_prompt: replace rule 3
+    fa = pipe.answer_summary_prompt
+    if _FINAL_ANSWER_FACT_CHECK_RULE in fa:
+        if benchmark == 'tqabench':
+            new_rule = _FINAL_ANSWER_CHOICE_RULE
+        elif benchmark in ('wikitq', 'ltb'):
+            new_rule = _FINAL_ANSWER_FREE_RULE
+        else:
+            new_rule = _FINAL_ANSWER_FACT_CHECK_RULE  # keep for databench
+        pipe.answer_summary_prompt = fa.replace(_FINAL_ANSWER_FACT_CHECK_RULE, new_rule)
+
+
+# ---------------------------------------------------------------------------
+# SQLite → CSV helper (for tqabench / ltb)
+# ---------------------------------------------------------------------------
+
+def _sqlite_primary_table_to_csv(db_path, table_name, csv_dir):
+    """Export a SQLite table to CSV, return the CSV path."""
+    os.makedirs(csv_dir, exist_ok=True)
+    safe = re.sub(r'[^\w\-]', '_', table_name)
+    csv_path = os.path.join(csv_dir, f'{safe}.csv')
+    if os.path.exists(csv_path):
+        return csv_path
+    import pandas as pd
+    conn = sqlite3.connect(db_path)
+    df = pd.read_sql_query(f'SELECT * FROM "{table_name}"', conn)
+    conn.close()
+    df.to_csv(csv_path, index=False)
+    return csv_path
+
+
+def _get_sqlite_tables(db_path):
+    conn = sqlite3.connect(db_path)
+    cur = conn.cursor()
+    cur.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")
+    tables = [r[0] for r in cur.fetchall()]
+    conn.close()
+    return tables
+
+
+# ---------------------------------------------------------------------------
+# Dataset loaders (wikitq / tqabench / ltb) — return tasks with csv_path
+# ---------------------------------------------------------------------------
+
+def load_wikitq_tasks_csv(wikitq_root, split='unseen', limit=None, tmp_dir=None):
+    """Load WikiTQ tasks; CSV files are used directly (no SQLite needed)."""
+    split_files = {'unseen': 'pristine-unseen-tables.tsv', 'seen': 'pristine-seen-tables.tsv'}
+    assert split in split_files
+    import csv as _csv
+    tsv_path = os.path.join(wikitq_root, 'data', split_files[split])
+    tasks = []
+    with open(tsv_path, encoding='utf-8') as f:
+        reader = _csv.DictReader(f, delimiter='\t')
+        for row in reader:
+            csv_path = os.path.join(wikitq_root, row['context'])
+            if not os.path.exists(csv_path):
+                continue
+            tasks.append({
+                'task_id':     f'WikiTQ-{row["id"]}',
+                'question':    row['utterance'],
+                'answer':      row['targetValue'],
+                'answer_type': 'free_form',
+                'csv_path':    csv_path,
+                'dataset_id':  f'wikitq_{row["id"]}',
+                'benchmark':   'wikitq',
+            })
+            if limit and len(tasks) >= limit:
+                break
+    return tasks
+
+
+def load_tqabench_tasks_csv(scale='32k', limit=50, tmp_dir=None):
+    """Load TQA-Bench tasks; export primary SQLite table to CSV."""
+    import pandas as pd
+    TQABENCH_ROOT = os.path.join(os.path.dirname(os.path.dirname(AGENT_ROOT)), 'TQA-Bench')
+    # fallback: sibling of AGENT_ROOT
+    if not os.path.exists(TQABENCH_ROOT):
+        TQABENCH_ROOT = os.path.join(AGENT_ROOT, '..', 'TQA-Bench')
+    task_db_path = os.path.join(TQABENCH_ROOT, 'symDataset', 'tasks', 'TableQA', 'dataset.sqlite')
+    scaled_db_root = os.path.join(TQABENCH_ROOT, 'symDataset', 'scaledDB')
+
+    if tmp_dir is None:
+        tmp_dir = os.path.join(tempfile.gettempdir(), 'tablezoomer_tqabench')
+
+    conn = sqlite3.connect(task_db_path)
+    cur = conn.cursor()
+    cur.execute("SELECT name FROM sqlite_master WHERE type='table'")
+    db_names = [r[0] for r in cur.fetchall()]
+
+    tasks = []
+    for db_name in db_names:
+        cur.execute(f'SELECT * FROM "{db_name}" WHERE scale=?', [scale])
+        for row in cur.fetchall():
+            row_scale, dbIdx, sampleIdx, questionIdx, qtype, question, rightIdx = row[0:7]
+            choices = list(row[7:11])
+            db_path = os.path.join(scaled_db_root, row_scale, db_name, f'{dbIdx}.sqlite')
+            if not os.path.exists(db_path):
+                continue
+            try:
+                right_letter = chr(65 + int(str(rightIdx)[0]))
+            except (ValueError, IndexError):
+                right_letter = 'A'
+
+            # Export first table to CSV
+            tables = _get_sqlite_tables(db_path)
+            if not tables:
+                continue
+            csv_dir = os.path.join(tmp_dir, db_name, str(dbIdx))
+            csv_path = _sqlite_primary_table_to_csv(db_path, tables[0], csv_dir)
+
+            # Build choices string for prompt context
+            choice_str = ' '.join(f'{chr(65+i)}) {c}' for i, c in enumerate(choices))
+            full_question = f'{question} {choice_str}'
+
+            tasks.append({
+                'task_id':     f'{db_name}_{row_scale}_{dbIdx}_{sampleIdx}_{questionIdx}',
+                'question':    full_question,
+                'answer':      right_letter,
+                'answer_type': 'choice',
+                'choices':     choices,
+                'csv_path':    csv_path,
+                'dataset_id':  f'{db_name}_{dbIdx}',
+                'benchmark':   'tqabench',
+                'qtype':       qtype,
+            })
+            if limit and len(tasks) >= limit:
+                conn.close()
+                return tasks
+    conn.close()
+    return tasks
+
+
+def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=None):
+    """Load LongTableBench tasks; export primary CSV table (already CSV, just pick the highlighted one)."""
+    questions_file = os.path.join(ltb_root, 'datasets', 'questions', scale,
+                                  f'longtablebench_{split}.json')
+    with open(questions_file, encoding='utf-8') as f:
+        questions = json.load(f)
+
+    tables_root = os.path.join(ltb_root, 'datasets', 'tables')
+    tasks = []
+    for q in questions:
+        db_rel  = q['db_path']
+        db_id   = q['db_id']
+        csv_dir = os.path.join(tables_root, db_rel, db_id)
+        if not os.path.isdir(csv_dir):
+            continue
+
+        highlighted = q.get('highlighted_table', [])
+        # Pick the highlighted CSV, or first alphabetically
+        csv_name = None
+        if highlighted:
+            for h in highlighted:
+                candidate = os.path.join(csv_dir, f'{h}.csv')
+                if os.path.exists(candidate):
+                    csv_name = candidate
+                    break
+        if csv_name is None:
+            csvs = sorted(f for f in os.listdir(csv_dir) if f.endswith('.csv'))
+            if csvs:
+                csv_name = os.path.join(csv_dir, csvs[0])
+        if csv_name is None:
+            continue
+
+        qtype = q.get('question_type', 'unknown')
+        answer_type = 'list' if qtype.upper() == 'BCF' else 'free_form'
+
+        tasks.append({
+            'task_id':     f'LTB-{q["question_id"]}',
+            'question':    q['question'],
+            'answer':      q['answer'],
+            'answer_type': answer_type,
+            'csv_path':    csv_name,
+            'dataset_id':  q['db_id'],
+            'benchmark':   'ltb',
+            'qtype':       qtype,
+        })
+        if limit and len(tasks) >= limit:
+            break
+    return tasks
 
 
 # ---------------------------------------------------------------------------
@@ -145,11 +424,11 @@ def load_databench_tasks_csv(split='semeval_dev', limit=None, cache_dir=None,
 # ---------------------------------------------------------------------------
 
 def run_experiment(tasks, output_dir, config_file, react_round=5,
-                   vote=False, vote_k=1, debug=False, run_tag=''):
+                   vote=False, vote_k=1, debug=False, run_tag='', benchmark='databench'):
     os.makedirs(output_dir, exist_ok=True)
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     vote_tag = f'_vote{vote_k}' if vote and vote_k > 1 else ''
-    name = f'tablezoomer_databench_{run_tag}{vote_tag}_{timestamp}'
+    name = f'tablezoomer_{benchmark}_{run_tag}{vote_tag}_{timestamp}'
     jsonl_path = os.path.join(output_dir, f'{name}_results.jsonl')
     summary_path = os.path.join(output_dir, f'{name}_summary.md')
 
@@ -163,12 +442,15 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
     pipe = TableZoomer(config_file=config_file, max_react_round=react_round)
     os.chdir(original_cwd)
 
+    # Patch prompts with dataset-specific examples and rules
+    _patch_prompts(pipe, benchmark)
+
     results = []
     correct = 0
     total = 0
     errors = 0
 
-    for task in tqdm(tasks, desc='Running TableZoomer on DataBench'):
+    for task in tqdm(tasks, desc=f'Running TableZoomer on {benchmark}'):
         task_id = task['task_id']
         question = task['question']
         gold = task['answer']
@@ -211,7 +493,10 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         if pred is None:
             pred = ''
 
-        is_correct = check_correct(str(pred), gold, answer_type)
+        if benchmark == 'wikitq':
+            is_correct = check_correct_wikitq(str(pred), gold)
+        else:
+            is_correct = check_correct(str(pred), gold, answer_type)
         if is_correct:
             correct += 1
         total += 1
@@ -256,7 +541,7 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
     total_time = sum(r['elapsed_seconds'] for r in results)
 
     lines = [
-        f'# TableZoomer Experiment — DataBench',
+        f'# TableZoomer Experiment — {benchmark}',
         f'**Date**: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}',
         f'**Config**: {config_file}',
         f'**Vote**: {"k=" + str(vote_k) if vote else "off"}',
@@ -304,57 +589,77 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
 # ---------------------------------------------------------------------------
 
 def parse_args():
-    p = argparse.ArgumentParser(description='TableZoomer on DataBench (QAQP eval)')
+    p = argparse.ArgumentParser(description='TableZoomer multi-benchmark experiment runner')
+    p.add_argument('--benchmark', default='databench',
+                   choices=['databench', 'wikitq', 'tqabench', 'ltb'],
+                   help='Which benchmark to run')
+    # DataBench
     p.add_argument('--databench_split', default='semeval_dev',
                    choices=['train', 'semeval_train', 'semeval_dev', 'semeval_test'])
+    p.add_argument('--databench_cache', default=None)
+    p.add_argument('--csv_root', default=None)
+    # WikiTQ
+    p.add_argument('--wikitq_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions')
+    p.add_argument('--wikitq_split', default='unseen', choices=['unseen', 'seen'])
+    # TQA-Bench
+    p.add_argument('--scale', default='32k')
+    # LongTableBench
+    p.add_argument('--ltb_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/LongTableBench')
+    p.add_argument('--split', default='single', choices=['single', 'multi'])
+    # Common
     p.add_argument('--samples', type=int, default=50)
     p.add_argument('--offset', type=int, default=0)
-    p.add_argument('--config', default='agent_config/example.yaml',
-                   help='TableZoomer config YAML (relative to TableZoomer root)')
+    p.add_argument('--config', default='agent_config/example.yaml')
     p.add_argument('--react_round', type=int, default=5)
     p.add_argument('--vote', action='store_true')
     p.add_argument('--vote_k', type=int, default=3)
     p.add_argument('--output_dir', default='experiments/tablezoomer')
-    p.add_argument('--databench_cache', default=None)
-    p.add_argument('--csv_root', default=None,
-                   help='Where to cache CSV files (default: system temp)')
     p.add_argument('--debug', action='store_true')
     return p.parse_args()
 
 
 if __name__ == '__main__':
     args = parse_args()
-
     total_needed = args.offset + args.samples
-    print(f'Split     : {args.databench_split}')
+
+    print(f'Benchmark : {args.benchmark}')
     print(f'Samples   : {args.samples} (offset={args.offset})')
     print(f'Config    : {args.config}')
     print(f'Vote      : {"k=" + str(args.vote_k) if args.vote else "off"}')
     print(f'Output    : {args.output_dir}')
 
-    tasks = load_databench_tasks_csv(
-        split=args.databench_split,
-        limit=total_needed,
-        cache_dir=args.databench_cache,
-        csv_root=args.csv_root,
-    )
+    if args.benchmark == 'databench':
+        tasks = load_databench_tasks_csv(
+            split=args.databench_split, limit=total_needed,
+            cache_dir=args.databench_cache, csv_root=args.csv_root)
+        run_tag = args.databench_split
+    elif args.benchmark == 'wikitq':
+        tasks = load_wikitq_tasks_csv(
+            wikitq_root=args.wikitq_root, split=args.wikitq_split, limit=total_needed)
+        run_tag = args.wikitq_split
+    elif args.benchmark == 'tqabench':
+        tasks = load_tqabench_tasks_csv(scale=args.scale, limit=total_needed)
+        run_tag = f'scale{args.scale}'
+    elif args.benchmark == 'ltb':
+        tasks = load_ltb_tasks_csv(
+            ltb_root=args.ltb_root, split=args.split, scale=args.scale, limit=total_needed)
+        run_tag = f'{args.scale}_{args.split}'
 
     tasks = tasks[args.offset:]
     if args.samples:
         tasks = tasks[:args.samples]
-
-    run_tag = args.databench_split
     if args.offset:
         run_tag = f'{run_tag}_from{args.offset}'
 
     print(f'Loaded {len(tasks)} tasks.')
     if not tasks:
-        print('No tasks found. Check HuggingFace connectivity.')
+        print('No tasks found.')
         sys.exit(1)
 
     from collections import Counter
-    type_dist = Counter(t['answer_type'] for t in tasks)
-    print('Answer types:', dict(type_dist))
+    print('Answer types:', dict(Counter(t['answer_type'] for t in tasks)))
 
     run_experiment(
         tasks,
@@ -365,4 +670,5 @@ if __name__ == '__main__':
         vote_k=args.vote_k,
         debug=args.debug,
         run_tag=run_tag,
+        benchmark=args.benchmark,
     )

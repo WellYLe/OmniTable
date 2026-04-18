@@ -4,9 +4,7 @@ Like AutoTQA's Planner but AQP-aware, with CI-based finalization.
 """
 import sys
 import os
-import json
 import re
-from copy import deepcopy
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
@@ -17,7 +15,11 @@ from .base_agent import Agent
 from global_values import LLM_NAME, cut_log
 
 from .aqp_ops import AQPOperators
-from ..prompt.reasoner_prompt import QUERY_REASONER, QUERY_MODIFY_REASONER
+from ..prompt.reasoner_prompt import (
+    QUERY_REASONER,
+    QUERY_MODIFY_REASONER,
+    QUERY_FINAL_ANSWER_FORMATTER,
+)
 from ..prompt.prompt_dispatch import get_prompts
 
 
@@ -220,43 +222,173 @@ class QAQPReasoner(Agent):
 
         return True
 
-    def format_answer(self, execution_result, question, choices):
-        """
-        Format the execution result as a choice letter answer.
-        Uses fuzzy matching with CI overlap for AQP results.
-        Returns string like "Answer: A"
-        """
+    def _build_formatter_table_schema(self, sampling_package):
+        """Build compact table-schema text for final answer formatting."""
+        if not isinstance(sampling_package, dict):
+            return ''
+
+        lines = []
+        tables_info = sampling_package.get('tables_info', {})
+        if isinstance(tables_info, dict) and tables_info:
+            lines.append('Database Schema:')
+            for tname, tinfo in tables_info.items():
+                row_count = tinfo.get('row_count', '?')
+                columns = tinfo.get('columns', [])
+                col_desc = []
+                if isinstance(columns, dict):
+                    for cname, ctype in list(columns.items())[:40]:
+                        col_desc.append(f'{cname}({ctype})')
+                elif isinstance(columns, list):
+                    for col in columns[:40]:
+                        if isinstance(col, (list, tuple)) and len(col) >= 2:
+                            col_desc.append(f'{col[0]}({col[1]})')
+                        else:
+                            col_desc.append(str(col))
+                lines.append(f'- {tname} ({row_count} rows): {", ".join(col_desc)}')
+        else:
+            lines.append(f"Table: {sampling_package.get('table_name', 'w')}")
+
+        column_stats = sampling_package.get('column_stats_summary', '')
+        if column_stats:
+            lines.append(f'Column Stats:\n{column_stats}')
+
+        sample_rows = sampling_package.get('sample_rows_string', '')
+        if sample_rows:
+            lines.append(f'Sample Rows:\n{sample_rows}')
+
+        return '\n'.join(lines).strip()[:12000]
+
+    def _build_formatter_thought_process(self, execution_result):
+        """Build thought-process text from react records for final answer formatting."""
         if not isinstance(execution_result, dict):
-            return f'Answer: {str(execution_result)}'
+            return str(execution_result)
 
-        answer = execution_result.get('answer', '')
-        matched = execution_result.get('matched_choice')
+        parts = []
+        records = execution_result.get('react_records', [])
+        if isinstance(records, list):
+            for idx, rec in enumerate(records, start=1):
+                if not isinstance(rec, dict):
+                    continue
+                seg = [f'Step {idx}:']
+                operator = rec.get('operator') or rec.get('action_type')
+                if operator:
+                    seg.append(f'Operator: {operator}')
+                plan = rec.get('engineer_plan')
+                if plan:
+                    seg.append(f'Plan: {plan}')
+                action = rec.get('action')
+                if action:
+                    seg.append(f'Action: {str(action)[:1200]}')
+                result = rec.get('result')
+                if result:
+                    seg.append(f'Result: {str(result)[:1500]}')
+                output_table = rec.get('output_table')
+                if output_table:
+                    seg.append(f'Output: {str(output_table)[:1500]}')
+                error = rec.get('error')
+                if error:
+                    seg.append(f'Error: {str(error)[:1000]}')
+                parts.append('\n'.join(seg))
 
-        if matched and isinstance(matched, dict):
-            letter = matched.get('choice_letter', '')
-            if letter:
-                score = matched.get('fuzzy_score', 1.0)
-                self.logger.log_message(level='debug',
-                    msg=f'format_answer: matched choice={letter}, fuzzy_score={score:.4f}')
-                return f'Answer: {letter}'
+        answer = execution_result.get('answer')
+        if answer not in (None, ''):
+            parts.append(f'Executor Answer: {answer}')
 
-        # Try to extract letter from answer string
-        if isinstance(answer, str):
+        ci_chunks = []
+        for key in ('point_estimate', 'ci_lower', 'ci_upper'):
+            val = execution_result.get(key)
+            if val is not None:
+                ci_chunks.append(f'{key}={val}')
+        if ci_chunks:
+            parts.append('AQP Summary: ' + ', '.join(ci_chunks))
+
+        if not parts:
+            return str(execution_result)
+        return '\n\n'.join(parts)[:18000]
+
+    def _clean_formatted_answer(self, text):
+        """Strip wrappers like markdown fences / 'Answer:' prefixes."""
+        if text is None:
+            return ''
+        ans = str(text).strip()
+        if not ans:
+            return ''
+
+        if '</think>' in ans:
+            ans = ans.split('</think>')[-1].strip()
+
+        if '```' in ans:
+            chunks = ans.split('```')
+            if len(chunks) >= 2:
+                fenced = chunks[1].strip()
+                if '\n' in fenced:
+                    first_line, rest = fenced.split('\n', 1)
+                    if re.fullmatch(r'[A-Za-z0-9_-]+', first_line.strip()):
+                        ans = rest.strip()
+                    else:
+                        ans = fenced
+                else:
+                    ans = fenced
+
+        ans = re.sub(r'^(final\s+answer|answer)\s*(?::|\uFF1A)\s*', '', ans, flags=re.IGNORECASE).strip()
+        ans = ans.strip('`').strip()
+        if '\n' in ans:
+            ans = ans.splitlines()[0].strip()
+        return ans
+
+    def format_answer(self, execution_result, question, choices=None, sampling_package=None, answer_type='free_form'):
+        """
+        Format final answer via the TableZoomer-style answer formatter prompt.
+        Returns a raw answer string (no mandatory "Answer:" prefix).
+        """
+        raw_answer = ''
+        if isinstance(execution_result, dict):
+            raw_answer = execution_result.get('answer', '')
+        elif execution_result is not None:
+            raw_answer = str(execution_result)
+
+        prompt = QUERY_FINAL_ANSWER_FORMATTER.format(
+            query=str(question),
+            table_schema=self._build_formatter_table_schema(sampling_package) or 'N/A',
+            thought_process=self._build_formatter_thought_process(execution_result) or str(raw_answer),
+        )
+
+        try:
+            self.logger.log_message(
+                line_limit=cut_log,
+                level='debug',
+                msg=f'[LLM Request] Caller: Reasoner.format_answer\nQuery Prompt: {prompt[-1200:]}',
+            )
+            llm_raw = self.gpt.query(prompt)
+            self.logger.log_message(
+                line_limit=False,
+                level='debug',
+                msg=f'[LLM Response]\nReasoner Formatted Answer Raw: {llm_raw}',
+            )
+            formatted = self._clean_formatted_answer(llm_raw)
+            if formatted:
+                return formatted
+        except Exception as e:
+            self.logger.log_message(level='warning', msg=f'format_answer prompt failed: {e}')
+
+        # Fallback to previous local matching behavior when LLM formatting fails.
+        answer = self._clean_formatted_answer(raw_answer)
+        if choices and answer:
             match = re.search(r'[Aa]nswer:\s*([A-D])', answer)
             if match:
-                return f'Answer: {match.group(1).upper()}'
+                return match.group(1).upper()
+            result = AQPOperators.match_to_choices(
+                answer,
+                choices,
+                ci_lower=execution_result.get('ci_lower') if isinstance(execution_result, dict) else None,
+                ci_upper=execution_result.get('ci_upper') if isinstance(execution_result, dict) else None,
+            )
+            if result:
+                return result['choice_letter']
 
-            # Try numeric matching with CI
-            if choices:
-                result = AQPOperators.match_to_choices(
-                    answer.strip(), choices,
-                    ci_lower=execution_result.get('ci_lower'),
-                    ci_upper=execution_result.get('ci_upper')
-                )
-                if result:
-                    self.logger.log_message(level='debug',
-                        msg=f'format_answer: fuzzy matched to {result["choice_letter"]}, '
-                            f'score={result.get("fuzzy_score", "N/A")}')
-                    return f'Answer: {result["choice_letter"]}'
+        matched = execution_result.get('matched_choice') if isinstance(execution_result, dict) else None
+        if matched and isinstance(matched, dict) and matched.get('choice_letter'):
+            return matched['choice_letter']
 
-        return f'Answer: {answer}'
+        return answer
+
