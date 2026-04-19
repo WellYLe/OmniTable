@@ -75,10 +75,12 @@ def post_process_sql(sql, df, table_name=None):
     # Determine target table reference for SQL
     target_table = f'"{table_name}"' if table_name else '"w"'
 
-    # Replace only the main table reference in FROM clause (not JOIN targets)
-    # Handle: FROM w, FROM table_name, FROM `w`, FROM "w", etc.
-    sql = re.sub(r'\bFROM\s+[`"\']?(\w+)[`"\']?', f'FROM {target_table}', sql, flags=re.IGNORECASE, count=1)
-    sql = re.sub(r'\bINTO\s+[`"\']?(\w+)[`"\']?', f'INTO {target_table}', sql, flags=re.IGNORECASE)
+    # Only replace placeholder table name "w" with the actual table name.
+    # Do NOT replace real table names (e.g. "Airports", "Airlines") — those are valid cross-table refs.
+    placeholder_pattern = r'\bFROM\s+[`"\']?w[`"\']?\b'
+    if re.search(placeholder_pattern, sql, flags=re.IGNORECASE):
+        sql = re.sub(placeholder_pattern, f'FROM {target_table}', sql, flags=re.IGNORECASE, count=1)
+    sql = re.sub(r'\bINTO\s+[`"\']?w[`"\']?\b', f'INTO {target_table}', sql, flags=re.IGNORECASE)
 
     # Fix column name matching: try to match LLM-generated column names to actual columns
     matched_headers = []
@@ -637,8 +639,10 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
+                        elif len(working_df) == 1 and len(working_df.columns) == 1 and pd.api.types.is_numeric_dtype(working_df.iloc[:, 0]):
+                            error_bound = 0.0  # single numeric cell → likely final aggregation result
                         else:
-                            error_bound = 0.0  # SQL succeeded → treat as final
+                            error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
 
                 elif operator == 'NL2Code':

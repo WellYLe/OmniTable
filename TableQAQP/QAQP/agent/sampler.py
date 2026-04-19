@@ -6,6 +6,7 @@ Works directly on SQLite databases for large tables.
 import sys
 import os
 import json
+import re
 import sqlite3
 import math
 import random
@@ -138,7 +139,9 @@ class QAQPSampler(Agent):
 
             if strategy == 'filter_first' and filter_hint:
                 try:
-                    sql = f'SELECT {cols_sql} FROM "{table_name}" WHERE {filter_hint} LIMIT {budget}'
+                    # Strip inline comments like "(assuming ...)" that LLM sometimes appends
+                    clean_hint = re.sub(r'\s*\([^)]*\)', '', filter_hint).strip()
+                    sql = f'SELECT {cols_sql} FROM "{table_name}" WHERE {clean_hint} LIMIT {budget}'
                     df = pd.read_sql(sql, conn)
                     if len(df) > 0:
                         self.logger.log_message(msg=f'filter_first: got {len(df)} rows')

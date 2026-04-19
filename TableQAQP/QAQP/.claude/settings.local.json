@@ -5,7 +5,10 @@
       "Bash(python -c \"import json; data=json.load\\(open\\(''''C:/Users/11326/Desktop/Data agent/LongTableBench/datasets/questions/32k/longtablebench_single.json'''', encoding=''''utf-8''''\\)\\); print\\(len\\(data\\)\\); import pprint; pprint.pprint\\(data[0]\\)\")",
       "Bash(python:*)",
       "Bash(pip install:*)",
-      "Bash(python3 *)"
+      "Bash(python3 *)",
+      "Bash(where python *)",
+      "Bash(where python3 *)",
+      "Bash(C:/Users/11326/miniconda3/envs/qaqp/python.exe *)"
     ]
   }
 }
