@@ -18,6 +18,9 @@ Important:
   * WRONG:   "Suggested to invoke: [FINISH]. Answer: The answer is True because..."
 - NEVER add any explanation, reasoning, or extra text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH when there are no choices.
+- Use ONLY table/column names that appear in the provided schema hints. Never invent table names or column names.
+- SQL must be SQLite-compatible only. Do NOT use MEDIAN(), PERCENTILE_CONT(), PERCENTILE_DISC(), APPROX_PERCENTILE(), STDDEV*, or VARIANCE().
+- For median in SQLite, use ORDER BY + LIMIT/OFFSET emulation (or switch to NL2Code when clearer).
 
 Available operators:
 - NL2SQL: Execute SQL query on the database
@@ -85,6 +88,10 @@ Engineering Plan: ```2. Suggested to invoke: [FINISH]. Answer: B```"""
 
 
 QUERY_EXECUTOR = """Here is the table, the question, and the Reasoning Plan. Please generate the Engineering Plan.
+IMPORTANT:
+- Use ONLY table/column names shown in provided schema hints. Never invent names.
+- SQL must be SQLite-compatible only. Do NOT use MEDIAN()/PERCENTILE_*()/STDDEV*/VARIANCE().
+- If prior error repeats, change approach and do not repeat the same SQL.
 
 Title: {title}
 /*
@@ -101,7 +108,9 @@ Engineering Plan:"""
 
 QUERY_REACT_EXECUTOR = """{prev_result}
 
-IMPORTANT: The previous step failed. You MUST fix the error above before proceeding. If the error mentions a wrong column name, use ONLY the column names listed in "Available tables and columns" above.
+IMPORTANT: The previous step failed. You MUST fix the error above before proceeding.
+If the error mentions a wrong column/table name, use ONLY names listed in the provided schema.
+If the same error repeats, you MUST change approach (different SQL or switch operator) and DO NOT repeat the same SQL.
 
 Question: {question}
 Choices: {choices}
@@ -112,6 +121,7 @@ Engineering Plan:"""
 
 
 QUERY_SQL = """Only output the SQL query, nothing else. The table name is 'w'.
+Use SQLite-compatible SQL only. Do NOT output Python. Do NOT use MEDIAN()/PERCENTILE_*().
 Title: {title}
 /*
 {table}

@@ -90,8 +90,12 @@ def post_process_sql(sql, df, table_name=None):
             header_str = str(header)
             if header_str in sql:
                 matched_headers.append(header_str)
-                # Skip if column name itself contains backticks (would break quoting)
+                # If column name itself contains backticks, quote with double-quotes.
                 if '`' in header_str:
+                    safe_name = header_str.replace('"', '""')
+                    sql = sql.replace(f'`{header_str}`', f'"{safe_name}"')
+                    pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
+                    sql = re.sub(pattern, f'"{safe_name}"', sql)
                     continue
                 # Only replace if not already quoted
                 if f'`{header_str}`' not in sql and f'"{header_str}"' not in sql:
@@ -163,11 +167,149 @@ class QAQPExecutor(Agent):
         except Exception as e:
             raise ValueError(f'SQL execution error: {e}\nSQL: {sql}')
 
-    def _exe_code(self, code, df):
+    def _exe_code(self, code, df, conn=None):
         """Execute Python code on DataFrame (matching AutoTQA's pattern)."""
         code = "import pandas as pd\nimport numpy as np\nimport re\n" + code
-        result = execute_code_from_string(code, df)
+        result = execute_code_from_string(code, df, loc={'conn': conn, 'engine': conn})
         return result
+
+    def _escape_ident(self, ident):
+        return str(ident).replace('"', '""')
+
+    def _fetch_real_schema(self, conn, allowed_tables=None):
+        """Fetch real table->columns mapping from current sqlite connection."""
+        schema = {}
+        if conn is None:
+            return schema
+
+        candidates = []
+        if allowed_tables:
+            candidates = [str(t) for t in allowed_tables if t]
+        else:
+            try:
+                cur = conn.cursor()
+                cur.execute("SELECT name FROM sqlite_master WHERE type IN ('table', 'view');")
+                candidates = [r[0] for r in cur.fetchall()]
+            except Exception:
+                return schema
+
+        seen = set()
+        for tname in candidates:
+            key = tname.lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            try:
+                escaped = self._escape_ident(tname)
+                pragma_df = pd.read_sql(f'PRAGMA table_info("{escaped}")', conn)
+                cols = pragma_df['name'].tolist() if 'name' in pragma_df.columns else []
+                if not cols:
+                    tmp_df = pd.read_sql(f'SELECT * FROM "{escaped}" LIMIT 1', conn)
+                    cols = [str(c) for c in tmp_df.columns]
+                schema[tname] = cols
+            except Exception:
+                continue
+        return schema
+
+    def _format_schema_hint(self, schema_map):
+        if not schema_map:
+            return ''
+        lines = ['Available tables and columns (real DB schema):']
+        for tname in sorted(schema_map.keys()):
+            lines.append(f'  {tname}: {schema_map[tname]}')
+        return '\n'.join(lines)
+
+    def _extract_sql_table_refs(self, sql):
+        """Extract table references after FROM/JOIN/INTO/UPDATE keywords."""
+        refs = []
+        if not sql:
+            return refs
+        pattern = re.compile(
+            r'\b(?:FROM|JOIN|INTO|UPDATE)\s+(?:"(?P<dq>[^"]+)"|`(?P<bq>[^`]+)`|\[(?P<br>[^\]]+)\]|(?P<plain>[A-Za-z_][\w$]*))',
+            flags=re.IGNORECASE
+        )
+        for match in pattern.finditer(sql):
+            tname = match.group('dq') or match.group('bq') or match.group('br') or match.group('plain')
+            if tname:
+                refs.append(tname)
+        return refs
+
+    def _validate_sql_functions(self, sql):
+        """Reject SQL functions that SQLite does not support natively."""
+        unsupported = {
+            'median': 'SQLite does not support MEDIAN(). Use a LIMIT/OFFSET median emulation subquery or NL2Code.',
+            'percentile_cont': 'SQLite does not support PERCENTILE_CONT().',
+            'percentile_disc': 'SQLite does not support PERCENTILE_DISC().',
+            'approx_percentile': 'SQLite does not support APPROX_PERCENTILE().',
+            'stddev': 'SQLite does not support STDDEV() by default.',
+            'stddev_pop': 'SQLite does not support STDDEV_POP() by default.',
+            'stddev_samp': 'SQLite does not support STDDEV_SAMP() by default.',
+            'variance': 'SQLite does not support VARIANCE() by default.',
+        }
+        fn_calls = re.findall(r'\b([A-Za-z_][A-Za-z0-9_]*)\s*\(', sql)
+        for fn in fn_calls:
+            fn_lower = fn.lower()
+            if fn_lower in unsupported:
+                raise ValueError(f'Unsupported SQL function "{fn}": {unsupported[fn_lower]}')
+
+    def _looks_like_python_payload(self, sql_text):
+        if not isinstance(sql_text, str):
+            return False
+        stripped = sql_text.strip()
+        low = stripped.lower()
+        if not low:
+            return False
+        if low.startswith('python'):
+            return True
+
+        sql_starts = ('select', 'with', 'insert', 'update', 'delete', 'create', 'drop', 'alter', 'pragma', 'explain')
+        if low.startswith(sql_starts):
+            return False
+
+        py_starts = ('import ', 'from ', 'def ', 'for ', 'while ', 'if ', 'df[', 'df.', 'pd.', 'np.', 'lambda ')
+        if any(low.startswith(sig) for sig in py_starts):
+            return True
+
+        return ('\n' in low) and ('df[' in low or 'df.' in low or 'import ' in low)
+
+    def _validate_sql_before_execution(self, sql, conn, table_name, allowed_tables=None):
+        """Validate SQL dialect/schema before execution to avoid blind retries."""
+        sql_text = (sql or '').strip()
+        if not sql_text:
+            raise ValueError('Empty SQL generated.')
+        if self._looks_like_python_payload(sql_text):
+            raise ValueError('NL2SQL received Python code. Switch operator to NL2Code and regenerate.')
+
+        sql_text = re.sub(r';+\s*$', '', sql_text)
+        self._validate_sql_functions(sql_text)
+
+        allowed = [str(t) for t in (allowed_tables or []) if t]
+        if allowed:
+            allowed_l = {t.lower() for t in allowed}
+            used_tables = self._extract_sql_table_refs(sql_text)
+            bad_tables = [t for t in used_tables if t.lower() not in allowed_l]
+            if bad_tables:
+                raise ValueError(
+                    f'SQL references table(s) outside sampled context: {bad_tables}. '
+                    f'Allowed tables: {sorted(allowed)}'
+                )
+
+        if conn is None:
+            return sql_text
+
+        try:
+            conn.execute(f'EXPLAIN QUERY PLAN {sql_text}')
+        except sqlite3.Error as e:
+            err_text = str(e)
+            schema_hint = self._format_schema_hint(self._fetch_real_schema(conn, allowed_tables=allowed_tables or [table_name]))
+            err_low = err_text.lower()
+            if 'no such column' in err_low or 'no such table' in err_low:
+                raise ValueError(f'{err_text}\n{schema_hint}')
+            if 'no such function' in err_low:
+                raise ValueError(f'{err_text}\nUse SQLite-compatible functions only.')
+            raise ValueError(f'SQL schema validation failed: {err_text}\n{schema_hint}')
+
+        return sql_text
 
     def _extract_filter_from_plan(self, plan_text, aqp_artifacts):
         """Extract filter conditions from plan text for AQP operators."""
@@ -323,6 +465,12 @@ class QAQPExecutor(Agent):
             table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm, tables_info=tables_info
         )
 
+        allowed_tables = set(tables_info.keys()) if isinstance(tables_info, dict) else set()
+        if table_name:
+            allowed_tables.add(table_name)
+        if conn is not None and not allowed_tables:
+            allowed_tables = set(self._fetch_real_schema(conn).keys())
+
         react_records = []
         last_result = None
         final_answer = None
@@ -347,16 +495,20 @@ class QAQPExecutor(Agent):
                 fsm_stats=fsm_stats,
             )
 
+        self.err_raise_cnt = 0
+        last_error_fingerprint = None
+        same_error_streak = 0
+
         for step in range(self.MAX_REACT_ROUND):
             if use_fsm and (router.state == FSMState.TERMINAL or router.remaining_budget <= 0):
                 break
 
-            self.err_raise_cnt = 0
             self.last_log = None
             comein_prompt = copy.deepcopy(prompt)
             record = {}
             error_bound = 1.0 if use_fsm else None
             actual_cost = 0 if use_fsm else None
+            attempted_sql = None
 
             try:
                 # Check token limit
@@ -439,6 +591,16 @@ class QAQPExecutor(Agent):
 
                     # Post-process SQL: fix table/column names for original DB
                     sql, matched_headers = post_process_sql(sql, working_df, table_name)
+                    attempted_sql = sql
+
+                    # Validate SQL before execution (schema/dialect/table scope)
+                    sql = self._validate_sql_before_execution(
+                        sql=sql,
+                        conn=conn,
+                        table_name=table_name,
+                        allowed_tables=allowed_tables,
+                    )
+                    attempted_sql = sql
 
                     # Execute on the ORIGINAL database connection (not in-memory copy)
                     start_time_sql = time.time()
@@ -494,7 +656,7 @@ class QAQPExecutor(Agent):
                     code = parse_any_string(code_out, code_type='Python')
 
                     _t0_code = time.time()
-                    working_df = self._exe_code(code, working_df)
+                    working_df = self._exe_code(code, working_df, conn=conn)
                     operator_timings['code_ms'] += (time.time() - _t0_code) * 1000
 
                     # If NL2Code produced a non-DataFrame (list, scalar, etc.),
@@ -751,6 +913,11 @@ class QAQPExecutor(Agent):
                 else:
                     raise ValueError(f'Unknown operator: {operator}')
 
+                # Successful step: reset consecutive error counters.
+                self.err_raise_cnt = 0
+                last_error_fingerprint = None
+                same_error_streak = 0
+
                 # ── FSM transition based on execution feedback ─────
                 if use_fsm:
                     record['fsm_state'] = router.state.value
@@ -768,6 +935,19 @@ class QAQPExecutor(Agent):
                 self.logger.log_message(level='error', msg=f'Step {step + 1} error: {e}')
                 record['action_type'] = 'ERROR'
                 record['error'] = str(e)
+                if attempted_sql:
+                    record['failed_sql'] = attempted_sql
+
+                err_norm = re.sub(r'\s+', ' ', str(e)).strip().lower()
+                sql_norm = re.sub(r'\s+', ' ', attempted_sql).strip().lower() if attempted_sql else ''
+                cur_op = str(record.get('operator', 'UNKNOWN'))
+                err_fp = f'{cur_op}|{err_norm}|{sql_norm}'
+                if err_fp == last_error_fingerprint:
+                    same_error_streak += 1
+                else:
+                    same_error_streak = 1
+                last_error_fingerprint = err_fp
+                record['repeat_error_streak'] = same_error_streak
 
                 self._record_error_raise(e)
                 if self.err_raise_cnt == 0:
@@ -775,17 +955,22 @@ class QAQPExecutor(Agent):
                     react_records.append(record)
                     break
 
-                # Add error to prompt for self-correction, include schema to help LLM fix column names
-                tables_info = sampling_package.get('tables_info', {})
-                if tables_info:
-                    schema_hint = 'Available tables and columns:\n' + '\n'.join(
-                        f'  {t}: {list(info["columns"].keys()) if isinstance(info["columns"], dict) else info["columns"]}' for t, info in tables_info.items()
-                    )
-                elif working_df is not None and len(working_df.columns) > 0:
+                # Add error to prompt for self-correction, using real DB schema.
+                schema_map = self._fetch_real_schema(conn, allowed_tables=allowed_tables)
+                schema_hint = self._format_schema_hint(schema_map)
+                if not schema_hint and working_df is not None and len(working_df.columns) > 0:
                     schema_hint = f'Available columns in {table_name}: {list(working_df.columns)}'
-                else:
-                    schema_hint = ''
-                prev_result = f'Error in previous step: {str(e)}\n{schema_hint}'
+
+                failed_sql_hint = f'\nPrevious failed SQL:\n{attempted_sql}' if attempted_sql else ''
+                force_replan_hint = ''
+                if same_error_streak >= 2:
+                    force_replan_hint = (
+                        f'\nREPLAN REQUIRED: The same error has occurred {same_error_streak} times consecutively.'
+                        '\nYou MUST change the sub-plan and generate a different SQL/operator.'
+                        '\nDo NOT repeat the previous SQL.'
+                    )
+
+                prev_result = f'Error in previous step: {str(e)}{failed_sql_hint}\n{schema_hint}{force_replan_hint}'
                 prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
                     prev_result=prev_result,
                     question=question,

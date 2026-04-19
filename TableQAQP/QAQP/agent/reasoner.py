@@ -151,12 +151,19 @@ class QAQPReasoner(Agent):
 
         title = sampling_package.get('table_name', 'table')
         column_stats = sampling_package.get('column_stats_summary', '')
+        tables_info = sampling_package.get('tables_info', {})
+        schema_lines = []
+        for tname, tinfo in tables_info.items():
+            cols = ', '.join(f"{c[0]}({c[1]})" for c in tinfo.get('columns', [])[:20])
+            schema_lines.append(f"  - {tname} ({tinfo.get('row_count', '?')} rows): {cols}")
+        database_schema = '\n'.join(schema_lines) if schema_lines else f'  - {title}'
         choices_str = ''
         if choices:
             choices_str = '  '.join([f'{chr(65+i)}) {c}' for i, c in enumerate(choices)])
 
         prompt = DEMO_MODIFY_REASONER + '\n\n' + QUERY_MODIFY_REASONER.format(
             title=title,
+            database_schema=database_schema,
             column_stats=column_stats,
             question=question,
             choices=choices_str,
@@ -396,4 +403,3 @@ class QAQPReasoner(Agent):
             return matched['choice_letter']
 
         return answer
-

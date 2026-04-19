@@ -163,6 +163,9 @@ Reasoning Plan: ```1. Query top 3 rows ordered by retweets DESC, retrieve author
 
 
 QUERY_REASONER = """Here is the table info and question. Please generate the Reasoning Plan with operator tags.
+IMPORTANT:
+- Use ONLY tables listed in "Database Schema (all available tables)". Do not reference any table outside this list.
+- Column names with spaces/special characters must be copied exactly from schema.
 
 Title: {title}
 Database Schema (all available tables):
@@ -208,8 +211,12 @@ New Reasoning Plan: ```1. Execute SQL to count movies where year > 2015. Operato
 
 
 QUERY_MODIFY_REASONER = """Revise the reasoning plan based on feedback.
+IMPORTANT:
+- Use ONLY tables listed in "Database Schema". Do not introduce new tables.
 
 Title: {title}
+Database Schema:
+{database_schema}
 Column Stats: {column_stats}
 Question: {question}
 Choices: {choices}
