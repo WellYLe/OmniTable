@@ -367,6 +367,11 @@ class QAQPReasoner(Agent):
             )
             formatted = self._clean_formatted_answer(llm_raw)
             if formatted:
+                # numeric index → choice letter (e.g. "0"→"A", "1"→"B")
+                if choices and re.fullmatch(r'\d+', formatted):
+                    idx = int(formatted)
+                    if idx < len(choices):
+                        return chr(65 + idx)
                 return formatted
         except Exception as e:
             self.logger.log_message(level='warning', msg=f'format_answer prompt failed: {e}')

@@ -475,12 +475,8 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0  # single scalar = likely final answer
-                        elif len(working_df) > 1000:
-                            error_bound = 0.2
                         else:
-                            error_bound = 0.1  # intermediate result, keep going
+                            error_bound = 0.0  # SQL succeeded → treat as final
                         actual_cost += cal_tokens(sql_out)
 
                 elif operator == 'NL2Code':
@@ -541,12 +537,8 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0  # single scalar = likely final answer
-                        elif len(working_df) > 1000:
-                            error_bound = 0.2
                         else:
-                            error_bound = 0.1
+                            error_bound = 0.0  # code succeeded → treat as final
                         actual_cost += cal_tokens(code_out)
 
                 elif operator.startswith('AQP-') and operator != 'AQP-BOOTSTRAP':

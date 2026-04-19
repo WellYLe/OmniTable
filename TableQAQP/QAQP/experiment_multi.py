@@ -549,7 +549,7 @@ def parse_args():
     p.add_argument('--split', default='single', choices=['single', 'multi'],
                    help='LongTableBench split (single/multi table)')
     # DataBench
-    p.add_argument('--databench_split', default='semeval_dev',
+    p.add_argument('--databench_split', default='semeval_test',
                    choices=['train', 'semeval_train', 'semeval_dev', 'semeval_test'],
                    help='DataBench split to use')
     p.add_argument('--databench_cache', default=None,

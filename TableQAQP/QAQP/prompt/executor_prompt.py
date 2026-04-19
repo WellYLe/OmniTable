@@ -101,6 +101,8 @@ Engineering Plan:"""
 
 QUERY_REACT_EXECUTOR = """{prev_result}
 
+IMPORTANT: The previous step failed. You MUST fix the error above before proceeding. If the error mentions a wrong column name, use ONLY the column names listed in "Available tables and columns" above.
+
 Question: {question}
 Choices: {choices}
 Answer Type: {answer_type}
