@@ -223,10 +223,7 @@ def load_wikitq_tasks_csv(wikitq_root, split='unseen', limit=None, tmp_dir=None)
 def load_tqabench_tasks_csv(scale='32k', limit=50, tmp_dir=None):
     """Load TQA-Bench tasks; export primary SQLite table to CSV."""
     import pandas as pd
-    TQABENCH_ROOT = os.path.join(os.path.dirname(os.path.dirname(AGENT_ROOT)), 'TQA-Bench')
-    # fallback: sibling of AGENT_ROOT
-    if not os.path.exists(TQABENCH_ROOT):
-        TQABENCH_ROOT = os.path.join(AGENT_ROOT, '..', 'TQA-Bench')
+    TQABENCH_ROOT = os.path.join(AGENT_ROOT, 'TQA-Bench')
     task_db_path = os.path.join(TQABENCH_ROOT, 'symDataset', 'tasks', 'TableQA', 'dataset.sqlite')
     scaled_db_root = os.path.join(TQABENCH_ROOT, 'symDataset', 'scaledDB')
 
@@ -468,14 +465,21 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         elapsed = 0
         attempt_errors = []
 
+        # For multiple-choice tasks, append options to the question
+        choices = task.get('choices')
+        query = question
+        if answer_type == 'choice' and choices:
+            choice_str = ' '.join(f'{chr(65+i)}) {c}' for i, c in enumerate(choices))
+            query = f'{question}\nOptions: {choice_str}\nAnswer with the option letter only (A/B/C/D).'
+
         try:
             t0 = time.time()
             if vote and vote_k > 1:
                 response, log_item = pipe.simple_voting(
-                    question, csv_path, table_desc_file, k=vote_k)
+                    query, csv_path, table_desc_file, k=vote_k)
             else:
                 response, log_item = pipe.execute_qa(
-                    question, csv_path, table_desc_file)
+                    query, csv_path, table_desc_file)
             elapsed = time.time() - t0
 
             # Post-process answer
@@ -521,7 +525,7 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         status = 'CORRECT' if is_correct else 'WRONG'
         acc_so_far = correct / total if total > 0 else 0
         print(f'  [{task_id}] {status}  pred={repr(str(pred)[:80])}  '
-              f'gold={repr(gold[:80])}  running_acc={acc_so_far:.2%}')
+              f'gold={repr(str(gold)[:80])}  running_acc={acc_so_far:.2%}')
 
     # ---------------------------------------------------------------------------
     # Summary
@@ -594,7 +598,7 @@ def parse_args():
                    choices=['databench', 'wikitq', 'tqabench', 'ltb'],
                    help='Which benchmark to run')
     # DataBench
-    p.add_argument('--databench_split', default='semeval_dev',
+    p.add_argument('--databench_split', default='semeval_test',
                    choices=['train', 'semeval_train', 'semeval_dev', 'semeval_test'])
     p.add_argument('--databench_cache', default=None)
     p.add_argument('--csv_root', default=None)

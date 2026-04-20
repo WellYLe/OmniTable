@@ -421,6 +421,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         if is_correct:
             correct += 1
         total += 1
+        print(f'  [{total}] pred={repr(pred)}  gold={repr(gold)}  {"✓" if is_correct else "✗"}  acc={correct}/{total}={correct/total:.2%}')
 
         record = {
             'task_id': task_id,

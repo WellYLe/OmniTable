@@ -108,10 +108,7 @@ Engineering Plan:"""
 
 QUERY_REACT_EXECUTOR = """{prev_result}
 
-IMPORTANT: The previous step failed. You MUST fix the error above before proceeding.
-If the error mentions a wrong column/table name, use ONLY names listed in the provided schema.
-If the same error repeats, you MUST change approach (different SQL or switch operator) and DO NOT repeat the same SQL.
-
+{error_instruction}
 Question: {question}
 Choices: {choices}
 Answer Type: {answer_type}

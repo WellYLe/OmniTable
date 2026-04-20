@@ -59,38 +59,60 @@ class QAQPSampler(Agent):
                 continue
         return info
 
-    def _compute_column_stats(self, conn, table_name, columns):
+    def _compute_column_stats(self, conn, table_name, columns, row_count=None):
         """Compute statistics for each column via SQL."""
         stats = {}
         cur = conn.cursor()
+
+        # For large tables/views, use an in-memory sample to avoid repeated full-table scans
+        SAMPLE_THRESHOLD = 100_000
+        sample_df = None
+        if row_count and row_count > SAMPLE_THRESHOLD:
+            try:
+                sample_df = pd.read_sql(
+                    f'SELECT * FROM "{table_name}" ORDER BY RANDOM() LIMIT 10000', conn)
+            except Exception:
+                sample_df = None
+
         for col_name, col_type in columns:
             try:
-                col_stats = {}
-                # Basic counts
-                cur.execute(f'SELECT COUNT(*), COUNT(DISTINCT "{col_name}"), '
-                            f'SUM(CASE WHEN "{col_name}" IS NULL THEN 1 ELSE 0 END) '
-                            f'FROM "{table_name}"')
-                total, nunique, null_count = cur.fetchone()
-                col_stats['total'] = total
-                col_stats['nunique'] = nunique
-                col_stats['null_count'] = null_count
-                col_stats['type'] = col_type
+                col_stats = {'type': col_type}
 
-                # Numeric stats
-                if col_type in ('INTEGER', 'REAL', 'NUMERIC', 'FLOAT', 'DOUBLE', 'INT', 'BIGINT'):
-                    cur.execute(f'SELECT MIN("{col_name}"), MAX("{col_name}"), '
-                                f'AVG("{col_name}") FROM "{table_name}" '
-                                f'WHERE "{col_name}" IS NOT NULL')
-                    row = cur.fetchone()
-                    if row and row[0] is not None:
-                        col_stats['min'] = row[0]
-                        col_stats['max'] = row[1]
-                        col_stats['mean'] = round(row[2], 4) if row[2] else None
+                if sample_df is not None and col_name in sample_df.columns:
+                    # Compute stats from in-memory sample
+                    s = sample_df[col_name]
+                    col_stats['total'] = row_count
+                    col_stats['nunique'] = int(s.nunique())
+                    col_stats['null_count'] = int(s.isna().sum())
+                    numeric = pd.to_numeric(s, errors='coerce')
+                    if numeric.notna().sum() > 0:
+                        col_stats['min'] = float(numeric.min())
+                        col_stats['max'] = float(numeric.max())
+                        col_stats['mean'] = round(float(numeric.mean()), 4)
+                    col_stats['sample_values'] = [str(v) for v in s.dropna().unique()[:5].tolist()]
+                else:
+                    # Small table: use SQL directly
+                    cur.execute(f'SELECT COUNT(*), COUNT(DISTINCT "{col_name}"), '
+                                f'SUM(CASE WHEN "{col_name}" IS NULL THEN 1 ELSE 0 END) '
+                                f'FROM "{table_name}"')
+                    total, nunique, null_count = cur.fetchone()
+                    col_stats['total'] = total
+                    col_stats['nunique'] = nunique
+                    col_stats['null_count'] = null_count
 
-                # Sample values (up to 5)
-                cur.execute(f'SELECT DISTINCT "{col_name}" FROM "{table_name}" '
-                            f'WHERE "{col_name}" IS NOT NULL LIMIT 5')
-                col_stats['sample_values'] = [str(r[0]) for r in cur.fetchall()]
+                    if col_type in ('INTEGER', 'REAL', 'NUMERIC', 'FLOAT', 'DOUBLE', 'INT', 'BIGINT'):
+                        cur.execute(f'SELECT MIN("{col_name}"), MAX("{col_name}"), '
+                                    f'AVG("{col_name}") FROM "{table_name}" '
+                                    f'WHERE "{col_name}" IS NOT NULL')
+                        row = cur.fetchone()
+                        if row and row[0] is not None:
+                            col_stats['min'] = row[0]
+                            col_stats['max'] = row[1]
+                            col_stats['mean'] = round(row[2], 4) if row[2] else None
+
+                    cur.execute(f'SELECT DISTINCT "{col_name}" FROM "{table_name}" '
+                                f'WHERE "{col_name}" IS NOT NULL LIMIT 5')
+                    col_stats['sample_values'] = [str(r[0]) for r in cur.fetchall()]
 
                 stats[col_name] = col_stats
             except Exception as e:

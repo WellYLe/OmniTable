@@ -30,6 +30,12 @@ from ..prompt.executor_prompt import (
 )
 from ..prompt.prompt_dispatch import get_prompts
 
+_REACT_OK = "Continue executing the next step in the Reasoning Plan based on the result above."
+_REACT_ERR = ("IMPORTANT: The previous step failed. You MUST fix the error above before proceeding.\n"
+              "If the error mentions a wrong column/table name, use ONLY names listed in the provided schema.\n"
+              "If the same error repeats, you MUST change approach (different SQL or switch operator) "
+              "and DO NOT repeat the same SQL.")
+
 
 def execute_code_from_string(code_string, df, glo=None, loc=None):
     """
@@ -630,6 +636,7 @@ class QAQPExecutor(Agent):
                     prev_result = f'Get new table after invoke the Executor(NL2SQL) tool:\n/*\n{output_tbl_str}\n*/'
                     prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -694,6 +701,7 @@ class QAQPExecutor(Agent):
                     prev_result = f'Get new table after invoke the Executor(NL2Code) tool:\n/*\n{output_tbl_str}\n*/'
                     prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -703,8 +711,10 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
+                        elif len(working_df) == 1 and len(working_df.columns) == 1 and pd.api.types.is_numeric_dtype(working_df.iloc[:, 0]):
+                            error_bound = 0.0  # single numeric cell → final aggregation result
                         else:
-                            error_bound = 0.0  # code succeeded → treat as final
+                            error_bound = 0.3  # intermediate DataFrame, more steps needed
                         actual_cost += cal_tokens(code_out)
 
                 elif operator.startswith('AQP-') and operator != 'AQP-BOOTSTRAP':
@@ -741,6 +751,7 @@ class QAQPExecutor(Agent):
                         prev_result = f'AQP-{agg_type.upper()} Result: {result_str}'
                         prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                             prev_result=prev_result,
+                            error_instruction=_REACT_OK,
                             question=question,
                             choices=choices_str,
                             answer_type=answer_type,
@@ -761,6 +772,7 @@ class QAQPExecutor(Agent):
                         prev_result = f'AQP-{agg_type.upper()} failed. Please use NL2SQL instead.'
                         prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                             prev_result=prev_result,
+                            error_instruction=_REACT_ERR,
                             question=question,
                             choices=choices_str,
                             answer_type=answer_type,
@@ -808,6 +820,7 @@ class QAQPExecutor(Agent):
                     prev_result = f'Bootstrap Result: {record.get("result", "N/A")}'
                     prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -840,6 +853,7 @@ class QAQPExecutor(Agent):
                     operator_timings['correlation_ms'] += (time.time() - _t0_corr) * 1000
                     prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -886,6 +900,7 @@ class QAQPExecutor(Agent):
                     prev_result = f'CHOICE-MATCH Result: {record.get("result", "N/A")}'
                     prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -904,6 +919,7 @@ class QAQPExecutor(Agent):
                     prev_result = 'VERIFY: Please re-compute using NL2SQL to verify the previous result.'
                     prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
                         prev_result=prev_result,
+                        error_instruction=_REACT_OK,
                         question=question,
                         choices=choices_str,
                         answer_type=answer_type,
@@ -977,6 +993,7 @@ class QAQPExecutor(Agent):
                 prev_result = f'Error in previous step: {str(e)}{failed_sql_hint}\n{schema_hint}{force_replan_hint}'
                 prompt = prompt + '\n\n' + QUERY_REACT_EXECUTOR.format(
                     prev_result=prev_result,
+                    error_instruction=_REACT_ERR,
                     question=question,
                     choices=choices_str,
                     answer_type=answer_type,
