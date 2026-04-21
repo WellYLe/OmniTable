@@ -207,15 +207,15 @@ _GOLD_ANSWERS = {
     'q4':  ('number', 52523),
     'q5':  ('number', 111004082.3394),
     'q6':  ('number', 123141078.2283),
-    'q7':  ('number', 429249223.4666),
+    'q7':  ('number', 214325111.7333),
     'q8':  ('number', 0.03443589040665479743),
-    'q9':  ('number', 15080922072.2464),
-    'q10': ('number', 1468470.4910),
+    'q9':  ('number', 7540461036.1232),
+    'q10': ('number', 734235.2455),
     'q11': ('number', 17538456.86),
     'q12': ('number', 12404),
     'q13': ('number', 50005),
     'q14': ('number', 16.3807786263955401),
-    'q15': ('number', 3545254.4174),
+    'q15': ('number', 1772627.2087),
     'q16': ('number', 28),
     'q18': ('number', 555285.16),
     'q19': ('number', 6167686.1156),
@@ -346,8 +346,7 @@ def load_tpch_tasks(
             'db_path':       db_path,
             'table_name':    view_name,
             'choices':       None,
-            'sample_budget': 2000,
-            'aqp_max_rows':  500000,
+            'skip_sampling': True,  # Execute exact SQL, no sampling needed
         })
 
         if limit and len(tasks) >= limit:

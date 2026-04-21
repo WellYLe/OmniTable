@@ -8,7 +8,8 @@
       "Bash(python3 *)",
       "Bash(where python *)",
       "Bash(where python3 *)",
-      "Bash(C:/Users/11326/miniconda3/envs/qaqp/python.exe *)"
+      "Bash(C:/Users/11326/miniconda3/envs/qaqp/python.exe *)",
+      "Bash(git log *)"
     ]
   }
 }
