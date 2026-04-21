@@ -147,7 +147,7 @@ class QAQP:
                         _full_tbl_tokens = cal_tokens(_full_tbl_str)
                     else:
                         _est_df = pd.read_sql(
-                            f'SELECT * FROM "{_tbl_name}" ORDER BY RANDOM() LIMIT 200', _conn)
+                            f'SELECT * FROM "{_tbl_name}" LIMIT 200', _conn)
                         _est_str = df_to_cotable_old(_est_df, cut_line=-1)
                         _avg_row_chars = len(_est_str) / max(len(_est_df), 1)
                         _full_tbl_chars = int(_avg_row_chars * _row_cnt)

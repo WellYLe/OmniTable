@@ -70,7 +70,7 @@ class QAQPSampler(Agent):
         if row_count and row_count > SAMPLE_THRESHOLD:
             try:
                 sample_df = pd.read_sql(
-                    f'SELECT * FROM "{table_name}" ORDER BY RANDOM() LIMIT 10000', conn)
+                    f'SELECT * FROM "{table_name}" LIMIT 10000', conn)
             except Exception:
                 sample_df = None
 
@@ -190,7 +190,7 @@ class QAQPSampler(Agent):
                             n_alloc = max(3, int(budget * weight))
                             n = min(n_alloc, grp_count)
                             sql = (f'SELECT {cols_sql} FROM "{table_name}" '
-                                   f'WHERE "{filter_col}" = ? ORDER BY RANDOM() LIMIT {n}')
+                                   f'WHERE "{filter_col}" = ? LIMIT {n}')
                             part = pd.read_sql(sql, conn, params=[grp_val])
                             parts.append(part)
 
@@ -201,8 +201,8 @@ class QAQPSampler(Agent):
                     except Exception as e:
                         self.logger.log_message(level='debug', msg=f'stratified sampling failed: {e}')
 
-            # Default: uniform random sample
-            sql = f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {budget}'
+            # Default: uniform sample (no ORDER BY RANDOM — too slow on large views)
+            sql = f'SELECT {cols_sql} FROM "{table_name}" LIMIT {budget}'
             df = pd.read_sql(sql, conn)
             return df
         except Exception as e:
@@ -301,7 +301,7 @@ class QAQPSampler(Agent):
             self.logger.log_message(msg=f'Main table: {main_table}, rows: {row_count}, cols: {len(columns)}')
 
             # Compute column statistics
-            column_stats = self._compute_column_stats(conn, main_table, columns)
+            column_stats = self._compute_column_stats(conn, main_table, columns, row_count=row_count)
 
             # Build schema string and analyze question
             schema_str = self._build_schema_string(main_table, row_count, columns, column_stats)
@@ -385,7 +385,7 @@ class QAQPSampler(Agent):
                 return t
         return None
 
-    def resample(self, sampling_package, suggestion, budget=400):
+    def resample(self, sampling_package, suggestion, budget=None):
         """
         Re-sample based on Judge's suggestion. Rebuilds AQP artifacts if needed.
         Returns updated sampling_package.
@@ -395,13 +395,18 @@ class QAQPSampler(Agent):
         columns = sampling_package['columns']
         question_analysis = sampling_package['question_analysis']
 
+        # Start from the original sample count so resample never shrinks
+        prev_count = len(sampling_package.get('sample_rows', [])) if sampling_package.get('sample_rows') is not None else 400
+        if budget is None:
+            budget = max(prev_count, 400)
+
         if isinstance(suggestion, dict):
             if suggestion.get('switch_strategy'):
                 question_analysis['sampling_strategy'] = suggestion['switch_strategy']
             if suggestion.get('resample_columns'):
                 question_analysis['filter_columns'] = suggestion['resample_columns']
             if suggestion.get('increase_budget'):
-                budget = min(budget * 2, 2000)
+                budget = min(max(budget, prev_count) * 2, 2000)
 
         sample_df = self._sample_rows(conn, table_name, question_analysis, columns, budget)
         self.logger.log_message(msg=f'Re-sampled {len(sample_df)} rows')

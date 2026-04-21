@@ -473,11 +473,13 @@ class QAQPExecutor(Agent):
             table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm, tables_info=tables_info
         )
 
-        allowed_tables = set(tables_info.keys()) if isinstance(tables_info, dict) else set()
+        # Always include all tables/views from DB so SQL can reference underlying tables
+        if conn is not None:
+            allowed_tables = set(self._fetch_real_schema(conn).keys())
+        else:
+            allowed_tables = set(tables_info.keys()) if isinstance(tables_info, dict) else set()
         if table_name:
             allowed_tables.add(table_name)
-        if conn is not None and not allowed_tables:
-            allowed_tables = set(self._fetch_real_schema(conn).keys())
 
         react_records = []
         last_result = None

@@ -478,7 +478,7 @@ def parse_args():
     # DataBench
     p.add_argument(
         "--databench_split",
-        default="semeval_dev",
+        default="semeval_test",
         choices=["train", "semeval_train", "semeval_dev", "semeval_test"],
         help="DataBench split to use",
     )

@@ -208,13 +208,18 @@ class QAQPJudge(Agent):
         # Merge: trust rule-based for hard facts, LLM for soft judgment
         final = deepcopy(rule_result)
         if isinstance(llm_result, dict):
-            if isinstance(llm_result.get('approved'), bool):
-                # Both must approve
-                final['approved'] = rule_result['approved'] and llm_result['approved']
             if isinstance(llm_result.get('quality_score'), (int, float)):
-                # Average scores
                 llm_score = max(0.0, min(1.0, float(llm_result['quality_score'])))
-                final['quality_score'] = round((rule_result['quality_score'] + llm_score) / 2, 4)
+                merged_score = round((rule_result['quality_score'] + llm_score) / 2, 4)
+                final['quality_score'] = merged_score
+                # Recompute quality_level and approved from merged score
+                if merged_score >= 0.7:
+                    final['quality_level'] = 'high'
+                elif merged_score >= 0.45:
+                    final['quality_level'] = 'medium'
+                else:
+                    final['quality_level'] = 'low'
+                final['approved'] = final['quality_level'] != 'low'
             if isinstance(llm_result.get('reason'), str) and llm_result['reason'].strip():
                 final['reason'] = llm_result['reason'].strip()
             if isinstance(llm_result.get('suggestion'), dict) and not final['approved']:

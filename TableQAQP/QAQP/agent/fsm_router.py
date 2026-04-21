@@ -256,6 +256,11 @@ class FSMRouter:
             # Skip CHOICE-MATCH when no choices
             if op == "CHOICE-MATCH" and not self.has_choices:
                 continue
+            # Skip AQP when working_df has multiple rows (not a scalar result yet)
+            if op.startswith("AQP-") and table_info is not None:
+                wdf = table_info.get('working_df')
+                if wdf is not None and hasattr(wdf, '__len__') and len(wdf) > 1:
+                    continue
 
             # Dynamic cost and latency estimation
             cost, latency = self._estimate_token_cost(op, query, table_info)

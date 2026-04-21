@@ -60,6 +60,8 @@ class AQPOperators:
                 return None
 
         # Convert to numeric
+        if target_col not in df.columns:
+            return None
         working = pd.DataFrame()
         working[target_col] = pd.to_numeric(df[target_col], errors='coerce')
         valid_cond_cols = []
