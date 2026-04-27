@@ -220,6 +220,54 @@ def load_wikitq_tasks_csv(wikitq_root, split='unseen', limit=None, tmp_dir=None)
     return tasks
 
 
+def load_wikitq4k_tasks_csv(wikitq4k_root, split='test', limit=None, tmp_dir=None):
+    """Load WikiTQ-4k tasks; write inline table_text to temporary CSV files."""
+    import json as _json
+    import csv as _csv
+    split_files = {
+        'train': 'train.jsonl', 'valid': 'valid.jsonl', 'test': 'test.jsonl',
+        'test&valid': 'test&valid.jsonl',
+        'all': ['train.jsonl', 'valid.jsonl', 'test.jsonl'],
+    }
+    assert split in split_files
+    if tmp_dir is None:
+        tmp_dir = tempfile.gettempdir()
+    os.makedirs(tmp_dir, exist_ok=True)
+    fnames = split_files[split] if isinstance(split_files[split], list) else [split_files[split]]
+    tasks = []
+    for fname in fnames:
+        path = os.path.join(wikitq4k_root, fname)
+        split_tag = fname.replace('.jsonl', '')
+        with open(path, encoding='utf-8') as f:
+            for idx, line in enumerate(f):
+                line = line.strip()
+                if not line:
+                    continue
+                record = _json.loads(line)
+                table_text = record['table_text']
+                if len(table_text) < 2:
+                    continue
+                # Write table_text to a temp CSV
+                fd, csv_path = tempfile.mkstemp(suffix='.csv', dir=tmp_dir)
+                os.close(fd)
+                with open(csv_path, 'w', newline='', encoding='utf-8') as cf:
+                    w = _csv.writer(cf)
+                    for row in table_text:
+                        w.writerow(row)
+                tasks.append({
+                    'task_id':     f'WikiTQ4k-{split_tag}-{idx}',
+                    'question':    record['statement'],
+                    'answer':      record.get('answer', ''),
+                    'answer_type': 'free_form',
+                    'csv_path':    csv_path,
+                    'dataset_id':  f'wikitq4k_{split_tag}_{idx}',
+                    'benchmark':   'wikitq4k',
+                })
+                if limit and len(tasks) >= limit:
+                    return tasks
+    return tasks
+
+
 def load_tqabench_tasks_csv(scale='32k', limit=50, tmp_dir=None):
     """Load TQA-Bench tasks; export primary SQLite table to CSV."""
     import pandas as pd
@@ -497,7 +545,7 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         if pred is None:
             pred = ''
 
-        if benchmark == 'wikitq':
+        if benchmark in ('wikitq', 'wikitq4k'):
             is_correct = check_correct_wikitq(str(pred), gold)
         else:
             is_correct = check_correct(str(pred), gold, answer_type)
@@ -595,7 +643,7 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
 def parse_args():
     p = argparse.ArgumentParser(description='TableZoomer multi-benchmark experiment runner')
     p.add_argument('--benchmark', default='databench',
-                   choices=['databench', 'wikitq', 'tqabench', 'ltb'],
+                   choices=['databench', 'wikitq', 'wikitq4k', 'tqabench', 'ltb'],
                    help='Which benchmark to run')
     # DataBench
     p.add_argument('--databench_split', default='semeval_test',
@@ -606,6 +654,11 @@ def parse_args():
     p.add_argument('--wikitq_root',
                    default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions')
     p.add_argument('--wikitq_split', default='unseen', choices=['unseen', 'seen'])
+    # WikiTQ-4k
+    p.add_argument('--wikitq4k_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k')
+    p.add_argument('--wikitq4k_split', default='test',
+                   choices=['train', 'valid', 'test', 'test&valid', 'all'])
     # TQA-Bench
     p.add_argument('--scale', default='32k')
     # LongTableBench
@@ -643,6 +696,10 @@ if __name__ == '__main__':
         tasks = load_wikitq_tasks_csv(
             wikitq_root=args.wikitq_root, split=args.wikitq_split, limit=total_needed)
         run_tag = args.wikitq_split
+    elif args.benchmark == 'wikitq4k':
+        tasks = load_wikitq4k_tasks_csv(
+            wikitq4k_root=args.wikitq4k_root, split=args.wikitq4k_split, limit=total_needed)
+        run_tag = f'wikitq4k_{args.wikitq4k_split}'
     elif args.benchmark == 'tqabench':
         tasks = load_tqabench_tasks_csv(scale=args.scale, limit=total_needed)
         run_tag = f'scale{args.scale}'

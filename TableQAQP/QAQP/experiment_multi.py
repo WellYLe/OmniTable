@@ -148,11 +148,14 @@ def load_db_tasks(split='semeval_dev', limit=50, cache_dir=None):
     return load_databench_tasks(split=split, limit=limit, cache_dir=cache_dir)
 
 
-def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50):
+def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50, force_aqp=False,
+                            sample_budget=2000, aqp_max_rows=500000):
     """Load tasks from TPC-H benchmark."""
     sys.path.insert(0, CURRENT_DIR)
     from QAQP.benchmarks.tpch_loader import load_tpch_tasks
-    return load_tpch_tasks(tpch_root=tpch_root, db_path=db_path, limit=limit)
+    return load_tpch_tasks(tpch_root=tpch_root, db_path=db_path, limit=limit,
+                           force_aqp=force_aqp, sample_budget=sample_budget,
+                           aqp_max_rows=aqp_max_rows)
 
 
 def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
@@ -160,6 +163,13 @@ def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
     sys.path.insert(0, CURRENT_DIR)
     from QAQP.benchmarks.wikitq_loader import load_wikitq_tasks
     return load_wikitq_tasks(wikitq_root=wikitq_root, split=split, limit=limit)
+
+
+def load_wikitq4k_tasks_wrapper(wikitq4k_root, split='test', limit=50):
+    """Load tasks from WikiTQ-4k (JSONL with inline table_text)."""
+    sys.path.insert(0, CURRENT_DIR)
+    from QAQP.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
+    return load_wikitq4k_tasks(wikitq4k_root=wikitq4k_root, split=split, limit=limit)
 
 
 # ---------------------------------------------------------------------------
@@ -192,11 +202,33 @@ def _normalize_wikitq(s):
     # Normalize unicode dashes to ascii
     s = s.replace('\u2013', '-').replace('\u2014', '-')
     s = s.lower().strip().rstrip('.')
+    # Boolean normalization
+    _bool_map = {'1': 'yes', 'true': 'yes', '0': 'no', 'false': 'no'}
+    if s in _bool_map:
+        s = _bool_map[s]
     return s
 
 
 def check_correct_wikitq(pred, gold):
     """WikiTQ evaluation with relaxed matching."""
+    # Handle list gold (e.g. gold=['Allegheny County', 'Columbia County'])
+    if isinstance(gold, list):
+        if len(gold) == 1:
+            return check_correct_wikitq(pred, gold[0])
+        gold_items = sorted([_normalize_wikitq(x) for x in gold])
+        # Try pred as Python list
+        pred_items = _parse_list_answer(pred)
+        if pred_items is not None:
+            if sorted([_normalize_wikitq(x) for x in pred_items]) == gold_items:
+                return True
+        # Try pred as pipe/comma/and-separated
+        for sep_pat in [r'\s*\|\s*', r',\s*', r'\s+and\s+']:
+            parts = re.split(sep_pat, str(pred).strip(), flags=re.IGNORECASE)
+            parts = [_normalize_wikitq(x) for x in parts if x.strip()]
+            if sorted(parts) == gold_items:
+                return True
+        return False
+
     p = _normalize_wikitq(pred)
     g = _normalize_wikitq(gold)
     if p == g:
@@ -222,10 +254,15 @@ def check_correct_wikitq(pred, gold):
             pred_sorted = sorted([x.lower().strip() for x in pred_items])
             if pred_sorted == gold_items:
                 return True
-        # Also try normalizing pred as pipe-separated
         if '|' in str(pred):
             pred_pipe = sorted([x.strip().lower() for x in str(pred).split('|')])
             if pred_pipe == gold_items:
+                return True
+        pred_str = str(pred).strip()
+        if ',' in pred_str or ' and ' in pred_str.lower():
+            pred_split = re.split(r',\s*|\s+and\s+', pred_str, flags=re.IGNORECASE)
+            pred_split = sorted([x.strip().lower() for x in pred_split if x.strip()])
+            if pred_split == gold_items:
                 return True
     return False
 
@@ -306,9 +343,11 @@ def check_correct(pred, gold, answer_type='choice'):
         # gold is stored as a Python-list-string e.g. "['a','b']"
         gold_list = _parse_list_answer(gold)
         pred_list = _parse_list_answer(pred)
-        if gold_list is not None and pred_list is not None:
-            return sorted([x.lower() for x in pred_list]) == sorted([x.lower() for x in gold_list])
-        # fallback: normalized string comparison
+        # pred may be comma-separated string: "a, b, c"
+        if pred_list is None:
+            pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
+        if gold_list is not None and pred_list:
+            return sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_list)
         return normalize_answer(pred) == normalize_answer(gold)
 
     if answer_type == 'bool':
@@ -331,14 +370,14 @@ def check_correct(pred, gold, answer_type='choice'):
             return pred_n == gold_n
 
     if answer_type == 'list':
-        # Parse both pred and gold as Python lists, compare as sorted sets
-        pred_list = _parse_list_answer(pred)
         gold_list = _parse_list_answer(gold)
-        if pred_list is not None and gold_list is not None:
+        pred_list = _parse_list_answer(pred)
+        if pred_list is None:
+            pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
+        if gold_list is not None and pred_list:
             return sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_list)
-        # Fallback: element-wise after splitting on comma
-        pred_parts = [x.strip().lower() for x in str(pred).strip('[]').split(',')]
         gold_parts = [x.strip().lower().strip("'\"") for x in str(gold).strip('[]').split(',')]
+        pred_parts = [x.strip().lower() for x in str(pred).split(',') if x.strip()]
         return sorted(pred_parts) == sorted(gold_parts)
 
     # free_form: exact string match after normalization
@@ -386,6 +425,35 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         process_log = {}
         attempt_errors = []
         skip_sampling = task.get('skip_sampling', False)
+        force_aqp = task.get('force_aqp', False)
+
+        # For TPCH with force_aqp: also run exact-SQL path to compare timing/tokens
+        exact_log = None
+        if force_aqp and benchmark_name == 'tpch':
+            t0 = time.time()
+            try:
+                import sqlite3 as _sqlite3
+                conn = _sqlite3.connect(db_path)
+                # Extract the SQL from the question (starts with "Execute exactly: SELECT ...")
+                sql_match = re.search(r'Execute exactly:\s*(SELECT .+?)(?:\.\s*Return|$)', question, re.DOTALL | re.IGNORECASE)
+                if sql_match:
+                    exact_sql = sql_match.group(1).strip()
+                    cur = conn.cursor()
+                    cur.execute(exact_sql)
+                    exact_result = cur.fetchone()
+                    exact_pred = str(exact_result[0]) if exact_result else ''
+                else:
+                    exact_pred = ''
+                conn.close()
+            except Exception as e:
+                exact_pred = ''
+                if debug:
+                    print(f'  [exact SQL error] {e}')
+            exact_log = {
+                'pred': exact_pred,
+                'elapsed_seconds': round(time.time() - t0, 3),
+                'tokens': 0,  # exact SQL uses no LLM tokens
+            }
 
         for attempt in range(max_retries):
             try:
@@ -414,7 +482,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 
         if benchmark_name == 'tpch':
             is_correct = check_correct_tpch(pred, gold)
-        elif benchmark_name == 'wikitq':
+        elif benchmark_name in ('wikitq', 'wikitq4k'):
             is_correct = check_correct_wikitq(pred, gold)
         else:
             is_correct = check_correct(pred, gold, answer_type)
@@ -423,6 +491,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         total += 1
         tqdm.write(f'  [{total}] pred={repr(pred)}  gold={repr(gold)}  {"✓" if is_correct else "✗"}  acc={correct}/{total}={correct/total:.2%}')
 
+        usage = process_log.get('usage', {}) or {}
         record = {
             'task_id': task_id,
             'question': question,
@@ -435,7 +504,18 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
             'attempt_errors': attempt_errors,
             'qtype': task.get('qtype', ''),
             'elapsed_seconds': process_log.get('elapsed_seconds'),
-            'usage': process_log.get('usage'),
+            'usage': usage,
+            # AQP path detail
+            'aqp_path': {
+                'elapsed_seconds': process_log.get('elapsed_seconds'),
+                'total_tokens': usage.get('total_tokens', 0),
+                'total_llm_calls': usage.get('total_llm_calls', 0),
+                'total_llm_ms': usage.get('total_llm_ms', 0),
+                'sampler_tokens': (usage.get('sampler') or {}).get('total_tokens', 0),
+                'executor_tokens': (usage.get('executor') or {}).get('total_tokens', 0),
+            },
+            # Exact SQL path detail (only populated when force_aqp=True)
+            'exact_path': exact_log,
         }
         results.append(record)
 
@@ -520,6 +600,26 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
             f'llm_time={pu["llm_total_ms"]/1000:.1f}s'
         )
 
+    # ── TPCH: AQP vs Exact path comparison ──
+    tpch_exact_results = [r for r in results if r.get('exact_path') is not None]
+    if tpch_exact_results:
+        aqp_elapsed = sum((r.get('aqp_path') or {}).get('elapsed_seconds') or 0 for r in tpch_exact_results)
+        aqp_tokens  = sum((r.get('aqp_path') or {}).get('total_tokens') or 0 for r in tpch_exact_results)
+        aqp_calls   = sum((r.get('aqp_path') or {}).get('total_llm_calls') or 0 for r in tpch_exact_results)
+        exact_elapsed = sum((r.get('exact_path') or {}).get('elapsed_seconds') or 0 for r in tpch_exact_results)
+        n = len(tpch_exact_results)
+        summary_lines.extend([
+            '',
+            '## TPCH: AQP vs Exact SQL Path Comparison',
+            f'| Metric | AQP Path | Exact SQL Path |',
+            f'|--------|----------|----------------|',
+            f'| Tasks  | {n} | {n} |',
+            f'| Total elapsed (s) | {aqp_elapsed:.2f} | {exact_elapsed:.2f} |',
+            f'| Avg elapsed/task (s) | {aqp_elapsed/n:.2f} | {exact_elapsed/n:.3f} |',
+            f'| Total LLM tokens | {aqp_tokens:,} | 0 |',
+            f'| Total LLM calls | {aqp_calls} | 0 |',
+        ])
+
     summary_text = '\n'.join(summary_lines)
     with open(summary_path, 'w', encoding='utf-8') as f:
         f.write(summary_text)
@@ -536,7 +636,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 
 def parse_args():
     p = argparse.ArgumentParser(description='QAQP unified experiment runner')
-    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'tpch'], required=True,
+    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'wikitq4k', 'tpch'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench
     p.add_argument('--scale', default='32k',
@@ -562,12 +662,25 @@ def parse_args():
     p.add_argument('--tpch_db',
                    default=r'C:/Users/11326/Desktop/Data agent/TPCH/tpch.db',
                    help='Path to tpch.db (created by setup_tpch_db)')
+    p.add_argument('--force_aqp', action='store_true',
+                   help='(TPCH) Force AQP path instead of exact SQL')
+    p.add_argument('--tpch_sample_budget', type=int, default=2000,
+                   help='(TPCH) Rows to sample per task (default 2000)')
+    p.add_argument('--tpch_aqp_max_rows', type=int, default=500000,
+                   help='(TPCH) Max rows fed to AQP operators (default 500000)')
     # WikiTQ
     p.add_argument('--wikitq_root',
                    default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions',
                    help='Root directory of WikiTableQuestions')
     p.add_argument('--wikitq_split', default='unseen', choices=['unseen', 'seen'],
                    help='WikiTQ split (unseen/seen tables)')
+    # WikiTQ-4k
+    p.add_argument('--wikitq4k_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k',
+                   help='Root directory of WikiTQ-4k dataset')
+    p.add_argument('--wikitq4k_split', default='all',
+                   choices=['train', 'valid', 'test', 'test&valid', 'all'],
+                   help='WikiTQ-4k split')
     # Common
     p.add_argument('--samples', type=int, default=50,
                    help='Max number of tasks to run')
@@ -619,8 +732,11 @@ if __name__ == '__main__':
             tpch_root=args.tpch_root,
             db_path=args.tpch_db,
             limit=total_needed,
+            force_aqp=args.force_aqp,
+            sample_budget=args.tpch_sample_budget,
+            aqp_max_rows=args.tpch_aqp_max_rows,
         )
-        run_tag = 'tpch'
+        run_tag = 'tpch_aqp' if args.force_aqp else 'tpch'
     elif args.benchmark == 'wikitq':
         tasks = load_wikitq_tasks_wrapper(
             wikitq_root=args.wikitq_root,
@@ -628,6 +744,13 @@ if __name__ == '__main__':
             limit=total_needed,
         )
         run_tag = args.wikitq_split
+    elif args.benchmark == 'wikitq4k':
+        tasks = load_wikitq4k_tasks_wrapper(
+            wikitq4k_root=args.wikitq4k_root,
+            split=args.wikitq4k_split,
+            limit=total_needed,
+        )
+        run_tag = f'wikitq4k_{args.wikitq4k_split}'
 
     tasks = tasks[offset:]
     if args.samples:

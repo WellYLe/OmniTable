@@ -9,7 +9,8 @@
       "Bash(where python *)",
       "Bash(where python3 *)",
       "Bash(C:/Users/11326/miniconda3/envs/qaqp/python.exe *)",
-      "Bash(git log *)"
+      "Bash(git log *)",
+      "Bash(grep -n \"Direct answer: $\\\\|Direct answer: ''\\\\|pred=''\\\\|no data available\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04271700.log\")"
     ]
   }
 }

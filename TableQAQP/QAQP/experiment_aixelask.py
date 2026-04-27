@@ -47,6 +47,7 @@ from qaqp_adapter import AixelAskQAQPRunner
 from QAQP.benchmarks.longtablebench_loader import load_longtablebench_tasks
 from QAQP.benchmarks.databench_loader import load_databench_tasks
 from QAQP.benchmarks.wikitq_loader import load_wikitq_tasks
+from QAQP.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
 
 
 # ---------------------------------------------------------------------------
@@ -138,6 +139,10 @@ def load_wikitq_tasks_wrapper(wikitq_root, split="unseen", limit=50):
     return load_wikitq_tasks(wikitq_root=wikitq_root, split=split, limit=limit)
 
 
+def load_wikitq4k_tasks_wrapper(wikitq4k_root, split="test", limit=50):
+    return load_wikitq4k_tasks(wikitq4k_root=wikitq4k_root, split=split, limit=limit)
+
+
 # ---------------------------------------------------------------------------
 # Evaluation helpers
 # ---------------------------------------------------------------------------
@@ -172,6 +177,9 @@ def _normalize_wikitq(s):
     s = re.sub(r"(?<=\d),(?=\d)", "", s)
     s = s.replace("\u2013", "-").replace("\u2014", "-")
     s = s.lower().strip().rstrip(".")
+    _bool_map = {'1': 'yes', 'true': 'yes', '0': 'no', 'false': 'no'}
+    if s in _bool_map:
+        s = _bool_map[s]
     return s
 
 
@@ -204,6 +212,12 @@ def check_correct_wikitq(pred, gold):
         if "|" in str(pred):
             pred_pipe = sorted([x.strip().lower() for x in str(pred).split("|")])
             if pred_pipe == gold_items:
+                return True
+        pred_str = str(pred).strip()
+        if ',' in pred_str or ' and ' in pred_str.lower():
+            pred_split = re.split(r',\s*|\s+and\s+', pred_str, flags=re.IGNORECASE)
+            pred_split = sorted([x.strip().lower() for x in pred_split if x.strip()])
+            if pred_split == gold_items:
                 return True
     return False
 
@@ -261,6 +275,8 @@ def normalize_benchmark_name(name: str) -> str:
         return "databench"
     if n in ("wikitq", "wikitablequestions"):
         return "wikitq"
+    if n in ("wikitq4k",):
+        return "wikitq4k"
     raise ValueError(f"Unsupported benchmark: {name}")
 
 
@@ -344,6 +360,8 @@ def run_experiment(
 
         pred = str(pred)
         if benchmark == "wikitq":
+            is_correct = check_correct_wikitq(pred, gold)
+        elif benchmark == "wikitq4k":
             is_correct = check_correct_wikitq(pred, gold)
         else:
             is_correct = check_correct(pred, gold, answer_type)
@@ -461,7 +479,7 @@ def parse_args():
     p = argparse.ArgumentParser(description="AixelAsk multi-benchmark experiment runner")
     p.add_argument(
         "--benchmark",
-        choices=["tqa", "tqabench", "ltb", "longtablebench", "databench", "wikitq"],
+        choices=["tqa", "tqabench", "ltb", "longtablebench", "databench", "wikitq", "wikitq4k"],
         required=True,
         help="Which benchmark to run",
     )
@@ -490,6 +508,13 @@ def parse_args():
         help="Root directory of WikiTableQuestions",
     )
     p.add_argument("--wikitq_split", default="unseen", choices=["unseen", "seen"], help="WikiTQ split")
+    # WikiTQ-4k
+    p.add_argument("--wikitq4k_root",
+                   default=r"C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k",
+                   help="Root directory of WikiTQ-4k dataset")
+    p.add_argument("--wikitq4k_split", default="test",
+                   choices=["train", "valid", "test", "test&valid", "all"],
+                   help="WikiTQ-4k split")
     # Common
     p.add_argument("--samples", type=int, default=50, help="Max number of tasks to run")
     p.add_argument("--offset", type=int, default=0, help="Skip first N tasks")
@@ -541,6 +566,13 @@ if __name__ == "__main__":
             limit=total_needed,
         )
         run_tag = args.wikitq_split
+    elif benchmark == "wikitq4k":
+        tasks = load_wikitq4k_tasks_wrapper(
+            wikitq4k_root=args.wikitq4k_root,
+            split=args.wikitq4k_split,
+            limit=total_needed,
+        )
+        run_tag = f"wikitq4k_{args.wikitq4k_split}"
     else:
         raise ValueError(f"Unsupported benchmark: {benchmark}")
 

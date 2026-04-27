@@ -315,10 +315,18 @@ def load_tpch_tasks(
     tpch_root: str,
     db_path: str,
     limit: Optional[int] = None,
+    force_aqp: bool = False,
+    sample_budget: int = 2000,
+    aqp_max_rows: int = 500000,
 ) -> list:
     """
     Return QAQP-compatible task dicts for TPC-H.
     Requires setup_tpch_db() to have been run first.
+
+    Args:
+        force_aqp: If True, tasks carry force_aqp=True so the runner forces AQP path.
+        sample_budget: Number of rows to sample (larger than default due to TPCH scale).
+        aqp_max_rows: Max rows fed to AQP operators.
     """
     if not os.path.exists(db_path):
         raise FileNotFoundError(
@@ -346,7 +354,10 @@ def load_tpch_tasks(
             'db_path':       db_path,
             'table_name':    view_name,
             'choices':       None,
-            'skip_sampling': True,  # Execute exact SQL, no sampling needed
+            'skip_sampling': False,
+            'force_aqp':     force_aqp,
+            'sample_budget': sample_budget,
+            'aqp_max_rows':  aqp_max_rows,
         })
 
         if limit and len(tasks) >= limit:

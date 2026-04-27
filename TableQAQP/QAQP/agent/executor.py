@@ -41,17 +41,34 @@ def execute_code_from_string(code_string, df, glo=None, loc=None):
     """
     Execute Python code string with df in scope (matching AutoTQA's version).
     The code should produce a result in the local variable 'df'.
+    If df is unchanged but stdout has content, return stdout as the result.
     """
+    import io, sys
     if glo is None:
         glo = {}
     if loc is None:
         loc = {}
     try:
+        import datetime as _datetime
         loc['df'] = df
         loc['pd'] = pd
         loc['np'] = np
-        exec(code_string, glo, loc)
+        loc['datetime'] = _datetime
+        glo['datetime'] = _datetime
+        captured = io.StringIO()
+        sys.stdout = captured
+        try:
+            exec(code_string, glo, loc)
+        finally:
+            sys.stdout = sys.__stdout__
+        stdout_text = captured.getvalue().strip()
+
         result = loc.get('df', df)
+
+        # If df is unchanged and stdout has content, use stdout as scalar result
+        if result is df and stdout_text:
+            return stdout_text
+
         # Handle duplicate column names (matching AutoTQA)
         if isinstance(result, pd.DataFrame):
             for i in range(len(result.columns)):
@@ -65,6 +82,7 @@ def execute_code_from_string(code_string, df, glo=None, loc=None):
                         idx += 1
         return result
     except Exception as e:
+        sys.stdout = sys.__stdout__
         raise ValueError(f"Error executing code: {e}")
 
 
@@ -79,7 +97,7 @@ def post_process_sql(sql, df, table_name=None):
         return sql, []
 
     # Determine target table reference for SQL
-    target_table = f'"{table_name}"' if table_name else '"w"'
+    target_table = f'`{table_name}`' if table_name else '`w`'
 
     # Only replace placeholder table name "w" with the actual table name.
     # Do NOT replace real table names (e.g. "Airports", "Airlines") — those are valid cross-table refs.
@@ -508,6 +526,7 @@ class QAQPExecutor(Agent):
         self.err_raise_cnt = 0
         last_error_fingerprint = None
         same_error_streak = 0
+        force_nl2code = False
 
         for step in range(self.MAX_REACT_ROUND):
             if use_fsm and (router.state == FSMState.TERMINAL or router.remaining_budget <= 0):
@@ -527,7 +546,11 @@ class QAQPExecutor(Agent):
                     break
 
                 # ── Operator selection: FSM or LLM-driven ──
-                if use_fsm:
+                if force_nl2code:
+                    operator = 'NL2Code'
+                    engineer_plan = 'Use NL2Code to solve this step (forced after NL2SQL received Python code).'
+                    force_nl2code = False
+                elif use_fsm:
                     operator = router.select_operator(question, {
                         'aqp_artifacts': aqp_artifacts,
                         'working_df': working_df,
@@ -648,8 +671,8 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) == 1 and len(working_df.columns) == 1 and pd.api.types.is_numeric_dtype(working_df.iloc[:, 0]):
-                            error_bound = 0.0  # single numeric cell → likely final aggregation result
+                        elif len(working_df) == 1 and len(working_df.columns) == 1:
+                            error_bound = 0.0  # single cell (any type) → final answer
                         else:
                             error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
@@ -713,8 +736,8 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
-                        elif len(working_df) == 1 and len(working_df.columns) == 1 and pd.api.types.is_numeric_dtype(working_df.iloc[:, 0]):
-                            error_bound = 0.0  # single numeric cell → final aggregation result
+                        elif len(working_df) == 1 and len(working_df.columns) == 1:
+                            error_bound = 0.0  # single cell (any type) → final answer
                         else:
                             error_bound = 0.3  # intermediate DataFrame, more steps needed
                         actual_cost += cal_tokens(code_out)
@@ -961,6 +984,8 @@ class QAQPExecutor(Agent):
                     record['failed_sql'] = attempted_sql
 
                 err_norm = re.sub(r'\s+', ' ', str(e)).strip().lower()
+                if 'nl2sql received python code' in err_norm:
+                    force_nl2code = True
                 sql_norm = re.sub(r'\s+', ' ', attempted_sql).strip().lower() if attempted_sql else ''
                 cur_op = str(record.get('operator', 'UNKNOWN'))
                 err_fp = f'{cur_op}|{err_norm}|{sql_norm}'
@@ -1036,14 +1061,17 @@ class QAQPExecutor(Agent):
                 match_result = AQPOperators.match_to_choices(first_val, choices)
                 if match_result:
                     final_answer = match_result['choice_letter']
+            elif len(working_df) == 1 and len(working_df.columns) == 1:
+                # Single cell result: take directly regardless of FSM mode
+                final_answer = str(working_df.iloc[0, 0])
             elif not use_fsm:
-                # Non-FSM: take the first cell value directly
                 first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
                 final_answer = first_val
 
-        # FSM mode: always use LLM to format/interpret the final answer
+        # Fallback: use LLM to interpret multi-row results
         if final_answer is None:
-            final_answer = self._direct_answer(question, working_df, choices, judge_hint=judge_hint, answer_type=answer_type)
+            fallback_df = working_df if (working_df is not None and len(working_df) > 0) else sample_df
+            final_answer = self._direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
         execution_result = {
             'answer': final_answer,
@@ -1120,4 +1148,9 @@ class QAQPExecutor(Agent):
             if match:
                 return match.group(1)
             return raw.strip()[:1] if raw else 'A'
-        return raw.strip()
+
+        result = raw.strip()
+        # Fallback: if LLM returned empty, take first cell of df directly
+        if not result and df is not None and len(df) > 0 and len(df.columns) > 0:
+            result = str(df.iloc[0, 0])
+        return result

@@ -55,6 +55,7 @@ from src.model.autotqa.autotqa import AutoTQA
 # Reuse loaders and evaluation from experiment_multi
 from experiment_multi import (
     load_tqabench_tasks, load_ltb_tasks, load_db_tasks, check_correct,
+    load_wikitq4k_tasks_wrapper, check_correct_wikitq,
 )
 
 
@@ -207,7 +208,7 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
             pred = ''
             errors += 1
 
-        is_correct = check_correct(pred, gold, answer_type)
+        is_correct = check_correct_wikitq(pred, gold) if benchmark == 'wikitq4k' else check_correct(pred, gold, answer_type)
         if is_correct:
             correct += 1
         total += 1
@@ -324,7 +325,7 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
 
 def parse_args():
     p = argparse.ArgumentParser(description='AutoTQA baseline experiment runner')
-    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench'], required=True,
+    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq4k'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench
     p.add_argument('--scale', default='32k',
@@ -350,6 +351,13 @@ def parse_args():
                    help='Start index (0-based, inclusive)')
     p.add_argument('--end_idx', type=int, default=None,
                    help='End index (0-based, exclusive). Default: run all loaded tasks')
+    # WikiTQ-4k
+    p.add_argument('--wikitq4k_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k',
+                   help='Root directory of WikiTQ-4k dataset')
+    p.add_argument('--wikitq4k_split', default='test',
+                   choices=['train', 'valid', 'test', 'test&valid', 'all'],
+                   help='WikiTQ-4k split')
     p.add_argument('--output_dir', default='experiments/autotqa_multi',
                    help='Output directory')
     p.add_argument('--debug', action='store_true')
@@ -382,6 +390,12 @@ if __name__ == '__main__':
             split=args.databench_split,
             limit=args.end_idx if args.end_idx else args.samples,
             cache_dir=args.databench_cache,
+        )
+    elif args.benchmark == 'wikitq4k':
+        tasks = load_wikitq4k_tasks_wrapper(
+            wikitq4k_root=args.wikitq4k_root,
+            split=args.wikitq4k_split,
+            limit=args.end_idx if args.end_idx else args.samples,
         )
 
     print(f'Loaded {len(tasks)} tasks.')
