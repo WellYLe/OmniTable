@@ -10,6 +10,8 @@ import re
 import sqlite3
 import math
 import random
+import pickle
+import hashlib
 import pandas as pd
 import numpy as np
 
@@ -247,7 +249,29 @@ class QAQPSampler(Agent):
             lines.append(f'  ... ({len(sample_df)} rows total)')
         return '\n'.join(lines)
 
-    def process(self, db_path, question, table_name=None, budget=200, aqp_max_rows=50000):
+    @staticmethod
+    def _dynamic_budget(row_count):
+        """Determine sample size based on table row count."""
+        if row_count <= 1_000:
+            return row_count  # sample everything
+        elif row_count <= 10_000:
+            return min(row_count, 1_000)
+        elif row_count <= 100_000:
+            return 2_000
+        elif row_count <= 1_000_000:
+            return 5_000
+        else:
+            return 10_000
+
+    @staticmethod
+    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols):
+        key = f'{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
+        h = hashlib.md5(key.encode()).hexdigest()[:12]
+        cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
+        os.makedirs(cache_dir, exist_ok=True)
+        return os.path.join(cache_dir, f'{h}.pkl')
+
+    def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000):
         """
         Main entry point. Analyze question, compute stats, sample rows, build AQP artifacts.
 
@@ -308,26 +332,37 @@ class QAQPSampler(Agent):
             question_analysis = self._analyze_question(question, schema_str)
             self.logger.log_message(msg=f'Question analysis: {json.dumps(question_analysis, ensure_ascii=False)}')
 
+            # Dynamic budget based on table size
+            if budget is None:
+                budget = self._dynamic_budget(row_count)
+
             # Sample rows
             sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget)
-            self.logger.log_message(msg=f'Sampled {len(sample_df)} rows')
+            self.logger.log_message(msg=f'Sampled {len(sample_df)} rows (budget={budget})')
 
-            # Build AQP artifacts if needed
+            # Build AQP artifacts if needed (with disk cache)
             aqp_artifacts = None
             if question_analysis.get('needs_aqp') and AQPOperators.is_available():
                 agg_col = question_analysis.get('aggregation_column')
                 cond_cols = question_analysis.get('filter_columns', [])
                 col_names = [c[0] for c in columns]
-                # Only build AQP if aggregation_column actually exists in the table
                 if agg_col and agg_col in col_names:
-                    aqp_artifacts = AQPOperators.build_artifacts(
-                        conn, main_table, agg_col, cond_cols, sample_rate=0.1,
-                        max_sample_rows=aqp_max_rows
-                    )
-                    if aqp_artifacts:
-                        self.logger.log_message(msg=f'AQP artifacts built: target={agg_col}, conditions={cond_cols}')
+                    cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols)
+                    if os.path.exists(cache_path):
+                        with open(cache_path, 'rb') as f:
+                            aqp_artifacts = pickle.load(f)
+                        self.logger.log_message(msg=f'AQP artifacts loaded from cache: {cache_path}')
                     else:
-                        self.logger.log_message(msg='AQP artifact building failed')
+                        aqp_artifacts = AQPOperators.build_artifacts(
+                            conn, main_table, agg_col, cond_cols, sample_rate=0.1,
+                            max_sample_rows=aqp_max_rows
+                        )
+                        if aqp_artifacts:
+                            with open(cache_path, 'wb') as f:
+                                pickle.dump(aqp_artifacts, f)
+                            self.logger.log_message(msg=f'AQP artifacts built and cached: target={agg_col}, conditions={cond_cols}')
+                        else:
+                            self.logger.log_message(msg='AQP artifact building failed')
 
             # Build summary strings
             column_stats_summary = self._build_column_stats_summary(column_stats)

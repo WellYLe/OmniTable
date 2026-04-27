@@ -54,7 +54,11 @@ def execute_code_from_string(code_string, df, glo=None, loc=None):
         loc['pd'] = pd
         loc['np'] = np
         loc['datetime'] = _datetime
+        loc['datetime_cls'] = _datetime.datetime  # allow `datetime_cls.strptime(...)`
         glo['datetime'] = _datetime
+        glo['datetime_cls'] = _datetime.datetime
+        # Support both `datetime.strptime(...)` and `datetime.datetime.strptime(...)`
+        _datetime.strptime = _datetime.datetime.strptime  # type: ignore[attr-defined]
         captured = io.StringIO()
         sys.stdout = captured
         try:
@@ -510,6 +514,32 @@ class QAQPExecutor(Agent):
             'bootstrap_ms': 0.0, 'correlation_ms': 0.0,
             'choice_match_ms': 0.0, 'verify_ms': 0.0,
         }
+
+        # ── Force AQP execution (tpch only, run before main loop) ────
+        forced_aqp_result = None
+        _bm = (benchmark or self.benchmark or '').lower()
+        if aqp_artifacts and _bm == 'tpch':
+            qa = sampling_package.get('question_analysis', {})
+            agg_type = qa.get('question_type', 'sum').lower()
+            if agg_type not in ('sum', 'avg', 'count'):
+                agg_type = 'sum'
+            filters = self._extract_filter_from_plan(reasoning_plan or '', aqp_artifacts)
+            _t0 = time.time()
+            try:
+                if agg_type == 'sum':
+                    forced_aqp_result = AQPOperators.estimate_sum(aqp_artifacts, filters)
+                elif agg_type == 'avg':
+                    forced_aqp_result = AQPOperators.estimate_avg(aqp_artifacts, filters)
+                elif agg_type == 'count':
+                    forced_aqp_result = AQPOperators.estimate_count(aqp_artifacts, filters)
+            except Exception as _e:
+                self.logger.log_message(msg=f'Forced AQP failed: {_e}')
+            operator_timings['aqp_ms'] += (time.time() - _t0) * 1000
+            if forced_aqp_result:
+                est, ci_lo, ci_hi = forced_aqp_result
+                self.logger.log_message(msg=f'[Forced AQP-{agg_type.upper()}] estimate={est:.4f}, CI=[{ci_lo:.4f}, {ci_hi:.4f}]')
+            else:
+                self.logger.log_message(msg='[Forced AQP] No result (artifacts may lack required columns)')
 
         # ── FSM Router: replaces LLM-driven operator selection ─────
         router = None
@@ -1073,6 +1103,15 @@ class QAQPExecutor(Agent):
             fallback_df = working_df if (working_df is not None and len(working_df) > 0) else sample_df
             final_answer = self._direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
+        # Summarize forced AQP vs SQL results
+        if forced_aqp_result:
+            _est, _ci_lo, _ci_hi = forced_aqp_result
+            self.logger.log_message(
+                msg=f'[Result Comparison] '
+                    f'AQP estimate={_est:.4f} CI=[{_ci_lo:.4f}, {_ci_hi:.4f}] | '
+                    f'SQL answer={final_answer}'
+            )
+
         execution_result = {
             'answer': final_answer,
             'status': 'ok',
@@ -1083,6 +1122,9 @@ class QAQPExecutor(Agent):
             'ci_lower': final_ci[0] if final_ci else None,
             'ci_upper': final_ci[1] if final_ci else None,
             'matched_choice': None,
+            'aqp_estimate': forced_aqp_result[0] if forced_aqp_result else None,
+            'aqp_ci_lower': forced_aqp_result[1] if forced_aqp_result else None,
+            'aqp_ci_upper': forced_aqp_result[2] if forced_aqp_result else None,
         }
 
         self.logger.log_message(msg=f'Executor final answer: {final_answer}')

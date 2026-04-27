@@ -233,6 +233,8 @@ QUERY_FINAL_ANSWER_FORMATTER = """Based on the following table schema and though
 2. Output the answer directly without any prefix words or explanations. For example, if the given query is "Which year has the highest average passenger traffic for all airports, and what is the standard deviation of the passenger traffic for that year?" You should only output "2010, 1242692.58", response with additional explanations like "The year with the highest average passenger traffic is 2010, and the standard deviation of the passenger traffic for that year is approximately 1,242,692.58." is forbidden!
 3. If and only if the query is a yes/no fact-checking question, output "1" if the statement is correct, "0" if incorrect. For all other question types, output the actual answer value.
 4. If the thought process contains multiple choice options (e.g. A) 1  B) 2  C) 3  D) 0), output ONLY the choice letter (A, B, C, or D), not the value.
+5. If the query asks for a difference, duration, or "how many years/days/months", output the computed numeric result (e.g. "3 years"), NOT the raw field values (e.g. NOT "1936–1939").
+6. If the query asks for multiple items (e.g. "which countries", "list all", "what are the names of"), output ALL matching values separated by commas, not just the first one.
 
 ### Tabel Schema
 {table_schema}

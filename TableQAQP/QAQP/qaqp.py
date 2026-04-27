@@ -171,28 +171,33 @@ class QAQP:
                         f'    (sample_rows_str: chars={len(_sample_str)} | col_stats_str: chars={len(_col_stats_str)})'
                 )
 
-                # ========== Phase 2: Judge (with retry loop) ==========
+                # ========== Phase 2: Judge ==========
                 self.logger.log_message(msg=f'--- Phase 2: Judge ---')
-                for retry in range(self.MAX_SAMPLE_RETRIES + 1):
-                    judge_result = self.judge.process(sampling_package, question)
-                    self.process_log[f'judge_round_{retry}'] = judge_result
-                    self.logger.log_message(line_limit=cut_log, level='debug',
-                        msg=f'Judge round {retry}: approved={judge_result.get("approved")}, '
-                            f'score={judge_result.get("quality_score")}, '
-                            f'reason={judge_result.get("reason")}')
+                if (self.benchmark or '').lower() == 'tpch':
+                    # Judge disabled for tpch: always proceed
+                    self.logger.log_message(msg='Judge skipped (tpch benchmark)')
+                    judge_result = {'approved': True, 'quality_score': 1.0, 'reason': 'Judge disabled for tpch'}
+                else:
+                    for retry in range(self.MAX_SAMPLE_RETRIES + 1):
+                        judge_result = self.judge.process(sampling_package, question)
+                        self.process_log[f'judge_round_{retry}'] = judge_result
+                        self.logger.log_message(line_limit=cut_log, level='debug',
+                            msg=f'Judge round {retry}: approved={judge_result.get("approved")}, '
+                                f'score={judge_result.get("quality_score")}, '
+                                f'reason={judge_result.get("reason")}')
 
-                    if judge_result.get('approved', True):
-                        break
+                        if judge_result.get('approved', True):
+                            break
 
-                    if retry < self.MAX_SAMPLE_RETRIES:
-                        self.logger.log_message(msg=f'Judge rejected, re-sampling (retry {retry + 1})...')
-                        suggestion = judge_result.get('suggestion')
-                        sampling_package = self.sampler.resample(sampling_package, suggestion, budget=400)
-                        self.process_log[f'resample_{retry}'] = {
-                            'new_sample_count': len(sampling_package.get('sample_rows', []))
-                        }
-                    else:
-                        self.logger.log_message(msg='Judge still rejected after max retries, proceeding anyway')
+                        if retry < self.MAX_SAMPLE_RETRIES:
+                            self.logger.log_message(msg=f'Judge rejected, re-sampling (retry {retry + 1})...')
+                            suggestion = judge_result.get('suggestion')
+                            sampling_package = self.sampler.resample(sampling_package, suggestion, budget=400)
+                            self.process_log[f'resample_{retry}'] = {
+                                'new_sample_count': len(sampling_package.get('sample_rows', []))
+                            }
+                        else:
+                            self.logger.log_message(msg='Judge still rejected after max retries, proceeding anyway')
 
             # ========== Phase 3-4: Reasoner → Executor loop ==========
             best_answer = None
@@ -236,6 +241,9 @@ class QAQP:
                 cur_round_record['ci_lower'] = execution_result.get('ci_lower')
                 cur_round_record['ci_upper'] = execution_result.get('ci_upper')
                 cur_round_record['sql_traces'] = execution_result.get('sql_traces', [])
+                cur_round_record['aqp_estimate'] = execution_result.get('aqp_estimate')
+                cur_round_record['aqp_ci_lower'] = execution_result.get('aqp_ci_lower')
+                cur_round_record['aqp_ci_upper'] = execution_result.get('aqp_ci_upper')
 
                 self.process_log[f'round_{round_idx}'] = cur_round_record
 
