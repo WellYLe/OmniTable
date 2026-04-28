@@ -234,7 +234,10 @@ QUERY_FINAL_ANSWER_FORMATTER = """Based on the following table schema and though
 3. If and only if the query is a yes/no fact-checking question, output "1" if the statement is correct, "0" if incorrect. For all other question types, output the actual answer value.
 4. If the thought process contains multiple choice options (e.g. A) 1  B) 2  C) 3  D) 0), output ONLY the choice letter (A, B, C, or D), not the value.
 5. If the query asks for a difference, duration, or "how many years/days/months", output the computed numeric result (e.g. "3 years"), NOT the raw field values (e.g. NOT "1936–1939").
+5b. If the query involves special characters, Unicode symbols, or HTML entities (e.g. ♦ vs diams), match by the exact string present in the data — do not convert between representations.
 6. If the query asks for multiple items (e.g. "which countries", "list all", "what are the names of"), output ALL matching values separated by commas, not just the first one.
+7. If the answer type is a list, output a valid Python list literal (e.g. ['a', 'b', 'c']). Requirements: (a) include ALL items — do not truncate; (b) deduplicate — each item must appear only once; (c) do NOT nest lists (flatten ['a', ['b', 'c']] → ['a', 'b', 'c']); (d) preserve the order returned by the query.
+8. CRITICAL: If the Executor Answer in the thought process already contains a direct value (a name, number, date, or string), use that value AS-IS. Do NOT perform additional reasoning, arithmetic, or inference on top of it. The executor result is authoritative — your job is to format it, not reinterpret it.
 
 ### Tabel Schema
 {table_schema}

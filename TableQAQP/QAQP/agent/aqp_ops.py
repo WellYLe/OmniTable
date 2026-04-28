@@ -49,24 +49,38 @@ class AQPOperators:
         condition_cols = condition_cols or []
 
         # Load data
+        # target_col may be an expression (e.g. "a*b"); use alias __target__ in that case
+        is_expr = any(op in target_col for op in ('*', '+', '-', '/'))
+        target_alias = '__target__' if is_expr else target_col
+
         if isinstance(conn_or_df, pd.DataFrame):
             df = conn_or_df
+            if is_expr:
+                try:
+                    df = df.copy()
+                    df[target_alias] = df.eval(target_col)
+                except Exception:
+                    return None
         else:
-            cols = [target_col] + condition_cols
-            cols_sql = ', '.join([f'"{c}"' for c in cols])
+            if is_expr:
+                target_sql = f'{target_col} AS "{target_alias}"'
+            else:
+                target_sql = f'"{target_col}"'
+            cond_sql = ', '.join([f'"{c}"' for c in condition_cols])
+            cols_sql = target_sql + (f', {cond_sql}' if cond_sql else '')
             try:
                 df = pd.read_sql(f'SELECT {cols_sql} FROM "{table_name}"', conn_or_df)
             except Exception:
                 return None
 
         # Convert to numeric
-        if target_col not in df.columns:
+        if target_alias not in df.columns:
             return None
         working = pd.DataFrame()
-        working[target_col] = pd.to_numeric(df[target_col], errors='coerce')
+        working[target_alias] = pd.to_numeric(df[target_alias], errors='coerce')
         valid_cond_cols = []
         for c in condition_cols:
-            if c in df.columns and c != target_col:
+            if c in df.columns and c != target_alias:
                 series = pd.to_numeric(df[c], errors='coerce')
                 if series.notna().sum() > 1:
                     working[c] = series
@@ -80,12 +94,12 @@ class AQPOperators:
         total_rows = len(working)
         if total_rows > max_sample_rows:
             working = working.sample(n=max_sample_rows, random_state=42).reset_index(drop=True)
-            effective_rate = max_sample_rows / total_rows * sample_rate
+            effective_rate = max_sample_rows / total_rows
         else:
-            effective_rate = sample_rate
+            effective_rate = 1.0  # full data, no scaling needed
 
         # Build column-major matrix
-        matrix = [working[target_col].astype(float).tolist()]
+        matrix = [working[target_alias].astype(float).tolist()]
         for c in valid_cond_cols:
             matrix.append(working[c].astype(float).tolist())
 
@@ -95,7 +109,7 @@ class AQPOperators:
         # Build precompute structures
         try:
             mtl_points = Tool.trans_sample(matrix)
-            precompute = Precompute('inmem', 'sample', target_col, valid_cond_cols)
+            precompute = Precompute('inmem', 'sample', target_alias, valid_cond_cols)
             mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
             mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
         except Exception:
@@ -104,7 +118,7 @@ class AQPOperators:
         # Build small matrix for search
         small_n = max(2, int(len(working) * 0.3))
         small_df = working.sample(n=small_n, random_state=42) if len(working) > small_n else working
-        small_matrix = [small_df[target_col].astype(float).tolist()]
+        small_matrix = [small_df[target_alias].astype(float).tolist()]
         for c in valid_cond_cols:
             small_matrix.append(small_df[c].astype(float).tolist())
 
@@ -113,7 +127,8 @@ class AQPOperators:
             'small_matrix': small_matrix,
             'mtl_points': mtl_points,
             'mtl_res': mtl_res,
-            'target_column': target_col,
+            'target_column': target_alias,
+            'target_expr': target_col,
             'condition_columns': valid_cond_cols,
             'sample_rate': max(1e-8, float(effective_rate)),
             'sample_row_num': len(working),

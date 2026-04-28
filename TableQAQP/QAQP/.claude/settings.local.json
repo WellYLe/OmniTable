@@ -10,7 +10,12 @@
       "Bash(where python3 *)",
       "Bash(C:/Users/11326/miniconda3/envs/qaqp/python.exe *)",
       "Bash(git log *)",
-      "Bash(grep -n \"Direct answer: $\\\\|Direct answer: ''\\\\|pred=''\\\\|no data available\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04271700.log\")"
+      "Bash(grep -n \"Direct answer: $\\\\|Direct answer: ''\\\\|pred=''\\\\|no data available\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04271700.log\")",
+      "Bash(grep -v \"^$\")",
+      "Bash(xargs grep *)",
+      "Bash(w)",
+      "Bash(grep -n \"backtick\\\\|`w`\\\\`\\\\|table_name\\\\|schema.*valid\\\\|SQL schema\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/agent/executor.py\")",
+      "Bash(grep -n \"乱码\\\\|\\\\\\\\\\\\\\\\u\\\\|\\\\\\\\\\\\\\\\x\\\\|？？\\\\|â€\\\\|Ã\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04281000.log\")"
     ]
   }
 }

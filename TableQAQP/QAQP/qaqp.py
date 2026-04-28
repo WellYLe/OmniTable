@@ -87,7 +87,13 @@ class QAQP:
                 import sqlite3
                 import pandas as pd
                 conn = sqlite3.connect(db_path)
-                tbl = table_name or 'w'
+                # Discover actual table name if 'w' doesn't exist
+                cur0 = conn.cursor()
+                cur0.execute("SELECT name FROM sqlite_master WHERE type='table'")
+                available_tables = [r[0] for r in cur0.fetchall()]
+                if not available_tables:
+                    raise ValueError(f'No tables found in {db_path}')
+                tbl = table_name if table_name and table_name in available_tables else available_tables[0]
                 full_df = pd.read_sql(f'SELECT * FROM "{tbl}"', conn)
 
                 # Build column stats & sample rows so Reasoner can see table structure
@@ -344,13 +350,20 @@ class QAQP:
         if status == 'error':
             parts.append('Execution encountered errors.')
 
+        answer = execution_result.get('answer', '')
+        if answer is None or str(answer).strip() in ('', '0', 'None', 'none'):
+            parts.append(f'Previous answer was "{answer}" which is likely wrong. Try a different SQL approach: use LOWER() and LIKE for string matching, check column names carefully, and ensure the WHERE condition is correct.')
+
         records = execution_result.get('react_records', [])
+        errors = [r for r in records if r.get('action_type') == 'ERROR']
+        for r in errors[:2]:
+            parts.append(f'Error: {r.get("error", "unknown")}')
         for r in records:
             action_type = r.get('action_type', '')
             if isinstance(action_type, str) and action_type.endswith('-FAILED'):
                 parts.append(f'{action_type}: {r.get("result", "unknown error")}')
 
-        return ' '.join(parts) if parts else 'Previous round completed but answer may be inaccurate.'
+        return ' '.join(parts) if parts else 'Previous round completed but answer may be inaccurate. Try a different approach.'
 
     def _format_final_answer(self, answer, execution_result, question, choices, answer_type='free_form', sampling_package=None):
         """Return a choice letter (MCQ) or raw string (free-form)."""
@@ -365,8 +378,14 @@ class QAQP:
                 )
                 if formatted:
                     answer = formatted
+                elif not answer:
+                    # format_answer returned empty and we have no answer yet:
+                    # fall back to executor's raw answer directly
+                    answer = execution_result.get('answer', '') or ''
             except Exception as e:
                 self.logger.log_message(level='warning', msg=f'Reasoner.format_answer failed, fallback to legacy formatter: {e}')
+                if not answer:
+                    answer = execution_result.get('answer', '') or ''
         # ── Free-form path (no choices) ──────────────────────────────────────
         if not choices:
             if not answer:

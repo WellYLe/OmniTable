@@ -597,10 +597,13 @@ class QAQPExecutor(Agent):
                     if operator in ('NL2SQL', 'NL2Code'):
                         plan_query = prompt.replace(
                             'Engineering Plan:',
-                            f'Use {operator} to solve this step. Only Output One Sub-plan.\nEngineering Plan:'
+                            f'Use {operator} to solve this step. Only Output One Sub-plan. Do NOT output [FINISH] — the FSM controls termination.\nEngineering Plan:'
                         )
                         plan_out = self.gpt.query(plan_query)
                         _, engineer_plan = self._parse_engineer_plan(plan_out)
+                        # FSM controls termination — ignore [FINISH] from LLM plan generation
+                        if engineer_plan == '[FINISH]' or '[FINISH]' in engineer_plan.upper():
+                            engineer_plan = f'Use {operator} to continue solving the question.'
                         actual_cost += cal_tokens(plan_out)
                     else:
                         engineer_plan = f'Use {operator} operator'
@@ -702,7 +705,9 @@ class QAQPExecutor(Agent):
                         if working_df.empty:
                             error_bound = 0.8
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0  # single cell (any type) → final answer
+                            # Only treat as final if plan explicitly signals FINISH
+                            plan_signals_finish = reasoning_plan and '[FINISH]' in reasoning_plan.upper()
+                            error_bound = 0.0 if plan_signals_finish else 0.3
                         else:
                             error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
@@ -1154,7 +1159,12 @@ class QAQPExecutor(Agent):
             type_hints = {
                 'bool': '- This is a yes/no question: output True or False only\n',
                 'number': '- This is a numeric question: output the number only (no units, no explanation)\n',
-                'list': '- This is a list question: output a Python list literal e.g. [\'a\', \'b\']\n',
+                'list': (
+                    "- This is a list question: output a Python list literal only, e.g. ['a', 'b', 'c']\n"
+                    "- Include ALL items from the data — do not truncate or omit any\n"
+                    "- Deduplicate: each item must appear exactly once\n"
+                    "- Do NOT nest lists: output ['a', 'b'] not [['a'], ['b']]\n"
+                ),
             }
             q_lower = question.lower()
             if answer_type in type_hints:
@@ -1192,7 +1202,40 @@ class QAQPExecutor(Agent):
             return raw.strip()[:1] if raw else 'A'
 
         result = raw.strip()
-        # Fallback: if LLM returned empty, take first cell of df directly
+        # Fallback: if LLM returned empty, take first column of df directly
         if not result and df is not None and len(df) > 0 and len(df.columns) > 0:
-            result = str(df.iloc[0, 0])
+            if answer_type == 'list':
+                vals = df.iloc[:, 0].dropna().tolist()
+                seen, deduped = set(), []
+                for v in vals:
+                    k = str(v)
+                    if k not in seen:
+                        seen.add(k)
+                        deduped.append(v)
+                result = str(deduped)
+            else:
+                result = str(df.iloc[0, 0])
+
+        # Post-process list answers: flatten nested lists and deduplicate
+        if answer_type == 'list' and result:
+            try:
+                import ast
+                parsed = ast.literal_eval(result)
+                if isinstance(parsed, list):
+                    flat = []
+                    for item in parsed:
+                        if isinstance(item, list):
+                            flat.extend(item)
+                        else:
+                            flat.append(item)
+                    seen, deduped = set(), []
+                    for v in flat:
+                        k = str(v)
+                        if k not in seen:
+                            seen.add(k)
+                            deduped.append(v)
+                    result = str(deduped)
+            except Exception:
+                pass
+
         return result

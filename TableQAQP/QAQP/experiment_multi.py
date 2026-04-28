@@ -183,7 +183,7 @@ def normalize_answer(ans):
     return str(ans).strip().lower().rstrip('.')
 
 
-def _normalize_wikitq(s):
+def _normalize_wikitq(s, is_bool=False):
     """WikiTQ-style normalization: strip list wrappers, commas, units, whitespace."""
     if s is None:
         return ''
@@ -202,35 +202,38 @@ def _normalize_wikitq(s):
     # Normalize unicode dashes to ascii
     s = s.replace('\u2013', '-').replace('\u2014', '-')
     s = s.lower().strip().rstrip('.')
-    # Boolean normalization
-    _bool_map = {'1': 'yes', 'true': 'yes', '0': 'no', 'false': 'no'}
+    # Boolean normalization (only for explicit bool strings, not digits)
+    _bool_map = {'true': 'yes', 'false': 'no'}
+    if is_bool:
+        _bool_map.update({'1': 'yes', '0': 'no'})
     if s in _bool_map:
         s = _bool_map[s]
     return s
 
 
-def check_correct_wikitq(pred, gold):
+def check_correct_wikitq(pred, gold, answer_type="free_form"):
     """WikiTQ evaluation with relaxed matching."""
     # Handle list gold (e.g. gold=['Allegheny County', 'Columbia County'])
     if isinstance(gold, list):
         if len(gold) == 1:
-            return check_correct_wikitq(pred, gold[0])
-        gold_items = sorted([_normalize_wikitq(x) for x in gold])
+            return check_correct_wikitq(pred, gold[0], answer_type)
+        gold_items = sorted([_normalize_wikitq(x, answer_type == "bool") for x in gold])
         # Try pred as Python list
         pred_items = _parse_list_answer(pred)
         if pred_items is not None:
-            if sorted([_normalize_wikitq(x) for x in pred_items]) == gold_items:
+            if sorted([_normalize_wikitq(x, answer_type == "bool") for x in pred_items]) == gold_items:
                 return True
-        # Try pred as pipe/comma/and-separated
-        for sep_pat in [r'\s*\|\s*', r',\s*', r'\s+and\s+']:
+        # Try pred as pipe/comma/and/dash-separated
+        for sep_pat in [r'\s*\|\s*', r',\s*', r'\s+and\s+', r'\s+-\s+']:
             parts = re.split(sep_pat, str(pred).strip(), flags=re.IGNORECASE)
-            parts = [_normalize_wikitq(x) for x in parts if x.strip()]
+            parts = [_normalize_wikitq(x, answer_type == "bool") for x in parts if x.strip()]
             if sorted(parts) == gold_items:
                 return True
         return False
 
-    p = _normalize_wikitq(pred)
-    g = _normalize_wikitq(gold)
+    is_bool = answer_type == "bool"
+    p = _normalize_wikitq(pred, is_bool)
+    g = _normalize_wikitq(gold, is_bool)
     if p == g:
         return True
     # Numeric comparison with 1% tolerance
@@ -287,6 +290,8 @@ def check_correct_tpch(pred, gold):
     pred may be a plain number string, or a dict with keys
     'point', 'ci_lower', 'ci_upper' (as returned by AQP ops).
     """
+    if isinstance(gold, list):
+        return any(check_correct_tpch(pred, g) for g in gold)
     try:
         g = float(str(gold).replace(',', ''))
     except Exception:
@@ -483,13 +488,15 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         if benchmark_name == 'tpch':
             is_correct = check_correct_tpch(pred, gold)
         elif benchmark_name in ('wikitq', 'wikitq4k'):
-            is_correct = check_correct_wikitq(pred, gold)
+            is_correct = check_correct_wikitq(pred, gold, answer_type)
         else:
             is_correct = check_correct(pred, gold, answer_type)
         if is_correct:
             correct += 1
         total += 1
-        tqdm.write(f'  [{total}] pred={repr(pred)}  gold={repr(gold)}  {"✓" if is_correct else "✗"}  acc={correct}/{total}={correct/total:.2%}')
+        aqp_est = (process_log.get('round_0') or {}).get('aqp_estimate')
+        aqp_str = f'  aqp={aqp_est:.4f}' if aqp_est is not None else ''
+        tqdm.write(f'  [{total}] pred={repr(pred)}  gold={repr(gold)}  {"✓" if is_correct else "✗"}{aqp_str}  acc={correct}/{total}={correct/total:.2%}')
 
         usage = process_log.get('usage', {}) or {}
         record = {
@@ -691,6 +698,9 @@ def parse_args():
     p.add_argument('--no-fsm', action='store_true',
                    help='Disable FSM router (use LLM-driven operator selection)')
     p.add_argument('--debug', action='store_true')
+    p.add_argument('--task_ids_file', default=None,
+                   help='Path to a file listing task IDs to run (e.g. both_wrong.txt). '
+                        'Only tasks whose task_id appears in the file will be executed.')
     return p.parse_args()
 
 
@@ -757,6 +767,17 @@ if __name__ == '__main__':
         tasks = tasks[:args.samples]
     if offset:
         run_tag = f'{run_tag}_from{offset}'
+
+    # Filter by task IDs file if provided
+    if getattr(args, 'task_ids_file', None):
+        with open(args.task_ids_file, encoding='utf-8') as f:
+            allowed_ids = set(
+                line.strip().rstrip(':')
+                for line in f
+                if line.strip() and not line.startswith(' ')
+            )
+        tasks = [t for t in tasks if t.get('task_id') in allowed_ids]
+        run_tag = f'{run_tag}_filtered'
 
     print(f'Loaded {len(tasks)} tasks.')
     if not tasks:

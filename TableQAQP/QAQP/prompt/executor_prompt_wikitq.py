@@ -16,6 +16,14 @@ Important:
   * WRONG:   "Suggested to invoke: [FINISH]. Answer: The answer is Italy"
 - NEVER add any explanation or extra text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH — there are no choices.
+- **CRITICAL SQL COLUMN NAMES**: ALWAYS wrap ALL column names in backticks in SQL, especially columns containing special characters like `/`, spaces, `(`, `)`, `-`. Example: `town/village`, `launch date`, `no.`. Never reference column names without backticks.
+- Special characters in WHERE: use LOWER() and LIKE for fuzzy matching when values may contain slashes, Unicode, or special chars (e.g. WHERE LOWER(col) LIKE '%keyword%').
+- Duration/age questions ("how many years/days", "how long", "difference in ... between"): use NL2Code to compute the numeric difference and output with unit (e.g. "3 years"), NOT raw field values.
+- Multi-value questions: retrieve ALL rows without LIMIT, output as Python list ['a', 'b', 'c'].
+- "previous/next/before/after ROW" questions: use NL2Code with df.index — find the row where col==anchor_value, then return df.iloc[idx-1] or df.iloc[idx+1]. Do NOT use SQL rowid subqueries.
+- "first/last" questions: use df.iloc[0] for first row in table order, or ORDER BY col ASC/DESC LIMIT 1 for first by value. Check sample rows to decide which applies.
+- COUNT returns 0: the WHERE condition is too strict. Retry with LOWER(col) LIKE '%value%' or use NL2Code with str.contains().
+- Output the text/name value, not the row index or count, when the question asks for a name.
 
 Available operators:
 - NL2SQL: Execute SQL query on the database

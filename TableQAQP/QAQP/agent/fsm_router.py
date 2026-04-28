@@ -39,6 +39,7 @@ class FSMRouter:
             "AQP-SUM", "AQP-AVG", "AQP-COUNT",
         ],
         FSMState.VERIFICATION: [
+            "NL2SQL", "NL2Code",
             "AQP-SUM", "AQP-AVG", "AQP-COUNT",
             "AQP-BOOTSTRAP", "VERIFY", "CHOICE-MATCH",
         ],
@@ -332,7 +333,7 @@ class FSMRouter:
         forward = {
             FSMState.EXPLORATION: FSMState.HYPOTHESIS,
             FSMState.HYPOTHESIS: FSMState.VERIFICATION,
-            FSMState.VERIFICATION: FSMState.TERMINAL,
+            FSMState.VERIFICATION: FSMState.HYPOTHESIS,  # loop back for multi-step queries
             FSMState.REFINEMENT: FSMState.VERIFICATION,
         }
         self.state = forward.get(self.state, FSMState.TERMINAL)

@@ -12,6 +12,14 @@ Notes on answer format:
   * "Which countries..." → a Python list (e.g. ['Italy', 'France'])
 - Do NOT use CHOICE-MATCH — there are no choices in WikiTQ.
 - NEVER add explanation text outside the answer value in [FINISH].
+- Special characters in WHERE: use LOWER() and LIKE for fuzzy matching when values may contain slashes, Unicode, or HTML entities.
+- Duration/age ("how many years/days", "how long", "difference in ... between"): use NL2Code to compute the numeric difference and output with unit (e.g. "3 years"), NOT raw field values like "1936–1939".
+- Multi-value questions ("which X", "name all", "list all"): retrieve ALL matching rows without LIMIT, output as Python list ['a', 'b', 'c'].
+- "previous/next/before/after ROW" questions: the table has a physical row order. Use NL2Code with df.index to find the row matching the anchor value, then return df.iloc[idx-1] or df.iloc[idx+1]. Do NOT use SQL subqueries with rowid for this — they are unreliable.
+- "first/last" questions: clarify whether it means first in table order (use df.iloc[0]) or first by a date/value column (use ORDER BY col ASC/DESC LIMIT 1). Read the sample rows to decide.
+- COUNT questions: if COUNT returns 0, it likely means the WHERE condition is wrong. Use LOWER() and LIKE instead of exact match, or use NL2Code to filter with Python string contains.
+- Questions asking for a name/text but returning a number: always output the text value from the relevant column, not the row index or count.
+- "which is greater/more/longer/larger": compare two specific values and output the NAME of the winner, not the numeric value itself.
 
 Available operators:
 - NL2SQL: Generate and execute SQL on the database (table name is 'w')
@@ -124,7 +132,47 @@ AQP Available: No
 
 Reasoning Plan: ```1. Find all years where the team won the National Cup. Operator: NL2SQL
 2. Identify the first win after 1936 and compute the time difference in years. Operator: NL2Code
-3. Output the duration (e.g. "3 years"). Operator: [FINISH]```"""
+3. Output the duration (e.g. "3 years"). Operator: [FINISH]```
+
+Title: csv/208-csv/100
+Column Stats: Name(TEXT, 20 rows), Party(TEXT), Resigned(TEXT)
+Sample Rows:
+  row 1: Name=Richard Ford | Party=Conservative | Resigned=1885
+  row 2: Name=William Coles Medlycott | Party=Conservative | Resigned=1886
+  row 3: Name=Miles Barne | Party=Conservative | Resigned=1887
+
+Question: Who resigned after Richard Ford?
+Choices: (none)
+AQP Available: No
+
+Reasoning Plan: ```1. Load the full table into df. Use NL2Code to find the row index where Name='Richard Ford', then return df.iloc[idx+1]['Name']. Operator: NL2Code
+2. Output the name directly. Operator: [FINISH]```
+
+Title: csv/209-csv/200
+Column Stats: Founded(INT, 10 rows), Name(TEXT, 10 unique)
+Sample Rows:
+  row 1: Name=St. Agnes | Founded=1845
+  row 2: Name=Good Shepherd | Founded=1906
+
+Question: What was the difference in years between the founding of St. Agnes and the founding of Good Shepherd?
+Choices: (none)
+AQP Available: No
+
+Reasoning Plan: ```1. Query the Founded values for St. Agnes and Good Shepherd. Operator: NL2SQL
+2. Compute abs(year_a - year_b) in NL2Code and format as "X years". Operator: NL2Code
+3. Output the duration string (e.g. "61 years"). Operator: [FINISH]```
+
+Title: csv/210-csv/300
+Column Stats: Year(INT, 50 rows), Category(TEXT), Count(INT)
+Sample Rows:
+  row 1: Year=2013 | Category=live-action | Count=7
+
+Question: How many live-action superhero movies were released in 2013?
+Choices: (none)
+AQP Available: No
+
+Reasoning Plan: ```1. Use NL2Code: filter df where LOWER(Category) contains 'live-action' and Year==2013, then count rows. Operator: NL2Code
+2. Output the count as a number. Operator: [FINISH]```"""
 
 
 DEMO_MODIFY_REASONER_WIKITQ = """You are an agent to revise the reasoning plan based on execution feedback.
@@ -147,4 +195,20 @@ Old Reasoning Plan: ```1. Count rows where Points > 25. Operator: NL2SQL
 Feedback: Execution error — NL2SQL returned empty result. The column might need different filtering.
 New Reasoning Plan: ```1. Retrieve all distinct values in the Points column to understand the data. Operator: NL2SQL
 2. Count rows where Points > 25 using NL2Code for more flexible parsing. Operator: NL2Code
-3. Output the count as a number. Operator: [FINISH]```"""
+3. Output the count as a number. Operator: [FINISH]```
+
+Title: csv/208-csv/100
+Question: Who resigned after Richard Ford?
+Old Reasoning Plan: ```1. SELECT Name FROM w WHERE rowid = (SELECT rowid FROM w WHERE Name='Richard Ford') + 1. Operator: NL2SQL
+2. Output the name. Operator: [FINISH]```
+Feedback: SQL rowid subquery returned wrong result or empty.
+New Reasoning Plan: ```1. Use NL2Code: find the row index where Name contains 'Richard Ford', then return df.iloc[idx+1] value from the Name column. Operator: NL2Code
+2. Output the name directly. Operator: [FINISH]```
+
+Title: csv/211-csv/400
+Question: How many live-action superhero movies were released in 2013?
+Old Reasoning Plan: ```1. SELECT COUNT(*) FROM w WHERE Category='live-action' AND Year=2013. Operator: NL2SQL
+2. Output the count. Operator: [FINISH]```
+Feedback: COUNT returned 0 — WHERE condition too strict.
+New Reasoning Plan: ```1. Use NL2Code: filter df where df['Category'].str.lower().str.contains('live-action') and df['Year']==2013, then len(). Operator: NL2Code
+2. Output the count as a number. Operator: [FINISH]```"""

@@ -346,7 +346,10 @@ class QAQPSampler(Agent):
                 agg_col = question_analysis.get('aggregation_column')
                 cond_cols = question_analysis.get('filter_columns', [])
                 col_names = [c[0] for c in columns]
-                if agg_col and agg_col in col_names:
+                import re as _re
+                agg_cols_in_expr = _re.findall(r'\b([a-zA-Z_]\w*)\b', agg_col) if agg_col else []
+                col_check = agg_col in col_names or any(c in col_names for c in agg_cols_in_expr)
+                if agg_col and col_check:
                     cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols)
                     if os.path.exists(cache_path):
                         with open(cache_path, 'rb') as f:

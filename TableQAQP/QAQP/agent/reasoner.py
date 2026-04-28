@@ -227,6 +227,15 @@ class QAQPReasoner(Agent):
                     msg=f'Low fuzzy score: {fuzzy:.4f}, not finalizing')
                 return False
 
+        # Don't finalize only when there are explicit execution errors
+        answer = execution_result.get('answer', '')
+        react_records = execution_result.get('react_records', [])
+        has_error = any(r.get('action_type') == 'ERROR' for r in react_records)
+        if has_error and (answer is None or str(answer).strip() in ('', 'None', 'none')):
+            self.logger.log_message(level='debug',
+                msg=f'Errors with empty answer, not finalizing for retry')
+            return False
+
         return True
 
     def _build_formatter_table_schema(self, sampling_package):
