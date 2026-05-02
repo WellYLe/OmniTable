@@ -15,11 +15,14 @@ Notes on answer format:
 - Special characters in WHERE: use LOWER() and LIKE for fuzzy matching when values may contain slashes, Unicode, or HTML entities.
 - Duration/age ("how many years/days", "how long", "difference in ... between"): use NL2Code to compute the numeric difference and output with unit (e.g. "3 years"), NOT raw field values like "1936–1939".
 - Multi-value questions ("which X", "name all", "list all"): retrieve ALL matching rows without LIMIT, output as Python list ['a', 'b', 'c'].
+- **CRITICAL**: "which countries/players/teams/people" type questions expect ALL matches — plan to SELECT without LIMIT and output a complete list.
 - "previous/next/before/after ROW" questions: the table has a physical row order. Use NL2Code with df.index to find the row matching the anchor value, then return df.iloc[idx-1] or df.iloc[idx+1]. Do NOT use SQL subqueries with rowid for this — they are unreliable.
 - "first/last" questions: clarify whether it means first in table order (use df.iloc[0]) or first by a date/value column (use ORDER BY col ASC/DESC LIMIT 1). Read the sample rows to decide.
 - COUNT questions: if COUNT returns 0, it likely means the WHERE condition is wrong. Use LOWER() and LIKE instead of exact match, or use NL2Code to filter with Python string contains.
+- **Empty result fallback**: if all SQL/Code attempts return empty, plan a final NL2Code step to scan df text columns for keywords from the question and return the best match. Never leave the answer empty.
 - Questions asking for a name/text but returning a number: always output the text value from the relevant column, not the row index or count.
 - "which is greater/more/longer/larger": compare two specific values and output the NAME of the winner, not the numeric value itself.
+- Name/entity questions ("who", "which person", "what is the name of"): the answer must be a text/name value. Plan to SELECT the text column, not a numeric column (id, rank, number).
 
 Available operators:
 - NL2SQL: Generate and execute SQL on the database (table name is 'w')
@@ -44,19 +47,6 @@ AQP Available: No
 Reasoning Plan: ```1. Query the table for the country with the highest Gold value. Operator: NL2SQL
 2. Output the country name directly. Operator: [FINISH]```
 
-Title: csv/203-csv/733
-Column Stats: Year(INT, 50 rows), Player(TEXT, 50 unique), Team(TEXT, 15 unique), Points(INT, min=10, max=35)
-Sample Rows:
-  row 1: Year=2001 | Player=John Smith | Team=Lakers | Points=28
-  row 2: Year=2002 | Player=Mike Brown | Team=Celtics | Points=22
-
-Question: How many players scored more than 25 points?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Count rows where Points > 25. Operator: NL2SQL
-2. Output the count as a number. Operator: [FINISH]```
-
 Title: csv/200-csv/45
 Column Stats: Name(TEXT, 30 rows), Nationality(TEXT, 10 unique), Event(TEXT, 5 unique), Time(TEXT), Medal(TEXT, 3 unique)
 Sample Rows:
@@ -69,43 +59,6 @@ AQP Available: No
 
 Reasoning Plan: ```1. Filter rows where Medal='Gold' AND Nationality='Jamaica', retrieve Name column. Operator: NL2SQL
 2. Output the result as a list. Operator: [FINISH]```
-
-Title: csv/201-csv/120
-Column Stats: Date(TEXT, 40 rows), Opponent(TEXT, 20 unique), Result(TEXT), Score(TEXT), Venue(TEXT)
-Sample Rows:
-  row 1: Date=2005-03-12 | Opponent=Brazil | Result=Win | Score=2-1 | Venue=Home
-  row 2: Date=2005-06-20 | Opponent=Argentina | Result=Loss | Score=0-3 | Venue=Away
-
-Question: What was the score when they played against Argentina at home?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Filter rows where Opponent='Argentina' AND Venue='Home', retrieve Score. Operator: NL2SQL
-2. Output the score value directly. Operator: [FINISH]```
-
-Title: csv/202-csv/88
-Column Stats: Season(TEXT, 25 rows), Episodes(INT, min=8, max=26), Viewers_millions(REAL, min=2.1, max=18.5), Rating(REAL)
-Sample Rows:
-  row 1: Season=Season 1 | Episodes=22 | Viewers_millions=15.3 | Rating=8.2
-
-Question: What is the total number of episodes across all seasons?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Compute SUM of Episodes column. Operator: NL2SQL
-2. Output the total as a number. Operator: [FINISH]```
-
-Title: csv/205-csv/300
-Column Stats: City(TEXT, 100 rows), Population(INT, min=50000, max=8000000), Country(TEXT, 30 unique), Area_km2(REAL)
-Sample Rows:
-  row 1: City=Tokyo | Population=8000000 | Country=Japan | Area_km2=2190.9
-
-Question: Which city has the largest population?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Query for the city with the maximum Population. Operator: NL2SQL
-2. Output the city name. Operator: [FINISH]```
 
 Title: csv/206-csv/410
 Column Stats: Tournament(TEXT, 15 rows), 2004(TEXT), 2005(TEXT), 2006(TEXT), 2007(TEXT), 2008(TEXT), 2009(TEXT)

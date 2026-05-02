@@ -65,19 +65,6 @@ AQP Available: No
 Reasoning Plan: ```1. Query the table for the row where Rank=3 and retrieve the Revenue value. Operator: NL2SQL
 2. Output the numeric value directly as the final answer. Operator: [FINISH]```
 
-Title: Forbes (single-table: data)
-Column Stats: Name(TEXT, 100 unique), Country(TEXT, 20 unique), Revenue(REAL), Employees(INT)
-Sample Rows:
-  row 1: Name=Apple | Country=USA | Revenue=274.5 | Employees=147000
-
-Question: How many companies are from the USA?
-Choices: (none)
-Answer Type: number
-AQP Available: Yes (target=Revenue, conditions=[Country])
-
-Reasoning Plan: ```1. Count rows where Country='USA'. Operator: NL2SQL
-2. Output the count as a number. Operator: [FINISH]```
-
 Title: weather (single-table: data)
 Column Stats: city(TEXT, 50 unique), date(TEXT), temperature(REAL, min=-20, max=45), humidity(REAL, min=10, max=100)
 Sample Rows:

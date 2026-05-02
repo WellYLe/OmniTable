@@ -184,26 +184,32 @@ class QAQP:
                     self.logger.log_message(msg='Judge skipped (tpch benchmark)')
                     judge_result = {'approved': True, 'quality_score': 1.0, 'reason': 'Judge disabled for tpch'}
                 else:
-                    for retry in range(self.MAX_SAMPLE_RETRIES + 1):
-                        judge_result = self.judge.process(sampling_package, question)
-                        self.process_log[f'judge_round_{retry}'] = judge_result
-                        self.logger.log_message(line_limit=cut_log, level='debug',
-                            msg=f'Judge round {retry}: approved={judge_result.get("approved")}, '
-                                f'score={judge_result.get("quality_score")}, '
-                                f'reason={judge_result.get("reason")}')
+                    _total_rows = sampling_package.get('total_rows', 0)
+                    _sampled_rows = len(sampling_package.get('sample_rows') or [])
+                    if _total_rows == 0 or _sampled_rows == 0:
+                        self.logger.log_message(msg='Judge skipped (0 rows — resample would be futile)')
+                        judge_result = {'approved': True, 'quality_score': 1.0, 'reason': 'Skipped: 0 rows'}
+                    else:
+                        for retry in range(self.MAX_SAMPLE_RETRIES + 1):
+                            judge_result = self.judge.process(sampling_package, question)
+                            self.process_log[f'judge_round_{retry}'] = judge_result
+                            self.logger.log_message(line_limit=cut_log, level='debug',
+                                msg=f'Judge round {retry}: approved={judge_result.get("approved")}, '
+                                    f'score={judge_result.get("quality_score")}, '
+                                    f'reason={judge_result.get("reason")}')
 
-                        if judge_result.get('approved', True):
-                            break
+                            if judge_result.get('approved', True):
+                                break
 
-                        if retry < self.MAX_SAMPLE_RETRIES:
-                            self.logger.log_message(msg=f'Judge rejected, re-sampling (retry {retry + 1})...')
-                            suggestion = judge_result.get('suggestion')
-                            sampling_package = self.sampler.resample(sampling_package, suggestion, budget=400)
-                            self.process_log[f'resample_{retry}'] = {
-                                'new_sample_count': len(sampling_package.get('sample_rows', []))
-                            }
-                        else:
-                            self.logger.log_message(msg='Judge still rejected after max retries, proceeding anyway')
+                            if retry < self.MAX_SAMPLE_RETRIES:
+                                self.logger.log_message(msg=f'Judge rejected, re-sampling (retry {retry + 1})...')
+                                suggestion = judge_result.get('suggestion')
+                                sampling_package = self.sampler.resample(sampling_package, suggestion, budget=400)
+                                self.process_log[f'resample_{retry}'] = {
+                                    'new_sample_count': len(sampling_package.get('sample_rows', []))
+                                }
+                            else:
+                                self.logger.log_message(msg='Judge still rejected after max retries, proceeding anyway')
 
             # ========== Phase 3-4: Reasoner → Executor loop ==========
             best_answer = None

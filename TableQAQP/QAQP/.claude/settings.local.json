@@ -15,7 +15,13 @@
       "Bash(xargs grep *)",
       "Bash(w)",
       "Bash(grep -n \"backtick\\\\|`w`\\\\`\\\\|table_name\\\\|schema.*valid\\\\|SQL schema\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/agent/executor.py\")",
-      "Bash(grep -n \"乱码\\\\|\\\\\\\\\\\\\\\\u\\\\|\\\\\\\\\\\\\\\\x\\\\|？？\\\\|â€\\\\|Ã\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04281000.log\")"
+      "Bash(grep -n \"乱码\\\\|\\\\\\\\\\\\\\\\u\\\\|\\\\\\\\\\\\\\\\x\\\\|？？\\\\|â€\\\\|Ã\" \"c:/Users/11326/Desktop/Data agent/TableQAQP/QAQP/4kwiki_qaqp_04281000.log\")",
+      "Bash(sqlite3 *)",
+      "Read(//c/Users/11326/Desktop/Data agent/TableQAQP/aqppp/**)",
+      "Read(//c/Users/11326/Desktop/Data agent/**)",
+      "Bash(awk -F= '{print $NF}')",
+      "Bash(awk 'NR==1{min=$1} NR%100==0{print NR, $1} END{print \"min:\", min, \"last:\", $1}')",
+      "Bash(awk -F= '{sum+=$2; n++} END{print \"avg budget at Hypothesis:\", sum/n, \"n=\", n}')"
     ]
   }
 }

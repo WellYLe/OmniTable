@@ -345,28 +345,43 @@ class QAQPExecutor(Agent):
         """Extract filter conditions from plan text for AQP operators."""
         filters = []
         cond_cols = aqp_artifacts.get('condition_columns', [])
+        date_cols = set(aqp_artifacts.get('date_columns', []))
+
+        def date_str_to_int(s):
+            """Convert 'YYYY-MM-DD' to YYYYMMDD integer, return None on failure."""
+            try:
+                import pandas as pd
+                return float(pd.to_datetime(s).strftime('%Y%m%d'))
+            except Exception:
+                return None
 
         for col in cond_cols:
-            # Look for patterns like "column = 'value'" or "column = value"
-            pattern = rf"{re.escape(col)}\s*=\s*['\"]?([^'\"]+)['\"]?"
-            match = re.search(pattern, plan_text, re.IGNORECASE)
+            is_date = col in date_cols
+
+            # Range: "column BETWEEN X AND Y" (numeric or date string)
+            range_pattern = rf"{re.escape(col)}\s+between\s+'?([^'\s]+)'?\s+and\s+'?([^'\s]+)'?"
+            match = re.search(range_pattern, plan_text, re.IGNORECASE)
+            if match:
+                lb_s, ub_s = match.group(1).strip(), match.group(2).strip()
+                try:
+                    lb = date_str_to_int(lb_s) if is_date else float(lb_s)
+                    ub = date_str_to_int(ub_s) if is_date else float(ub_s)
+                    if lb is not None and ub is not None:
+                        filters.append({'column': col, 'lb': lb, 'ub': ub})
+                        continue
+                except (ValueError, TypeError):
+                    pass
+
+            # Equality: "column = 'value'" or "column = value"
+            eq_pattern = rf"{re.escape(col)}\s*=\s*['\"]?([^'\"]+)['\"]?"
+            match = re.search(eq_pattern, plan_text, re.IGNORECASE)
             if match:
                 val = match.group(1).strip()
                 try:
-                    val_float = float(val)
-                    filters.append({'column': col, 'lb': val_float, 'ub': val_float})
-                except ValueError:
-                    pass
-
-            # Also look for range patterns: "column between X and Y"
-            range_pattern = rf"{re.escape(col)}\s+between\s+([0-9.]+)\s+and\s+([0-9.]+)"
-            match = re.search(range_pattern, plan_text, re.IGNORECASE)
-            if match:
-                try:
-                    lb = float(match.group(1))
-                    ub = float(match.group(2))
-                    filters.append({'column': col, 'lb': lb, 'ub': ub})
-                except ValueError:
+                    v = date_str_to_int(val) if is_date else float(val)
+                    if v is not None:
+                        filters.append({'column': col, 'lb': v, 'ub': v})
+                except (ValueError, TypeError):
                     pass
 
         return filters if filters else None
@@ -719,15 +734,32 @@ class QAQPExecutor(Agent):
                         msg=f'[LLM Request] Caller: Executor.process(NL2Code)\n'
                             f'Query Prompt: {prompt.split(chr(10) + chr(10))[-1][:500]}\nPython:')
 
-                    code_out = self.gpt.query(
-                        prompt.replace('Python:', 'Only Output the Python, DO NOT OUTPUT ENGINEER PLAN or ANYTHING ELSE!\nPython:')
-                    )
+                    _nl2code_prompt = prompt.replace('Python:', 'Only Output the Python, DO NOT OUTPUT ENGINEER PLAN or ANYTHING ELSE!\nPython:')
+                    code_out = self.gpt.query(_nl2code_prompt)
                     self.logger.log_message(line_limit=False, level='debug',
                         msg=f'[LLM Response]\nPython: {code_out}')
                     code = parse_any_string(code_out, code_type='Python')
 
                     _t0_code = time.time()
-                    working_df = self._exe_code(code, working_df, conn=conn)
+                    _nl2code_retry = 0
+                    while True:
+                        try:
+                            working_df = self._exe_code(code, working_df, conn=conn)
+                            break
+                        except Exception as _code_err:
+                            _nl2code_retry += 1
+                            if _nl2code_retry > 2:
+                                raise
+                            _retry_prompt = (
+                                _nl2code_prompt
+                                + f'\n\n# Previous code failed:\n```python\n{code}\n```'
+                                f'\n# Error: {_code_err}'
+                                f'\n# Fix the code and output corrected Python only.\nPython:'
+                            )
+                            self.logger.log_message(level='debug',
+                                msg=f'NL2Code retry {_nl2code_retry}: {_code_err}')
+                            code_out = self.gpt.query(_retry_prompt)
+                            code = parse_any_string(code_out, code_type='Python')
                     operator_timings['code_ms'] += (time.time() - _t0_code) * 1000
 
                     # If NL2Code produced a non-DataFrame (list, scalar, etc.),
@@ -1174,7 +1206,7 @@ class QAQPExecutor(Agent):
             elif any(kw in q_lower for kw in ('how long', 'how far', 'how old', 'how often')):
                 type_hint = '- Output a specific value (e.g. "17 years", "3 times") — NOT True/False\n'
             elif any(kw in q_lower for kw in ('is ', 'are ', 'was ', 'were ', 'did ', 'does ', 'do ')):
-                type_hint = '- This may be a yes/no question: output True or False if applicable\n'
+                type_hint = '- Look for the specific value in the data that answers this question. Only output True/False if the question is purely yes/no with no entity to name.\n'
             else:
                 wants_dict = any(kw in q_lower for kw in ('dict', 'full row', 'entire row'))
                 type_hint = '- Row/dict question: output the full row as a Python dict\n' if wants_dict else '- Other: output the specific field value only, NOT the entire row or dict\n'

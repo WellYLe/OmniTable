@@ -80,33 +80,6 @@ Reasoning Plan: ```1. Compute average revenue for Action movies. Operator: AQP-A
 4. Match the difference against choices A-D. Operator: CHOICE-MATCH
 5. Output the answer. Operator: [FINISH]```
 
-Title: university
-Column Stats: student_id(INT, 32000 rows), department(TEXT, 20 unique), gpa(REAL, min=0.0, max=4.0, mean=3.2)
-Sample Rows:
-  row 1: student_id=1 | department=CS | gpa=3.5
-
-Question: How many students are enrolled in the CS department?
-Choices: A) 4500  B) 3200  C) 5800  D) 2100
-AQP Available: Yes (target=gpa, conditions=[department])
-
-Reasoning Plan: ```1. Count the number of students where department = 'CS'. Operator: NL2SQL
-2. Match the count against choices A-D. Operator: CHOICE-MATCH
-3. Output the answer. Operator: [FINISH]```
-
-Title: cookbook
-Column Stats: recipe_id(INT, 64000 rows), category(TEXT, 15 unique), prep_time(INT, min=5, max=300), calories(REAL, min=50, max=2000)
-Sample Rows:
-  row 1: recipe_id=1 | category=Dessert | prep_time=30 | calories=450
-
-Question: Which recipe category has the highest average calories?
-Choices: A) Dessert  B) Main Course  C) Appetizer  D) Breakfast
-AQP Available: Yes (target=calories, conditions=[category])
-
-Reasoning Plan: ```1. Compute average calories grouped by category. Operator: NL2SQL
-2. Find the category with the highest average. Operator: NL2SQL
-3. Match the category name against choices A-D. Operator: CHOICE-MATCH
-4. Output the answer. Operator: [FINISH]```
-
 Title: student_club (multi-table: member, attendance, event, major)
 Column Stats: member(INT, 200 rows), major_name(TEXT, 15 unique), event_name(TEXT, 30 unique)
 Sample Rows:
@@ -120,33 +93,6 @@ AQP Available: No
 Reasoning Plan: ```1. JOIN member, attendance, event, major tables to find students majoring in Interior Design who attended Community Theater. Operator: NL2SQL
 2. If result is non-empty, answer 'Supported'; otherwise answer 'Unsupported'. Operator: NL2Code
 3. Output the answer directly (no choice matching needed). Operator: [FINISH]```
-
-Title: Forbes (single-table)
-Column Stats: Name(TEXT, 100 rows), Rank(INT), Revenue(REAL, min=1.2, max=500.0), Country(TEXT, 20 unique)
-Sample Rows:
-  row 1: Name=Apple | Rank=1 | Revenue=274.5 | Country=USA
-  row 2: Name=Samsung | Rank=2 | Revenue=200.7 | Country=South Korea
-
-Question: What is the revenue of the company ranked 3rd?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Query the table for the row where Rank=3 and retrieve the Revenue value. Operator: NL2SQL
-2. Output the numeric value directly as the final answer. Operator: [FINISH]```
-
-Title: ING_social (single-table: data)
-Column Stats: author(TEXT, 500 unique), language(TEXT, 10 unique), is_original(BOOL), retweets(INT, min=0, max=9000), favorites(INT)
-Sample Rows:
-  row 1: author=Lavincompae | language=es | is_original=False | retweets=8900 | favorites=120
-  row 2: author=juan prin | language=es | is_original=True | retweets=0 | favorites=5
-
-Question: Is the most favorited author mainly communicating in Spanish?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Find the author with the highest total favorites. Operator: NL2SQL
-2. Count that author's posts per language and find the majority language. Operator: NL2SQL
-3. Compare majority language to 'es'; output exactly 'True' or 'False' (boolean question). Operator: [FINISH]```
 
 Title: ING_social (single-table: data)
 Column Stats: author(TEXT, 500 unique), post_type(TEXT: original/reply/other), retweets(INT), content(TEXT)
@@ -231,7 +177,7 @@ QUERY_FINAL_ANSWER_FORMATTER = """Based on the following table schema and though
 ### Rules
 1. Thoroughly analyze the connection between the query and the thought process, and extract the correct answer.
 2. Output the answer directly without any prefix words or explanations. For example, if the given query is "Which year has the highest average passenger traffic for all airports, and what is the standard deviation of the passenger traffic for that year?" You should only output "2010, 1242692.58", response with additional explanations like "The year with the highest average passenger traffic is 2010, and the standard deviation of the passenger traffic for that year is approximately 1,242,692.58." is forbidden!
-3. If and only if the query is a yes/no fact-checking question, output "1" if the statement is correct, "0" if incorrect. For all other question types, output the actual answer value.
+3. If and only if the query is a yes/no fact-checking question AND the answer type is bool or the question asks to verify a statement (e.g. "is it true that...", "does X have...", "Supported/Unsupported"), output "1" if correct, "0" if incorrect. If the question simply asks "did X win?" or "was X the winner?" where the expected answer is a name or "yes"/"no" string, output the actual answer value (e.g. "yes", "no", or the entity name) — do NOT convert to 1/0.
 4. If the thought process contains multiple choice options (e.g. A) 1  B) 2  C) 3  D) 0), output ONLY the choice letter (A, B, C, or D), not the value.
 5. If the query asks for a difference, duration, or "how many years/days/months", output the computed numeric result (e.g. "3 years"), NOT the raw field values (e.g. NOT "1936–1939").
 5b. If the query involves special characters, Unicode symbols, or HTML entities (e.g. ♦ vs diams), match by the exact string present in the data — do not convert between representations.

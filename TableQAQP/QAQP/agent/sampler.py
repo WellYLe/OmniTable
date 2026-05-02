@@ -121,8 +121,20 @@ class QAQPSampler(Agent):
                 stats[col_name] = {'type': col_type, 'error': str(e)}
         return stats
 
+    def _analyze_question_cache_path(self, question, schema_str):
+        key = hashlib.md5(f'{question}|{schema_str}'.encode()).hexdigest()[:12]
+        cache_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '.analysis_cache')
+        os.makedirs(cache_dir, exist_ok=True)
+        return os.path.join(cache_dir, f'{key}.json')
+
     def _analyze_question(self, question, schema_str):
         """Use LLM to analyze the question type and relevant columns."""
+        cache_path = self._analyze_question_cache_path(question, schema_str)
+        if os.path.exists(cache_path):
+            with open(cache_path, 'r', encoding='utf-8') as f:
+                self.logger.log_message(msg=f'Analysis loaded from cache: {cache_path}')
+                return json.load(f)
+
         prompt = DEMO_SAMPLER + '\n\n' + QUERY_SAMPLER.format(
             schema=schema_str,
             question=question,
@@ -135,6 +147,8 @@ class QAQPSampler(Agent):
             msg=f'[LLM Response]\nSampler Analysis: {raw}')
         try:
             result = json.loads(self._strip_json(raw))
+            with open(cache_path, 'w', encoding='utf-8') as f:
+                json.dump(result, f)
             return result
         except Exception:
             return {
@@ -264,7 +278,7 @@ class QAQPSampler(Agent):
             return 10_000
 
     @staticmethod
-    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols):
+    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None):
         key = f'{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
         h = hashlib.md5(key.encode()).hexdigest()[:12]
         cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
@@ -350,7 +364,8 @@ class QAQPSampler(Agent):
                 agg_cols_in_expr = _re.findall(r'\b([a-zA-Z_]\w*)\b', agg_col) if agg_col else []
                 col_check = agg_col in col_names or any(c in col_names for c in agg_cols_in_expr)
                 if agg_col and col_check:
-                    cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols)
+                    filter_hint = question_analysis.get('filter_hint')
+                    cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols, filter_hint)
                     if os.path.exists(cache_path):
                         with open(cache_path, 'rb') as f:
                             aqp_artifacts = pickle.load(f)
@@ -358,7 +373,7 @@ class QAQPSampler(Agent):
                     else:
                         aqp_artifacts = AQPOperators.build_artifacts(
                             conn, main_table, agg_col, cond_cols, sample_rate=0.1,
-                            max_sample_rows=aqp_max_rows
+                            max_sample_rows=aqp_max_rows, filter_hint=filter_hint
                         )
                         if aqp_artifacts:
                             with open(cache_path, 'wb') as f:
@@ -458,9 +473,11 @@ class QAQPSampler(Agent):
             cond_cols = question_analysis.get('filter_columns', [])
             col_names = [c[0] for c in columns]
             if agg_col and agg_col in col_names:
+                filter_hint = question_analysis.get('filter_hint')
                 new_rate = min(0.2, budget / max(sampling_package.get('row_count', 1), 1))
                 aqp_artifacts = AQPOperators.build_artifacts(
-                    conn, table_name, agg_col, cond_cols, sample_rate=new_rate
+                    conn, table_name, agg_col, cond_cols, sample_rate=new_rate,
+                    filter_hint=filter_hint
                 )
                 if aqp_artifacts:
                     sampling_package['aqp_artifacts'] = aqp_artifacts

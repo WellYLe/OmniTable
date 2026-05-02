@@ -37,19 +37,6 @@ AQP Available: No
 Reasoning Plan: ```1. Query the table for the row where AvgScrWrite=525.0 AND sname='Casa Grande High', retrieve the cds value. Operator: NL2SQL
 2. Output the cds value directly as the final answer. Operator: [FINISH]```
 
-Title: patient_lab (single-table)
-Column Stats: ID(REAL, 16000 rows), Examination(TEXT, 50 unique), Result(REAL, min=0, max=5000)
-Sample Rows:
-  row 1: ID=3258820.0 | Examination=aCL IgM | Result=30.5
-  row 2: ID=1945620.0 | Examination=aCL IgM | Result=28.7
-
-Question: What are the IDs of patients whose anti-Cardiolipin antibody (IgM) concentration is greater than or equal to 26.15?
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Query the table for rows where Examination matches anti-Cardiolipin IgM and Result >= 26.15, retrieve the ID column. Operator: NL2SQL
-2. Output the matching IDs as a Python list literal. Operator: [FINISH]```
-
 Title: football_player (single-table)
 Column Stats: player_name(TEXT, 32000 rows), attacking_work_rate(TEXT, 3 unique), overall_rating(REAL)
 Sample Rows:
@@ -61,18 +48,6 @@ AQP Available: No
 
 Reasoning Plan: ```1. Query the table for the row where player_name='Franco Zennaro' and check if attacking_work_rate is NOT NULL. Operator: NL2SQL
 2. If the result is non-empty (value exists and is not NULL), output 'Supported'; otherwise output 'Unsupported'. Operator: [FINISH]```
-
-Title: beer (single-table)
-Column Stats: id(INT, 16000 rows), brewery_id(INT), abv(REAL), name(TEXT, 16000 unique), style(TEXT, 100 unique)
-Sample Rows:
-  row 1: id=1096 | brewery_id=467 | abv=NULL | name=Tampa Pale Ale | style=American Pale Ale
-
-Question: The beer named 'Tampa Pale Ale' is brewed by brewery 467 and has an ABV of NaN. Output the full row as a Python dict if it exists; otherwise output 'Unsupported'.
-Choices: (none)
-AQP Available: No
-
-Reasoning Plan: ```1. Query the table for the row where name='Tampa Pale Ale'. Operator: NL2SQL
-2. If the row exists, output it as a Python dict; otherwise output 'Unsupported'. Operator: [FINISH]```
 
 Title: student_club (multi-table: member, attendance, event, major)
 Column Stats: member(INT, 200 rows), major_name(TEXT, 15 unique), event_name(TEXT, 30 unique)

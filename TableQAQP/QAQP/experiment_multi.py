@@ -337,6 +337,14 @@ def check_correct(pred, gold, answer_type='choice'):
     gold may be a list (LTB / DataBench); we accept if pred matches ANY element.
     """
     if isinstance(gold, list):
+        # First try matching pred as a list against the whole gold list
+        if len(gold) > 1:
+            pred_list = _parse_list_answer(pred)
+            if pred_list is None:
+                pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
+            gold_strs = [str(g) for g in gold]
+            if sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_strs):
+                return True
         return any(check_correct(pred, g, answer_type) for g in gold)
     pred_n = normalize_answer(pred)
     gold_n = normalize_answer(gold)
@@ -511,6 +519,9 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
             'attempt_errors': attempt_errors,
             'qtype': task.get('qtype', ''),
             'elapsed_seconds': process_log.get('elapsed_seconds'),
+            'total_rounds': process_log.get('total_rounds'),
+            'input_tokens': usage.get('total_prompt_tokens', 0),
+            'output_tokens': usage.get('total_completion_tokens', 0),
             'usage': usage,
             # AQP path detail
             'aqp_path': {
@@ -537,10 +548,14 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
     qtype_stats = {}
     for r in results:
         qt = r.get('qtype') or 'all'
-        qtype_stats.setdefault(qt, {'correct': 0, 'total': 0})
+        qtype_stats.setdefault(qt, {'correct': 0, 'total': 0, 'elapsed': 0.0, 'input_tokens': 0, 'output_tokens': 0, 'rounds': 0})
         qtype_stats[qt]['total'] += 1
         if r['correct']:
             qtype_stats[qt]['correct'] += 1
+        qtype_stats[qt]['elapsed'] += r.get('elapsed_seconds') or 0
+        qtype_stats[qt]['input_tokens'] += r.get('input_tokens') or 0
+        qtype_stats[qt]['output_tokens'] += r.get('output_tokens') or 0
+        qtype_stats[qt]['rounds'] += r.get('total_rounds') or 0
 
     overall_acc = correct / total if total > 0 else 0
     valid_total = total - errors
@@ -561,8 +576,19 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         '## Per Question-Type Breakdown',
     ]
     for qt, s in sorted(qtype_stats.items()):
-        acc = s['correct'] / s['total'] if s['total'] > 0 else 0
-        summary_lines.append(f'- {qt}: {s["correct"]}/{s["total"]} = {acc:.2%}')
+        n = s['total']
+        acc = s['correct'] / n if n > 0 else 0
+        avg_elapsed = s['elapsed'] / n if n > 0 else 0
+        avg_in = s['input_tokens'] / n if n > 0 else 0
+        avg_out = s['output_tokens'] / n if n > 0 else 0
+        avg_rounds = s['rounds'] / n if n > 0 else 0
+        summary_lines.append(
+            f'- {qt}: {s["correct"]}/{n} = {acc:.2%}'
+            f'  |  avg_time={avg_elapsed:.1f}s'
+            f'  avg_input_tok={avg_in:.0f}'
+            f'  avg_output_tok={avg_out:.0f}'
+            f'  avg_rounds={avg_rounds:.1f}'
+        )
 
     # ── Token & timing summary ──
     agg_usage = {

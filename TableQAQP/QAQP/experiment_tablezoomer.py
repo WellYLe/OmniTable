@@ -361,15 +361,21 @@ def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=
         qtype = q.get('question_type', 'unknown')
         answer_type = 'list' if qtype.upper() == 'BCF' else 'free_form'
 
+        # Parse table format from db_path suffix (e.g. "..._INI" → "INI", else "CSV")
+        db_path_str = q.get('db_path', '')
+        _fmt_match = re.search(r'_(Markdown|HTML|JSON|LaTeX|SQL|XML|CSV|INI)$', db_path_str, re.IGNORECASE)
+        table_format = _fmt_match.group(1).upper() if _fmt_match else 'CSV'
+
         tasks.append({
-            'task_id':     f'LTB-{q["question_id"]}',
-            'question':    q['question'],
-            'answer':      q['answer'],
-            'answer_type': answer_type,
-            'csv_path':    csv_name,
-            'dataset_id':  q['db_id'],
-            'benchmark':   'ltb',
-            'qtype':       qtype,
+            'task_id':      f'LTB-{q["question_id"]}',
+            'question':     q['question'],
+            'answer':       q['answer'],
+            'answer_type':  answer_type,
+            'csv_path':     csv_name,
+            'dataset_id':   q['db_id'],
+            'benchmark':    'ltb',
+            'qtype':        qtype,
+            'table_format': table_format,
         })
         if limit and len(tasks) >= limit:
             break
@@ -512,6 +518,8 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         pred = None
         elapsed = 0
         attempt_errors = []
+        log_item = None
+        _in_tok = _out_tok = -1
 
         # For multiple-choice tasks, append options to the question
         choices = task.get('choices')
@@ -521,6 +529,15 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
             query = f'{question}\nOptions: {choice_str}\nAnswer with the option letter only (A/B/C/D).'
 
         try:
+            # Snapshot cost_manager before call to compute per-case token delta
+            try:
+                from metagpt.context import Context
+                _ctx = Context()
+                _tok_before = (_ctx.cost_manager.total_prompt_tokens,
+                               _ctx.cost_manager.total_completion_tokens)
+            except Exception:
+                _tok_before = None
+
             t0 = time.time()
             if vote and vote_k > 1:
                 response, log_item = pipe.simple_voting(
@@ -529,6 +546,16 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
                 response, log_item = pipe.execute_qa(
                     query, csv_path, table_desc_file)
             elapsed = time.time() - t0
+
+            if _tok_before is not None:
+                try:
+                    _ctx2 = Context()
+                    _in_tok  = _ctx2.cost_manager.total_prompt_tokens     - _tok_before[0]
+                    _out_tok = _ctx2.cost_manager.total_completion_tokens  - _tok_before[1]
+                except Exception:
+                    _in_tok = _out_tok = -1
+            else:
+                _in_tok = _out_tok = -1
 
             # Post-process answer
             try:
@@ -553,6 +580,8 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
             correct += 1
         total += 1
 
+        n_rounds = len(log_item.get('code_prompt', [])) if log_item else -1
+
         record = {
             'task_id':        task_id,
             'dataset_id':     ds_id,
@@ -562,7 +591,12 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
             'pred_raw':       response if 'response' in dir() else '',
             'correct':        is_correct,
             'answer_type':    answer_type,
+            'qtype':          task.get('qtype', ''),
+            'table_format':   task.get('table_format', ''),
             'elapsed_seconds': round(elapsed, 2),
+            'n_rounds':       n_rounds,
+            'input_tokens':   _in_tok,
+            'output_tokens':  _out_tok,
             'attempt_errors': attempt_errors,
         }
         results.append(record)
@@ -578,19 +612,32 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
     # ---------------------------------------------------------------------------
     # Summary
     # ---------------------------------------------------------------------------
-    type_stats = {}
-    for r in results:
-        at = r['answer_type']
-        type_stats.setdefault(at, {'correct': 0, 'total': 0})
-        type_stats[at]['total'] += 1
-        if r['correct']:
-            type_stats[at]['correct'] += 1
+    def _acc_stats(records, key):
+        stats = {}
+        for r in records:
+            v = r.get(key, '') or 'unknown'
+            stats.setdefault(v, {'correct': 0, 'total': 0})
+            stats[v]['total'] += 1
+            if r['correct']:
+                stats[v]['correct'] += 1
+        return stats
+
+    type_stats   = _acc_stats(results, 'answer_type')
+    qtype_stats  = _acc_stats(results, 'qtype')
+    format_stats = _acc_stats(results, 'table_format')
 
     overall_acc = correct / total if total > 0 else 0
     valid_total = total - errors
     valid_acc = correct / valid_total if valid_total > 0 else 0
 
-    total_time = sum(r['elapsed_seconds'] for r in results)
+    total_time   = sum(r['elapsed_seconds'] for r in results)
+    avg_time     = total_time / total if total > 0 else 0
+    valid_rounds = [r['n_rounds'] for r in results if r.get('n_rounds', -1) >= 0]
+    avg_rounds   = sum(valid_rounds) / len(valid_rounds) if valid_rounds else 0
+    valid_in     = [r['input_tokens']  for r in results if r.get('input_tokens',  -1) >= 0]
+    valid_out    = [r['output_tokens'] for r in results if r.get('output_tokens', -1) >= 0]
+    avg_in_tok   = sum(valid_in)  / len(valid_in)  if valid_in  else -1
+    avg_out_tok  = sum(valid_out) / len(valid_out) if valid_out else -1
 
     lines = [
         f'# TableZoomer Experiment — {benchmark}',
@@ -604,13 +651,44 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
         f'- Errors (no pred): {errors}',
         f'- Overall accuracy: {overall_acc:.2%}',
         f'- Valid accuracy (excl. errors): {valid_acc:.2%}',
-        f'- Total elapsed: {total_time:.1f}s',
+        f'- Total elapsed: {total_time:.1f}s  avg: {avg_time:.1f}s/case',
+        f'- Avg reasoning rounds: {avg_rounds:.2f}',
+        f'- Avg input tokens: {avg_in_tok:.0f}  avg output tokens: {avg_out_tok:.0f}',
         '',
         '## Per Answer-Type Breakdown',
     ]
     for at, s in sorted(type_stats.items()):
         acc = s['correct'] / s['total'] if s['total'] > 0 else 0
         lines.append(f'- {at}: {s["correct"]}/{s["total"]} = {acc:.2%}')
+
+    # Per question-type breakdown (EM/BCF/FCM/FR/EKF/INI)
+    if any(r.get('qtype') for r in results):
+        lines.extend(['', '## Per Question-Type Breakdown (EM/BCF/FCM/FR/EKF/INI)'])
+        for qt, s in sorted(qtype_stats.items()):
+            acc = s['correct'] / s['total'] if s['total'] > 0 else 0
+            lines.append(f'- {qt}: {s["correct"]}/{s["total"]} = {acc:.2%}')
+
+    # Per table-format breakdown (Markdown/HTML/JSON/LaTeX/SQL/XML/CSV/INI)
+    if any(r.get('table_format') for r in results):
+        lines.extend(['', '## Per Table-Format Breakdown'])
+        for fmt, s in sorted(format_stats.items()):
+            acc = s['correct'] / s['total'] if s['total'] > 0 else 0
+            lines.append(f'- {fmt}: {s["correct"]}/{s["total"]} = {acc:.2%}')
+
+    # Per-case detail (only for ltb)
+    if benchmark == 'ltb':
+        lines.extend(['', '## Per-Case Detail'])
+        lines.append('| task_id | qtype | format | correct | rounds | in_tok | out_tok | elapsed_s |')
+        lines.append('|---------|-------|--------|---------|--------|--------|---------|-----------|')
+        for r in results:
+            lines.append(
+                f'| {r["task_id"]} | {r.get("qtype","")} | {r.get("table_format","")} '
+                f'| {"Y" if r["correct"] else "N"} '
+                f'| {r.get("n_rounds",-1)} '
+                f'| {r.get("input_tokens",-1)} '
+                f'| {r.get("output_tokens",-1)} '
+                f'| {r["elapsed_seconds"]} |'
+            )
 
     # Per dataset breakdown
     ds_stats = {}

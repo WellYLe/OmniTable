@@ -35,21 +35,16 @@ class AQPOperators:
 
     @staticmethod
     def build_artifacts(conn_or_df, table_name, target_col, condition_cols=None,
-                        sample_rate=0.1, max_sample_rows=50000):
+                        sample_rate=0.1, max_sample_rows=200000, filter_hint=None):
         """
         Build AQP artifacts from a SQLite connection or DataFrame.
-
-        Returns dict with: matrix, small_matrix, mtl_points, mtl_res,
-        sample_rate, sample_row_num, target_column, condition_columns.
-        Returns None if building fails.
+        Samples from the full table; filter_hint is unused (conditions handled by AQP engine).
         """
         if not AQPP_AVAILABLE:
             return None
 
         condition_cols = condition_cols or []
 
-        # Load data
-        # target_col may be an expression (e.g. "a*b"); use alias __target__ in that case
         is_expr = any(op in target_col for op in ('*', '+', '-', '/'))
         target_alias = '__target__' if is_expr else target_col
 
@@ -61,6 +56,7 @@ class AQPOperators:
                     df[target_alias] = df.eval(target_col)
                 except Exception:
                     return None
+            full_table_rows = None
         else:
             if is_expr:
                 target_sql = f'{target_col} AS "{target_alias}"'
@@ -69,9 +65,25 @@ class AQPOperators:
             cond_sql = ', '.join([f'"{c}"' for c in condition_cols])
             cols_sql = target_sql + (f', {cond_sql}' if cond_sql else '')
             try:
-                df = pd.read_sql(f'SELECT {cols_sql} FROM "{table_name}"', conn_or_df)
+                total_count_row = pd.read_sql(f'SELECT COUNT(*) as cnt FROM "{table_name}"', conn_or_df)
+                full_table_rows = int(total_count_row['cnt'].iloc[0])
             except Exception:
-                return None
+                full_table_rows = None
+            # Adaptive sample size: 1% of table, min 10000, max max_sample_rows
+            if full_table_rows:
+                n_sample = min(max_sample_rows, max(10000, int(full_table_rows * 0.01)))
+                try:
+                    df = pd.read_sql(
+                        f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {n_sample}',
+                        conn_or_df
+                    )
+                except Exception:
+                    return None
+            else:
+                try:
+                    df = pd.read_sql(f'SELECT {cols_sql} FROM "{table_name}"', conn_or_df)
+                except Exception:
+                    return None
 
         # Convert to numeric
         if target_alias not in df.columns:
@@ -79,24 +91,28 @@ class AQPOperators:
         working = pd.DataFrame()
         working[target_alias] = pd.to_numeric(df[target_alias], errors='coerce')
         valid_cond_cols = []
+        date_cols = set()  # track which cols were converted from date strings
         for c in condition_cols:
             if c in df.columns and c != target_alias:
                 series = pd.to_numeric(df[c], errors='coerce')
                 if series.notna().sum() > 1:
                     working[c] = series
                     valid_cond_cols.append(c)
+                else:
+                    # Try date string → YYYYMMDD integer
+                    date_series = pd.to_datetime(df[c], errors='coerce')
+                    if date_series.notna().sum() > 1:
+                        working[c] = date_series.dt.strftime('%Y%m%d').astype(float)
+                        valid_cond_cols.append(c)
+                        date_cols.add(c)
 
         working = working.dropna().reset_index(drop=True)
         if len(working) <= 1:
             return None
 
-        # Sample if too large
-        total_rows = len(working)
-        if total_rows > max_sample_rows:
-            working = working.sample(n=max_sample_rows, random_state=42).reset_index(drop=True)
-            effective_rate = max_sample_rows / total_rows
-        else:
-            effective_rate = 1.0  # full data, no scaling needed
+        # effective_rate = sampled rows / full table rows
+        scale_base = full_table_rows if (not isinstance(conn_or_df, pd.DataFrame) and full_table_rows) else len(working)
+        effective_rate = len(working) / scale_base if scale_base else 1.0
 
         # Build column-major matrix
         matrix = [working[target_alias].astype(float).tolist()]
@@ -130,9 +146,10 @@ class AQPOperators:
             'target_column': target_alias,
             'target_expr': target_col,
             'condition_columns': valid_cond_cols,
+            'date_columns': list(date_cols),
             'sample_rate': max(1e-8, float(effective_rate)),
             'sample_row_num': len(working),
-            'total_rows': total_rows,
+            'total_rows': scale_base,
         }
 
     @staticmethod
