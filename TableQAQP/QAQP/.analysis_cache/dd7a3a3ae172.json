@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["price"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple MAX aggregation on the price column with no filters. The highest price can be found directly via SQL without sampling. No AQP needed."}

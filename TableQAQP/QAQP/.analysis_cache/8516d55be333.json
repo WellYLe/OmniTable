@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": ["id"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": true, "sampling_strategy": "uniform_sample", "explanation": "This is a simple COUNT of all rows in the table. No filtering is needed. Uniform sampling is sufficient to estimate the total number of reviews via AQP with a confidence interval."}

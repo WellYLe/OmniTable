@@ -4,14 +4,14 @@ Notes on answer format:
 - LongTableBench answers are always free-form (no multiple-choice).
 - Output format depends on the question:
   * Single value → output the value directly (string or number)
-  * Multiple values → output a Python list literal, e.g. ['val1', 'val2']
-  * Fact verification → output exactly 'Supported' or 'Unsupported'
+  * Multiple values → output a Python list literal of ONLY the values satisfying the condition, e.g. ['val1', 'val2'] — do NOT return the entire column
+  * Fact verification → output exactly 'Supported' if query returns non-empty non-NULL rows, 'Unsupported' if empty or all NULL
   * Full row output → output a Python dict literal, e.g. {"col1": "val1", "col2": 2}
 - For multi-table questions, use NL2SQL with JOIN across the actual table names (not 'w').
 - For single-table questions, the SQL table name is 'w'.
 - NEVER add explanation text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH — there are no choices in LongTableBench.
-- PREFER using NL2SQL over NL2Code whenever possible. For list results, use SQL to get the column, then directly output the values in [FINISH] — do NOT use NL2Code just to convert a DataFrame column to a list.
+- PREFER using NL2SQL over NL2Code whenever possible. For list results, use SQL with a WHERE clause to filter rows, then directly output the matching values in [FINISH] — do NOT use NL2Code just to convert a DataFrame column to a list.
 - Keep plans SHORT: most questions need only 1-2 steps (one NL2SQL + [FINISH]).
 
 Available operators:

@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["player_name", "height"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a row matching question to find players with the minimum height. With only 82 rows, a full scan is trivial and exact. No sampling or AQP needed."}

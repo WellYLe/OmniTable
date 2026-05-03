@@ -1,0 +1,1 @@
+{"question_type": "frequency", "relevant_columns": ["Lift Type"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a frequency count question requiring the top 3 most common lift types. With only 3000 rows, a full scan is efficient and accurate. No sampling or AQP needed."}

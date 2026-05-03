@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": [], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple COUNT of all rows in the dataset. Since the table has only 1012 rows, a full scan is efficient and exact. No sampling or AQP is needed."}

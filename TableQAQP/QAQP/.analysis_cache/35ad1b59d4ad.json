@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["birth_date"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 1 row, so no sampling is needed. A full scan will retrieve the single row's birth date directly."}

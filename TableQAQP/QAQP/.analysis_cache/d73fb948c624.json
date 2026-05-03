@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["county"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a fact-checking question requiring exact row retrieval. The table has only 618 rows, so a full scan is trivial and ensures accuracy. No sampling or AQP is needed."}

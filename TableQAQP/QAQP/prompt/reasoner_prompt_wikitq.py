@@ -19,10 +19,16 @@ Notes on answer format:
 - "previous/next/before/after ROW" questions: the table has a physical row order. Use NL2Code with df.index to find the row matching the anchor value, then return df.iloc[idx-1] or df.iloc[idx+1]. Do NOT use SQL subqueries with rowid for this — they are unreliable.
 - "first/last" questions: clarify whether it means first in table order (use df.iloc[0]) or first by a date/value column (use ORDER BY col ASC/DESC LIMIT 1). Read the sample rows to decide.
 - COUNT questions: if COUNT returns 0, it likely means the WHERE condition is wrong. Use LOWER() and LIKE instead of exact match, or use NL2Code to filter with Python string contains.
+- COUNT semantics: first identify the table grain. Use COUNT(*) for rows/records/items/occurrences that satisfy a condition. Use COUNT(DISTINCT column) only when the question explicitly asks for different/unique values or for distinct entities rather than occurrences. For column-wise counts, count non-empty cells/rows per relevant column, not distinct cell values.
 - **Empty result fallback**: if all SQL/Code attempts return empty, plan a final NL2Code step to scan df text columns for keywords from the question and return the best match. Never leave the answer empty.
 - Questions asking for a name/text but returning a number: always output the text value from the relevant column, not the row index or count.
 - "which is greater/more/longer/larger": compare two specific values and output the NAME of the winner, not the numeric value itself.
 - Name/entity questions ("who", "which person", "what is the name of"): the answer must be a text/name value. Plan to SELECT the text column, not a numeric column (id, rank, number).
+- **CRITICAL Schema Linking (two-step grounding)**: Before writing any SQL step in the plan, explicitly state: "Filter column: <col>, Answer column: <col>". These are almost always DIFFERENT columns. Example: "Who won X?" → Filter column: X-related col, Answer column: Name col. Never plan to SELECT the same column you filter on.
+- **Row-level lookup**: When the question asks for a value given a condition on another column, the plan must say: WHERE on condition column, SELECT the answer column — never select the condition column itself.
+- **Aggregation direction**: For "most/highest/largest" → ORDER BY metric_col DESC LIMIT 1; for "least/lowest/smallest" → ORDER BY metric_col ASC LIMIT 1. The sort column must match the question metric exactly.
+- **COUNT boundary**: For "how many X satisfy condition Y", double-check whether the boundary is strict (>) or inclusive (>=). Off-by-one is common — if the question says "at least N" or "more than N", use >= or > accordingly. When unsure, use NL2Code to count with explicit Python comparison.
+- **REFLECT before [FINISH]**: Before finalizing, verify: (1) answer type matches question ("who/name" → text, "how many" → number); (2) if result is a number but question asks for a name, the wrong column was selected — re-plan; (3) if COUNT=0, the WHERE condition likely failed — plan a retry with LOWER()+LIKE or NL2Code.
 
 Available operators:
 - NL2SQL: Generate and execute SQL on the database (table name is 'w')
@@ -129,6 +135,10 @@ Reasoning Plan: ```1. Use NL2Code: filter df where LOWER(Category) contains 'liv
 
 
 DEMO_MODIFY_REASONER_WIKITQ = """You are an agent to revise the reasoning plan based on execution feedback.
+
+Revision rules:
+- Preserve COUNT semantics when revising: COUNT(*) for rows/records/items/occurrences; COUNT(DISTINCT column) only for explicitly different/unique values or distinct entities. For column-wise counts, count non-empty cells/rows per relevant column.
+- If feedback says a date comparison returned the wrong side of a boundary, revise toward normalized date parsing/comparison instead of raw string comparison.
 
 Demonstrations:
 

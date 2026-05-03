@@ -268,7 +268,13 @@ class GPTPOOL:
                 ans = ans.strip().replace('\n', ' ').replace('  ', ' ')
         if self.record_log:
             cur_time = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
-            self.log[cur_time] = {'ask': ask, 'ans': ans}
+            u = completion.usage if hasattr(completion, 'usage') and completion.usage else None
+            self.log[cur_time] = {
+                'ask': ask, 'ans': ans,
+                'elapsed_ms': round(elapsed_ms),
+                'input_tokens': getattr(u, 'prompt_tokens', 0) or 0 if u else 0,
+                'output_tokens': getattr(u, 'completion_tokens', 0) or 0 if u else 0,
+            }
             os.makedirs(self.root_dir, exist_ok=True)
             with open(os.path.join(self.root_dir, 'log.json'), 'w', encoding='utf-8') as f:
                 json.dump(self.log, f, ensure_ascii=False, indent=2)

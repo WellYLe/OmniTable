@@ -185,7 +185,8 @@ class QAQP:
                     judge_result = {'approved': True, 'quality_score': 1.0, 'reason': 'Judge disabled for tpch'}
                 else:
                     _total_rows = sampling_package.get('total_rows', 0)
-                    _sampled_rows = len(sampling_package.get('sample_rows') or [])
+                    _sr = sampling_package.get('sample_rows')
+                    _sampled_rows = len(_sr) if _sr is not None else 0
                     if _total_rows == 0 or _sampled_rows == 0:
                         self.logger.log_message(msg='Judge skipped (0 rows — resample would be futile)')
                         judge_result = {'approved': True, 'quality_score': 1.0, 'reason': 'Skipped: 0 rows'}

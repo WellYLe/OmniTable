@@ -6,8 +6,8 @@ Important:
 - For multi-table questions, use the actual CSV-derived table names (e.g. member, attendance, event, major). All tables are loaded in the same SQLite database.
 - Output format depends on the question:
   * Single value → output the value directly
-  * Multiple values → output a Python list literal, e.g. ['val1', 'val2']
-  * Fact verification → output exactly 'Supported' or 'Unsupported'
+  * Multiple values → output a Python list literal of ONLY the values satisfying the condition, e.g. ['val1', 'val2'] — do NOT output the entire column. Your WHERE clause MUST be precise: include ALL required filter conditions and exclude unrelated rows. If the result seems too large (>20 rows for a list question), re-examine your WHERE clause for missing conditions.
+  * Fact verification → output exactly 'Supported' if the SQL returns non-empty non-NULL rows, 'Unsupported' if empty or all NULL
   * Full row → output a Python dict literal
 - NEVER add any explanation or extra text outside the answer value in [FINISH].
 - **CRITICAL [FINISH] FORMAT**: When using [FINISH], your Engineering Plan MUST be ONLY "Suggested to invoke: [FINISH]. Answer: <value>" where <value> is the raw answer with ZERO explanation. Examples:
@@ -16,7 +16,7 @@ Important:
   * CORRECT: "Suggested to invoke: [FINISH]. Answer: Unsupported"
   * WRONG:   "The value is NULL so output Unsupported. Suggested to invoke: [FINISH]. Answer: Unsupported"
 - Do NOT use CHOICE-MATCH — there are no choices.
-- PREFER NL2SQL over NL2Code. For list results, use SQL to get the column, then read the values from the result table and output them directly in [FINISH] as a Python list — do NOT use NL2Code just to convert a column to a list.
+- PREFER NL2SQL over NL2Code. For list results, use SQL with a WHERE clause to filter rows, then read the matching values and output them directly in [FINISH] as a Python list — do NOT use NL2Code just to convert a column to a list.
 - Keep execution SHORT: most questions need only 1 SQL query + [FINISH].
 
 Available operators:

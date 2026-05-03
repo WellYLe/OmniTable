@@ -18,14 +18,19 @@ Important:
 - Do NOT use CHOICE-MATCH — there are no choices.
 - **CRITICAL SQL COLUMN NAMES**: ALWAYS wrap ALL column names in backticks in SQL, especially columns containing special characters like `/`, spaces, `(`, `)`, `-`. Example: `town/village`, `launch date`, `no.`. Never reference column names without backticks.
 - Special characters in WHERE: use LOWER() and LIKE for fuzzy matching when values may contain slashes, Unicode, or special chars (e.g. WHERE LOWER(col) LIKE '%keyword%').
+- Date comparisons on TEXT columns: never compare raw MM/DD/YY, M/D/YY, or month-name strings lexicographically. Normalize both sides before WHERE/ORDER BY with strftime('%Y%m%d', date_value); clean doubled slashes first when needed. If SQL date parsing is unclear, switch to NL2Code and use pd.to_datetime.
 - Duration/age questions ("how many years/days", "how long", "difference in ... between"): use NL2Code to compute the numeric difference and output with unit (e.g. "3 years"), NOT raw field values.
 - Multi-value questions: retrieve ALL rows without LIMIT, output as Python list ['a', 'b', 'c'].
 - **CRITICAL for multi-answer questions** ("which countries", "list all", "what are the names of", "who are"): NEVER use LIMIT 1 or LIMIT N. SELECT ALL matching rows, then output as a complete Python list with ALL items.
 - "previous/next/before/after ROW" questions: use NL2Code with df.index — find the row where col==anchor_value, then return df.iloc[idx-1] or df.iloc[idx+1]. Do NOT use SQL rowid subqueries.
 - "first/last" questions: use df.iloc[0] for first row in table order, or ORDER BY col ASC/DESC LIMIT 1 for first by value. Check sample rows to decide which applies.
 - COUNT returns 0: the WHERE condition is too strict. Retry with LOWER(col) LIKE '%value%' or use NL2Code with str.contains().
+- COUNT semantics: use COUNT(*) for matching rows/records/items. Use COUNT(DISTINCT column) only when the question asks for different/unique values or truly distinct entities.
 - **Empty result fallback**: If SQL returns empty and NL2Code also fails, use NL2Code to scan ALL rows of df for the most relevant value: search each text column for keywords from the question, return the best matching cell value. Never output an empty answer.
 - Output the text/name value, not the row index or count, when the question asks for a name.
+- **CRITICAL Schema Linking**: Before writing SQL, explicitly identify: Filter column (WHERE) vs Answer column (SELECT) — they are DIFFERENT. Never SELECT the column you filter on.
+- **COUNT boundary (off-by-one)**: Check whether the condition is strict (>) or inclusive (>=). "More than N" → use >N; "at least N" / "N or more" → use >=N. When boundary is ambiguous, use NL2Code with explicit Python comparison to avoid SQL off-by-one.
+- **Numeric computation**: For age/duration/difference questions, use NL2Code. Parse both values with pd.to_numeric or pd.to_datetime, compute the difference, and output with unit. Never subtract raw string values.
 - **Name/entity questions** ("who", "which person", "what is the name of", "name of"): ALWAYS SELECT the text/name column, NEVER a numeric column (id, rank, number, count). If you accidentally get a number, re-query selecting the correct text column.
 - **"which is greater/more/longer/larger"**: compare the two values and output the NAME of the winner, not the numeric value itself.
 

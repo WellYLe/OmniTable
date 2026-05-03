@@ -19,6 +19,8 @@ import time
 import traceback
 from datetime import datetime
 
+from benchmarks.answer_matcher import check_ltb_correct
+
 try:
     from tqdm import tqdm
 except ImportError:
@@ -363,6 +365,8 @@ def run_experiment(
             is_correct = check_correct_wikitq(pred, gold)
         elif benchmark == "wikitq4k":
             is_correct = check_correct_wikitq(pred, gold)
+        elif benchmark in ("ltb", "longtablebench"):
+            is_correct = check_ltb_correct(pred, gold, answer_type)
         else:
             is_correct = check_correct(pred, gold, answer_type)
 
@@ -602,4 +606,3 @@ if __name__ == "__main__":
         dag_attempts=args.dag_attempts,
         llm_model=args.llm_model,
     )
-

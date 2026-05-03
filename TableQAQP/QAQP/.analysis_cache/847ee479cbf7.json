@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["Name", "Region"], "aggregation_column": null, "filter_columns": ["Name"], "filter_hint": "Name = 'Angola'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by Name first via SQL, then retrieve the Region value. No AQP needed."}

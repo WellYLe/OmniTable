@@ -1,0 +1,1 @@
+{"question_type": "average", "relevant_columns": ["A11"], "aggregation_column": "A11", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 2 rows, so a full scan is trivial and no sampling is needed. The question asks for the average of A11, which can be computed exactly without any approximation."}

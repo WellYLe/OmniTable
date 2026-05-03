@@ -11,6 +11,11 @@ Notes on answer format:
 - DataBench is always single-table. Never use JOINs.
 - NEVER add explanation text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH — there are no choices in DataBench.
+- **list type planning rules**:
+  * NEVER plan to use DISTINCT or GROUP BY unless the question explicitly asks for "unique"/"different"/"distinct" values — duplicate values must be preserved.
+  * Distinguish filter column (WHERE) from answer column (SELECT) — they are different.
+  * For "top N" questions: plan ORDER BY + LIMIT N, keep all N rows including duplicates.
+  * For "all X satisfying condition": plan SELECT without LIMIT, preserve all matching rows.
 
 Available operators:
 - NL2SQL: Generate and execute SQL on the database (table name is 'data' or 'w')

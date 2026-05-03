@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["ID", "LDH"], "aggregation_column": null, "filter_columns": ["ID"], "filter_hint": "ID = 2956679", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific record. Filter by ID via SQL, then retrieve the LDH value. No AQP needed."}

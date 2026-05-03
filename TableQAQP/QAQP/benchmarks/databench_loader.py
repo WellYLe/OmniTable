@@ -41,6 +41,11 @@ def _parquet_to_sqlite(df: pd.DataFrame, tmp_dir: str) -> str:
     """
     db_fd, db_path = tempfile.mkstemp(suffix='.db', dir=tmp_dir)
     os.close(db_fd)
+    # Convert object columns containing lists/bytes to strings to avoid BLOB serialization
+    df = df.copy()
+    for col in df.columns:
+        if df[col].dtype == object:
+            df[col] = df[col].apply(lambda x: str(x) if isinstance(x, (list, bytes, dict)) else x)
     conn = sqlite3.connect(db_path)
     df.to_sql('data', conn, if_exists='replace', index=False)
     conn.execute('CREATE VIEW w AS SELECT * FROM data')

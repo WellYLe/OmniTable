@@ -57,6 +57,7 @@ from experiment_multi import (
     load_tqabench_tasks, load_ltb_tasks, load_db_tasks, check_correct,
     load_wikitq4k_tasks_wrapper, check_correct_wikitq,
 )
+from benchmarks.answer_matcher import check_ltb_correct
 
 
 # ---------------------------------------------------------------------------
@@ -208,7 +209,12 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
             pred = ''
             errors += 1
 
-        is_correct = check_correct_wikitq(pred, gold) if benchmark == 'wikitq4k' else check_correct(pred, gold, answer_type)
+        if benchmark == 'wikitq4k':
+            is_correct = check_correct_wikitq(pred, gold)
+        elif benchmark in ('ltb', 'longtablebench'):
+            is_correct = check_ltb_correct(pred, gold, answer_type)
+        else:
+            is_correct = check_correct(pred, gold, answer_type)
         if is_correct:
             correct += 1
         total += 1
@@ -347,7 +353,7 @@ def parse_args():
     # Common
     p.add_argument('--samples', type=int, default=999999,
                    help='Max number of tasks to load (default: 999999 = all)')
-    p.add_argument('--start_idx', type=int, default=0,
+    p.add_argument('--start_idx', '--offset', type=int, default=0,
                    help='Start index (0-based, inclusive)')
     p.add_argument('--end_idx', type=int, default=None,
                    help='End index (0-based, exclusive). Default: run all loaded tasks')

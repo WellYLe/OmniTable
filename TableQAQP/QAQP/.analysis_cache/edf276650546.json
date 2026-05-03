@@ -1,0 +1,1 @@
+{"question_type": "top_k", "relevant_columns": ["type1", "name"], "aggregation_column": "name", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-k count aggregation by type1. With only 1072 rows, a full scan is efficient and exact. No sampling or AQP needed."}

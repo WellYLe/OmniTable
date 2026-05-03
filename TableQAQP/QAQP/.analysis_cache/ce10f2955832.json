@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["account_id", "frequency"], "aggregation_column": null, "filter_columns": ["frequency"], "filter_hint": "frequency = 'POPLATEK TYDNE'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 3 rows, so a full scan is trivial and most accurate. No sampling or AQP needed."}

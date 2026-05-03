@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["CreationDate", "PostId"], "aggregation_column": null, "filter_columns": ["PostId"], "filter_hint": "PostId = '70237'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by PostId first via SQL, then retrieve the CreationDate. No AQP needed."}

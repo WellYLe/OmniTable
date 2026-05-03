@@ -79,6 +79,6 @@ def get_prompts(benchmark: str) -> dict:
         key = 'databench'
     elif key in ('tqa', 'tqabench', 'tqa-bench'):
         key = 'tqa'
-    elif key in ('wikitq', 'wiki_tq', 'wikitablequestions'):
+    elif key in ('wikitq', 'wiki_tq', 'wikitablequestions', 'wikitq4k', 'wiki_tq_4k', 'wikitablequestions4k'):
         key = 'wikitq'
     return _REGISTRY.get(key, _REGISTRY['tqa'])

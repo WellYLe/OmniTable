@@ -1,0 +1,1 @@
+{"question_type": "count_distinct", "relevant_columns": ["Item"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT DISTINCT question requiring exact unique item count. Sampling would risk missing rare items, so a full scan is needed for accuracy."}

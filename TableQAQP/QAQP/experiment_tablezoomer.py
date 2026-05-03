@@ -59,6 +59,7 @@ for _p in [TABLEZOOMER_ROOT, METAGPT_PATH, CURRENT_DIR, PROJECT_ROOT]:
 
 # Reuse QAQP evaluation helpers
 from experiment_multi import check_correct, normalize_answer, check_correct_wikitq
+from benchmarks.answer_matcher import check_ltb_correct
 
 # TableZoomer
 from table_agent import TableZoomer
@@ -326,7 +327,73 @@ def load_tqabench_tasks_csv(scale='32k', limit=50, tmp_dir=None):
     return tasks
 
 
-def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=None):
+def _merge_tables_with_llm(csv_dir, table_names, question, evidence, tmp_dir):
+    """Use LLM to generate JOIN code for multiple tables, execute it, return merged CSV path."""
+    import pandas as pd
+    import anthropic
+
+    headers = {}
+    for t in table_names:
+        p = os.path.join(csv_dir, f'{t}.csv')
+        if os.path.exists(p):
+            try:
+                headers[t] = pd.read_csv(p, nrows=2).to_csv(index=False)
+            except Exception:
+                pass
+    if not headers:
+        return None
+
+    schema_str = '\n'.join(f'### {t}.csv\n{h}' for t, h in headers.items())
+    paths_str  = '\n'.join(f"{t}: {os.path.join(csv_dir, t+'.csv')}" for t in headers)
+
+    prompt = f"""You are given multiple CSV tables. Write Python pandas code to merge/join them into a single DataFrame `result` that contains all columns needed to answer the question.
+
+Table schemas (first 2 rows):
+{schema_str}
+
+File paths:
+{paths_str}
+
+Question: {question}
+Evidence: {evidence}
+
+Rules:
+- Use pd.merge() with appropriate keys inferred from column names
+- If no clear join key exists, use pd.concat(axis=1) or keep the most relevant table
+- Store final DataFrame in variable `result`
+- Do NOT print anything
+- Only output the Python code block, no explanation"""
+
+    keys = open(os.path.join(os.path.dirname(__file__), 'keys.txt')).read().split()
+    from openai import OpenAI
+    client = OpenAI(api_key=keys[0], base_url='https://api.deepseek.com')
+    msg = client.chat.completions.create(
+        model='deepseek-chat',
+        max_tokens=512,
+        messages=[{'role': 'user', 'content': prompt}]
+    )
+    code = msg.choices[0].message.content
+    # Extract code block
+    m = re.search(r'```python\n(.*?)```', code, re.DOTALL)
+    if m:
+        code = m.group(1)
+
+    local_vars = {}
+    try:
+        exec(code, {'pd': pd, 'os': os}, local_vars)  # noqa: S102
+        result_df = local_vars.get('result')
+        if result_df is None or not isinstance(result_df, pd.DataFrame) or result_df.empty:
+            return None
+    except Exception:
+        return None
+
+    fd, out_path = tempfile.mkstemp(suffix='_merged.csv', dir=tmp_dir)
+    os.close(fd)
+    result_df.to_csv(out_path, index=False)
+    return out_path
+
+
+def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=None, merge_multi=False):
     """Load LongTableBench tasks; export primary CSV table (already CSV, just pick the highlighted one)."""
     questions_file = os.path.join(ltb_root, 'datasets', 'questions', scale,
                                   f'longtablebench_{split}.json')
@@ -343,18 +410,33 @@ def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=
             continue
 
         highlighted = q.get('highlighted_table', [])
-        # Pick the highlighted CSV, or first alphabetically
         csv_name = None
-        if highlighted:
-            for h in highlighted:
-                candidate = os.path.join(csv_dir, f'{h}.csv')
-                if os.path.exists(candidate):
-                    csv_name = candidate
-                    break
+
+        # Multi-table: try LLM-based merge first
+        if merge_multi and len(highlighted) > 1:
+            _evidence = q.get('evidence', '')
+            # Use first QA question as representative question for merge
+            _q_text = ''
+            if 'question' in q:
+                _q_text = q['question']
+            elif isinstance(q.get('QA'), list) and q['QA']:
+                _q_text = q['QA'][0].get('question', '')
+            merged = _merge_tables_with_llm(csv_dir, highlighted, _q_text, _evidence, tmp_dir or tempfile.gettempdir())
+            if merged:
+                csv_name = merged
+
+        # Fallback: pick first highlighted CSV, or first alphabetically
         if csv_name is None:
-            csvs = sorted(f for f in os.listdir(csv_dir) if f.endswith('.csv'))
-            if csvs:
-                csv_name = os.path.join(csv_dir, csvs[0])
+            if highlighted:
+                for h in highlighted:
+                    candidate = os.path.join(csv_dir, f'{h}.csv')
+                    if os.path.exists(candidate):
+                        csv_name = candidate
+                        break
+            if csv_name is None:
+                csvs = sorted(f for f in os.listdir(csv_dir) if f.endswith('.csv'))
+                if csvs:
+                    csv_name = os.path.join(csv_dir, csvs[0])
         if csv_name is None:
             continue
 
@@ -366,19 +448,42 @@ def load_ltb_tasks_csv(ltb_root, split='single', scale='32k', limit=50, tmp_dir=
         _fmt_match = re.search(r'_(Markdown|HTML|JSON|LaTeX|SQL|XML|CSV|INI)$', db_path_str, re.IGNORECASE)
         table_format = _fmt_match.group(1).upper() if _fmt_match else 'CSV'
 
-        tasks.append({
-            'task_id':      f'LTB-{q["question_id"]}',
-            'question':     q['question'],
-            'answer':       q['answer'],
-            'answer_type':  answer_type,
-            'csv_path':     csv_name,
-            'dataset_id':   q['db_id'],
-            'benchmark':    'ltb',
-            'qtype':        qtype,
-            'table_format': table_format,
-        })
-        if limit and len(tasks) >= limit:
-            break
+        def _append_task(question, answer, round_idx=None):
+            task_id = f'LTB-{q["question_id"]}'
+            if round_idx is not None:
+                task_id = f'{task_id}-R{round_idx}'
+            tasks.append({
+                'task_id':      task_id,
+                'question_id':  q.get('question_id'),
+                'question':     question,
+                'answer':       answer,
+                'answer_type':  answer_type,
+                'csv_path':     csv_name,
+                'dataset_id':   q['db_id'],
+                'benchmark':    'ltb',
+                'qtype':        qtype,
+                'table_format': table_format,
+                'round':        round_idx,
+            })
+
+        if 'question' in q and 'answer' in q:
+            _append_task(q['question'], q['answer'])
+            if limit and len(tasks) >= limit:
+                break
+            continue
+
+        qa_rounds = q.get('QA')
+        if isinstance(qa_rounds, list):
+            for idx, qa in enumerate(qa_rounds, start=1):
+                if not isinstance(qa, dict):
+                    continue
+                if 'question' not in qa or 'answer' not in qa:
+                    continue
+                _append_task(qa['question'], qa['answer'], qa.get('round', idx))
+                if limit and len(tasks) >= limit:
+                    break
+            if limit and len(tasks) >= limit:
+                break
     return tasks
 
 
@@ -574,6 +679,8 @@ def run_experiment(tasks, output_dir, config_file, react_round=5,
 
         if benchmark in ('wikitq', 'wikitq4k'):
             is_correct = check_correct_wikitq(str(pred), gold)
+        elif benchmark in ('ltb', 'longtablebench'):
+            is_correct = check_ltb_correct(str(pred), gold, answer_type)
         else:
             is_correct = check_correct(str(pred), gold, answer_type)
         if is_correct:
@@ -743,6 +850,7 @@ def parse_args():
     p.add_argument('--ltb_root',
                    default=r'C:/Users/11326/Desktop/Data agent/LongTableBench')
     p.add_argument('--split', default='single', choices=['single', 'multi'])
+    p.add_argument('--merge_multi', action='store_true', help='Pre-merge multi-table LTB tasks via LLM')
     # Common
     p.add_argument('--samples', type=int, default=50)
     p.add_argument('--offset', type=int, default=0)
@@ -783,7 +891,8 @@ if __name__ == '__main__':
         run_tag = f'scale{args.scale}'
     elif args.benchmark == 'ltb':
         tasks = load_ltb_tasks_csv(
-            ltb_root=args.ltb_root, split=args.split, scale=args.scale, limit=total_needed)
+            ltb_root=args.ltb_root, split=args.split, scale=args.scale, limit=total_needed,
+            merge_multi=args.merge_multi)
         run_tag = f'{args.scale}_{args.split}'
 
     tasks = tasks[args.offset:]

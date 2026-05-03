@@ -1,0 +1,1 @@
+{"question_type": "count_distinct", "relevant_columns": ["animal_name"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT DISTINCT question on animal_name. With only 101 rows, the entire table can be scanned quickly and accurately. No sampling or AQP is needed."}

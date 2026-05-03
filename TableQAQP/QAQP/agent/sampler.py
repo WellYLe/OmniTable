@@ -322,6 +322,8 @@ class QAQPSampler(Agent):
                     columns = [(c, 'TEXT') for c in tmp_df.columns]
                 else:
                     columns = [(r[1], r[2] if r[2] else 'TEXT') for r in pragma_rows]
+                # Normalize column names: replace \n with space
+                columns = [(str(c).replace('\n', ' '), t) for c, t in columns]
                 tinfo = {'row_count': row_count, 'columns': columns}
                 tables_info[main_table] = tinfo
             elif len(tables_info) == 1:
@@ -349,6 +351,13 @@ class QAQPSampler(Agent):
             # Dynamic budget based on table size
             if budget is None:
                 budget = self._dynamic_budget(row_count)
+
+            # For multi-value enumeration questions, full scan is required to avoid missing rows
+            _FULL_SCAN_QTYPES = {'fcm', 'ekf', 'bcf'}
+            _qtype_hint = question_analysis.get('question_type', '').lower()
+            if _qtype_hint in _FULL_SCAN_QTYPES or question_analysis.get('sampling_strategy') == 'full_scan':
+                budget = row_count
+                question_analysis['sampling_strategy'] = 'full_scan'
 
             # Sample rows
             sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget)
@@ -381,6 +390,9 @@ class QAQPSampler(Agent):
                             self.logger.log_message(msg=f'AQP artifacts built and cached: target={agg_col}, conditions={cond_cols}')
                         else:
                             self.logger.log_message(msg='AQP artifact building failed')
+
+            # Normalize column names: replace \n with space
+            sample_df.columns = [str(c).replace('\n', ' ') for c in sample_df.columns]
 
             # Build summary strings
             column_stats_summary = self._build_column_stats_summary(column_stats)

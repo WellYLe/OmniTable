@@ -201,6 +201,8 @@ def _normalize_wikitq(s, is_bool=False):
     s = re.sub(r'(?<=\d),(?=\d)', '', s)
     # Normalize unicode dashes to ascii
     s = s.replace('\u2013', '-').replace('\u2014', '-')
+    s = re.sub(r'[ \t]*[\n\r]+[ \t]*', ' ', s).strip()
+    s = re.sub(r'(\d) (m|km|kg|ft|mi|cm|mm|lb|oz|mph|kph)(?=\s|$)', lambda m: m.group(1)+m.group(2), s)
     s = s.lower().strip().rstrip('.')
     # Boolean normalization (only for explicit bool strings, not digits)
     _bool_map = {'true': 'yes', 'false': 'no'}

@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["card_id", "disp_id"], "aggregation_column": null, "filter_columns": ["card_id"], "filter_hint": "card_id = 1007", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by card_id first via SQL, then retrieve the disp_id. No AQP needed."}

@@ -17,6 +17,15 @@ Important:
 - NEVER add any explanation or extra text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH — there are no choices.
 
+**CRITICAL list type rules** (Answer Type: list):
+- NEVER use DISTINCT or GROUP BY when the question asks to retrieve values per row — duplicate values in the result are intentional and must be preserved.
+- Use DISTINCT or GROUP BY ONLY when the question explicitly asks for "unique", "different", or "distinct" values.
+- **Schema Linking**: Carefully distinguish the filter column (WHERE) from the answer column (SELECT) — they are DIFFERENT columns. Never SELECT the column you filter on.
+- **Preserve full cell values**: If a cell contains "Jack Welch, Suzy Welch", output it as a single string — do NOT split on commas.
+- **Numeric precision**: Output the full numeric value from the cell without rounding (e.g. 1163.4627, not 1163.46).
+- For "top N" / "bottom N" list questions: use ORDER BY + LIMIT N, output ALL N rows including duplicates.
+- For "all X that satisfy condition" questions: SELECT without LIMIT, preserve all matching rows including duplicates.
+
 Available operators:
 - NL2SQL: Execute SQL query on the database
 - NL2Code: Execute Python code on the DataFrame `df`

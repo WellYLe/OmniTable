@@ -33,8 +33,89 @@ from ..prompt.prompt_dispatch import get_prompts
 _REACT_OK = "Continue executing the next step in the Reasoning Plan based on the result above."
 _REACT_ERR = ("IMPORTANT: The previous step failed. You MUST fix the error above before proceeding.\n"
               "If the error mentions a wrong column/table name, use ONLY names listed in the provided schema.\n"
+              "CRITICAL: If the column referenced in the question does NOT exist in the schema, do NOT substitute a similarly-named column. "
+              "Instead, output None as the final answer (the data does not contain that information).\n"
               "If the same error repeats, you MUST change approach (different SQL or switch operator) "
-              "and DO NOT repeat the same SQL.")
+              "and DO NOT repeat the same SQL.\n"
+              "REFLECT on empty result: if SQL returned 0 rows, try: (1) LOWER(col) LIKE '%value%' instead of exact match; "
+              "(2) switch to NL2Code with df[col].str.contains(); (3) check if the filter value has special characters or Unicode.")
+
+
+def _is_wikitq_benchmark(benchmark):
+    key = (benchmark or '').lower().strip()
+    return key in ('wikitq', 'wiki_tq', 'wikitablequestions', 'wikitq4k', 'wiki_tq_4k', 'wikitablequestions4k')
+
+
+def _parse_wikitq_date(value):
+    """Parse common WikiTQ date strings, especially MM/DD/YY."""
+    if value is None:
+        return None
+
+    text = str(value).strip()
+    if not text:
+        return None
+
+    import datetime as _datetime
+
+    text = text.splitlines()[0].strip()
+    text = re.sub(r'(?<=\d)/{2,}(?=\d)', '/', text)
+    text = re.sub(r'\s+', ' ', text)
+    text = re.sub(r'\s*\([^)]*\)\s*$', '', text).strip()
+    text = re.sub(r'\b(\d{1,2})(st|nd|rd|th)\b', r'\1', text, flags=re.IGNORECASE)
+
+    formats = (
+        '%m/%d/%y', '%m/%d/%Y',
+        '%Y-%m-%d', '%Y/%m/%d',
+        '%B %d, %Y', '%b %d, %Y',
+        '%B %d %Y', '%b %d %Y',
+        '%d %B %Y', '%d %b %Y',
+        '%Y',
+    )
+    for fmt in formats:
+        try:
+            return _datetime.datetime.strptime(text, fmt)
+        except ValueError:
+            pass
+
+    try:
+        parsed = pd.to_datetime(text, errors='coerce')
+        if pd.notna(parsed):
+            return parsed.to_pydatetime()
+    except Exception:
+        pass
+    return None
+
+
+def _register_wikitq_sql_helpers(conn):
+    """Make SQLite strftime usable on WikiTQ's non-ISO date strings."""
+    if conn is None:
+        return
+
+    def _strftime(*args):
+        if len(args) < 2:
+            return None
+        fmt, value = args[0], args[1]
+        dt = _parse_wikitq_date(value)
+        if dt is None:
+            return None
+        try:
+            return dt.strftime(str(fmt))
+        except Exception:
+            return None
+
+    def _date_key(value):
+        key = _strftime('%Y%m%d', value)
+        try:
+            return int(key) if key is not None else None
+        except Exception:
+            return None
+
+    conn.create_function('qa_date_key', 1, _date_key)
+    conn.create_function('date_key', 1, _date_key)
+    try:
+        conn.create_function('strftime', -1, _strftime)
+    except Exception:
+        conn.create_function('strftime', 2, lambda fmt, value: _strftime(fmt, value))
 
 
 def execute_code_from_string(code_string, df, glo=None, loc=None):
@@ -53,6 +134,8 @@ def execute_code_from_string(code_string, df, glo=None, loc=None):
         loc['df'] = df
         loc['pd'] = pd
         loc['np'] = np
+        glo['pd'] = pd
+        glo['np'] = np
         loc['datetime'] = _datetime
         loc['datetime_cls'] = _datetime.datetime  # allow `datetime_cls.strptime(...)`
         glo['datetime'] = _datetime
@@ -100,6 +183,10 @@ def post_process_sql(sql, df, table_name=None):
     if not sql:
         return sql, []
 
+    # Fix double-backtick artifacts like `w`` → `w`
+    sql = re.sub(r'`(`+)', '`', sql)
+    sql = re.sub(r'(`+)`', '`', sql)
+
     # Determine target table reference for SQL
     target_table = f'`{table_name}`' if table_name else '`w`'
 
@@ -116,27 +203,100 @@ def post_process_sql(sql, df, table_name=None):
         all_headers = list(df.columns)
         all_headers.sort(key=lambda x: len(str(x)), reverse=True)
 
+        def _safe_quote(header_str):
+            """Return SQL-safe quoted column name."""
+            needs_double_quote = any(c in header_str for c in ('`', '\n', '(', ')', '/', '\\'))
+            if needs_double_quote:
+                safe = header_str.replace('\n', ' ').replace('"', '""')
+                return f'"{safe}"'
+            return '`' + header_str + '`'
+
+        # Detect columns with () wrapped in backticks — SQLite cannot parse `col(x)` syntax
+        if re.search(r'`[^`]*[()][^`]*`', sql):
+            paren_cols = [str(h) for h in all_headers if '(' in str(h) or ')' in str(h)]
+            for pc in paren_cols:
+                safe_name = pc.replace('\n', ' ')
+                if f'`{pc}`' in sql or f'`{safe_name}`' in sql:
+                    return (
+                        f'SQL schema validation failed: column "{safe_name}" contains parentheses which '
+                        f'cause SQLite syntax errors. Switch operator to NL2Code and use '
+                        f'df["{safe_name}"] instead.',
+                        []
+                    )
+
+        def _col_variants(header_str):
+            """Generate simplified variants LLM might write for a column name."""
+            variants = [header_str]
+            # \n → space or nothing
+            if '\n' in header_str:
+                variants.append(header_str.replace('\n', ' '))
+                variants.append(header_str.replace('\n', ''))
+                variants.append(header_str.split('\n')[0].strip())
+            return variants
+
+        # Build a mask of string-literal ranges so we never replace inside quoted values
+        def _string_literal_ranges(s):
+            ranges = []
+            i = 0
+            while i < len(s):
+                if s[i] == "'":
+                    j = i + 1
+                    while j < len(s):
+                        if s[j] == "'" and (j + 1 >= len(s) or s[j + 1] != "'"):
+                            break
+                        if s[j] == "'" and j + 1 < len(s) and s[j + 1] == "'":
+                            j += 2
+                            continue
+                        j += 1
+                    ranges.append((i, j))
+                    i = j + 1
+                else:
+                    i += 1
+            return ranges
+
+        literal_ranges = _string_literal_ranges(sql)
+
+        def _in_literal(pos, end):
+            return any(start <= pos and end <= rend + 1 for start, rend in literal_ranges)
+
         for header in all_headers:
             header_str = str(header)
-            if header_str in sql:
+            quoted = _safe_quote(header_str)
+            # Already properly quoted in SQL — skip
+            if quoted in sql:
                 matched_headers.append(header_str)
-                # If column name itself contains backticks, quote with double-quotes.
-                if '`' in header_str:
-                    safe_name = header_str.replace('"', '""')
-                    sql = sql.replace(f'`{header_str}`', f'"{safe_name}"')
-                    pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
-                    sql = re.sub(pattern, f'"{safe_name}"', sql)
-                    continue
-                # Only replace if not already quoted
-                if f'`{header_str}`' not in sql and f'"{header_str}"' not in sql:
-                    pattern = r'(?<![`"\'])' + re.escape(header_str) + r'(?![`"\'])'
-                    sql = re.sub(pattern, f'`{header_str}`', sql)
+                continue
+            # Check exact match or variant match
+            found_variant = None
+            if header_str in sql:
+                found_variant = header_str
+            else:
+                for v in _col_variants(header_str):
+                    if v != header_str and v and v in sql:
+                        found_variant = v
+                        break
+            if found_variant is not None:
+                matched_headers.append(header_str)
+                # Replace only unquoted occurrences outside string literals
+                pattern = r'(?<![`"\w])' + re.escape(found_variant) + r'(?![`"\w])'
+                new_sql_parts = []
+                last = 0
+                for m in re.finditer(pattern, sql):
+                    if _in_literal(m.start(), m.end()):
+                        continue
+                    new_sql_parts.append(sql[last:m.start()])
+                    new_sql_parts.append(quoted)
+                    last = m.end()
+                if new_sql_parts:
+                    new_sql_parts.append(sql[last:])
+                    sql = ''.join(new_sql_parts)
+                    literal_ranges = _string_literal_ranges(sql)
 
     return sql, matched_headers
 
 
 class QAQPExecutor(Agent):
-    MAX_REACT_ROUND = 10
+    MAX_REACT_ROUND = 6
 
     def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log', benchmark=None):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='executor')
@@ -190,6 +350,7 @@ class QAQPExecutor(Agent):
         start_time = time.time()
         try:
             result = pd.read_sql(sql, conn)
+            result.columns = [str(c).replace('\n', ' ') for c in result.columns]
             exec_time_ms = (time.time() - start_time) * 1000
             self.logger.log_message(level='debug',
                 msg=f'SQL executed in {exec_time_ms:.1f}ms, result rows={len(result)}')
@@ -254,11 +415,13 @@ class QAQPExecutor(Agent):
         refs = []
         if not sql:
             return refs
+        # Strip string literals so values like 'A Long Way from Chicago' don't match
+        sql_stripped = re.sub(r"'(?:[^'\\]|\\.)*'", "''", sql)
         pattern = re.compile(
             r'\b(?:FROM|JOIN|INTO|UPDATE)\s+(?:"(?P<dq>[^"]+)"|`(?P<bq>[^`]+)`|\[(?P<br>[^\]]+)\]|(?P<plain>[A-Za-z_][\w$]*))',
             flags=re.IGNORECASE
         )
-        for match in pattern.finditer(sql):
+        for match in pattern.finditer(sql_stripped):
             tname = match.group('dq') or match.group('bq') or match.group('br') or match.group('plain')
             if tname:
                 refs.append(tname)
@@ -407,6 +570,10 @@ class QAQPExecutor(Agent):
             )
             if answer_match:
                 text = answer_match.group(1).strip()
+                # If multi-line, take only the first non-empty line
+                first_line = next((l.strip() for l in text.splitlines() if l.strip()), text)
+                if len(first_line) < len(text):
+                    text = first_line
             else:
                 # Fallback: strip common prefixes from the start
                 for prefix in ('The answer is ', 'Final answer: ', 'Final Answer:'):
@@ -434,6 +601,8 @@ class QAQPExecutor(Agent):
                     return 'Supported'
                 if 'unsupported' in low:
                     return 'Unsupported'
+                # LLM returned non-bool noise (e.g. a name or number) — can't determine
+                return None
             elif answer_type == 'number':
                 num_match = re.search(r'[-+]?\d[\d,]*\.?\d*', text.replace(' ', ''))
                 if num_match:
@@ -503,8 +672,11 @@ class QAQPExecutor(Agent):
 
         aqp_str = 'Yes' if aqp_artifacts else 'No'
 
-        # Build initial prompt
         bm = benchmark or self.benchmark
+        if conn is not None and _is_wikitq_benchmark(bm):
+            _register_wikitq_sql_helpers(conn)
+
+        # Build initial prompt
         tables_info = sampling_package.get('tables_info', {})
         prompt = self._build_initial_prompt(
             table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm, tables_info=tables_info
@@ -1117,9 +1289,15 @@ class QAQPExecutor(Agent):
                 previous_context=previous_context
             )
             if not judge_result.get('step_ok', True):
+                issue = judge_result.get('issue', '')
                 self.logger.log_message(level='debug',
-                    msg=f'Judge flagged final result: {judge_result.get("issue")}')
+                    msg=f'Judge flagged final result: {issue}')
                 judge_hint = judge_result.get('suggestion')
+                # If judge flagged a column name mismatch, the result is from a wrong column.
+                # Clear working_df so _direct_answer is forced, and hint it to output None.
+                if 'column' in issue.lower() and ('mismatch' in issue.lower() or 'not exist' in issue.lower() or 'wrong' in issue.lower() or 'no such' in issue.lower()):
+                    working_df = pd.DataFrame()
+                    judge_hint = 'The queried column does not match the question. The data does not contain this information. Output None.'
 
         # Build final result
         if final_answer is None and working_df is not None and len(working_df) > 0:
@@ -1130,14 +1308,19 @@ class QAQPExecutor(Agent):
                     final_answer = match_result['choice_letter']
             elif len(working_df) == 1 and len(working_df.columns) == 1:
                 # Single cell result: take directly regardless of FSM mode
-                final_answer = str(working_df.iloc[0, 0])
+                cell = working_df.iloc[0, 0]
+                final_answer = 'None' if (cell is None or (isinstance(cell, float) and pd.isna(cell))) else str(cell)
             elif not use_fsm:
                 first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
                 final_answer = first_val
 
         # Fallback: use LLM to interpret multi-row results
         if final_answer is None:
-            fallback_df = working_df if (working_df is not None and len(working_df) > 0) else sample_df
+            # If SQL was executed and returned empty, don't fall back to sample_df —
+            # the empty result IS the answer (e.g. "Unsupported" for fact-checking questions).
+            sql_ran = bool(sql_traces)
+            working_empty = working_df is None or len(working_df) == 0
+            fallback_df = working_df if (not working_empty) else (None if sql_ran else sample_df)
             final_answer = self._direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
         # Summarize forced AQP vs SQL results
@@ -1189,11 +1372,15 @@ class QAQPExecutor(Agent):
         else:
             # Build type-specific instruction based on answer_type
             type_hints = {
-                'bool': '- This is a yes/no question: output True or False only\n',
+                'bool': (
+                    '- This is a yes/no or fact verification question\n'
+                    '- For existence/verification: output "Supported" if evidence exists in data, "Unsupported" if no evidence or NULL/empty values\n'
+                    '- For yes/no: output True or False only\n'
+                ),
                 'number': '- This is a numeric question: output the number only (no units, no explanation)\n',
                 'list': (
                     "- This is a list question: output a Python list literal only, e.g. ['a', 'b', 'c']\n"
-                    "- Include ALL items from the data — do not truncate or omit any\n"
+                    "- Include ONLY items that satisfy the question's condition — do NOT output the entire column\n"
                     "- Deduplicate: each item must appear exactly once\n"
                     "- Do NOT nest lists: output ['a', 'b'] not [['a'], ['b']]\n"
                 ),
@@ -1236,19 +1423,25 @@ class QAQPExecutor(Agent):
         result = raw.strip()
         # Fallback: if LLM returned empty, take first column of df directly
         if not result and df is not None and len(df) > 0 and len(df.columns) > 0:
-            if answer_type == 'list':
+            if answer_type == 'list' or len(df) > 1:
                 vals = df.iloc[:, 0].dropna().tolist()
-                seen, deduped = set(), []
-                for v in vals:
-                    k = str(v)
-                    if k not in seen:
-                        seen.add(k)
-                        deduped.append(v)
-                result = str(deduped)
+                result = str(vals) if len(vals) != 1 else str(vals[0])
             else:
-                result = str(df.iloc[0, 0])
+                cell = df.iloc[0, 0]
+                result = 'None' if (cell is None or (isinstance(cell, float) and pd.isna(cell))) else str(cell)
+        # Last resort: empty result means no answer found
+        if not result:
+            result = 'None'
 
-        # Post-process list answers: flatten nested lists and deduplicate
+        # Post-process bool: force True/False even if LLM returned noise
+        if answer_type == 'bool' and result not in ('True', 'False'):
+            low = result.lower()
+            if 'true' in low or 'yes' in low:
+                result = 'True'
+            elif 'false' in low or 'no' in low:
+                result = 'False'
+
+        # Post-process list answers: flatten nested lists only
         if answer_type == 'list' and result:
             try:
                 import ast
@@ -1260,14 +1453,11 @@ class QAQPExecutor(Agent):
                             flat.extend(item)
                         else:
                             flat.append(item)
-                    seen, deduped = set(), []
-                    for v in flat:
-                        k = str(v)
-                        if k not in seen:
-                            seen.add(k)
-                            deduped.append(v)
-                    result = str(deduped)
+                    result = str(flat)
             except Exception:
-                pass
+                # Comma-separated string → convert to list
+                if ',' in result and not result.startswith('['):
+                    items = [x.strip() for x in result.split(',') if x.strip()]
+                    result = str(items)
 
         return result
