@@ -37,7 +37,9 @@ def _table_text_to_sqlite(table_text: list, tmp_dir: str) -> tuple:
     df = pd.DataFrame(rows, columns=clean_headers)
     # Infer numeric types so SQL comparisons work correctly
     for col in df.columns:
-        df[col] = pd.to_numeric(df[col], errors='ignore')
+        converted = pd.to_numeric(df[col], errors='coerce')
+        if converted.notna().sum() > 0:
+            df[col] = converted
 
     db_fd, db_path = tempfile.mkstemp(suffix='.db', dir=tmp_dir)
     os.close(db_fd)

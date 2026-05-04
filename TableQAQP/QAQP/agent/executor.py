@@ -234,15 +234,45 @@ def post_process_sql(sql, df, table_name=None):
     sql = re.sub(r'`(`+)', '`', sql)
     sql = re.sub(r'(`+)`', '`', sql)
 
+    # Fix A: unclosed backtick before SQL keywords — `col ASC → `col` ASC
+    # lookbehind (?<=[\s,(]) ensures we only match opening backticks, not closing ones
+    sql = re.sub(
+        r'(?<=[\s,(])`([^`\n)]+?)\s+(ASC|DESC|LIMIT|WHERE|AND|OR|ORDER\s+BY|GROUP\s+BY|HAVING)\b',
+        lambda m: f'`{m.group(1).strip()}` {m.group(2)}',
+        sql, flags=re.IGNORECASE
+    )
+    # Fix A: unclosed backtick before operators
+    sql = re.sub(
+        r'(?<=[\s,(])`([^`\n)]+?)\s+(=|!=|<>|<=|>=|LIKE\b)',
+        lambda m: f'`{m.group(1).strip()}` {m.group(2)}',
+        sql, flags=re.IGNORECASE
+    )
+
+    # Fix C: chained LOWER() conditions on same line — split at AND/OR between LOWER() calls
+    # Use 'value' match '[^']*' to avoid crossing backtick boundaries
+    _fix_c = re.compile(
+        r"(LOWER\([^)]+\)\s*(?:LIKE|=)\s*'[^']*')\s+(AND|OR)\s+(LOWER\()",
+        re.IGNORECASE
+    )
+    while True:
+        new_sql = _fix_c.sub(r'\1\n\2 \3', sql)
+        if new_sql == sql:
+            break
+        sql = new_sql
+
+    # Re-run double-backtick fix after all transformations
+    sql = re.sub(r'`(`+)', '`', sql)
+    sql = re.sub(r'(`+)`', '`', sql)
+
     # Determine target table reference for SQL
     target_table = f'`{table_name}`' if table_name else '`w`'
 
     # Only replace placeholder table name "w" with the actual table name.
     # Do NOT replace real table names (e.g. "Airports", "Airlines") — those are valid cross-table refs.
-    placeholder_pattern = r'\bFROM\s+[`"\']?w[`"\']?\b'
+    placeholder_pattern = r'\bFROM\s+(?:`w`|"w"|\'w\'|\bw\b)'
     if re.search(placeholder_pattern, sql, flags=re.IGNORECASE):
         sql = re.sub(placeholder_pattern, f'FROM {target_table}', sql, flags=re.IGNORECASE, count=1)
-    sql = re.sub(r'\bINTO\s+[`"\']?w[`"\']?\b', f'INTO {target_table}', sql, flags=re.IGNORECASE)
+    sql = re.sub(r'\bINTO\s+(?:`w`|"w"|\'w\'|\bw\b)', f'INTO {target_table}', sql, flags=re.IGNORECASE)
 
     # Fix column name matching: try to match LLM-generated column names to actual columns
     matched_headers = []
@@ -271,6 +301,13 @@ def post_process_sql(sql, df, table_name=None):
                         []
                     )
 
+        # Fix B: SQLite reserved/special words that LLMs may write as bare column names
+        _SQLITE_RESERVED = {
+            'date', 'time', 'year', 'month', 'day', 'name', 'type', 'value',
+            'team', 'open', 'air', 'for', 'gross', 'television', 'inducted',
+            'rank', 'order', 'group', 'index', 'key', 'cast', 'end', 'original',
+        }
+
         def _col_variants(header_str):
             """Generate simplified variants LLM might write for a column name."""
             variants = [header_str]
@@ -279,6 +316,12 @@ def post_process_sql(sql, df, table_name=None):
                 variants.append(header_str.replace('\n', ' '))
                 variants.append(header_str.replace('\n', ''))
                 variants.append(header_str.split('\n')[0].strip())
+            # Fix B: multi-word column containing a reserved word — LLM may write just the reserved word
+            # e.g. "launch date" → also try "date"; "air date" → also try "air"
+            words = header_str.lower().split()
+            for w in words:
+                if w in _SQLITE_RESERVED and w != header_str.lower():
+                    variants.append(w)
             return variants
 
         # Build a mask of string-literal ranges so we never replace inside quoted values
@@ -397,7 +440,7 @@ class QAQPExecutor(Agent):
         start_time = time.time()
         try:
             result = pd.read_sql(sql, conn)
-            result.columns = [str(c).replace('\n', ' ') for c in result.columns]
+            result.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in result.columns]
             exec_time_ms = (time.time() - start_time) * 1000
             self.logger.log_message(level='debug',
                 msg=f'SQL executed in {exec_time_ms:.1f}ms, result rows={len(result)}')
@@ -422,7 +465,7 @@ class QAQPExecutor(Agent):
             return None
         escaped = self._escape_ident(table_name)
         df = pd.read_sql(f'SELECT * FROM "{escaped}"', conn)
-        df.columns = [str(c).replace('\n', ' ') for c in df.columns]
+        df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in df.columns]
         return df
 
     def _escape_ident(self, ident):
@@ -458,7 +501,7 @@ class QAQPExecutor(Agent):
                 if not cols:
                     tmp_df = pd.read_sql(f'SELECT * FROM "{escaped}" LIMIT 1', conn)
                     cols = [str(c) for c in tmp_df.columns]
-                cols = [str(c).replace('\n', ' ') for c in cols]
+                cols = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in cols]
                 schema[tname] = cols
             except Exception:
                 continue
@@ -682,6 +725,36 @@ class QAQPExecutor(Agent):
                     return list_match.group(0)
             return text
 
+    def _schema_link_hint(self, question, columns):
+        """Identify likely filter vs answer columns from question keywords."""
+        q = question.lower()
+        cols_lower = [c.lower() for c in columns]
+
+        # Keywords that suggest the answer should be a name/text column
+        name_kws = ('who ', 'which person', 'what is the name', 'name of', 'who won',
+                    'who has', 'which team', 'which country', 'which city', 'which player',
+                    'which film', 'which movie', 'which song', 'which album', 'which show')
+        # Keywords that suggest numeric answer
+        num_kws = ('how many', 'how much', 'what number', 'count', 'total', 'sum', 'average')
+
+        is_name_q = any(kw in q for kw in name_kws)
+        is_num_q = any(kw in q for kw in num_kws)
+        if not is_name_q and not is_num_q:
+            return ''
+
+        # Find numeric vs text columns
+        text_cols = [c for c, cl in zip(columns, cols_lower)
+                     if not any(nc in cl for nc in ('id', 'rank', 'no.', 'number', 'count', 'total', 'year', 'age', 'score', 'point', 'population', 'salary', 'price', 'amount'))]
+        num_cols = [c for c in columns if c not in text_cols]
+
+        if is_name_q and num_cols and text_cols:
+            return (f'\n[Schema Linking] This question asks for a NAME/ENTITY. '
+                    f'SELECT from text columns like {text_cols[:3]}, NOT numeric columns like {num_cols[:3]}.\n')
+        if is_num_q and num_cols:
+            return (f'\n[Schema Linking] This question asks for a COUNT/NUMBER. '
+                    f'Use numeric columns like {num_cols[:3]} in aggregation.\n')
+        return ''
+
     def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None, tables_info=None):
         """Build initial ReAct prompt."""
         bm = benchmark or self.benchmark
@@ -697,6 +770,11 @@ class QAQPExecutor(Agent):
                 f'  {t}: {list(info["columns"].keys()) if isinstance(info["columns"], dict) else info["columns"]}' for t, info in tables_info.items()
             ) + '\n'
 
+        # Schema linking hint: identify likely filter vs answer columns
+        schema_link_hint = ''
+        # Disabled: rule-based hint was causing regressions by misidentifying columns
+        # schema_link_hint = self._schema_link_hint(question, list(working_df.columns))
+
         prompt = DEMO_EXECUTOR + '\n\n' + QUERY_EXECUTOR.format(
             title=table_name,
             table=table_str,
@@ -706,7 +784,7 @@ class QAQPExecutor(Agent):
             aqp_available=aqp_str,
             reasoning_plan=reasoning_plan,
             error='None'
-        ) + multi_table_hint
+        ) + multi_table_hint + schema_link_hint
         return prompt
 
     def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None):
@@ -1377,6 +1455,7 @@ class QAQPExecutor(Agent):
 
         # One-shot judge check before final answer extraction
         judge_hint = None
+        judge_flagged = False
         if judge and working_df is not None and len(working_df) > 0:
             previous_context = str([r.get('action') for r in react_records[-3:]])
             judge_result = judge.judge_execution(
@@ -1391,13 +1470,18 @@ class QAQPExecutor(Agent):
                 self.logger.log_message(level='debug',
                     msg=f'Judge flagged final result: {issue}')
                 judge_hint = judge_result.get('suggestion')
-                # If judge flagged a column name mismatch, the result is from a wrong column.
-                # Clear working_df so _direct_answer is forced, and hint it to output None.
+                judge_flagged = True
+                # If judge flagged a column name mismatch, clear result and output None.
                 if 'column' in issue.lower() and ('mismatch' in issue.lower() or 'not exist' in issue.lower() or 'wrong' in issue.lower() or 'no such' in issue.lower()):
                     working_df = pd.DataFrame()
                     judge_hint = 'The queried column does not match the question. The data does not contain this information. Output None.'
+                    judge_flagged = False  # already handled by clearing df
 
         # Build final result
+        # If judge flagged the result, skip direct extraction and use _direct_answer with hint
+        if final_answer is None and judge_flagged and judge_hint:
+            final_answer = self._direct_answer(question, working_df, choices, judge_hint=judge_hint, answer_type=answer_type)
+
         if final_answer is None and working_df is not None and len(working_df) > 0:
             if choices:
                 first_val = str(working_df.iloc[0, 0]) if len(working_df.columns) > 0 else ''
@@ -1425,6 +1509,22 @@ class QAQPExecutor(Agent):
             working_empty = working_df is None or len(working_df) == 0
             fallback_df = working_df if (not working_empty) else (None if sql_ran else sample_df)
             final_answer = self._direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
+
+        # Fix B: if question asks for a name/entity but answer is a pure number, re-extract from data
+        if final_answer is not None and not choices and working_df is not None and len(working_df) > 0:
+            q_lower = question.lower()
+            name_question = any(kw in q_lower for kw in (
+                'who ', 'which person', 'what is the name', 'name of', 'who won', 'who has',
+                'which team', 'which country', 'which city', 'which player', 'which film',
+                'which movie', 'which song', 'which album', 'which show', 'which game',
+            ))
+            if name_question and re.match(r'^-?\d+(\.\d+)?$', str(final_answer).strip()):
+                hint = 'The answer should be a name or text value, not a number. Find the correct text/name column.'
+                reextracted = self._direct_answer(question, working_df, choices, judge_hint=hint, answer_type=answer_type)
+                if reextracted and reextracted not in ('None', ''):
+                    self.logger.log_message(level='debug',
+                        msg=f'[Fix B] Replaced numeric answer {final_answer!r} with {reextracted!r}')
+                    final_answer = reextracted
 
         # Summarize forced AQP vs SQL results
         if forced_aqp_result:

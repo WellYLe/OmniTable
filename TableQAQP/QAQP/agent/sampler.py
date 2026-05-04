@@ -322,8 +322,8 @@ class QAQPSampler(Agent):
                     columns = [(c, 'TEXT') for c in tmp_df.columns]
                 else:
                     columns = [(r[1], r[2] if r[2] else 'TEXT') for r in pragma_rows]
-                # Normalize column names: replace \n with space
-                columns = [(str(c).replace('\n', ' '), t) for c, t in columns]
+                # Normalize column names: replace \n and \xa0 with space
+                columns = [(str(c).replace('\n', ' ').replace('\xa0', ' '), t) for c, t in columns]
                 tinfo = {'row_count': row_count, 'columns': columns}
                 tables_info[main_table] = tinfo
             elif len(tables_info) == 1:
@@ -391,8 +391,8 @@ class QAQPSampler(Agent):
                         else:
                             self.logger.log_message(msg='AQP artifact building failed')
 
-            # Normalize column names: replace \n with space
-            sample_df.columns = [str(c).replace('\n', ' ') for c in sample_df.columns]
+            # Normalize column names: replace \n and \xa0 with space
+            sample_df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in sample_df.columns]
 
             # Build summary strings
             column_stats_summary = self._build_column_stats_summary(column_stats)

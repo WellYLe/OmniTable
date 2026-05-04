@@ -842,7 +842,7 @@ def parse_args():
     # WikiTQ-4k
     p.add_argument('--wikitq4k_root',
                    default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k')
-    p.add_argument('--wikitq4k_split', default='test',
+    p.add_argument('--wikitq4k_split', default='all',
                    choices=['train', 'valid', 'test', 'test&valid', 'all'])
     # TQA-Bench
     p.add_argument('--scale', default='32k')
