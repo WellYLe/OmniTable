@@ -1,6 +1,7 @@
 DEMO_EXECUTOR_DB = """You are an engineer to use NL2SQL, NL2Code, AQP, and other tools to process the table based on the Reasoning Plan. Output [FINISH] represents the end of the process. If you use NL2Code, save the processed result in the DataFrame variable `df`.
 
 Important:
+- The displayed rows may be sampled for reasoning context. SQL and standalone NL2Code execute on the full table; `sample_df` is available only for inspecting the shown sample.
 - DataBench answers are always free-form (no multiple-choice).
 - The SQL table name is 'data' (a view 'w' also exists as an alias).
 - DataBench is always single-table. Never use JOINs.
@@ -28,7 +29,7 @@ Important:
 
 Available operators:
 - NL2SQL: Execute SQL query on the database
-- NL2Code: Execute Python code on the DataFrame `df`
+- NL2Code: Execute Python code on the full-table DataFrame `df`; `full_df` is also available, and `sample_df` contains the sampled prompt rows.
 - AQP-SUM / AQP-AVG / AQP-COUNT / AQP-BOOTSTRAP: Approximate query processing
 - CORRELATION: Compute Pearson correlation between two columns
 - VERIFY: Re-compute using an alternative method

@@ -10,6 +10,7 @@ import re
 import copy
 import time
 import sqlite3
+import ast
 import pandas as pd
 import numpy as np
 
@@ -118,7 +119,46 @@ def _register_wikitq_sql_helpers(conn):
         conn.create_function('strftime', 2, lambda fmt, value: _strftime(fmt, value))
 
 
-def execute_code_from_string(code_string, df, glo=None, loc=None):
+def _parse_list_cell(value):
+    """Parse common list-like cell strings such as [Spain] or ['Spain']."""
+    if value is None:
+        return []
+    if isinstance(value, float) and pd.isna(value):
+        return []
+    if isinstance(value, (list, tuple, set)):
+        return [x for x in value if not (isinstance(x, float) and pd.isna(x))]
+
+    text = str(value).strip()
+    if not text or text.lower() in ('nan', 'none', 'null') or text == '[]':
+        return []
+
+    try:
+        parsed = ast.literal_eval(text)
+        if isinstance(parsed, (list, tuple, set)):
+            return [x for x in parsed if not (isinstance(x, float) and pd.isna(x))]
+    except Exception:
+        pass
+
+    if text.startswith('[') and text.endswith(']'):
+        text = text[1:-1].strip()
+        if not text:
+            return []
+        return [part.strip().strip('"').strip("'") for part in text.split(',') if part.strip()]
+
+    return [text]
+
+
+def _explode_list_column(df, column):
+    """Return a Series with one parsed item per row value in a list-like column."""
+    if df is None or column not in df.columns:
+        return pd.Series(dtype=object)
+    values = []
+    for cell in df[column]:
+        values.extend(_parse_list_cell(cell))
+    return pd.Series(values, dtype=object)
+
+
+def execute_code_from_string(code_string, df, glo=None, loc=None, full_df=None, sample_df=None):
     """
     Execute Python code string with df in scope (matching AutoTQA's version).
     The code should produce a result in the local variable 'df'.
@@ -132,10 +172,17 @@ def execute_code_from_string(code_string, df, glo=None, loc=None):
     try:
         import datetime as _datetime
         loc['df'] = df
+        loc['full_df'] = full_df if full_df is not None else df
+        loc['sample_df'] = sample_df
+        loc['parse_list_cell'] = _parse_list_cell
+        loc['explode_list_column'] = _explode_list_column
         loc['pd'] = pd
         loc['np'] = np
         glo['pd'] = pd
         glo['np'] = np
+        glo['re'] = re
+        glo['parse_list_cell'] = _parse_list_cell
+        glo['explode_list_column'] = _explode_list_column
         loc['datetime'] = _datetime
         loc['datetime_cls'] = _datetime.datetime  # allow `datetime_cls.strptime(...)`
         glo['datetime'] = _datetime
@@ -358,11 +405,25 @@ class QAQPExecutor(Agent):
         except Exception as e:
             raise ValueError(f'SQL execution error: {e}\nSQL: {sql}')
 
-    def _exe_code(self, code, df, conn=None):
+    def _exe_code(self, code, df, conn=None, full_df=None, sample_df=None):
         """Execute Python code on DataFrame (matching AutoTQA's pattern)."""
         code = "import pandas as pd\nimport numpy as np\nimport re\n" + code
-        result = execute_code_from_string(code, df, loc={'conn': conn, 'engine': conn})
+        result = execute_code_from_string(
+            code, df,
+            loc={'conn': conn, 'engine': conn},
+            full_df=full_df,
+            sample_df=sample_df,
+        )
         return result
+
+    def _load_full_table_df(self, conn, table_name):
+        """Load the full main table for NL2Code execution."""
+        if conn is None or not table_name:
+            return None
+        escaped = self._escape_ident(table_name)
+        df = pd.read_sql(f'SELECT * FROM "{escaped}"', conn)
+        df.columns = [str(c).replace('\n', ' ') for c in df.columns]
+        return df
 
     def _escape_ident(self, ident):
         return str(ident).replace('"', '""')
@@ -397,6 +458,7 @@ class QAQPExecutor(Agent):
                 if not cols:
                     tmp_df = pd.read_sql(f'SELECT * FROM "{escaped}" LIMIT 1', conn)
                     cols = [str(c) for c in tmp_df.columns]
+                cols = [str(c).replace('\n', ' ') for c in cols]
                 schema[tname] = cols
             except Exception:
                 continue
@@ -454,6 +516,9 @@ class QAQPExecutor(Agent):
             return False
         if low.startswith('python'):
             return True
+        # "SQL: SELECT ..." or "SQL\nSELECT ..." — model prefixed with "SQL"
+        if re.match(r'^sql[\s:]+', low):
+            return True
 
         sql_starts = ('select', 'with', 'insert', 'update', 'delete', 'create', 'drop', 'alter', 'pragma', 'explain')
         if low.startswith(sql_starts):
@@ -480,7 +545,11 @@ class QAQPExecutor(Agent):
         if allowed:
             allowed_l = {t.lower() for t in allowed}
             used_tables = self._extract_sql_table_refs(sql_text)
-            bad_tables = [t for t in used_tables if t.lower() not in allowed_l]
+            sqlite_table_valued_funcs = {'json_each', 'json_tree'}
+            bad_tables = [
+                t for t in used_tables
+                if t.lower() not in allowed_l and t.lower() not in sqlite_table_valued_funcs
+            ]
             if bad_tables:
                 raise ValueError(
                     f'SQL references table(s) outside sampled context: {bad_tables}. '
@@ -664,6 +733,22 @@ class QAQPExecutor(Agent):
 
         # Working DataFrame (starts from sample, updated by NL2SQL/NL2Code)
         working_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
+        full_table_df = None
+
+        def get_full_table_df():
+            nonlocal full_table_df
+            if full_table_df is None:
+                try:
+                    full_table_df = self._load_full_table_df(conn, table_name)
+                except Exception as e:
+                    self.logger.log_message(level='error', msg=f'Full-table load failed for NL2Code: {e}')
+                    full_table_df = None
+                if full_table_df is None:
+                    full_table_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
+                self.logger.log_message(
+                    msg=f'Loaded full table for NL2Code: rows={len(full_table_df)}, cols={len(full_table_df.columns)}'
+                )
+            return full_table_df
 
         # Format choices string
         choices_str = ''
@@ -766,7 +851,7 @@ class QAQPExecutor(Agent):
                 if force_nl2code:
                     operator = 'NL2Code'
                     engineer_plan = 'Use NL2Code to solve this step (forced after NL2SQL received Python code).'
-                    force_nl2code = False
+                    # keep force_nl2code=True until a successful NL2Code step resets it
                 elif use_fsm:
                     operator = router.select_operator(question, {
                         'aqp_artifacts': aqp_artifacts,
@@ -914,9 +999,21 @@ class QAQPExecutor(Agent):
 
                     _t0_code = time.time()
                     _nl2code_retry = 0
+                    full_context_df = get_full_table_df()
+                    code_input_df = working_df
+                    # The prompt may show only sampled rows, but standalone NL2Code should run on the full table.
+                    # If SQL already produced an intermediate table, keep operating on that intermediate result.
+                    if not sql_traces:
+                        code_input_df = full_context_df
                     while True:
                         try:
-                            working_df = self._exe_code(code, working_df, conn=conn)
+                            working_df = self._exe_code(
+                                code,
+                                code_input_df,
+                                conn=conn,
+                                full_df=full_context_df,
+                                sample_df=sample_df,
+                            )
                             break
                         except Exception as _code_err:
                             _nl2code_retry += 1
@@ -933,13 +1030,14 @@ class QAQPExecutor(Agent):
                             code_out = self.gpt.query(_retry_prompt)
                             code = parse_any_string(code_out, code_type='Python')
                     operator_timings['code_ms'] += (time.time() - _t0_code) * 1000
+                    force_nl2code = False  # NL2Code succeeded, release the lock
 
                     # If NL2Code produced a non-DataFrame (list, scalar, etc.),
                     # treat it as the final answer directly
                     if not isinstance(working_df, pd.DataFrame):
                         non_df_result = working_df
                         # Restore working_df to last valid DataFrame for safety
-                        working_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
+                        working_df = code_input_df.copy() if isinstance(code_input_df, pd.DataFrame) else pd.DataFrame()
                         # Format the result as final answer
                         if isinstance(non_df_result, list):
                             final_answer = str(non_df_result)
@@ -1306,6 +1404,11 @@ class QAQPExecutor(Agent):
                 match_result = AQPOperators.match_to_choices(first_val, choices)
                 if match_result:
                     final_answer = match_result['choice_letter']
+            elif answer_type == 'list' and len(working_df.columns) > 0 and sql_traces:
+                # For list answers from SQL: extract first column directly, preserving duplicates
+                vals = working_df.iloc[:, 0].tolist()
+                vals = [None if (v is None or (isinstance(v, float) and pd.isna(v))) else v for v in vals]
+                final_answer = str(vals)
             elif len(working_df) == 1 and len(working_df.columns) == 1:
                 # Single cell result: take directly regardless of FSM mode
                 cell = working_df.iloc[0, 0]
@@ -1381,7 +1484,8 @@ class QAQPExecutor(Agent):
                 'list': (
                     "- This is a list question: output a Python list literal only, e.g. ['a', 'b', 'c']\n"
                     "- Include ONLY items that satisfy the question's condition — do NOT output the entire column\n"
-                    "- Deduplicate: each item must appear exactly once\n"
+                    "- Preserve duplicates: if the same value appears multiple times in the data, include it multiple times\n"
+                    "- Do NOT use DISTINCT or deduplicate unless the question explicitly asks for 'unique'/'different'/'distinct' values\n"
                     "- Do NOT nest lists: output ['a', 'b'] not [['a'], ['b']]\n"
                 ),
             }

@@ -201,6 +201,16 @@ def _list_equal(pred: Any, gold: list, allow_superset: bool = False) -> bool:
     # all-missing equivalence: gold=['nan','nan','nan'] matches pred='None'
     if set(gold_canon.keys()) == {"<missing>"} and set(pred_canon.keys()) == {"<missing>"}:
         return True
+    # Numeric tolerance: try scalar_equal pairwise when lengths match (handles precision differences)
+    if len(pred_items) == len(gold):
+        from itertools import permutations
+        # Only attempt if all items are numeric
+        if all(_parse_number(x) is not None for x in pred_items + list(gold)):
+            pred_nums = sorted(_parse_number(x) for x in pred_items)
+            gold_nums = sorted(_parse_number(x) for x in gold)
+            # Use 1e-4 relative tolerance to handle gold truncation (e.g. 1163.4627 vs 1163.46)
+            if all(abs(p - g) <= max(1e-4, abs(g) * 1e-4) for p, g in zip(pred_nums, gold_nums)):
+                return True
     # scaleinf: pred may be a superset of gold (table was expanded, more rows match)
     if allow_superset and len(pred_items) > len(gold):
         return all(pred_canon[k] >= v for k, v in gold_canon.items())

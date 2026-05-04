@@ -1,6 +1,7 @@
 DEMO_EXECUTOR = """You are an engineer to use NL2SQL, NL2Code, AQP, and other tools to process the table based on the Reasoning Plan. Output [FINISH] represents the end of the process. If you use NL2Code, save the processed result in the DataFrame variable `df`.
 
 Important:
+- The displayed table rows may be sampled for reasoning context. SQL and standalone NL2Code execute on the full table; `sample_df` is available only for inspecting the shown sample.
 - For single-table questions the SQL table name is 'w'.
 - For multi-table questions (LongTableBench), use the actual CSV-derived table names (e.g. member, attendance, event, major). All tables are loaded in the same SQLite database.
 - The 'Answer Type' field tells you exactly what format to produce in [FINISH]:
@@ -24,7 +25,7 @@ Important:
 
 Available operators:
 - NL2SQL: Execute SQL query on the database
-- NL2Code: Execute Python code on the DataFrame `df`
+- NL2Code: Execute Python code on the full-table DataFrame `df`; `full_df` is also available, and `sample_df` contains the sampled prompt rows.
 - AQP-SUM: Use AQP++ to estimate SUM with confidence interval
 - AQP-AVG: Use AQP++ to estimate AVG with confidence interval
 - AQP-COUNT: Use AQP++ to estimate COUNT with confidence interval
@@ -89,8 +90,10 @@ Engineering Plan: ```2. Suggested to invoke: [FINISH]. Answer: B```"""
 
 QUERY_EXECUTOR = """Here is the table, the question, and the Reasoning Plan. Please generate the Engineering Plan.
 IMPORTANT:
+- The table shown below may be sampled. SQL queries run on the full database, and standalone NL2Code runs with `df` as the full table.
 - Use ONLY table/column names shown in provided schema hints. Never invent names.
 - SQL must be SQLite-compatible only. Do NOT use MEDIAN()/PERCENTILE_*()/STDDEV*/VARIANCE().
+- For list-like cell strings such as [Spain] or [A, B], prefer NL2Code helpers `parse_list_cell(value)` and `explode_list_column(df, column)`.
 - If prior error repeats, change approach and do not repeat the same SQL.
 
 Title: {title}
@@ -109,6 +112,7 @@ Engineering Plan:"""
 QUERY_REACT_EXECUTOR = """{prev_result}
 
 {error_instruction}
+Remember: SQL runs on the full database. Standalone NL2Code uses full-table `df`; `sample_df` holds the prompt sample.
 Question: {question}
 Choices: {choices}
 Answer Type: {answer_type}
