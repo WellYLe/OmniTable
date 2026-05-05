@@ -1,0 +1,1 @@
+{"question_type": "min", "relevant_columns": ["Social support"], "aggregation_column": "Social support", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a MIN aggregation over a small table (153 rows). Full scan is efficient and exact. No sampling or AQP needed."}

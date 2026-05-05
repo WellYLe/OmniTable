@@ -19,11 +19,13 @@ Important:
 - Do NOT use CHOICE-MATCH — there are no choices.
 - **CRITICAL SQL COLUMN NAMES**: ALWAYS wrap ALL column names in backticks in SQL, especially columns containing special characters like `/`, spaces, `(`, `)`, `-`. Example: `town/village`, `launch date`, `no.`. Never reference column names without backticks.
 - Special characters in WHERE: use LOWER() and LIKE for fuzzy matching when values may contain slashes, Unicode, or special chars (e.g. WHERE LOWER(col) LIKE '%keyword%'). When using multiple LOWER() conditions, each condition must be on its own line: `WHERE LOWER(`col1`) LIKE '%a%'\nAND LOWER(`col2`) LIKE '%b%'` — never chain them inline as `LOWER(`col1`) LIKE '%a%' AND LOWER(`col2`)` which causes syntax errors.
-- Date comparisons on TEXT columns: never compare raw MM/DD/YY, M/D/YY, or month-name strings lexicographically. Normalize both sides before WHERE/ORDER BY with strftime('%Y%m%d', date_value); clean doubled slashes first when needed. If SQL date parsing is unclear, switch to NL2Code and use pd.to_datetime.
+- Date comparisons on TEXT columns: never compare raw MM/DD/YY, M/D/YY, or month-name strings lexicographically. Prefer NL2Code with `parse_wikitq_date(value)` or pd.to_datetime when sorting/comparing dates.
 - Duration/age questions ("how many years/days", "how long", "difference in ... between"): use NL2Code to compute the numeric difference and output with unit (e.g. "3 years"), NOT raw field values.
 - Multi-value questions: retrieve ALL rows without LIMIT, output as Python list ['a', 'b', 'c'].
 - **CRITICAL for multi-answer questions** ("which countries", "list all", "what are the names of", "who are"): NEVER use LIMIT 1 or LIMIT N. SELECT ALL matching rows, then output as a complete Python list with ALL items.
-- "previous/next/before/after ROW" questions: ALWAYS use NL2Code with df.index — find the row where col==anchor_value, then return df.iloc[idx-1] or df.iloc[idx+1]. NEVER use SQL rowid subqueries or SQL for this. If you used SQL and got the anchor row itself, you MUST switch to NL2Code with iloc offset.
+- **CRITICAL ROW ORDER**: For WikiTQ, "next", "previous", "before", "after", "above", "below", "listed before/after", "comes after", and similar list-neighbor wording usually means the physical table row order. ALWAYS use NL2Code with df.index/df.iloc on the full table. Return the adjacent row, never the anchor row. Do NOT sort by date/value/name unless the question explicitly says alphabetical/numeric/date order.
+- If the question explicitly says "alphabetical order", use NL2Code to sort the full df by the named text column, locate the anchor value, then return the neighbor. If it says "chronologically" or "by date", parse dates first.
+- **Cloze same-as questions**: A question ending like "same island as...?" or "same county as...?" asks for the missing entity/name, not the shared property value. Do not answer with the property value itself.
 - "first/last" questions: use df.iloc[0] for first row in table order, or ORDER BY col ASC/DESC LIMIT 1 for first by value. Check sample rows to decide which applies.
 - COUNT returns 0: the WHERE condition is too strict. Retry with LOWER(col) LIKE '%value%' or use NL2Code with str.contains().
 - COUNT semantics: use COUNT(*) for matching rows/records/items. Use COUNT(DISTINCT column) only when the question asks for different/unique values or truly distinct entities.
@@ -31,7 +33,7 @@ Important:
 - Output the text/name value, not the row index or count, when the question asks for a name.
 - **CRITICAL Schema Linking**: Before writing SQL, explicitly identify: Filter column (WHERE) vs Answer column (SELECT) — they are DIFFERENT. Never SELECT the column you filter on.
 - **COUNT boundary (off-by-one)**: Check whether the condition is strict (>) or inclusive (>=). "More than N" → use >N; "at least N" / "N or more" → use >=N. When boundary is ambiguous, use NL2Code with explicit Python comparison to avoid SQL off-by-one.
-- **Numeric computation**: For age/duration/difference questions, use NL2Code. Parse both values with pd.to_numeric or pd.to_datetime, compute the difference, and output with unit. Never subtract raw string values.
+- **Numeric computation**: For age/duration/difference/sum/top-k questions, use NL2Code. Parse values with `parse_numeric_cell(value)`, pd.to_numeric, `parse_wikitq_date(value)`, or pd.to_datetime, compute the result, and output with unit when asked. Never aggregate raw strings with commas.
 - **Name/entity questions** ("who", "which person", "what is the name of", "name of", "who won more", "who has more"): ALWAYS SELECT the text/name column, NEVER a numeric column (id, rank, number, count). If you accidentally get a number, re-query selecting the correct text column.
 - **"which is greater/more/longer/larger/won more"**: you MUST compare the two values and output the NAME of the winner, NEVER the numeric value. If you got a number, re-query to get the name.
 

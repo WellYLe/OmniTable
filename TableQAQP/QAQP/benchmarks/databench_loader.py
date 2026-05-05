@@ -16,11 +16,39 @@ Usage example:
     )
 """
 import os
+os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
+
 import sqlite3
 import tempfile
 from typing import Optional
 
 import pandas as pd
+
+
+def _sqlite_column_key(column) -> str:
+    """SQLite treats identifiers as case-insensitive for duplicate checks."""
+    return str(column).strip().casefold()
+
+
+def _dedupe_columns(columns) -> list:
+    """Make column names unique for SQLite while preserving first occurrences."""
+    seen_counts = {}
+    used_keys = set()
+    new_cols = []
+    for col in columns:
+        base = str(col) if str(col).strip() else 'column'
+        base_key = _sqlite_column_key(base)
+        count = seen_counts.get(base_key, 0) + 1
+        candidate = base if count == 1 else f'{base}__{count}'
+
+        while _sqlite_column_key(candidate) in used_keys:
+            count += 1
+            candidate = f'{base}__{count}'
+
+        seen_counts[base_key] = count
+        used_keys.add(_sqlite_column_key(candidate))
+        new_cols.append(candidate)
+    return new_cols
 
 
 _SPLITS = {
@@ -43,6 +71,7 @@ def _parquet_to_sqlite(df: pd.DataFrame, tmp_dir: str) -> str:
     os.close(db_fd)
     # Convert object columns containing lists/bytes to strings to avoid BLOB serialization
     df = df.copy()
+    df.columns = _dedupe_columns(df.columns)
     for col in df.columns:
         if df[col].dtype == object:
             df[col] = df[col].apply(lambda x: str(x) if isinstance(x, (list, bytes, dict)) else x)

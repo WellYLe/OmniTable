@@ -20,6 +20,7 @@ from .agent.sampler import QAQPSampler
 from .agent.judge import QAQPJudge
 from .agent.reasoner import QAQPReasoner
 from .agent.executor import QAQPExecutor
+from .agent.fsm_stats import FSMStats
 
 
 class QAQP:
@@ -38,10 +39,15 @@ class QAQP:
     MAX_REASONING_ROUNDS = 4
 
     def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log',
-                 ci_threshold=None, benchmark=None, use_fsm=True):
+                 ci_threshold=None, benchmark=None, use_fsm=True, use_fsm_stats=False):
         self.llm_name = llm_name
         self.benchmark = benchmark
         self.use_fsm = use_fsm
+        self.use_fsm_stats = use_fsm_stats
+        self.fsm_stats = None
+        if use_fsm_stats:
+            stats_path = os.path.join(logger_root, 'fsm_stats.json')
+            self.fsm_stats = FSMStats(stats_path=stats_path)
         self.sampler = QAQPSampler(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
         self.judge = QAQPJudge(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
         self.reasoner = QAQPReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
@@ -150,7 +156,10 @@ class QAQP:
                         _full_df = pd.read_sql(f'SELECT * FROM "{_tbl_name}"', _conn)
                         _full_tbl_str = df_to_cotable_old(_full_df, cut_line=-1)
                         _full_tbl_chars = len(_full_tbl_str)
-                        _full_tbl_tokens = cal_tokens(_full_tbl_str)
+                        if _full_tbl_chars > 5_000_000:
+                            _full_tbl_tokens = int(_full_tbl_chars / 4)
+                        else:
+                            _full_tbl_tokens = cal_tokens(_full_tbl_str)
                     else:
                         _est_df = pd.read_sql(
                             f'SELECT * FROM "{_tbl_name}" LIMIT 200', _conn)
@@ -245,6 +254,7 @@ class QAQP:
                     judge=self.judge,
                     answer_type=answer_type,
                     use_fsm=self.use_fsm,
+                    fsm_stats=self.fsm_stats,
                 )
 
                 cur_round_record['react_records'] = execution_result.get('react_records', [])

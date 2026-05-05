@@ -19,6 +19,8 @@ Usage:
     python experiment_tablezoomer.py --benchmark databench --vote --vote_k 3 --samples 50
 """
 import os
+os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
+
 import re
 import sys
 import json

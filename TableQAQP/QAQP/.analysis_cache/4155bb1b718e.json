@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": ["customerID"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a simple COUNT of all rows in the table. No filtering or aggregation is needed. The exact count can be obtained directly from the database without sampling."}

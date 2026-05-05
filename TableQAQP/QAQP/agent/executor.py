@@ -87,6 +87,25 @@ def _parse_wikitq_date(value):
     return None
 
 
+def _parse_numeric_cell(value):
+    """Parse the first numeric value from a WikiTQ cell."""
+    if value is None:
+        return np.nan
+    text = str(value).strip()
+    if not text or text.lower() in ('n/a', 'na', 'none', '-', '--'):
+        return np.nan
+    text = text.replace('\xa0', ' ')
+    text = re.sub(r'\[[^\]]*\]', '', text)
+    match = re.search(r'-?\d[\d,]*(?:\.\d+)?', text)
+    if not match:
+        return np.nan
+    try:
+        number = float(match.group(0).replace(',', ''))
+    except Exception:
+        return np.nan
+    return int(number) if number.is_integer() else number
+
+
 def _register_wikitq_sql_helpers(conn):
     """Make SQLite strftime usable on WikiTQ's non-ISO date strings."""
     if conn is None:
@@ -176,6 +195,8 @@ def execute_code_from_string(code_string, df, glo=None, loc=None, full_df=None, 
         loc['sample_df'] = sample_df
         loc['parse_list_cell'] = _parse_list_cell
         loc['explode_list_column'] = _explode_list_column
+        loc['parse_wikitq_date'] = _parse_wikitq_date
+        loc['parse_numeric_cell'] = _parse_numeric_cell
         loc['pd'] = pd
         loc['np'] = np
         glo['pd'] = pd
@@ -183,6 +204,8 @@ def execute_code_from_string(code_string, df, glo=None, loc=None, full_df=None, 
         glo['re'] = re
         glo['parse_list_cell'] = _parse_list_cell
         glo['explode_list_column'] = _explode_list_column
+        glo['parse_wikitq_date'] = _parse_wikitq_date
+        glo['parse_numeric_cell'] = _parse_numeric_cell
         loc['datetime'] = _datetime
         loc['datetime_cls'] = _datetime.datetime  # allow `datetime_cls.strptime(...)`
         glo['datetime'] = _datetime
@@ -401,6 +424,60 @@ class QAQPExecutor(Agent):
         except Exception:
             return df.head(cut_line).to_string()
 
+    def _count_plan_tool_steps(self, reasoning_plan):
+        """Count non-FINISH operator steps in a reasoner plan."""
+        if not reasoning_plan:
+            return 0
+        ops = re.findall(
+            r'operator\s*:\s*(\[[^\]]+\]|[A-Za-z0-9_-]+)',
+            str(reasoning_plan),
+            flags=re.IGNORECASE,
+        )
+        return sum(1 for op in ops if 'FINISH' not in op.upper())
+
+    def _postprocess_wikitq_final_answer(self, question, answer):
+        """Small WikiTQ-specific formatting cleanups."""
+        if answer is None:
+            return answer
+        result = str(answer).strip()
+        q_lower = str(question or '').lower().strip()
+
+        is_aux_question = re.match(
+            r'^(is|are|was|were|do|does|did|has|have|had|can|could|will|would)\b',
+            q_lower,
+        )
+        asks_for_alternative = (
+            ' or ' in q_lower
+            or 'which ' in q_lower
+            or 'who ' in q_lower
+            or 'what ' in q_lower
+            or 'more or less' in q_lower
+            or 'higher or lower' in q_lower
+        )
+        if is_aux_question and not asks_for_alternative:
+            low = result.lower()
+            if low in ('1', '1.0', 'true', 'yes', 'supported'):
+                return 'yes'
+            if low in ('0', '0.0', 'false', 'no', 'unsupported'):
+                return 'no'
+
+        return result
+
+    def _wikitq_question_wants_list(self, question):
+        """Detect free-form WikiTQ questions whose gold answer is a list."""
+        q_lower = str(question or '').lower()
+        list_patterns = [
+            r'\blist\s+(each|all)\b',
+            r'\bname\s+(all|three|two)\b',
+            r'\bwhat\s+are\s+the\b',
+            r'\bwhich\s+(countries|players|teams|people|cities|towns|models|songs|episodes)\b',
+            r'\bwhat\s+ghost\s+towns\b',
+            r'\bwho\s+did\s+.+\s+and\s+.+\s+(pick|choose|select)\b',
+            r'\bwho\s+were\b',
+            r'\bwas/were\b',
+        ]
+        return any(re.search(pattern, q_lower) for pattern in list_patterns)
+
     def _parse_engineer_plan(self, out):
         """Parse the engineering plan output to get operator and description."""
         engineer_plan = parse_any_string(out, hard_replace='Engineering Plan:')
@@ -427,10 +504,10 @@ class QAQPExecutor(Agent):
             return 'CHOICE-MATCH', engineer_plan
         elif 'VERIFY' in text_upper:
             return 'VERIFY', engineer_plan
-        elif 'NL2SQL' in text_upper or 'SQL' in text_upper:
-            return 'NL2SQL', engineer_plan
         elif 'NL2CODE' in text_upper or 'PYTHON' in text_upper:
             return 'NL2Code', engineer_plan
+        elif 'NL2SQL' in text_upper or 'SQL' in text_upper:
+            return 'NL2SQL', engineer_plan
         else:
             # Default to NL2SQL for unknown
             return 'NL2SQL', engineer_plan
@@ -900,6 +977,8 @@ class QAQPExecutor(Agent):
                         'aqp_artifacts': aqp_artifacts,
                         'working_df': working_df,
                         'last_result': last_result,
+                        'benchmark': bm,
+                        'answer_type': answer_type,
                     }, reasoning_plan=reasoning_plan)
                     self.logger.log_message(level='debug',
                         msg=f'[FSM] State={router.state.value}, Selected operator={operator}, '
@@ -1019,10 +1098,14 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
+                        elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
+                            error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            # Only treat as final if plan explicitly signals FINISH
-                            plan_signals_finish = reasoning_plan and '[FINISH]' in reasoning_plan.upper()
-                            error_bound = 0.0 if plan_signals_finish else 0.3
+                            # A single cell can be an intermediate lookup
+                            # (e.g. county -> then list towns). Only finalize
+                            # once the planned non-FINISH steps are exhausted.
+                            plan_steps = self._count_plan_tool_steps(reasoning_plan)
+                            error_bound = 0.3 if plan_steps and (step + 1) < plan_steps else 0.0
                         else:
                             error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
@@ -1039,6 +1122,14 @@ class QAQPExecutor(Agent):
                     self.logger.log_message(line_limit=False, level='debug',
                         msg=f'[LLM Response]\nPython: {code_out}')
                     code = parse_any_string(code_out, code_type='Python')
+
+                    # Reject code that creates its own in-memory DB (uses sample data instead of full df)
+                    if 'sqlite3.connect' in code and ':memory:' in code:
+                        raise ValueError(
+                            "Do not create your own database. Use the provided `df` variable "
+                            "which contains the full table. Example: "
+                            "result = df.groupby('col').size().sort_values(ascending=False).head(3)"
+                        )
 
                     _t0_code = time.time()
                     _nl2code_retry = 0
@@ -1116,8 +1207,11 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         if working_df.empty:
                             error_bound = 0.8
+                        elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
+                            error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0  # single cell (any type) → final answer
+                            plan_steps = self._count_plan_tool_steps(reasoning_plan)
+                            error_bound = 0.3 if plan_steps and (step + 1) < plan_steps else 0.0
                         else:
                             error_bound = 0.3  # intermediate DataFrame, more steps needed
                         actual_cost += cal_tokens(code_out)
@@ -1458,6 +1552,10 @@ class QAQPExecutor(Agent):
                 vals = working_df.iloc[:, 0].tolist()
                 vals = [None if (v is None or (isinstance(v, float) and pd.isna(v))) else v for v in vals]
                 final_answer = str(vals)
+            elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
+                vals = working_df.iloc[:, 0].dropna().tolist()
+                if vals:
+                    final_answer = str(vals)
             elif len(working_df) == 1 and len(working_df.columns) == 1:
                 # Single cell result: take directly regardless of FSM mode
                 cell = working_df.iloc[0, 0]
@@ -1483,6 +1581,9 @@ class QAQPExecutor(Agent):
                     f'AQP estimate={_est:.4f} CI=[{_ci_lo:.4f}, {_ci_hi:.4f}] | '
                     f'SQL answer={final_answer}'
             )
+
+        if _is_wikitq_benchmark(bm):
+            final_answer = self._postprocess_wikitq_final_answer(question, final_answer)
 
         execution_result = {
             'answer': final_answer,

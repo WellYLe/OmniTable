@@ -1,0 +1,1 @@
+{"question_type": "boolean_check", "relevant_columns": ["URLs", "Competition"], "aggregation_column": null, "filter_columns": ["Competition"], "filter_hint": "Competition = 'Low'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple existence check with only 62 rows. The entire table can be scanned quickly without sampling. No AQP needed."}

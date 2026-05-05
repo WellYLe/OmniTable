@@ -34,7 +34,19 @@
       "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(orders\\);\")",
       "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(part\\);\")",
       "Bash(sqlite3 TPCH/tpch.db \"PRAGMA table_info\\(partsupp\\);\")",
-      "Bash(sqlite3 TPCH/tpch.db \"SELECT sql FROM sqlite_master WHERE type='view' ORDER BY name;\")"
+      "Bash(sqlite3 TPCH/tpch.db \"SELECT sql FROM sqlite_master WHERE type='view' ORDER BY name;\")",
+      "Bash(awk -F': ' '{sum+=$2; n++} END {print \"Total time:\", sum\"s, Cases:\", n, \"Avg:\", sum/n\"s\"}')",
+      "Bash(grep \"Final Answer: $\\\\|Final Answer:  \")",
+      "Bash(grep -E \"Final Answer:\\\\s*$\")",
+      "Bash(grep -E \"Raw:\\\\s*$\")",
+      "Bash(py --version)",
+      "Bash(git checkout *)",
+      "Bash(sort -t_ -k2 -r)",
+      "Bash(grep *)",
+      "Bash(awk -F: 'NR==4{print NR, $0}')",
+      "Bash(awk -F: '{print NR, $1}')",
+      "Bash(awk '{ *)",
+      "Bash(tee test_abc.log)"
     ]
   }
 }

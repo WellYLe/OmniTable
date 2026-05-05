@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["URLs", "Avg. monthly searches"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-k row matching question. With only 62 rows, a full table scan is trivial and most accurate. No sampling or AQP needed."}

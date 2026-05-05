@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["customer_age"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple MAX aggregation on customer_age with no filters. The exact answer can be obtained directly via SQL without sampling or AQP."}

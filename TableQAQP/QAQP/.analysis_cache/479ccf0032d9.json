@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["TMAX"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple maximum value question. The highest maximum temperature can be found directly via SQL MAX(TMAX) without sampling. No AQP needed."}

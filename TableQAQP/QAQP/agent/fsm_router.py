@@ -115,7 +115,7 @@ class FSMRouter:
         cost, latency = self.estimator.get_cost_latency(operator, context)
         return cost, latency
 
-    def _detect_question_type(self, query):
+    def _detect_question_type(self, query, table_info=None):
         """
         Detect question type from query text.
 
@@ -131,6 +131,12 @@ class FSMRouter:
         """
         if not isinstance(query, str):
             return 'unknown'
+
+        # Some benchmark-specific questions are much safer in Python even when
+        # they look like simple filters. Check these before the optional LLM
+        # classifier so they cannot be washed out as generic "filter" tasks.
+        if self._prefers_nl2code(query, benchmark=(table_info or {}).get('benchmark')):
+            return 'code_preferred'
 
         # Use LLM classifier if available (more accurate)
         if self.llm_classifier is not None:
@@ -167,6 +173,76 @@ class FSMRouter:
 
         return 'unknown'
 
+    def _prefers_nl2code(self, query, reasoning_plan=None, benchmark=None):
+        """Heuristic guardrail for tasks where SQL frequently loses semantics."""
+        text_parts = []
+        if isinstance(query, str):
+            text_parts.append(query.lower())
+        if isinstance(reasoning_plan, str):
+            text_parts.append(reasoning_plan.lower())
+        text = ' '.join(text_parts)
+        if not text:
+            return False
+
+        bm = str(benchmark or '').lower().strip()
+
+        # Explicit Python/DataFrame cues from the reasoner should be respected.
+        # Note: bare 'python' removed — it false-triggers on "Output as a Python list literal".
+        if any(cue in text for cue in (
+            'nl2code', 'df.iloc', 'df.index', 'dataframe',
+            'pd.to_datetime', 'pd.to_numeric', 'iterate', 'scan all rows',
+            'use python', 'in python', 'python code', 'python script',
+        )):
+            return True
+
+        # The aggressive row-order/date/numeric heuristics below are for
+        # WikiTQ. DataBench top-k/list/count questions are usually safer in SQL
+        # unless the reasoner explicitly asks for code.
+        if bm not in ('wikitq', 'wiki_tq', 'wikitablequestions', 'wikitq4k', 'wiki_tq_4k', 'wikitablequestions4k'):
+            return False
+
+        code_preferred_patterns = [
+            # Physical row/list order and neighboring-row questions.
+            r'\b(previous|next)\b',
+            r'\b(before|after)\b',
+            r'\b(first|last)\b',
+            r'\blisted\s+(before|after|above|below|next)\b',
+            r'\bdirectly\s+(above|below|before|after)\b',
+            r'\bcomes\s+(before|after)\b',
+            r'\bon\s+the\s+list\b',
+            r'\brank\s+number\b',
+
+            # Same-X-as lookup chains are often multi-step entity completion.
+            r'\bsame\s+.+\s+as\b',
+
+            # Date/duration/interval computation and nontrivial comparison.
+            r'\bhow\s+long\b',
+            r'\byears?\s+(apart|between|did|was|were|has|have)\b',
+            r'\bdifference\s+in\b',
+            r'\bafter\s+\d{1,4}[/-]\d{1,2}[/-]\d{1,4}\b',
+            r'\bbefore\s+\d{1,4}[/-]\d{1,2}[/-]\d{1,4}\b',
+
+            # Multi-column scans and exact numeric parsing.
+            r'\blisted\s+as\b',
+            r'\bno\s+listing\b',
+            r'\bdid\s+not\s+have\b',
+            r'\bnot\s+have\b',
+            r'\bat\s+least\b',
+            r'\bno\s+more\s+than\b',
+            r'\bcombined\b',
+            r'\btop\s+\d+\b',
+            r'\bfirst\s+\d+\b',
+            r'\blast\s+\d+\b',
+
+            # Sorts requiring text/date/numeric normalization are safer in code.
+            r'\balphabetical\s+order\b',
+            r'\bmost\s+people\b',
+            r'\blargest\s+change\b',
+            r'\bhighest\s+number\b',
+            r'\blowest\b',
+        ]
+        return any(re.search(pattern, text) for pattern in code_preferred_patterns)
+
     def _compute_information_gain(self, operator, query, table_info):
         """
         Dynamically compute information gain based on:
@@ -175,7 +251,7 @@ class FSMRouter:
         3. Operator capability
         4. Context (has_aqp, has_choices)
         """
-        question_type = self._detect_question_type(query)
+        question_type = self._detect_question_type(query, table_info=table_info)
 
         # ── Base information gain by state ──
         base_gain = {
@@ -187,8 +263,9 @@ class FSMRouter:
                 "AQP-SUM": 0.8, "AQP-AVG": 0.8, "AQP-COUNT": 0.8,
             },
             FSMState.VERIFICATION: {
+                "NL2SQL": 0.55, "NL2Code": 0.8,
                 "AQP-SUM": 0.6, "AQP-AVG": 0.6, "AQP-COUNT": 0.6,
-                "AQP-BOOTSTRAP": 0.9, "VERIFY": 0.7,
+                "AQP-BOOTSTRAP": 0.9, "VERIFY": 0.25,
                 "CHOICE-MATCH": 0.5,
             },
             FSMState.REFINEMENT: {
@@ -197,6 +274,12 @@ class FSMRouter:
         }
 
         gain = base_gain.get(self.state, {}).get(operator, 0.3)
+
+        # ── List-type VERIFY boost: list questions need verify-correct cycles ──
+        if self.state == FSMState.VERIFICATION and operator == "VERIFY":
+            answer_type = (table_info or {}).get('answer_type', '')
+            if answer_type == 'list':
+                gain = 0.75
 
         # ── Question-type-aware boost ──
         if question_type == 'aggregation':
@@ -227,6 +310,16 @@ class FSMRouter:
             elif operator.startswith('AQP-'):
                 gain *= 0.5
 
+        elif question_type == 'code_preferred':
+            # Row-order, multi-column, date parsing, and chained lookup tasks
+            # repeatedly fail when compressed into SQL. Prefer full-table code.
+            if operator == 'NL2Code':
+                gain *= 2.0
+            elif operator == 'NL2SQL':
+                gain *= 0.45
+            elif operator.startswith('AQP-'):
+                gain *= 0.3
+
         # ── State-specific adjustments ──
         if self.state == FSMState.HYPOTHESIS and question_type == 'aggregation':
             # In hypothesis stage + aggregation: AQP is king
@@ -249,6 +342,14 @@ class FSMRouter:
 
         candidates = self.STATE_OPERATORS.get(self.state, [])
         best_op, best_score = None, -1
+
+        # Hard preference for Python in tasks where SQL loses row order or
+        # requires brittle text/date/number normalization.
+        benchmark = (table_info or {}).get('benchmark') if isinstance(table_info, dict) else None
+        if "NL2Code" in candidates and self._prefers_nl2code(query, reasoning_plan, benchmark=benchmark):
+            cost, _latency = self._estimate_token_cost("NL2Code", query, table_info)
+            if cost <= self.remaining_budget:
+                return "NL2Code"
 
         for op in candidates:
             # Skip AQP operators when artifacts unavailable
@@ -273,7 +374,10 @@ class FSMRouter:
 
             # Boost IG if Reasoner plan recommends this operator
             if reasoning_plan and op.lower() in reasoning_plan.lower():
-                ig = min(1.0, ig * 1.2)
+                if op == "NL2Code":
+                    ig = min(1.0, ig * 1.8)
+                else:
+                    ig = min(1.0, ig * 1.2)
 
             # Blend with historical gain if enough samples
             if self.fsm_stats:

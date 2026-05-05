@@ -279,7 +279,7 @@ class QAQPSampler(Agent):
 
     @staticmethod
     def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None):
-        key = f'{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
+        key = f'v2|{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
         h = hashlib.md5(key.encode()).hexdigest()[:12]
         cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
         os.makedirs(cache_dir, exist_ok=True)

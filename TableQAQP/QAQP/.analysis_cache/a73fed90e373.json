@@ -1,0 +1,1 @@
+{"question_type": "boolean", "relevant_columns": ["Lyrics"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a boolean question checking for existence of NULL or empty lyrics. With only 5100 rows, a full scan is efficient and provides exact answer. No sampling or AQP needed."}
