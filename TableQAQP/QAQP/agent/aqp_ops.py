@@ -69,9 +69,11 @@ class AQPOperators:
                 full_table_rows = int(total_count_row['cnt'].iloc[0])
             except Exception:
                 full_table_rows = None
-            # Adaptive sample size: 1% of table, min 10000, max max_sample_rows
+            # Adaptive sample size: 1% of table, max max_sample_rows
+            # For small tables, just take all rows
             if full_table_rows:
-                n_sample = min(max_sample_rows, max(10000, int(full_table_rows * 0.01)))
+                n_sample = min(max_sample_rows, int(full_table_rows * 0.01))
+                n_sample = max(n_sample, min(full_table_rows, 2000))
                 try:
                     df = pd.read_sql(
                         f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {n_sample}',

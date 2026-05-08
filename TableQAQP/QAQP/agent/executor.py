@@ -710,8 +710,8 @@ class QAQPExecutor(Agent):
         for col in cond_cols:
             is_date = col in date_cols
 
-            # Range: "column BETWEEN X AND Y" (numeric or date string)
-            range_pattern = rf"{re.escape(col)}\s+between\s+'?([^'\s]+)'?\s+and\s+'?([^'\s]+)'?"
+            # Range: "column [is] BETWEEN X AND Y" (numeric or date string)
+            range_pattern = rf"{re.escape(col)}\s+(?:is\s+)?between\s+'?([^'\s)]+)'?\s+and\s+'?([^'\s)]+)'?"
             match = re.search(range_pattern, plan_text, re.IGNORECASE)
             if match:
                 lb_s, ub_s = match.group(1).strip(), match.group(2).strip()
@@ -915,23 +915,64 @@ class QAQPExecutor(Agent):
             agg_type = qa.get('question_type', 'sum').lower()
             if agg_type not in ('sum', 'avg', 'count'):
                 agg_type = 'sum'
-            filters = self._extract_filter_from_plan(reasoning_plan or '', aqp_artifacts)
-            _t0 = time.time()
-            try:
-                if agg_type == 'sum':
-                    forced_aqp_result = AQPOperators.estimate_sum(aqp_artifacts, filters)
-                elif agg_type == 'avg':
-                    forced_aqp_result = AQPOperators.estimate_avg(aqp_artifacts, filters)
-                elif agg_type == 'count':
-                    forced_aqp_result = AQPOperators.estimate_count(aqp_artifacts, filters)
-            except Exception as _e:
-                self.logger.log_message(msg=f'Forced AQP failed: {_e}')
-            operator_timings['aqp_ms'] += (time.time() - _t0) * 1000
-            if forced_aqp_result:
-                est, ci_lo, ci_hi = forced_aqp_result
-                self.logger.log_message(msg=f'[Forced AQP-{agg_type.upper()}] estimate={est:.4f}, CI=[{ci_lo:.4f}, {ci_hi:.4f}]')
+
+            # Check if query is suitable for AQP estimation
+            q_lower = (question or '').lower()
+            aqp_suitable = True
+            skip_reason = None
+
+            # Skip: GROUP BY queries (AQP estimates global aggregates only)
+            if 'group by' in q_lower:
+                aqp_suitable = False
+                skip_reason = 'GROUP BY'
+            # Skip: ratio queries (anything divided by SUM)
+            elif re.search(r'/\s*sum\s*\(', q_lower):
+                aqp_suitable = False
+                skip_reason = 'ratio query'
+            # Skip: OR conditions (AQP demands are AND-only)
+            elif ' or ' in q_lower.split('where')[-1] if 'where' in q_lower else False:
+                aqp_suitable = False
+                skip_reason = 'OR conditions'
+            # Skip: string equality filters not supported by numeric AQP
+            elif re.search(r"(?:where|and)\s+\w+\s*=\s*'[a-zA-Z]", q_lower):
+                cond_cols = aqp_artifacts.get('condition_columns', [])
+                date_cols = set(aqp_artifacts.get('date_columns') or [])
+                # Only skip if all condition columns are non-date and filter extraction would fail
+                has_numeric_filter = False
+                for col in cond_cols:
+                    if col in date_cols:
+                        has_numeric_filter = True
+                        break
+                    pat = rf"{re.escape(col)}\s+(?:is\s+)?between\s+\d"
+                    if re.search(pat, q_lower):
+                        has_numeric_filter = True
+                        break
+                if not has_numeric_filter:
+                    aqp_suitable = False
+                    skip_reason = 'string-only filters'
+
+            if aqp_suitable:
+                filters = self._extract_filter_from_plan(reasoning_plan or '', aqp_artifacts)
+                if not filters:
+                    filters = self._extract_filter_from_plan(question or '', aqp_artifacts)
+                _t0 = time.time()
+                try:
+                    if agg_type == 'sum':
+                        forced_aqp_result = AQPOperators.estimate_sum(aqp_artifacts, filters)
+                    elif agg_type == 'avg':
+                        forced_aqp_result = AQPOperators.estimate_avg(aqp_artifacts, filters)
+                    elif agg_type == 'count':
+                        forced_aqp_result = AQPOperators.estimate_count(aqp_artifacts, filters)
+                except Exception as _e:
+                    self.logger.log_message(msg=f'Forced AQP failed: {_e}')
+                operator_timings['aqp_ms'] += (time.time() - _t0) * 1000
+                if forced_aqp_result:
+                    est, ci_lo, ci_hi = forced_aqp_result
+                    self.logger.log_message(msg=f'[Forced AQP-{agg_type.upper()}] estimate={est:.4f}, CI=[{ci_lo:.4f}, {ci_hi:.4f}]')
+                else:
+                    self.logger.log_message(msg='[Forced AQP] No result (artifacts may lack required columns)')
             else:
-                self.logger.log_message(msg='[Forced AQP] No result (artifacts may lack required columns)')
+                self.logger.log_message(msg=f'[Forced AQP] Skipped: {skip_reason}')
 
         # ── FSM Router: replaces LLM-driven operator selection ─────
         router = None
