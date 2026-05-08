@@ -104,10 +104,27 @@ Evaluation: ```json
     "confidence": 0.95,
     "issue": "AQP estimate is negative but revenue values are all positive. Error in AQP computation or data preparation.",
     "suggestion": "Verify target column mapping. Consider falling back to NL2SQL."
+}```
+
+Question: List the 3 most common JobLevels.
+Current Step: Final answer extraction
+Step Result: col : JobLevel
+row1 : 1
+row2 : 2
+row3 : 3
+
+Evaluation: ```json
+{
+    "step_ok": true,
+    "confidence": 0.95,
+    "issue": null,
+    "suggestion": null
 }```"""
 
 
 QUERY_EXEC_JUDGE = """Evaluate this execution step.
+
+IMPORTANT: Do NOT suggest mapping, converting, or translating raw database values to labels/names that do not exist in the data. If the database stores values as integers (1, 2, 3), those ARE the answer — do not assume they correspond to text labels unless the table schema explicitly contains a mapping column.
 
 Question: {question}
 Plan: {plan}

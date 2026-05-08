@@ -285,7 +285,7 @@ class QAQPSampler(Agent):
         os.makedirs(cache_dir, exist_ok=True)
         return os.path.join(cache_dir, f'{h}.pkl')
 
-    def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000):
+    def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000, answer_type='free_form'):
         """
         Main entry point. Analyze question, compute stats, sample rows, build AQP artifacts.
 
@@ -358,6 +358,12 @@ class QAQPSampler(Agent):
             if _qtype_hint in _FULL_SCAN_QTYPES or question_analysis.get('sampling_strategy') == 'full_scan':
                 budget = row_count
                 question_analysis['sampling_strategy'] = 'full_scan'
+
+            # For list-type questions that don't need AQP, use full scan for small-medium tables
+            if answer_type == 'list' and not question_analysis.get('needs_aqp', False):
+                if row_count <= 50000 and budget < row_count:
+                    budget = row_count
+                    question_analysis['sampling_strategy'] = 'full_scan'
 
             # Sample rows
             sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget)

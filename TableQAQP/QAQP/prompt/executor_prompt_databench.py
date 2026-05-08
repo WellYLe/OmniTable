@@ -17,6 +17,7 @@ Important:
   * WRONG:   "The result shows X so output True. Suggested to invoke: [FINISH]. Answer: True"
 - NEVER add any explanation or extra text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH — there are no choices.
+- **Numeric format awareness**: When column values contain commas followed by exactly 1-2 digits before a currency symbol or end of string (e.g. "9,50 US$", "1.234,56"), the comma is a DECIMAL separator (European format), NOT a thousands separator. Use REPLACE(',', '.') instead of REPLACE(',', '') for such columns. Check the sample rows to determine the format before writing REPLACE logic.
 
 **CRITICAL list type rules** (Answer Type: list):
 - NEVER use DISTINCT or GROUP BY when the question asks to retrieve values per row — duplicate values in the result are intentional and must be preserved.

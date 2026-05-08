@@ -134,6 +134,7 @@ class QAQP:
                     table_name=table_name,
                     budget=budget,
                     aqp_max_rows=aqp_max_rows,
+                    answer_type=answer_type,
                 )
 
                 self.process_log['table_name'] = sampling_package.get('table_name')

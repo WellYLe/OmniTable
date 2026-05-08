@@ -1569,13 +1569,19 @@ class QAQPExecutor(Agent):
                 issue = judge_result.get('issue', '')
                 self.logger.log_message(level='debug',
                     msg=f'Judge flagged final result: {issue}')
-                judge_hint = judge_result.get('suggestion')
-                judge_flagged = True
-                # If judge flagged a column name mismatch, clear result and output None.
-                if 'column' in issue.lower() and ('mismatch' in issue.lower() or 'not exist' in issue.lower() or 'wrong' in issue.lower() or 'no such' in issue.lower()):
-                    working_df = pd.DataFrame()
-                    judge_hint = 'The queried column does not match the question. The data does not contain this information. Output None.'
-                    judge_flagged = False  # already handled by clearing df
+                # Ignore judge hints that suggest value mapping/labeling — the raw DB values are the answer
+                _IGNORE_PATTERNS = ('map', 'label', 'convert', 'translate', 'correspond', 'represent', 'actual name', 'numeric code')
+                if any(p in issue.lower() for p in _IGNORE_PATTERNS):
+                    self.logger.log_message(level='debug',
+                        msg=f'Judge suggestion ignored (value mapping): {issue}')
+                else:
+                    judge_hint = judge_result.get('suggestion')
+                    judge_flagged = True
+                    # If judge flagged a column name mismatch, clear result and output None.
+                    if 'column' in issue.lower() and ('mismatch' in issue.lower() or 'not exist' in issue.lower() or 'wrong' in issue.lower() or 'no such' in issue.lower()):
+                        working_df = pd.DataFrame()
+                        judge_hint = 'The queried column does not match the question. The data does not contain this information. Output None.'
+                        judge_flagged = False  # already handled by clearing df
 
         # Build final result
         # If judge flagged the result, skip direct extraction and use _direct_answer with hint

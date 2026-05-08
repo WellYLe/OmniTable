@@ -144,6 +144,20 @@ def _literal_parse(value: Any) -> Any:
     try:
         return ast.literal_eval(text)
     except Exception:
+        # Try parsing unquoted list format: [A, B, C] or [1, 2, 3]
+        text_stripped = text.strip()
+        if text_stripped.startswith('[') and text_stripped.endswith(']'):
+            inner = text_stripped[1:-1].strip()
+            if inner:
+                items = [x.strip() for x in inner.split(',')]
+                parsed_items = []
+                for item in items:
+                    num = _parse_number(item)
+                    if num is not None:
+                        parsed_items.append(num)
+                    else:
+                        parsed_items.append(item)
+                return parsed_items
         return value
 
 
@@ -252,6 +266,11 @@ def check_ltb_correct(pred: Any, gold: Any, answer_type: str = "free_form", allo
     if isinstance(gold, dict):
         return _dict_equal(pred, gold)
     if isinstance(gold, list):
+        # If gold is single-element and that element looks like a list string, parse it
+        if len(gold) == 1 and isinstance(gold[0], str):
+            parsed_gold_item = _literal_parse(gold[0])
+            if isinstance(parsed_gold_item, list) and len(parsed_gold_item) > 1:
+                return _list_equal(pred, parsed_gold_item, allow_superset=allow_superset)
         return _list_equal(pred, gold, allow_superset=allow_superset)
     if answer_type == "list":
         parsed_gold = _literal_parse(gold)
