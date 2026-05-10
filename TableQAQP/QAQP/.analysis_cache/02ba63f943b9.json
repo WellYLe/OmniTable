@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["Country", "Rank"], "aggregation_column": null, "filter_columns": ["Country"], "filter_hint": "Country = 'Iceland'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by Country first via SQL, then retrieve the Rank. No AQP needed."}

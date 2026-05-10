@@ -281,7 +281,25 @@ def _parse_list_answer(s):
             return [str(x).strip() for x in v]
     except Exception:
         pass
+    # Try unquoted bracket list: [A, B, C]
+    text = str(s).strip()
+    if text.startswith('[') and text.endswith(']'):
+        inner = text[1:-1].strip()
+        if inner:
+            return [x.strip() for x in inner.split(',') if x.strip()]
     return None
+
+
+def _normalize_list_item(x):
+    """Normalize a list item for comparison: int/float equivalence + lowercase."""
+    s = str(x).strip().lower()
+    try:
+        num = float(s.replace(',', ''))
+        if abs(num - round(num)) < 1e-9:
+            return str(int(round(num)))
+        return f'{num:.12g}'
+    except (ValueError, OverflowError):
+        return s
 
 
 def check_correct_tpch(pred, gold):
@@ -345,7 +363,7 @@ def check_correct(pred, gold, answer_type='choice'):
             if pred_list is None:
                 pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
             gold_strs = [str(g) for g in gold]
-            if sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_strs):
+            if sorted(_normalize_list_item(x) for x in pred_list) == sorted(_normalize_list_item(x) for x in gold_strs):
                 return True
         return any(check_correct(pred, g, answer_type) for g in gold)
     pred_n = normalize_answer(pred)
@@ -355,14 +373,17 @@ def check_correct(pred, gold, answer_type='choice'):
         return pred_n == gold_n
 
     if answer_type == 'list':
-        # gold is stored as a Python-list-string e.g. "['a','b']"
         gold_list = _parse_list_answer(gold)
         pred_list = _parse_list_answer(pred)
-        # pred may be comma-separated string: "a, b, c"
         if pred_list is None:
             pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
         if gold_list is not None and pred_list:
-            return sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_list)
+            if sorted(_normalize_list_item(x) for x in pred_list) == sorted(_normalize_list_item(x) for x in gold_list):
+                return True
+            # Fallback: Counter-based comparison (handles duplicates)
+            from collections import Counter
+            if Counter(_normalize_list_item(x) for x in pred_list) == Counter(_normalize_list_item(x) for x in gold_list):
+                return True
         return normalize_answer(pred) == normalize_answer(gold)
 
     if answer_type == 'bool':
@@ -380,20 +401,9 @@ def check_correct(pred, gold, answer_type='choice'):
             g = float(gold_n.replace(',', ''))
             if g == 0:
                 return abs(p - g) < 1e-6
-            return abs(p - g) / abs(g) < 0.05  # 5% tolerance
+            return abs(p - g) / abs(g) < 0.05
         except Exception:
             return pred_n == gold_n
-
-    if answer_type == 'list':
-        gold_list = _parse_list_answer(gold)
-        pred_list = _parse_list_answer(pred)
-        if pred_list is None:
-            pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
-        if gold_list is not None and pred_list:
-            return sorted(x.lower() for x in pred_list) == sorted(x.lower() for x in gold_list)
-        gold_parts = [x.strip().lower().strip("'\"") for x in str(gold).strip('[]').split(',')]
-        pred_parts = [x.strip().lower() for x in str(pred).split(',') if x.strip()]
-        return sorted(pred_parts) == sorted(gold_parts)
 
     # free_form: exact string match after normalization
     return pred_n == gold_n

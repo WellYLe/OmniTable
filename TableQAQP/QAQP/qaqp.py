@@ -56,7 +56,7 @@ class QAQP:
                                       benchmark=benchmark)
         self.logger = Logger(name='QAQP', root=logger_root, log_file=logger_file)
 
-    def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False, budget=200, aqp_max_rows=50000):
+    def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False, budget=None, aqp_max_rows=50000):
         """
         Main entry point.
 

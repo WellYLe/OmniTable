@@ -113,7 +113,7 @@ class QAQPSampler(Agent):
                             col_stats['mean'] = round(row[2], 4) if row[2] else None
 
                     cur.execute(f'SELECT DISTINCT "{col_name}" FROM "{table_name}" '
-                                f'WHERE "{col_name}" IS NOT NULL LIMIT 5')
+                                f'WHERE "{col_name}" IS NOT NULL LIMIT {min(nunique, 20) if nunique and nunique <= 20 else 5}')
                     col_stats['sample_values'] = [str(r[0]) for r in cur.fetchall()]
 
                 stats[col_name] = col_stats
@@ -162,7 +162,7 @@ class QAQPSampler(Agent):
                 'explanation': 'Failed to parse LLM analysis'
             }
 
-    def _sample_rows(self, conn, table_name, question_analysis, columns, budget=200):
+    def _sample_rows(self, conn, table_name, question_analysis, columns, budget=200, row_count=None):
         """Sample rows based on question analysis with proper stratified sampling."""
         try:
             relevant_cols = question_analysis.get('relevant_columns', [])
@@ -217,8 +217,11 @@ class QAQPSampler(Agent):
                     except Exception as e:
                         self.logger.log_message(level='debug', msg=f'stratified sampling failed: {e}')
 
-            # Default: uniform sample (no ORDER BY RANDOM — too slow on large views)
-            sql = f'SELECT {cols_sql} FROM "{table_name}" LIMIT {budget}'
+            # Default: uniform sample (use RANDOM for small tables to avoid bias)
+            if row_count and row_count <= 5000:
+                sql = f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {budget}'
+            else:
+                sql = f'SELECT {cols_sql} FROM "{table_name}" LIMIT {budget}'
             df = pd.read_sql(sql, conn)
             return df
         except Exception as e:
@@ -232,7 +235,13 @@ class QAQPSampler(Agent):
         for col_name, col_type in columns:
             stat = column_stats.get(col_name, {})
             parts = [f'  - {col_name} ({col_type})']
-            if 'sample_values' in stat:
+            if 'min' in stat and stat.get('mean') is not None:
+                parts.append(f' [min={stat["min"]}, max={stat["max"]}, mean={stat["mean"]}]')
+            nunique = stat.get('nunique', 0)
+            if nunique and nunique <= 20 and 'sample_values' in stat:
+                all_vals = stat['sample_values']
+                parts.append(f' categories({nunique}): {", ".join(all_vals)}')
+            elif 'sample_values' in stat:
                 samples = stat['sample_values'][:3]
                 parts.append(f': e.g., {", ".join(samples)}')
             lines.append(''.join(parts))
@@ -366,7 +375,7 @@ class QAQPSampler(Agent):
                     question_analysis['sampling_strategy'] = 'full_scan'
 
             # Sample rows
-            sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget)
+            sample_df = self._sample_rows(conn, main_table, question_analysis, columns, budget, row_count=row_count)
             self.logger.log_message(msg=f'Sampled {len(sample_df)} rows (budget={budget})')
 
             # Build AQP artifacts if needed (with disk cache)

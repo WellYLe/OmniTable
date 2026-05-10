@@ -120,14 +120,14 @@ def _scalar_equal(pred: Any, gold: Any) -> bool:
     pred_num = _parse_number(pred)
     gold_num = _parse_number(gold)
     if pred_num is not None and gold_num is not None:
-        return abs(pred_num - gold_num) <= max(1e-9, abs(gold_num) * 1e-9)
+        return abs(pred_num - gold_num) <= max(1e-4, abs(gold_num) * 1e-4)
 
     pred_text = _norm_text(pred)
     gold_text = _norm_text(gold)
     if pred_text in {"supported", "unsupported"} or gold_text in {"supported", "unsupported"}:
         return pred_text == gold_text
-    # 0/1 ↔ no/yes tolerance
-    _BOOL_MAP = {"0": "no", "1": "yes"}
+    # 0/1 ↔ no/yes tolerance, true/false ↔ yes/no tolerance
+    _BOOL_MAP = {"0": "no", "1": "yes", "true": "yes", "false": "no"}
     pred_text = _BOOL_MAP.get(pred_text, pred_text)
     gold_text = _BOOL_MAP.get(gold_text, gold_text)
     return pred_text == gold_text

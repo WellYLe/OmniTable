@@ -27,6 +27,11 @@ Important:
 - **Numeric precision**: Output the full numeric value from the cell without rounding (e.g. 1163.4627, not 1163.46).
 - For "top N" / "bottom N" list questions: use ORDER BY + LIMIT N, output ALL N rows including duplicates.
 - For "all X that satisfy condition" questions: SELECT without LIMIT, preserve all matching rows including duplicates.
+- **Return count**: Return EXACTLY the number of items the question asks for. If it says "top 5", return exactly 5 items — no more, no less.
+
+**Number type rules** (Answer Type: number):
+- If the result is a whole number (e.g. 8.0, 360.0), output it as an integer WITHOUT the decimal point (output '8', not '8.0'; output '360', not '360.0').
+- If the result has meaningful decimals, preserve them.
 
 Available operators:
 - NL2SQL: Execute SQL query on the database

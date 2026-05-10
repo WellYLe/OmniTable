@@ -1,0 +1,1 @@
+{"question_type": "mode", "relevant_columns": ["children"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a mode (most frequent value) question on a small table (1338 rows). The table is small enough for a full scan to get an exact answer. No sampling or AQP is needed."}

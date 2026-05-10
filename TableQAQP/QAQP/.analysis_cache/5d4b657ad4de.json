@@ -1,0 +1,1 @@
+{"question_type": "mode", "relevant_columns": ["JobRole"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a mode (most frequent value) question on a categorical column. With only 1470 rows, a full scan is efficient and exact. No sampling or AQP is needed."}

@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["CGPA"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple boolean question checking if the maximum CGPA exceeds 9.5. With only 500 rows, a full scan is trivial and exact. No sampling or AQP needed."}
