@@ -1139,7 +1139,7 @@ class QAQPExecutor(Agent):
                     return list_match.group(0)
             return text
 
-    def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None, tables_info=None):
+    def _build_initial_prompt(self, table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type='free_form', benchmark=None, tables_info=None, entity_context=None):
         """Build initial ReAct prompt."""
         bm = benchmark or self.benchmark
         prompts = get_prompts(bm)
@@ -1164,6 +1164,8 @@ class QAQPExecutor(Agent):
             reasoning_plan=reasoning_plan,
             error='None'
         ) + multi_table_hint
+        if entity_context:
+            prompt += '\n' + entity_context
         return prompt
 
     def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None):
@@ -1231,8 +1233,10 @@ class QAQPExecutor(Agent):
 
         # Build initial prompt
         tables_info = sampling_package.get('tables_info', {})
+        entity_context = sampling_package.get('entity_context')
         prompt = self._build_initial_prompt(
-            table_name, working_df, question, choices_str, aqp_str, reasoning_plan, answer_type, benchmark=bm, tables_info=tables_info
+            table_name, working_df, question, choices_str, aqp_str, reasoning_plan,
+            answer_type, benchmark=bm, tables_info=tables_info, entity_context=entity_context
         )
 
         # Always include all tables/views from DB so SQL can reference underlying tables

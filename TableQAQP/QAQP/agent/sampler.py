@@ -263,8 +263,156 @@ class QAQPSampler(Agent):
             lines.append(f'  ... ({len(sample_df)} rows total)')
         return '\n'.join(lines)
 
+    # ── Entity-context matching (helps Executor see exact values) ──────────
+
     @staticmethod
-    def _dynamic_budget(row_count):
+    def _lcs_ratio(entity, candidate):
+        """Compute LCS length / len(entity). Space-optimized DP."""
+        entity = entity.lower().replace(' ', '')
+        candidate = candidate.lower().replace(' ', '')
+        m, n = len(entity), len(candidate)
+        if m == 0:
+            return 0.0
+        prev = [0] * (n + 1)
+        for i in range(1, m + 1):
+            curr = [0] * (n + 1)
+            for j in range(1, n + 1):
+                if entity[i - 1] == candidate[j - 1]:
+                    curr[j] = prev[j - 1] + 1
+                else:
+                    curr[j] = max(prev[j], curr[j - 1])
+            prev = curr
+        return prev[n] / m
+
+    def _extract_entities(self, question, question_analysis):
+        """Extract entity values from question for row matching.
+
+        Returns list of (entity_text, target_column_or_None).
+        """
+        entities = []
+        seen = set()
+
+        filter_hint = question_analysis.get('filter_hint') or ''
+        # col = 'value'
+        for m in re.finditer(r"(\w[\w\s]*?)\s*=\s*'([^']+)'", filter_hint):
+            col, val = m.group(1).strip(), m.group(2).strip()
+            if val.lower() not in seen and len(val) >= 2:
+                entities.append((val, col))
+                seen.add(val.lower())
+        # col IN ('v1', 'v2', ...)
+        for m in re.finditer(r"(\w[\w\s]*?)\s+IN\s*\(([^)]+)\)", filter_hint, re.IGNORECASE):
+            col = m.group(1).strip()
+            for v in re.findall(r"'([^']+)'", m.group(2)):
+                if v.lower() not in seen and len(v) >= 2:
+                    entities.append((v, col))
+                    seen.add(v.lower())
+        # col LIKE '%value%'
+        for m in re.finditer(r"(\w[\w\s]*?)\s+LIKE\s+'%([^']+)%'", filter_hint, re.IGNORECASE):
+            col, val = m.group(1).strip(), m.group(2).strip()
+            if val.lower() not in seen and len(val) >= 2:
+                entities.append((val, col))
+                seen.add(val.lower())
+
+        # Regex fallback on question text
+        # Quoted strings
+        for m in re.finditer(r"""['"“”]([^'"“”]{2,})['"“”]""", question):
+            val = m.group(1).strip()
+            if val.lower() not in seen and len(val) >= 2:
+                entities.append((val, None))
+                seen.add(val.lower())
+        # Capitalized multi-word phrases (e.g. "San Francisco", "Delta Air Lines")
+        for m in re.finditer(r'\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+)\b', question):
+            val = m.group(1).strip()
+            if val.lower() not in seen and len(val) >= 2:
+                entities.append((val, None))
+                seen.add(val.lower())
+
+        # Filter out pure numbers and very common words
+        _STOP = {'the', 'what', 'which', 'where', 'when', 'how', 'many', 'much',
+                 'does', 'true', 'false', 'none', 'null'}
+        entities = [(e, c) for e, c in entities
+                    if not re.fullmatch(r'-?\d+\.?\d*', e) and e.lower() not in _STOP]
+        return entities
+
+    def _find_zoom_rows(self, conn, table_name, columns, entities, relevant_columns, max_rows=20):
+        """Find rows containing entities via SQL LIKE, rank by LCS if needed."""
+        if not entities:
+            return None
+
+        col_names = [c[0] for c in columns]
+        text_cols = [c[0] for c in columns if c[1].upper() in
+                     ('TEXT', 'VARCHAR', 'CHAR', 'NVARCHAR', 'CLOB', '')]
+
+        # Determine select columns
+        select_cols = [c for c in relevant_columns if c in col_names]
+        if not select_cols:
+            select_cols = col_names[:10]
+        cols_sql = ', '.join([f'"{c}"' for c in select_cols])
+
+        per_entity_limit = max(5, max_rows // max(len(entities), 1))
+        parts = []
+
+        for entity_text, target_col in entities:
+            # Determine which columns to search
+            if target_col and target_col in col_names:
+                search_cols = [target_col]
+            else:
+                search_cols = text_cols[:5]
+
+            for scol in search_cols:
+                try:
+                    sql = (f'SELECT {cols_sql} FROM "{table_name}" '
+                           f'WHERE "{scol}" LIKE ? LIMIT ?')
+                    param = f'%{entity_text}%'
+                    df_part = pd.read_sql(sql, conn, params=[param, per_entity_limit])
+                    if len(df_part) > 0:
+                        parts.append(df_part)
+                        break  # found matches in this column, move to next entity
+                except Exception:
+                    continue
+
+        if not parts:
+            return None
+
+        result = pd.concat(parts, ignore_index=True).drop_duplicates()
+
+        # If too many rows, rank by max LCS ratio and take top
+        if len(result) > max_rows:
+            scores = []
+            for _, row in result.iterrows():
+                row_score = 0.0
+                for entity_text, _ in entities:
+                    for col in select_cols:
+                        cell = str(row.get(col, ''))
+                        if cell and cell.lower() != 'nan':
+                            ratio = self._lcs_ratio(entity_text, cell)
+                            row_score = max(row_score, ratio)
+                scores.append(row_score)
+            result = result.assign(_zoom_score=scores)
+            result = result.nlargest(max_rows, '_zoom_score').drop(columns=['_zoom_score'])
+
+        return result
+
+    def _build_entity_context(self, conn, table_name, columns, question, question_analysis, relevant_columns):
+        """Build entity-context string: rows matching question entities."""
+        entities = self._extract_entities(question, question_analysis)
+        if not entities:
+            return None
+
+        zoom_df = self._find_zoom_rows(conn, table_name, columns, entities, relevant_columns)
+        if zoom_df is None or len(zoom_df) == 0:
+            return None
+
+        from .base_agent import df_to_cotable_old
+        cotable_str = df_to_cotable_old(zoom_df, cut_line=20)
+
+        return (
+            "Entity-matched rows from the database (use exact values for SQL WHERE clauses):\n"
+            "/*\n"
+            f"{cotable_str}\n"
+            "*/"
+        )
+
         """Determine sample size based on table row count."""
         if row_count <= 1_000:
             return row_count  # sample everything
@@ -409,6 +557,19 @@ class QAQPSampler(Agent):
             column_stats_summary = self._build_column_stats_summary(column_stats)
             sample_rows_string = self._build_sample_rows_string(sample_df)
 
+            # Entity-context: find rows matching question entities
+            entity_context = None
+            try:
+                rel_cols = [c for c in question_analysis.get('relevant_columns', [])
+                            if c in [col[0] for col in columns]]
+                entity_context = self._build_entity_context(
+                    conn, main_table, columns, question, question_analysis, rel_cols
+                )
+                if entity_context:
+                    self.logger.log_message(msg='Entity context: found matching rows')
+            except Exception as e:
+                self.logger.log_message(level='debug', msg=f'Entity context failed (non-fatal): {e}')
+
             package = {
                 'db_path': db_path,
                 'table_name': main_table,
@@ -421,6 +582,7 @@ class QAQPSampler(Agent):
                 'sample_rows_string': sample_rows_string,
                 'question_analysis': question_analysis,
                 'aqp_artifacts': aqp_artifacts,
+                'entity_context': entity_context,
                 'conn': conn,  # Keep connection open for executor
             }
 

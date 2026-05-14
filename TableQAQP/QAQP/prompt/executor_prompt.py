@@ -19,6 +19,7 @@ Important:
   * WRONG:   "Suggested to invoke: [FINISH]. Answer: The answer is True because..."
 - NEVER add any explanation, reasoning, or extra text outside the answer value in [FINISH].
 - Do NOT use CHOICE-MATCH when there are no choices.
+- If entity-matched rows are shown below the table, use those exact values (spelling/case) in your SQL WHERE clauses.
 - Use ONLY table/column names that appear in the provided schema hints. Never invent table names or column names.
 - SQL must be SQLite-compatible only. Do NOT use MEDIAN(), PERCENTILE_CONT(), PERCENTILE_DISC(), APPROX_PERCENTILE(), STDDEV*, or VARIANCE().
 - For median in SQLite, use ORDER BY + LIMIT/OFFSET emulation (or switch to NL2Code when clearer).
