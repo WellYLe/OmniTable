@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["order_id", "bank_to"], "aggregation_column": null, "filter_columns": ["bank_to"], "filter_hint": "bank_to = 'AB'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by bank_to first via SQL, then retrieve the order_id. No AQP needed."}

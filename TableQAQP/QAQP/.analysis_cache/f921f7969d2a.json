@@ -1,0 +1,1 @@
+{"question_type": "top_k", "relevant_columns": ["views"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This question requires finding the exact top 4 view counts. Since the table has only 4005 rows, a full scan is feasible and will provide exact results. No sampling or AQP is needed."}

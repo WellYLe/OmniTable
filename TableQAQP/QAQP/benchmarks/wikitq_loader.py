@@ -25,8 +25,15 @@ def _csv_to_sqlite(csv_path: str, tmp_dir: str) -> tuple:
 
     try:
         df = pd.read_csv(csv_path, encoding='utf-8', low_memory=False, on_bad_lines='skip')
+    except pd.errors.ParserError:
+        df = pd.read_csv(csv_path, encoding='utf-8',
+                         on_bad_lines='skip', quoting=csv.QUOTE_NONE, engine='python')
     except UnicodeDecodeError:
-        df = pd.read_csv(csv_path, encoding='latin-1', low_memory=False, on_bad_lines='skip')
+        try:
+            df = pd.read_csv(csv_path, encoding='latin-1', low_memory=False, on_bad_lines='skip')
+        except pd.errors.ParserError:
+            df = pd.read_csv(csv_path, encoding='latin-1',
+                             on_bad_lines='skip', quoting=csv.QUOTE_NONE, engine='python')
 
     conn = sqlite3.connect(db_path)
     df.to_sql('w', conn, if_exists='replace', index=False)

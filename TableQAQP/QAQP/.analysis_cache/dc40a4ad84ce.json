@@ -1,0 +1,1 @@
+{"question_type": "distinct_count", "relevant_columns": ["community"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "exact_query", "explanation": "This is a distinct count question on the community column. The table has only 1039 rows, which is small enough to query exactly. No sampling or AQP is needed."}

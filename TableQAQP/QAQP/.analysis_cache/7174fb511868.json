@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["pH", "quality"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Find the maximum pH value via SQL, then retrieve the corresponding quality rating. No AQP needed."}

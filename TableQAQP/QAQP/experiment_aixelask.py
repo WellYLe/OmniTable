@@ -522,6 +522,9 @@ def parse_args():
     # Common
     p.add_argument("--samples", type=int, default=50, help="Max number of tasks to run")
     p.add_argument("--offset", type=int, default=0, help="Skip first N tasks")
+    p.add_argument("--random_sample", type=int, default=None,
+                   help="Randomly sample N tasks from the full dataset (overrides offset/samples slicing)")
+    p.add_argument("--seed", type=int, default=42, help="Random seed for --random_sample")
     p.add_argument("--max_retries", type=int, default=2, help="Max retries per task")
     p.add_argument("--dag_attempts", type=int, default=8, help="Max retries for DAG generation")
     p.add_argument("--embedding_cache", default=None, help="Optional embedding cache jsonl path")
@@ -539,12 +542,16 @@ if __name__ == "__main__":
     print("Method    : AixelAsk")
     print(f"Benchmark : {benchmark}")
     print(f"Samples   : {args.samples} (offset={args.offset})")
+    if args.random_sample:
+        print(f"Random    : {args.random_sample} cases, seed={args.seed}")
     print(f"Output    : {args.output_dir}")
+
+    load_limit = 999999 if args.random_sample else total_needed
 
     if benchmark == "tqa":
         tasks = load_tqabench_tasks(
             scale=args.scale,
-            limit=total_needed,
+            limit=load_limit,
             qtype_filter=args.qtype,
         )
         run_tag = f"scale{args.scale}"
@@ -553,13 +560,13 @@ if __name__ == "__main__":
             ltb_root=args.ltb_root,
             split=args.split,
             scale=args.scale,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = f"scale{args.scale}_{args.split}"
     elif benchmark == "databench":
         tasks = load_db_tasks(
             split=args.databench_split,
-            limit=total_needed,
+            limit=load_limit,
             cache_dir=args.databench_cache,
         )
         run_tag = args.databench_split
@@ -567,24 +574,31 @@ if __name__ == "__main__":
         tasks = load_wikitq_tasks_wrapper(
             wikitq_root=args.wikitq_root,
             split=args.wikitq_split,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = args.wikitq_split
     elif benchmark == "wikitq4k":
         tasks = load_wikitq4k_tasks_wrapper(
             wikitq4k_root=args.wikitq4k_root,
             split=args.wikitq4k_split,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = f"wikitq4k_{args.wikitq4k_split}"
     else:
         raise ValueError(f"Unsupported benchmark: {benchmark}")
 
-    tasks = tasks[args.offset:]
-    if args.samples:
-        tasks = tasks[: args.samples]
-    if args.offset:
-        run_tag = f"{run_tag}_from{args.offset}"
+    if args.random_sample:
+        import random
+        rng = random.Random(args.seed)
+        if args.random_sample < len(tasks):
+            tasks = rng.sample(tasks, args.random_sample)
+        run_tag = f"{run_tag}_rand{args.random_sample}_seed{args.seed}"
+    else:
+        tasks = tasks[args.offset:]
+        if args.samples:
+            tasks = tasks[: args.samples]
+        if args.offset:
+            run_tag = f"{run_tag}_from{args.offset}"
 
     print(f"Loaded {len(tasks)} tasks.")
     if not tasks:

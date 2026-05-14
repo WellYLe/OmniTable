@@ -1,0 +1,1 @@
+{"question_type": "count_distinct", "relevant_columns": ["URLs"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT DISTINCT question on the URLs column. With only 62 rows, the entire dataset can be scanned quickly and accurately. No sampling or AQP is needed."}

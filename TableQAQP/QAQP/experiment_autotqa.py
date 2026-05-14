@@ -357,6 +357,9 @@ def parse_args():
                    help='Start index (0-based, inclusive)')
     p.add_argument('--end_idx', type=int, default=None,
                    help='End index (0-based, exclusive). Default: run all loaded tasks')
+    p.add_argument('--random_sample', type=int, default=None,
+                   help='Randomly sample N tasks from the full dataset (overrides start_idx/end_idx slicing)')
+    p.add_argument('--seed', type=int, default=42, help='Random seed for --random_sample')
     # WikiTQ-4k
     p.add_argument('--wikitq4k_root',
                    default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k',
@@ -376,12 +379,16 @@ if __name__ == '__main__':
     print(f'Method    : AutoTQA (baseline)')
     print(f'Benchmark : {args.benchmark}')
     print(f'Samples   : {args.samples}')
+    if args.random_sample:
+        print(f'Random    : {args.random_sample} cases, seed={args.seed}')
     print(f'Output    : {args.output_dir}')
+
+    load_limit = 999999 if args.random_sample else (args.end_idx if args.end_idx else args.samples)
 
     if args.benchmark == 'tqa':
         tasks = load_tqabench_tasks(
             scale=args.scale,
-            limit=args.end_idx if args.end_idx else args.samples,
+            limit=load_limit,
             qtype_filter=args.qtype,
         )
     elif args.benchmark == 'ltb':
@@ -389,19 +396,19 @@ if __name__ == '__main__':
             ltb_root=args.ltb_root,
             split=args.split,
             scale=args.scale,
-            limit=args.end_idx if args.end_idx else args.samples,
+            limit=load_limit,
         )
     elif args.benchmark == 'databench':
         tasks = load_db_tasks(
             split=args.databench_split,
-            limit=args.end_idx if args.end_idx else args.samples,
+            limit=load_limit,
             cache_dir=args.databench_cache,
         )
     elif args.benchmark == 'wikitq4k':
         tasks = load_wikitq4k_tasks_wrapper(
             wikitq4k_root=args.wikitq4k_root,
             split=args.wikitq4k_split,
-            limit=args.end_idx if args.end_idx else args.samples,
+            limit=load_limit,
         )
 
     print(f'Loaded {len(tasks)} tasks.')
@@ -409,9 +416,16 @@ if __name__ == '__main__':
         print('No tasks found. Check benchmark path / HuggingFace connectivity.')
         sys.exit(1)
 
-    # Apply start/end slice
-    tasks = tasks[args.start_idx: args.end_idx]
-    print(f'Running tasks [{args.start_idx}:{args.end_idx}] → {len(tasks)} tasks.')
+    # Apply random sampling or sequential slicing
+    if args.random_sample:
+        import random
+        rng = random.Random(args.seed)
+        if args.random_sample < len(tasks):
+            tasks = rng.sample(tasks, args.random_sample)
+        print(f'Randomly sampled {len(tasks)} tasks (seed={args.seed}).')
+    else:
+        tasks = tasks[args.start_idx: args.end_idx]
+        print(f'Running tasks [{args.start_idx}:{args.end_idx}] → {len(tasks)} tasks.')
 
     from collections import Counter
     qtypes = Counter(t.get('qtype', 'N/A') for t in tasks)

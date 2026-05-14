@@ -856,6 +856,9 @@ def parse_args():
     # Common
     p.add_argument('--samples', type=int, default=50)
     p.add_argument('--offset', type=int, default=0)
+    p.add_argument('--random_sample', type=int, default=None,
+                   help='Randomly sample N tasks from the full dataset (overrides offset/samples slicing)')
+    p.add_argument('--seed', type=int, default=42, help='Random seed for --random_sample')
     p.add_argument('--config', default='agent_config/example.yaml')
     p.add_argument('--react_round', type=int, default=5)
     p.add_argument('--vote', action='store_true')
@@ -867,41 +870,50 @@ def parse_args():
 
 if __name__ == '__main__':
     args = parse_args()
-    total_needed = args.offset + args.samples
+    load_limit = 999999 if args.random_sample else args.offset + args.samples
 
     print(f'Benchmark : {args.benchmark}')
     print(f'Samples   : {args.samples} (offset={args.offset})')
+    if args.random_sample:
+        print(f'Random    : {args.random_sample} cases, seed={args.seed}')
     print(f'Config    : {args.config}')
     print(f'Vote      : {"k=" + str(args.vote_k) if args.vote else "off"}')
     print(f'Output    : {args.output_dir}')
 
     if args.benchmark == 'databench':
         tasks = load_databench_tasks_csv(
-            split=args.databench_split, limit=total_needed,
+            split=args.databench_split, limit=load_limit,
             cache_dir=args.databench_cache, csv_root=args.csv_root)
         run_tag = args.databench_split
     elif args.benchmark == 'wikitq':
         tasks = load_wikitq_tasks_csv(
-            wikitq_root=args.wikitq_root, split=args.wikitq_split, limit=total_needed)
+            wikitq_root=args.wikitq_root, split=args.wikitq_split, limit=load_limit)
         run_tag = args.wikitq_split
     elif args.benchmark == 'wikitq4k':
         tasks = load_wikitq4k_tasks_csv(
-            wikitq4k_root=args.wikitq4k_root, split=args.wikitq4k_split, limit=total_needed)
+            wikitq4k_root=args.wikitq4k_root, split=args.wikitq4k_split, limit=load_limit)
         run_tag = f'wikitq4k_{args.wikitq4k_split}'
     elif args.benchmark == 'tqabench':
-        tasks = load_tqabench_tasks_csv(scale=args.scale, limit=total_needed)
+        tasks = load_tqabench_tasks_csv(scale=args.scale, limit=load_limit)
         run_tag = f'scale{args.scale}'
     elif args.benchmark == 'ltb':
         tasks = load_ltb_tasks_csv(
-            ltb_root=args.ltb_root, split=args.split, scale=args.scale, limit=total_needed,
+            ltb_root=args.ltb_root, split=args.split, scale=args.scale, limit=load_limit,
             merge_multi=args.merge_multi)
         run_tag = f'{args.scale}_{args.split}'
 
-    tasks = tasks[args.offset:]
-    if args.samples:
-        tasks = tasks[:args.samples]
-    if args.offset:
-        run_tag = f'{run_tag}_from{args.offset}'
+    if args.random_sample:
+        import random
+        rng = random.Random(args.seed)
+        if args.random_sample < len(tasks):
+            tasks = rng.sample(tasks, args.random_sample)
+        run_tag = f'{run_tag}_rand{args.random_sample}_seed{args.seed}'
+    else:
+        tasks = tasks[args.offset:]
+        if args.samples:
+            tasks = tasks[:args.samples]
+        if args.offset:
+            run_tag = f'{run_tag}_from{args.offset}'
 
     print(f'Loaded {len(tasks)} tasks.')
     if not tasks:

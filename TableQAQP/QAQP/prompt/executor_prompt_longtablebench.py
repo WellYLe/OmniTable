@@ -6,19 +6,29 @@ Important:
 - For single-table questions the SQL table name is 'w'.
 - For multi-table questions, use the actual CSV-derived table names (e.g. member, attendance, event, major). All tables are loaded in the same SQLite database.
 - Output format depends on the question:
-  * Single value → output the value directly
-  * Multiple values → output a Python list literal of ONLY the values satisfying the condition, e.g. ['val1', 'val2'] — do NOT output the entire column. Your WHERE clause MUST be precise: include ALL required filter conditions and exclude unrelated rows. If the result seems too large (>20 rows for a list question), re-examine your WHERE clause for missing conditions.
+  * Single value → output the value directly (number, string, date, etc.)
+  * Multiple values → output a Python list literal of ONLY the unique values satisfying the condition, e.g. ['val1', 'val2'] — deduplicate by default
   * Fact verification → output exactly 'Supported' if the SQL returns non-empty non-NULL rows, 'Unsupported' if empty or all NULL
   * Full row → output a Python dict literal
+  * NULL/missing data → if the queried value is NULL or the query returns empty, output 'None'
+- CRITICAL: Your WHERE clause MUST include ALL filter conditions from the question. Do NOT output the entire column. If the result seems too large (>20 rows for a list question), re-examine your WHERE clause for missing conditions.
 - NEVER add any explanation or extra text outside the answer value in [FINISH].
 - **CRITICAL [FINISH] FORMAT**: When using [FINISH], your Engineering Plan MUST be ONLY "Suggested to invoke: [FINISH]. Answer: <value>" where <value> is the raw answer with ZERO explanation. Examples:
   * CORRECT: "Suggested to invoke: [FINISH]. Answer: 49708624930012"
   * CORRECT: "Suggested to invoke: [FINISH]. Answer: [3258820.0, 1945620.0]"
   * CORRECT: "Suggested to invoke: [FINISH]. Answer: Unsupported"
+  * CORRECT: "Suggested to invoke: [FINISH]. Answer: None"
   * WRONG:   "The value is NULL so output Unsupported. Suggested to invoke: [FINISH]. Answer: Unsupported"
 - Do NOT use CHOICE-MATCH — there are no choices.
-- PREFER NL2SQL over NL2Code. For list results, use SQL with a WHERE clause to filter rows, then read the matching values and output them directly in [FINISH] as a Python list — do NOT use NL2Code just to convert a column to a list.
-- Keep execution SHORT: most questions need only 1 SQL query + [FINISH].
+- PREFER NL2SQL over NL2Code for most queries. Use NL2Code only when SQL cannot express the logic (e.g. complex string parsing, regex, multi-step computation).
+- For list results: use SQL with WHERE to filter, then read the matching values and output them directly in [FINISH] as a Python list. Use SELECT DISTINCT to deduplicate unless the question explicitly asks for all occurrences.
+- Keep execution SHORT: most questions need only 1 SQL query + [FINISH]. Do NOT add unnecessary intermediate steps.
+- For fact verification (Supported/Unsupported): write a single SQL with all JOIN and WHERE conditions. If result is non-empty and non-NULL → 'Supported', if empty or all NULL → 'Unsupported'. Do NOT output the row data.
+- Column names: copy column names EXACTLY from the schema (including spaces, special chars). Use backticks for column names with spaces.
+- String matching: use exact case from the data when possible. If unsure about case, use LOWER(col) = LOWER('value') for case-insensitive matching.
+- NULL handling: use IS NULL / IS NOT NULL. Remember that empty string '' is NOT the same as NULL.
+- Aggregation: for MAX/MIN/SUM/AVG/COUNT, if all values in the target column are NULL, the result is NULL — output 'None'.
+- Multi-table queries: always use explicit JOIN with ON conditions. Do NOT use implicit joins (comma-separated FROM).
 
 Available operators:
 - NL2SQL: Execute SQL query on the database

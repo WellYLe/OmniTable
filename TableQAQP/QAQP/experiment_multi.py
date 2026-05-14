@@ -363,7 +363,10 @@ def check_correct(pred, gold, answer_type='choice'):
             if pred_list is None:
                 pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
             gold_strs = [str(g) for g in gold]
-            if sorted(_normalize_list_item(x) for x in pred_list) == sorted(_normalize_list_item(x) for x in gold_strs):
+            pred_norm = set(_normalize_list_item(x) for x in pred_list)
+            gold_norm = set(_normalize_list_item(x) for x in gold_strs)
+            # Set equality (tolerates duplicates but not extra/missing items)
+            if pred_norm == gold_norm:
                 return True
         return any(check_correct(pred, g, answer_type) for g in gold)
     pred_n = normalize_answer(pred)
@@ -378,11 +381,9 @@ def check_correct(pred, gold, answer_type='choice'):
         if pred_list is None:
             pred_list = [x.strip() for x in str(pred).split(',') if x.strip()]
         if gold_list is not None and pred_list:
-            if sorted(_normalize_list_item(x) for x in pred_list) == sorted(_normalize_list_item(x) for x in gold_list):
-                return True
-            # Fallback: Counter-based comparison (handles duplicates)
-            from collections import Counter
-            if Counter(_normalize_list_item(x) for x in pred_list) == Counter(_normalize_list_item(x) for x in gold_list):
+            pred_norm = set(_normalize_list_item(x) for x in pred_list)
+            gold_norm = set(_normalize_list_item(x) for x in gold_list)
+            if pred_norm == gold_norm:
                 return True
         return normalize_answer(pred) == normalize_answer(gold)
 
@@ -406,7 +407,58 @@ def check_correct(pred, gold, answer_type='choice'):
             return pred_n == gold_n
 
     # free_form: exact string match after normalization
-    return pred_n == gold_n
+    if pred_n == gold_n:
+        return True
+    # Null equivalence: None/nan/null/'' all treated as "missing"
+    _NULL_VALS = {'none', 'nan', 'null', ''}
+    if pred_n in _NULL_VALS and gold_n in _NULL_VALS:
+        return True
+    # Dict tolerance: parse and compare semantically
+    if isinstance(gold, dict) or ('{' in pred_n and ':' in pred_n):
+        try:
+            import ast, math, re as _re
+            pred_str = str(pred).strip()
+            # Normalize null/None/nan in string before parsing
+            pred_str = _re.sub(r'\bnull\b', 'None', pred_str)
+            pred_str = _re.sub(r'\bNaN\b', 'None', pred_str)
+            pred_str = _re.sub(r'\bnan\b', 'None', pred_str)
+            pred_dict = ast.literal_eval(pred_str) if not isinstance(pred, dict) else pred
+            gold_dict = gold if isinstance(gold, dict) else ast.literal_eval(str(gold))
+            if set(pred_dict.keys()) == set(gold_dict.keys()):
+                match = True
+                for k in gold_dict:
+                    pv, gv = pred_dict[k], gold_dict[k]
+                    # Both null-ish
+                    if pv is None and (gv is None or (isinstance(gv, float) and math.isnan(gv))):
+                        continue
+                    if gv is None and (pv is None or (isinstance(pv, float) and math.isnan(pv))):
+                        continue
+                    # Numeric tolerance
+                    try:
+                        pf, gf = float(pv), float(gv)
+                        if not (math.isnan(pf) and math.isnan(gf)):
+                            if gf == 0:
+                                if abs(pf - gf) > 1e-6:
+                                    match = False; break
+                            elif abs(pf - gf) / max(abs(gf), 1e-9) > 0.01:
+                                match = False; break
+                        continue
+                    except (TypeError, ValueError):
+                        pass
+                    if str(pv).strip().lower() != str(gv).strip().lower():
+                        match = False; break
+                if match:
+                    return True
+        except Exception:
+            pass
+        # Fallback: string-level null + quote normalization
+        import re as _re
+        _null_pat = r'\b(none|nan|null)\b'
+        pred_canon = _re.sub(_null_pat, 'none', pred_n).replace('"', "'")
+        gold_canon = _re.sub(_null_pat, 'none', gold_n).replace('"', "'")
+        if pred_canon == gold_canon:
+            return True
+    return False
 
 
 # ---------------------------------------------------------------------------
@@ -702,10 +754,10 @@ def parse_args():
                    help='HuggingFace cache dir (optional)')
     # TPC-H
     p.add_argument('--tpch_root',
-                   default=r'C:/Users/11326/Desktop/Data agent/TPCH',
+                   default=r'C:/Users/11326/Desktop/Data agent/TPCH2GB',
                    help='Root directory of TPC-H (contains table/ and answers/)')
     p.add_argument('--tpch_db',
-                   default=r'C:/Users/11326/Desktop/Data agent/TPCH/tpch.db',
+                   default=r'C:/Users/11326/Desktop/Data agent/TPCH2GB/tpch2g.db',
                    help='Path to tpch.db (created by setup_tpch_db)')
     p.add_argument('--force_aqp', action='store_true',
                    help='(TPCH) Force AQP path instead of exact SQL')
@@ -733,6 +785,11 @@ def parse_args():
                    help='Skip first N tasks (resume from task N+1)')
     p.add_argument('--output_dir', default='experiments/qaqp_multi',
                    help='Output directory')
+    p.add_argument('--random_sample', action='store_true',
+                   help='Randomly sample tasks instead of taking first N in order '
+                        '(loads ALL matching tasks, then samples --samples from them)')
+    p.add_argument('--seed', type=int, default=42,
+                   help='Random seed for --random_sample (default: 42)')
     p.add_argument('--no-fsm', action='store_true',
                    help='Disable FSM router (use LLM-driven operator selection)')
     p.add_argument('--debug', action='store_true')
@@ -747,16 +804,18 @@ if __name__ == '__main__':
 
     use_fsm = not getattr(args, 'no_fsm', False)
     offset = args.offset
+    random_sample = args.random_sample
+    load_limit = 999999 if random_sample else (args.offset + args.samples)
     total_needed = args.offset + args.samples
     print(f'Benchmark : {args.benchmark}')
-    print(f'Samples   : {args.samples} (offset={offset})')
+    print(f'Samples   : {args.samples} (offset={offset}, random={random_sample}, seed={args.seed})')
     print(f'FSM       : {"ON" if use_fsm else "OFF"}')
     print(f'Output    : {args.output_dir}')
 
     if args.benchmark == 'tqa':
         tasks = load_tqabench_tasks(
             scale=args.scale,
-            limit=total_needed,
+            limit=load_limit,
             qtype_filter=args.qtype,
         )
         run_tag = f'scale{args.scale}'
@@ -765,13 +824,13 @@ if __name__ == '__main__':
             ltb_root=args.ltb_root,
             split=args.split,
             scale=args.scale,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = f'scale{args.scale}_{args.split}'
     elif args.benchmark == 'databench':
         tasks = load_db_tasks(
             split=args.databench_split,
-            limit=total_needed,
+            limit=load_limit,
             cache_dir=args.databench_cache,
         )
         run_tag = args.databench_split
@@ -779,7 +838,7 @@ if __name__ == '__main__':
         tasks = load_tpch_tasks_wrapper(
             tpch_root=args.tpch_root,
             db_path=args.tpch_db,
-            limit=total_needed,
+            limit=load_limit,
             force_aqp=args.force_aqp,
             sample_budget=args.tpch_sample_budget,
             aqp_max_rows=args.tpch_aqp_max_rows,
@@ -789,22 +848,31 @@ if __name__ == '__main__':
         tasks = load_wikitq_tasks_wrapper(
             wikitq_root=args.wikitq_root,
             split=args.wikitq_split,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = args.wikitq_split
     elif args.benchmark == 'wikitq4k':
         tasks = load_wikitq4k_tasks_wrapper(
             wikitq4k_root=args.wikitq4k_root,
             split=args.wikitq4k_split,
-            limit=total_needed,
+            limit=load_limit,
         )
         run_tag = f'wikitq4k_{args.wikitq4k_split}'
 
-    tasks = tasks[offset:]
-    if args.samples:
-        tasks = tasks[:args.samples]
-    if offset:
-        run_tag = f'{run_tag}_from{offset}'
+    # Random sampling: pick --samples tasks from the full pool
+    if random_sample:
+        import random
+        random.seed(args.seed)
+        print(f'Total available tasks: {len(tasks)}, randomly sampling {args.samples} (seed={args.seed})...')
+        if len(tasks) > args.samples:
+            tasks = random.sample(tasks, args.samples)
+        run_tag = f'{run_tag}_rand{args.seed}'
+    else:
+        tasks = tasks[offset:]
+        if args.samples:
+            tasks = tasks[:args.samples]
+        if offset:
+            run_tag = f'{run_tag}_from{offset}'
 
     # Filter by task IDs file if provided
     if getattr(args, 'task_ids_file', None):

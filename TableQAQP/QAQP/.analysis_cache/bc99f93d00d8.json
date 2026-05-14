@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": [], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a simple row count of the entire dataset with no filters or aggregations. The exact count can be obtained directly from the database without sampling or approximation."}

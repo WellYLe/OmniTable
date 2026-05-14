@@ -25,7 +25,7 @@ Important:
 
 Available operators:
 - NL2SQL: Execute SQL query on the database
-- NL2Code: Execute Python code on the full-table DataFrame `df`; `full_df` is also available, and `sample_df` contains the sampled prompt rows.
+- NL2Code: Execute Python code on the full-table DataFrame `df`; `full_df` is also available, and `sample_df` contains the sampled prompt rows. For multi-table queries, use `tables['table_name']` to access other tables or `pd.read_sql(sql, conn)` for cross-table JOINs.
 - AQP-SUM: Use AQP++ to estimate SUM with confidence interval
 - AQP-AVG: Use AQP++ to estimate AVG with confidence interval
 - AQP-COUNT: Use AQP++ to estimate COUNT with confidence interval

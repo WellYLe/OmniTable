@@ -69,10 +69,11 @@ class AQPOperators:
                 full_table_rows = int(total_count_row['cnt'].iloc[0])
             except Exception:
                 full_table_rows = None
-            # Adaptive sample size: 1% of table, max max_sample_rows
-            # For small tables, just take all rows
+            # Adaptive sample size: 1% of table, capped for query-time speed
+            AQP_MATRIX_CAP = 20000
             if full_table_rows:
                 n_sample = min(max_sample_rows, int(full_table_rows * 0.01))
+                n_sample = min(n_sample, AQP_MATRIX_CAP)
                 n_sample = max(n_sample, min(full_table_rows, 2000))
                 try:
                     df = pd.read_sql(

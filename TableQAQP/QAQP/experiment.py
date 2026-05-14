@@ -80,9 +80,16 @@ def extract_answer(text):
     return text.strip()[:1].upper() if text.strip() else ''
 
 
-def load_tqabench_tasks(scale='32k', limit=50, qtype_filter=None):
+def load_tqabench_tasks(scale='32k', limit=50, qtype_filter=None, random_sample=False):
     """
     Load tasks from TQA-Bench symbolic dataset.
+
+    Args:
+        scale: Database scale ('8k', '16k', '32k', '64k', '128k')
+        limit: Maximum number of tasks to return
+        qtype_filter: Only include tasks of this question type
+        random_sample: If True, load ALL matching tasks first, then randomly sample `limit` from them.
+                       If False, return the first `limit` tasks in order (original behavior).
 
     Returns list of dicts:
         {db_name, scale, dbIdx, sampleIdx, questionIdx, qtype,
@@ -143,11 +150,15 @@ def load_tqabench_tasks(scale='32k', limit=50, qtype_filter=None):
                 'db_path': db_path,
             })
 
-            if len(tasks) >= limit:
+            if not random_sample and len(tasks) >= limit:
                 conn.close()
                 return tasks
 
     conn.close()
+
+    if random_sample and len(tasks) > limit:
+        tasks = random.sample(tasks, limit)
+
     return tasks
 
 
@@ -328,6 +339,8 @@ if __name__ == '__main__':
                         help='Filter by question type')
     parser.add_argument('--output_dir', type=str, default='experiments/qaqp',
                         help='Output directory for results')
+    parser.add_argument('--random_sample', action='store_true',
+                        help='Randomly sample tasks instead of taking first N in order')
     parser.add_argument('--debug', action='store_true',
                         help='Debug mode: run only 3 tasks with verbose output')
     parser.add_argument('--llm', type=str, default=None,
@@ -337,11 +350,12 @@ if __name__ == '__main__':
     if args.llm:
         LLM_NAME = args.llm
 
-    print(f'Loading TQA-Bench tasks (scale={args.scale}, limit={args.samples}, qtype={args.qtype})...')
+    print(f'Loading TQA-Bench tasks (scale={args.scale}, limit={args.samples}, qtype={args.qtype}, random={args.random_sample})...')
     tasks = load_tqabench_tasks(
         scale=args.scale,
         limit=args.samples,
-        qtype_filter=args.qtype
+        qtype_filter=args.qtype,
+        random_sample=args.random_sample,
     )
     print(f'Loaded {len(tasks)} tasks.')
 

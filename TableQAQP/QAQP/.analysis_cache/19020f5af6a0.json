@@ -1,0 +1,1 @@
+{"question_type": "top_k", "relevant_columns": ["speed_mph"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a top-k query requiring the exact maximum values. Since the dataset is small (1087 rows), we can compute the exact answer without sampling. No AQP needed."}

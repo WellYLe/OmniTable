@@ -52,7 +52,8 @@
       "Bash(awk -F'chars=' '{print $2}')",
       "Bash(awk -F',' '{print $1}')",
       "Bash(awk 'NR>=25 && NR<=40')",
-      "Bash(awk 'NR>=255 && NR<=280')"
+      "Bash(awk 'NR>=255 && NR<=280')",
+      "Bash(awk -F: '{print $2}')"
     ]
   }
 }

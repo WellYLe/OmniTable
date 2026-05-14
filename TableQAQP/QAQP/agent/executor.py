@@ -253,6 +253,15 @@ def post_process_sql(sql, df, table_name=None):
     if not sql:
         return sql, []
 
+    # Fix: Remove double quotes wrapping aggregate function calls
+    # LLM sometimes generates SELECT "COUNT(DISTINCT `col`)" which SQLite
+    # interprets as a string literal instead of executing the function.
+    sql = re.sub(
+        r'"((?:COUNT|SUM|AVG|MIN|MAX|GROUP_CONCAT|TOTAL)\s*\([^"]+\))"',
+        r'\1',
+        sql, flags=re.IGNORECASE
+    )
+
     # Fix double-backtick artifacts like `w`` → `w`
     sql = re.sub(r'`(`+)', '`', sql)
     sql = re.sub(r'(`+)`', '`', sql)
@@ -525,12 +534,15 @@ class QAQPExecutor(Agent):
         except Exception as e:
             raise ValueError(f'SQL execution error: {e}\nSQL: {sql}')
 
-    def _exe_code(self, code, df, conn=None, full_df=None, sample_df=None):
+    def _exe_code(self, code, df, conn=None, full_df=None, sample_df=None, all_tables=None):
         """Execute Python code on DataFrame (matching AutoTQA's pattern)."""
         code = "import pandas as pd\nimport numpy as np\nimport re\n" + code
+        loc = {'conn': conn, 'engine': conn}
+        if all_tables:
+            loc['tables'] = all_tables
         result = execute_code_from_string(
             code, df,
-            loc={'conn': conn, 'engine': conn},
+            loc=loc,
             full_df=full_df,
             sample_df=sample_df,
         )
@@ -544,6 +556,21 @@ class QAQPExecutor(Agent):
         df = pd.read_sql(f'SELECT * FROM "{escaped}"', conn)
         df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in df.columns]
         return df
+
+    def _load_all_tables_df(self, conn, tables_info):
+        """Load all tables as a dict for NL2Code cross-table access."""
+        if conn is None or not tables_info:
+            return {}
+        result = {}
+        for tname in tables_info:
+            try:
+                escaped = self._escape_ident(tname)
+                df = pd.read_sql(f'SELECT * FROM "{escaped}"', conn)
+                df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in df.columns]
+                result[tname] = df
+            except Exception:
+                continue
+        return result
 
     def _escape_ident(self, ident):
         return str(ident).replace('"', '""')
@@ -693,6 +720,261 @@ class QAQPExecutor(Agent):
 
         return sql_text
 
+    def _estimate_ratio_aqp(self, question, sampling_package):
+        """Estimate ratio queries (SUM(CASE...)/SUM(...)) using bootstrap on sample data."""
+        import numpy as np
+
+        sample_df = sampling_package.get('sample_rows')
+        if sample_df is None or len(sample_df) < 10:
+            return None
+
+        q = question or ''
+        # Parse CASE WHEN condition and THEN expression
+        case_pat = re.search(
+            r'(?:(\d+\.?\d*)\s*\*\s*)?'
+            r'SUM\s*\(\s*CASE\s+WHEN\s+(.+?)\s+THEN\s+(.+?)\s+ELSE\s+0\s+END\s*\)'
+            r'\s*(?:\*\s*(\d+\.?\d*)\s*)?'
+            r'\s*/\s*SUM\s*\(',
+            q, re.IGNORECASE
+        )
+        if not case_pat:
+            return None
+
+        multiplier_pre = float(case_pat.group(1)) if case_pat.group(1) else 1.0
+        multiplier_post = float(case_pat.group(4)) if case_pat.group(4) else 1.0
+        multiplier = multiplier_pre * multiplier_post
+        numer_cond_str = case_pat.group(2).strip()
+
+        # Extract denominator SUM(...) with balanced parentheses
+        denom_start = case_pat.end() - 1  # position of '(' after /SUM(
+        depth = 1
+        i = case_pat.end()
+        while i < len(q) and depth > 0:
+            if q[i] == '(':
+                depth += 1
+            elif q[i] == ')':
+                depth -= 1
+            i += 1
+        if depth != 0:
+            return None
+        target_expr = q[case_pat.end():i-1].strip()
+
+        # Parse WHERE clause range filters
+        where_match = re.search(r'WHERE\s+(.+?)(?:\.\s*Return|\s*$)', q, re.IGNORECASE)
+        if not where_match:
+            return None
+        where_clause = where_match.group(1)
+
+        # Apply range filters to sample_df
+        filtered_df = sample_df.copy()
+        # Extract BETWEEN filters from WHERE clause
+        for bm in re.finditer(r"(\w+)\s+BETWEEN\s+'?([^'\s)]+)'?\s+AND\s+'?([^'\s)]+)'?", where_clause, re.IGNORECASE):
+            col, lb_s, ub_s = bm.group(1), bm.group(2), bm.group(3)
+            if col in filtered_df.columns:
+                filtered_df = filtered_df[(filtered_df[col] >= lb_s) & (filtered_df[col] <= ub_s)]
+
+        if len(filtered_df) < 5:
+            return None
+
+        # Evaluate target expression
+        try:
+            target_vals = pd.to_numeric(filtered_df.eval(target_expr), errors='coerce').values
+        except Exception:
+            if target_expr in filtered_df.columns:
+                target_vals = pd.to_numeric(filtered_df[target_expr], errors='coerce').values
+            else:
+                return None
+        valid_mask = ~np.isnan(target_vals)
+        target_vals = target_vals[valid_mask]
+        if len(target_vals) < 5:
+            return None
+
+        # Build numerator mask from CASE WHEN condition
+        numer_mask = np.ones(len(filtered_df), dtype=bool)[valid_mask]
+        # Parse condition: "col='val'" or "col LIKE 'pattern'"
+        eq_m = re.match(r"(\w+)\s*=\s*'([^']+)'", numer_cond_str, re.IGNORECASE)
+        like_m = re.match(r"(\w+)\s+LIKE\s+'([^']+)'", numer_cond_str, re.IGNORECASE)
+        if eq_m:
+            col, val = eq_m.group(1), eq_m.group(2)
+            if col in filtered_df.columns:
+                col_vals = filtered_df[col].values[valid_mask]
+                numer_mask = np.array([str(v) == val for v in col_vals])
+        elif like_m:
+            col, pattern = like_m.group(1), like_m.group(2)
+            if col in filtered_df.columns:
+                col_vals = filtered_df[col].astype(str).values[valid_mask]
+                if pattern.startswith('%') and pattern.endswith('%'):
+                    substr = pattern[1:-1]
+                    numer_mask = np.array([substr in v for v in col_vals])
+                elif pattern.endswith('%'):
+                    prefix = pattern[:-1]
+                    numer_mask = np.array([v.startswith(prefix) for v in col_vals])
+                elif pattern.startswith('%'):
+                    suffix = pattern[1:]
+                    numer_mask = np.array([v.endswith(suffix) for v in col_vals])
+
+        # Bootstrap ratio estimation
+        denom_sum = target_vals.sum()
+        numer_sum = target_vals[numer_mask].sum()
+        if abs(denom_sum) < 1e-12:
+            return None
+        ratio_est = multiplier * numer_sum / denom_sum
+
+        n = len(target_vals)
+        rng = np.random.default_rng(42)
+        ratios = []
+        for _ in range(500):
+            idx = rng.integers(0, n, size=n)
+            boot_target = target_vals[idx]
+            boot_mask = numer_mask[idx]
+            boot_denom = boot_target.sum()
+            if abs(boot_denom) > 1e-12:
+                ratios.append(multiplier * boot_target[boot_mask].sum() / boot_denom)
+
+        if len(ratios) < 50:
+            return None
+        ci_lo = float(np.percentile(ratios, 2.5))
+        ci_hi = float(np.percentile(ratios, 97.5))
+        return (float(ratio_est), ci_lo, ci_hi)
+
+    def _estimate_or_aqp(self, question, sampling_package):
+        """Estimate SUM with OR conditions by decomposing into sub-queries on sample data."""
+        import numpy as np
+
+        sample_df = sampling_package.get('sample_rows')
+        row_count = sampling_package.get('row_count', 0)
+        if sample_df is None or len(sample_df) < 10 or row_count == 0:
+            return None
+
+        q = question or ''
+        # Extract target expression: SUM(<expr>) FROM ...
+        sum_match = re.search(r'SUM\s*\((.+?)\)\s+FROM', q, re.IGNORECASE)
+        if not sum_match:
+            return None
+        target_expr = sum_match.group(1).strip()
+
+        # Extract WHERE clause
+        where_match = re.search(r'WHERE\s+(.+?)(?:\.\s*Return|\s*$)', q, re.IGNORECASE)
+        if not where_match:
+            return None
+        where_clause = where_match.group(1)
+
+        # Split on top-level OR (respecting parentheses)
+        clauses = self._split_or_clauses(where_clause)
+        if not clauses or len(clauses) < 2:
+            return None
+
+        # Evaluate target expression on sample
+        working_df = sample_df.copy()
+        try:
+            working_df['__target__'] = pd.to_numeric(working_df.eval(target_expr), errors='coerce')
+        except Exception:
+            if target_expr in working_df.columns:
+                working_df['__target__'] = pd.to_numeric(working_df[target_expr], errors='coerce')
+            else:
+                return None
+        working_df = working_df.dropna(subset=['__target__'])
+        if len(working_df) < 10:
+            return None
+
+        scale_factor = row_count / len(working_df)
+
+        def apply_clause(df, clause_text):
+            """Apply AND-separated conditions from a single OR clause."""
+            mask = np.ones(len(df), dtype=bool)
+            clause_text = clause_text.strip().strip('()')
+            # Extract BETWEEN first (contains AND that would confuse splitting)
+            between_pattern = re.compile(
+                r"(\w+)\s+BETWEEN\s+(\S+)\s+AND\s+(\S+)", re.IGNORECASE
+            )
+            betweens = between_pattern.findall(clause_text)
+            for col, lb_s, ub_s in betweens:
+                if col in df.columns:
+                    col_num = pd.to_numeric(df[col], errors='coerce')
+                    mask &= ((col_num >= float(lb_s)) & (col_num <= float(ub_s))).fillna(False).values
+            # Remove BETWEEN clauses from text before splitting on AND
+            remaining = between_pattern.sub('__DONE__', clause_text)
+            parts = re.split(r'\s+AND\s+', remaining, flags=re.IGNORECASE)
+            for part in parts:
+                part = part.strip()
+                if not part or part == '__DONE__':
+                    continue
+                # Equality: col='val'
+                eq_m = re.match(r"(\w+)\s*=\s*'([^']+)'", part)
+                if eq_m:
+                    col, val = eq_m.group(1), eq_m.group(2)
+                    if col in df.columns:
+                        mask &= (df[col].astype(str) == val).values
+                    continue
+                # Less-than: col < val
+                lt_m = re.match(r"(\w+)\s*<\s*(\S+)", part)
+                if lt_m:
+                    col, val_s = lt_m.group(1), lt_m.group(2)
+                    if col in df.columns:
+                        col_num = pd.to_numeric(df[col], errors='coerce')
+                        mask &= (col_num < float(val_s)).fillna(False).values
+                    continue
+                # Greater-than: col > val
+                gt_m = re.match(r"(\w+)\s*>\s*(\S+)", part)
+                if gt_m:
+                    col, val_s = gt_m.group(1), gt_m.group(2)
+                    if col in df.columns:
+                        col_num = pd.to_numeric(df[col], errors='coerce')
+                        mask &= (col_num > float(val_s)).fillna(False).values
+                    continue
+            return mask
+
+        # Bootstrap estimation
+        target_vals = working_df['__target__'].values
+        n = len(target_vals)
+        rng = np.random.default_rng(42)
+
+        def compute_or_sum(df, target):
+            total = 0.0
+            for clause in clauses:
+                mask = apply_clause(df, clause)
+                total += target[mask].sum()
+            return total * scale_factor
+
+        point_est = compute_or_sum(working_df, target_vals)
+
+        # Bootstrap CI
+        estimates = []
+        for _ in range(500):
+            idx = rng.integers(0, n, size=n)
+            boot_df = working_df.iloc[idx].reset_index(drop=True)
+            boot_target = target_vals[idx]
+            estimates.append(compute_or_sum(boot_df, boot_target))
+
+        if len(estimates) < 50:
+            return None
+        ci_lo = float(np.percentile(estimates, 2.5))
+        ci_hi = float(np.percentile(estimates, 97.5))
+        return (float(point_est), ci_lo, ci_hi)
+
+    @staticmethod
+    def _split_or_clauses(where_clause):
+        """Split WHERE clause on top-level OR, respecting parentheses."""
+        clauses = []
+        depth = 0
+        current = []
+        tokens = re.split(r'(\(|\)|\s+OR\s+)', where_clause, flags=re.IGNORECASE)
+        for token in tokens:
+            if token == '(':
+                depth += 1
+                current.append(token)
+            elif token == ')':
+                depth -= 1
+                current.append(token)
+            elif re.match(r'\s+OR\s+', token, re.IGNORECASE) and depth == 0:
+                clauses.append(''.join(current).strip())
+                current = []
+            else:
+                current.append(token)
+        if current:
+            clauses.append(''.join(current).strip())
+        return [c for c in clauses if c]
+
     def _extract_filter_from_plan(self, plan_text, aqp_artifacts):
         """Extract filter conditions from plan text for AQP operators."""
         filters = []
@@ -733,6 +1015,61 @@ class QAQPExecutor(Agent):
                     v = date_str_to_int(val) if is_date else float(val)
                     if v is not None:
                         filters.append({'column': col, 'lb': v, 'ub': v})
+                        continue
+                except (ValueError, TypeError):
+                    pass
+
+            # Less-than-or-equal: "column <= value"
+            leq_pattern = rf"{re.escape(col)}\s*<=\s*'?([^'\s),]+)'?"
+            match = re.search(leq_pattern, plan_text, re.IGNORECASE)
+            if match:
+                val = match.group(1).strip()
+                try:
+                    v = date_str_to_int(val) if is_date else float(val)
+                    if v is not None:
+                        filters.append({'column': col, 'lb': float('-inf'), 'ub': v})
+                        continue
+                except (ValueError, TypeError):
+                    pass
+
+            # Greater-than-or-equal: "column >= value"
+            geq_pattern = rf"{re.escape(col)}\s*>=\s*'?([^'\s),]+)'?"
+            match = re.search(geq_pattern, plan_text, re.IGNORECASE)
+            if match:
+                val = match.group(1).strip()
+                try:
+                    v = date_str_to_int(val) if is_date else float(val)
+                    if v is not None:
+                        filters.append({'column': col, 'lb': v, 'ub': float('inf')})
+                        continue
+                except (ValueError, TypeError):
+                    pass
+
+            # Strict less-than: "column < value"
+            lt_pattern = rf"{re.escape(col)}\s*<(?!=)\s*'?([^'\s),]+)'?"
+            match = re.search(lt_pattern, plan_text, re.IGNORECASE)
+            if match:
+                val = match.group(1).strip()
+                try:
+                    v = date_str_to_int(val) if is_date else float(val)
+                    if v is not None:
+                        epsilon = 1.0 if v == int(v) else 1e-6
+                        filters.append({'column': col, 'lb': float('-inf'), 'ub': v - epsilon})
+                        continue
+                except (ValueError, TypeError):
+                    pass
+
+            # Strict greater-than: "column > value"
+            gt_pattern = rf"{re.escape(col)}\s*>(?!=)\s*'?([^'\s),]+)'?"
+            match = re.search(gt_pattern, plan_text, re.IGNORECASE)
+            if match:
+                val = match.group(1).strip()
+                try:
+                    v = date_str_to_int(val) if is_date else float(val)
+                    if v is not None:
+                        epsilon = 1.0 if v == int(v) else 1e-6
+                        filters.append({'column': col, 'lb': v + epsilon, 'ub': float('inf')})
+                        continue
                 except (ValueError, TypeError):
                     pass
 
@@ -854,6 +1191,7 @@ class QAQPExecutor(Agent):
         # Working DataFrame (starts from sample, updated by NL2SQL/NL2Code)
         working_df = sample_df.copy() if sample_df is not None else pd.DataFrame()
         full_table_df = None
+        all_tables_cache = None
 
         def get_full_table_df():
             nonlocal full_table_df
@@ -869,6 +1207,16 @@ class QAQPExecutor(Agent):
                     msg=f'Loaded full table for NL2Code: rows={len(full_table_df)}, cols={len(full_table_df.columns)}'
                 )
             return full_table_df
+
+        def get_all_tables():
+            nonlocal all_tables_cache
+            if all_tables_cache is None:
+                tables_info_local = sampling_package.get('tables_info', {})
+                if tables_info_local and len(tables_info_local) > 1:
+                    all_tables_cache = self._load_all_tables_df(conn, tables_info_local)
+                else:
+                    all_tables_cache = {}
+            return all_tables_cache
 
         # Format choices string
         choices_str = ''
@@ -925,14 +1273,22 @@ class QAQPExecutor(Agent):
             if 'group by' in q_lower:
                 aqp_suitable = False
                 skip_reason = 'GROUP BY'
-            # Skip: ratio queries (anything divided by SUM)
+            # Ratio queries: try bootstrap estimation on sample
             elif re.search(r'/\s*sum\s*\(', q_lower):
                 aqp_suitable = False
                 skip_reason = 'ratio query'
-            # Skip: OR conditions (AQP demands are AND-only)
+                forced_aqp_result = self._estimate_ratio_aqp(question, sampling_package)
+                if forced_aqp_result:
+                    est, ci_lo, ci_hi = forced_aqp_result
+                    self.logger.log_message(msg=f'[Forced AQP-RATIO] estimate={est:.6f}, CI=[{ci_lo:.6f}, {ci_hi:.6f}]')
+            # OR conditions: try decomposition estimation on sample
             elif ' or ' in q_lower.split('where')[-1] if 'where' in q_lower else False:
                 aqp_suitable = False
                 skip_reason = 'OR conditions'
+                forced_aqp_result = self._estimate_or_aqp(question, sampling_package)
+                if forced_aqp_result:
+                    est, ci_lo, ci_hi = forced_aqp_result
+                    self.logger.log_message(msg=f'[Forced AQP-OR] estimate={est:.4f}, CI=[{ci_lo:.4f}, {ci_hi:.4f}]')
             # Skip: string equality filters not supported by numeric AQP
             elif re.search(r"(?:where|and)\s+\w+\s*=\s*'[a-zA-Z]", q_lower):
                 cond_cols = aqp_artifacts.get('condition_columns', [])
@@ -1142,14 +1498,23 @@ class QAQPExecutor(Agent):
                         elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
                             error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            # A single cell can be an intermediate lookup
-                            # (e.g. county -> then list towns). Only finalize
-                            # once the planned non-FINISH steps are exhausted.
-                            plan_steps = self._count_plan_tool_steps(reasoning_plan)
-                            error_bound = 0.3 if plan_steps and (step + 1) < plan_steps else 0.0
+                            error_bound = 0.0
                         else:
                             error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
+
+                        # Early exit: single scalar result that matches a choice → finalize
+                        if error_bound == 0.0 and choices and len(working_df) == 1 and len(working_df.columns) == 1:
+                            _cell_val = str(working_df.iloc[0, 0])
+                            _match = AQPOperators.match_to_choices(_cell_val, choices)
+                            if _match and _match.get('confidence', 0) >= 0.99:
+                                final_answer = _match['choice_letter']
+                                record['action_type'] = 'SQL'
+                                record['action'] = sql
+                                record['output_table'] = self._get_table_str(working_df)
+                                react_records.append(record)
+                                self.logger.log_message(msg=f'Executor final answer: {final_answer}')
+                                break
 
                 elif operator == 'NL2Code':
                     prompt = prompt + f' ```{engineer_plan}```'
@@ -1168,13 +1533,15 @@ class QAQPExecutor(Agent):
                     if 'sqlite3.connect' in code and ':memory:' in code:
                         raise ValueError(
                             "Do not create your own database. Use the provided `df` variable "
-                            "which contains the full table. Example: "
-                            "result = df.groupby('col').size().sort_values(ascending=False).head(3)"
+                            "which contains the full table. For cross-table queries, use "
+                            "`tables['table_name']` or `pd.read_sql(sql, conn)`. "
+                            "Example: result = df.groupby('col').size().sort_values(ascending=False).head(3)"
                         )
 
                     _t0_code = time.time()
                     _nl2code_retry = 0
                     full_context_df = get_full_table_df()
+                    _all_tables = get_all_tables()
                     code_input_df = working_df
                     # The prompt may show only sampled rows, but standalone NL2Code should run on the full table.
                     # If SQL already produced an intermediate table, keep operating on that intermediate result.
@@ -1188,6 +1555,7 @@ class QAQPExecutor(Agent):
                                 conn=conn,
                                 full_df=full_context_df,
                                 sample_df=sample_df,
+                                all_tables=_all_tables,
                             )
                             break
                         except Exception as _code_err:
@@ -1251,8 +1619,7 @@ class QAQPExecutor(Agent):
                         elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
                             error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            plan_steps = self._count_plan_tool_steps(reasoning_plan)
-                            error_bound = 0.3 if plan_steps and (step + 1) < plan_steps else 0.0
+                            error_bound = 0.0
                         else:
                             error_bound = 0.3  # intermediate DataFrame, more steps needed
                         actual_cost += cal_tokens(code_out)
@@ -1595,9 +1962,8 @@ class QAQPExecutor(Agent):
                 if match_result:
                     final_answer = match_result['choice_letter']
             elif answer_type == 'list' and len(working_df.columns) > 0 and sql_traces:
-                # For list answers from SQL: extract first column directly, preserving duplicates
-                vals = working_df.iloc[:, 0].tolist()
-                vals = [None if (v is None or (isinstance(v, float) and pd.isna(v))) else v for v in vals]
+                # For list answers from SQL: extract first column, deduplicate
+                vals = working_df.iloc[:, 0].dropna().unique().tolist()
                 final_answer = str(vals)
             elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
                 vals = working_df.iloc[:, 0].dropna().tolist()
@@ -1681,9 +2047,9 @@ class QAQPExecutor(Agent):
                 'list': (
                     "- This is a list question: output a Python list literal only, e.g. ['a', 'b', 'c']\n"
                     "- Include ONLY items that satisfy the question's condition — do NOT output the entire column\n"
-                    "- Preserve duplicates: if the same value appears multiple times in the data, include it multiple times\n"
-                    "- Do NOT use DISTINCT or deduplicate unless the question explicitly asks for 'unique'/'different'/'distinct' values\n"
+                    "- Deduplicate: each item must appear exactly once unless the question explicitly asks for duplicates\n"
                     "- Do NOT nest lists: output ['a', 'b'] not [['a'], ['b']]\n"
+                    "- Order: preserve the order returned by the query (do NOT sort unless asked)\n"
                 ),
             }
             q_lower = question.lower()
