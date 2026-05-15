@@ -54,7 +54,13 @@
       "Bash(awk 'NR>=25 && NR<=40')",
       "Bash(awk 'NR>=255 && NR<=280')",
       "Bash(awk -F: '{print $2}')",
-      "WebFetch(domain:api.emergentmind.com)"
+      "WebFetch(domain:api.emergentmind.com)",
+      "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\databench\\\\dev\\\\qaqp_dsv4_05141525.log' -Tail 100\")",
+      "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\databench\\\\dev\\\\zoomer_dsv4_05032006.log' -Tail 100\")",
+      "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\qaqp_dsv4_05141529.log' -Tail 100\")",
+      "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\zoomer_dsv4_05041241.log' -Tail 100\")",
+      "Bash(powershell -Command \"Select-String -Path 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\zoomer_dsv4_05041241.log' -Pattern 'Overall accuracy|Total tasks|Correct:'\")",
+      "Bash(grep -n \"062_Trump\\\\|realDonaldTrump\\\\|b'p\\\\\\\\\\\\\\\\\\\\*a0\" \"c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\databench\\\\dev\\\\qaqp_dsv4_05141525.log\")"
     ]
   }
 }
