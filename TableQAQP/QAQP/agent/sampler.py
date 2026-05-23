@@ -91,7 +91,8 @@ class QAQPSampler(Agent):
                         col_stats['min'] = float(numeric.min())
                         col_stats['max'] = float(numeric.max())
                         col_stats['mean'] = round(float(numeric.mean()), 4)
-                    col_stats['sample_values'] = [str(v) for v in s.dropna().unique()[:5].tolist()]
+                    raw_samples = [str(v) for v in s.dropna().unique()[:5].tolist()]
+                    col_stats['sample_values'] = [v for v in raw_samples if not v.startswith("b'") and not v.startswith('b"')]
                 else:
                     # Small table: use SQL directly
                     cur.execute(f'SELECT COUNT(*), COUNT(DISTINCT "{col_name}"), '
@@ -114,7 +115,8 @@ class QAQPSampler(Agent):
 
                     cur.execute(f'SELECT DISTINCT "{col_name}" FROM "{table_name}" '
                                 f'WHERE "{col_name}" IS NOT NULL LIMIT 5')
-                    col_stats['sample_values'] = [str(r[0]) for r in cur.fetchall()]
+                    raw_samples = [str(r[0]) for r in cur.fetchall()]
+                    col_stats['sample_values'] = [v for v in raw_samples if not v.startswith("b'") and not v.startswith('b"')]
 
                 stats[col_name] = col_stats
             except Exception as e:
@@ -252,10 +254,14 @@ class QAQPSampler(Agent):
             parts.append(info)
         return '; '.join(parts)
 
-    def _build_sample_rows_string(self, sample_df, max_rows=10):
+    def _build_sample_rows_string(self, sample_df, max_rows=10, relevant_columns=None):
         """Build a sample rows string for Reasoner prompt."""
         lines = []
         display = sample_df.head(max_rows)
+        if relevant_columns:
+            show_cols = [c for c in relevant_columns if c in display.columns]
+            if show_cols:
+                display = display[show_cols]
         for idx, row in display.iterrows():
             parts = [f'{col}={row[col]}' for col in display.columns]
             lines.append(f'  row {idx + 1}: {" | ".join(parts)}')
@@ -413,9 +419,18 @@ class QAQPSampler(Agent):
             "*/"
         )
 
+    @staticmethod
+    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None):
+        key = f'v2|{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
+        h = hashlib.md5(key.encode()).hexdigest()[:12]
+        cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
+        os.makedirs(cache_dir, exist_ok=True)
+        return os.path.join(cache_dir, f'{h}.pkl')
+
+    def _dynamic_budget(self, row_count):
         """Determine sample size based on table row count."""
         if row_count <= 1_000:
-            return row_count  # sample everything
+            return row_count
         elif row_count <= 10_000:
             return min(row_count, 1_000)
         elif row_count <= 100_000:
@@ -424,14 +439,6 @@ class QAQPSampler(Agent):
             return 5_000
         else:
             return 10_000
-
-    @staticmethod
-    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None):
-        key = f'v2|{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
-        h = hashlib.md5(key.encode()).hexdigest()[:12]
-        cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
-        os.makedirs(cache_dir, exist_ok=True)
-        return os.path.join(cache_dir, f'{h}.pkl')
 
     def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000, answer_type='free_form'):
         """
@@ -555,7 +562,8 @@ class QAQPSampler(Agent):
 
             # Build summary strings
             column_stats_summary = self._build_column_stats_summary(column_stats)
-            sample_rows_string = self._build_sample_rows_string(sample_df)
+            rel_cols_for_display = question_analysis.get('relevant_columns', None)
+            sample_rows_string = self._build_sample_rows_string(sample_df, relevant_columns=rel_cols_for_display)
 
             # Entity-context: find rows matching question entities
             entity_context = None
@@ -650,7 +658,9 @@ class QAQPSampler(Agent):
         self.logger.log_message(msg=f'Re-sampled {len(sample_df)} rows')
 
         sampling_package['sample_rows'] = sample_df
-        sampling_package['sample_rows_string'] = self._build_sample_rows_string(sample_df)
+        sampling_package['sample_rows_string'] = self._build_sample_rows_string(
+            sample_df, relevant_columns=question_analysis.get('relevant_columns', None)
+        )
 
         # Rebuild AQP artifacts with new sample if needed
         if question_analysis.get('needs_aqp') and AQPOperators.is_available():

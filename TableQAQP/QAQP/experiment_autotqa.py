@@ -1,5 +1,5 @@
 """
-AutoTQA Baseline Experiment Script — runs AutoTQA on TQA-Bench, LongTableBench, DataBench.
+AutoTQA Baseline Experiment Script — runs AutoTQA on TQA-Bench, LongTableBench, DataBench, WikiTQ.
 Uses benchmark-specific few-shot examples for fair comparison with QAQP.
 
 Usage:
@@ -11,6 +11,9 @@ Usage:
 
     # DataBench
     python experiment_autotqa.py --benchmark databench --databench_split semeval_dev --samples 50
+
+    # WikiTQ
+    python experiment_autotqa.py --benchmark wikitq --wikitq_split unseen --samples 50
 """
 import os
 import sys
@@ -55,7 +58,7 @@ from src.model.autotqa.autotqa import AutoTQA
 # Reuse loaders and evaluation from experiment_multi
 from experiment_multi import (
     load_tqabench_tasks, load_ltb_tasks, load_db_tasks, check_correct,
-    load_wikitq4k_tasks_wrapper, check_correct_wikitq,
+    load_wikitq4k_tasks_wrapper, load_wikitq_tasks_wrapper, check_correct_wikitq,
 )
 from benchmarks.answer_matcher import check_ltb_correct
 
@@ -209,7 +212,7 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
             pred = ''
             errors += 1
 
-        if benchmark == 'wikitq4k':
+        if benchmark in ('wikitq4k', 'wikitq'):
             is_correct = check_correct_wikitq(pred, gold)
         elif benchmark in ('ltb', 'longtablebench'):
             is_correct = check_ltb_correct(pred, gold, answer_type)
@@ -331,7 +334,7 @@ def run_experiment(tasks, benchmark, output_dir, debug=False, max_retries=2):
 
 def parse_args():
     p = argparse.ArgumentParser(description='AutoTQA baseline experiment runner')
-    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq4k'], required=True,
+    p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'wikitq4k'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench
     p.add_argument('--scale', default='32k',
@@ -367,6 +370,13 @@ def parse_args():
     p.add_argument('--wikitq4k_split', default='test',
                    choices=['train', 'valid', 'test', 'test&valid', 'all'],
                    help='WikiTQ-4k split')
+    # WikiTQ (full)
+    p.add_argument('--wikitq_root',
+                   default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions',
+                   help='Root directory of WikiTableQuestions')
+    p.add_argument('--wikitq_split', default='unseen',
+                   choices=['unseen', 'seen'],
+                   help='WikiTQ split (unseen/seen tables)')
     p.add_argument('--output_dir', default='experiments/autotqa_multi',
                    help='Output directory')
     p.add_argument('--debug', action='store_true')
@@ -408,6 +418,12 @@ if __name__ == '__main__':
         tasks = load_wikitq4k_tasks_wrapper(
             wikitq4k_root=args.wikitq4k_root,
             split=args.wikitq4k_split,
+            limit=load_limit,
+        )
+    elif args.benchmark == 'wikitq':
+        tasks = load_wikitq_tasks_wrapper(
+            wikitq_root=args.wikitq_root,
+            split=args.wikitq_split,
             limit=load_limit,
         )
 

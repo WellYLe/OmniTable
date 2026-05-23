@@ -35,6 +35,8 @@ def _csv_to_sqlite(csv_path: str, tmp_dir: str) -> tuple:
             df = pd.read_csv(csv_path, encoding='latin-1',
                              on_bad_lines='skip', quoting=csv.QUOTE_NONE, engine='python')
 
+    df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in df.columns]
+
     conn = sqlite3.connect(db_path)
     df.to_sql('w', conn, if_exists='replace', index=False)
     conn.commit()

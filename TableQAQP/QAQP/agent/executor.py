@@ -13,6 +13,7 @@ import sqlite3
 import ast
 import pandas as pd
 import numpy as np
+from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
 
 current_dir = os.path.dirname(os.path.abspath(__file__))
 autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
@@ -224,6 +225,13 @@ def execute_code_from_string(code_string, df, glo=None, loc=None, full_df=None, 
 
         # If df is unchanged and stdout has content, use stdout as scalar result
         if result is df and stdout_text:
+            # Clean bytes literal leakage from stdout
+            if stdout_text.startswith("b'") or stdout_text.startswith('b"'):
+                import ast
+                try:
+                    stdout_text = ast.literal_eval(stdout_text).decode('utf-8', errors='replace')
+                except (ValueError, SyntaxError, AttributeError):
+                    pass
             return stdout_text
 
         # Handle duplicate column names (matching AutoTQA)
@@ -469,6 +477,21 @@ class QAQPExecutor(Agent):
                 return 'yes'
             if low in ('0', '0.0', 'false', 'no', 'unsupported'):
                 return 'no'
+
+        # Clean Python list format → comma-separated
+        if result.startswith('[') and result.endswith(']'):
+            try:
+                parsed = ast.literal_eval(result)
+                if isinstance(parsed, list):
+                    result = ', '.join(str(x) for x in parsed)
+            except (ValueError, SyntaxError):
+                pass
+
+        # Clean escaped newline separators → comma-separated
+        if '\\n' in result:
+            parts = [p.strip() for p in result.replace('\\n', '\n').split('\n') if p.strip()]
+            if len(parts) > 1:
+                result = ', '.join(parts)
 
         return result
 
@@ -1350,6 +1373,7 @@ class QAQPExecutor(Agent):
         last_error_fingerprint = None
         same_error_streak = 0
         force_nl2code = False
+        candidate_answer = None
 
         for step in range(self.MAX_REACT_ROUND):
             if use_fsm and (router.state == FSMState.TERMINAL or router.remaining_budget <= 0):
@@ -1502,7 +1526,7 @@ class QAQPExecutor(Agent):
                         elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
                             error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0
+                            error_bound = 0.15 if step == 0 else 0.0
                         else:
                             error_bound = 0.3  # intermediate result, more steps needed
                         actual_cost += cal_tokens(sql_out)
@@ -1570,7 +1594,8 @@ class QAQPExecutor(Agent):
                                 _nl2code_prompt
                                 + f'\n\n# Previous code failed:\n```python\n{code}\n```'
                                 f'\n# Error: {_code_err}'
-                                f'\n# Fix the code and output corrected Python only.\nPython:'
+                                f'\n# Fix the code and output corrected Python only.'
+                                f'\n# Remember: print() the final answer value, do NOT just assign to df.\nPython:'
                             )
                             self.logger.log_message(level='debug',
                                 msg=f'NL2Code retry {_nl2code_retry}: {_code_err}')
@@ -1585,18 +1610,59 @@ class QAQPExecutor(Agent):
                         non_df_result = working_df
                         # Restore working_df to last valid DataFrame for safety
                         working_df = code_input_df.copy() if isinstance(code_input_df, pd.DataFrame) else pd.DataFrame()
-                        # Format the result as final answer
-                        if isinstance(non_df_result, list):
-                            final_answer = str(non_df_result)
-                        elif isinstance(non_df_result, dict):
-                            final_answer = str(non_df_result)
+                        # Validate: empty or clearly invalid results should not be final
+                        result_str = str(non_df_result).strip()
+                        if result_str and result_str not in ('', 'None', 'nan'):
+                            if step == 0 and use_fsm:
+                                # First round: save candidate, let FSM verify
+                                candidate_answer = result_str
+                                record['action_type'] = 'Python'
+                                record['action'] = code
+                                record['output_table'] = result_str
+                                react_records.append(record)
+                                error_bound = 0.15
+                                actual_cost = cal_tokens(code_out)
+                                router.transition(
+                                    result={'is_error': False},
+                                    error_bound=error_bound,
+                                    actual_cost=actual_cost,
+                                    operator=operator,
+                                )
+                                prev_result = f'Previous answer candidate: {result_str}\nVerify this answer by trying a different approach.'
+                                prompt = prompt + f' ```{code}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                                    prev_result=prev_result,
+                                    error_instruction=_REACT_OK,
+                                    question=question,
+                                    choices=choices_str,
+                                    answer_type=answer_type,
+                                    reasoning_plan=reasoning_plan,
+                                    error=str(self.last_log)
+                                )
+                                continue
+                            else:
+                                final_answer = result_str
+                                record['action_type'] = 'Python'
+                                record['action'] = code
+                                record['output_table'] = result_str
+                                react_records.append(record)
+                                break
                         else:
-                            final_answer = str(non_df_result)
-                        record['action_type'] = 'Python'
-                        record['action'] = code
-                        record['output_table'] = str(non_df_result)
-                        react_records.append(record)
-                        break
+                            # Empty output — don't finalize, let ReAct loop continue
+                            record['action_type'] = 'Python'
+                            record['action'] = code
+                            record['output_table'] = '(empty output)'
+                            react_records.append(record)
+                            prev_result = 'Code produced empty output. Try a different approach.'
+                            prompt = prompt + f' ```{code}```\n\n' + QUERY_REACT_EXECUTOR.format(
+                                prev_result=prev_result,
+                                error_instruction=_REACT_OK,
+                                question=question,
+                                choices=choices_str,
+                                answer_type=answer_type,
+                                reasoning_plan=reasoning_plan,
+                                error=str(self.last_log)
+                            )
+                            continue
 
                     output_tbl_str = self._get_table_str(working_df)
                     self.logger.log_message(line_limit=cut_log, level='debug',
@@ -1623,7 +1689,7 @@ class QAQPExecutor(Agent):
                         elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
                             error_bound = 0.0
                         elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.0
+                            error_bound = 0.15 if step == 0 else 0.0
                         else:
                             error_bound = 0.3  # intermediate DataFrame, more steps needed
                         actual_cost += cal_tokens(code_out)
@@ -1821,6 +1887,16 @@ class QAQPExecutor(Agent):
                     if use_fsm:
                         error_bound = 0.0 if final_answer else 0.5
                         actual_cost += 30
+                        # CHOICE-MATCH success → break immediately
+                        if final_answer:
+                            react_records.append(record)
+                            router.transition(
+                                result={'is_error': False},
+                                error_bound=error_bound,
+                                actual_cost=actual_cost,
+                                operator=operator,
+                            )
+                            break
 
                 elif operator == 'VERIFY':
                     record['action_type'] = 'VERIFY'
@@ -1882,6 +1958,10 @@ class QAQPExecutor(Agent):
                 last_error_fingerprint = err_fp
                 record['repeat_error_streak'] = same_error_streak
 
+                # SQL failed twice consecutively → switch to NL2Code
+                if same_error_streak >= 2 and cur_op == 'NL2SQL':
+                    force_nl2code = True
+
                 self._record_error_raise(e)
                 if self.err_raise_cnt == 0:
                     # Was reset by _record_error_raise exceeding max
@@ -1924,10 +2004,14 @@ class QAQPExecutor(Agent):
 
             react_records.append(record)
 
+        # Use candidate_answer from NL2Code scalar path if no final_answer yet
+        if final_answer is None and candidate_answer is not None:
+            final_answer = candidate_answer
+
         # One-shot judge check before final answer extraction
         judge_hint = None
         judge_flagged = False
-        if judge and working_df is not None and len(working_df) > 0:
+        if judge and working_df is not None and len(working_df) > 0 and self._needs_judge(working_df, answer_type):
             previous_context = str([r.get('action') for r in react_records[-3:]])
             judge_result = judge.judge_execution(
                 step_description='Final answer extraction',
@@ -1953,6 +2037,14 @@ class QAQPExecutor(Agent):
                         working_df = pd.DataFrame()
                         judge_hint = 'The queried column does not match the question. The data does not contain this information. Output None.'
                         judge_flagged = False  # already handled by clearing df
+                    else:
+                        # Try a correction query based on judge's suggestion
+                        correction_answer = self._try_judge_correction(
+                            question, working_df, judge_hint, conn, table_name, answer_type, choices
+                        )
+                        if correction_answer is not None:
+                            final_answer = correction_answer
+                            judge_flagged = False
 
         # Build final result
         # If judge flagged the result, skip direct extraction and use _direct_answer with hint
@@ -2024,6 +2116,53 @@ class QAQPExecutor(Agent):
             router.export_stats(total_rounds=len(react_records))
 
         return execution_result
+
+    def _needs_judge(self, working_df, answer_type):
+        """Rule-based gate: only invoke LLM judge when result looks suspicious."""
+        if working_df is None or len(working_df) == 0:
+            return False
+        n_rows, n_cols = len(working_df), len(working_df.columns)
+        if n_rows == 1 and n_cols == 1:
+            return False
+        if n_cols == 1 and n_rows <= 10:
+            return False
+        if answer_type in ('bool', 'number') and n_cols > 2:
+            return True
+        if n_cols > 5:
+            return True
+        return False
+
+    def _try_judge_correction(self, question, working_df, judge_hint, conn, table_name, answer_type, choices):
+        """Attempt a correction query based on judge's suggestion instead of falling back to _direct_answer."""
+        if not conn or not table_name:
+            return None
+        schema_str = self._get_table_str(working_df) if working_df is not None and len(working_df) > 0 else ''
+        correction_prompt = (
+            f"The previous query result was flagged by quality check: {judge_hint}\n\n"
+            f"Question: {question}\n"
+            f"Current result:\n{schema_str}\n\n"
+            f"Write a single corrective SQL query on table `{table_name}` to get the correct answer.\n"
+            f"SQL:"
+        )
+        try:
+            with ThreadPoolExecutor(max_workers=1) as pool:
+                future = pool.submit(self.gpt.query, correction_prompt)
+                sql_out = future.result(timeout=45)
+            sql = parse_any_string(sql_out, code_type='SQL')
+            if not sql:
+                return None
+            sql, _ = post_process_sql(sql, working_df, table_name)
+            result_df = pd.read_sql(sql, conn)
+            if result_df is None or len(result_df) == 0:
+                return None
+            if len(result_df) == 1 and len(result_df.columns) == 1:
+                cell = result_df.iloc[0, 0]
+                if cell is None or (isinstance(cell, float) and pd.isna(cell)):
+                    return None
+                return str(cell)
+            return self._direct_answer(question, result_df, choices, judge_hint=None, answer_type=answer_type)
+        except (FuturesTimeoutError, Exception):
+            return None
 
     def _direct_answer(self, question, df, choices, judge_hint=None, answer_type='free_form'):
         """Last resort: ask LLM to directly answer from available data."""

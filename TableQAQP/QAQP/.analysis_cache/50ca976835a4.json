@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": ["protein"], "aggregation_column": null, "filter_columns": ["protein"], "filter_hint": "protein > 15.29", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT with a filter. The table has only 63 rows, which is very small. A full scan is trivial and more accurate than sampling. No AQP needed."}

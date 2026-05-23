@@ -1,0 +1,1 @@
+{"question_type": "average", "relevant_columns": ["score"], "aggregation_column": "score", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 24 rows, so a full scan is trivial and more accurate than sampling. No AQP needed."}

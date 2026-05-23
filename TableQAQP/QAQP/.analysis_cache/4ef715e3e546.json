@@ -1,0 +1,1 @@
+{"question_type": "top_k", "relevant_columns": ["NCHS Urban/rural"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-K count question requiring exact counts per category. With only 3523 rows, a full scan is efficient and provides exact results. No sampling or AQP needed."}

@@ -145,11 +145,32 @@ class FSMRouter:
         # Fallback to rule-based classification
         query_lower = query.lower()
 
+        # Correlation keywords (check before aggregation to avoid misclassification)
+        corr_patterns = [
+            r'\bcorrelation\b',
+            r'\bcorrelate\b',
+            r'\bpearson\b',
+            r'\bcorr\b',
+        ]
+        for pattern in corr_patterns:
+            if re.search(pattern, query_lower):
+                return 'correlation'
+
+        # Count keywords (check before generic aggregation)
+        count_patterns = [
+            r'\bhow many\b',
+            r'\bnumber of\b',
+            r'\bcount\s+(of|the|all|distinct|unique)\b',
+            r'\btotal\s+number\b',
+        ]
+        for pattern in count_patterns:
+            if re.search(pattern, query_lower):
+                return 'count'
+
         # Aggregation keywords (with context)
         agg_patterns = [
-            r'\b(sum|total|average|mean|avg|count|maximum|minimum|max|min)\s+(of|for)?\s+\w+',
-            r'how many\s+\w+',
-            r'what is the\s+(sum|total|average|count|max|min)',
+            r'\b(sum|total|average|mean|avg|maximum|minimum|max|min)\s+(of|for)?\s+\w+',
+            r'what is the\s+(sum|total|average|max|min)',
             r'calculate\s+the\s+(sum|total|average)',
         ]
         for pattern in agg_patterns:
@@ -289,6 +310,24 @@ class FSMRouter:
             elif operator in ('NL2SQL', 'NL2Code'):
                 gain *= 0.7  # 30% penalty for LLM on aggregation
 
+        elif question_type == 'count':
+            # Count questions: conditional counting, DISTINCT, etc. — NL2Code more reliable
+            if operator == 'NL2Code':
+                gain *= 1.4
+            elif operator == 'NL2SQL':
+                gain *= 0.85
+            elif operator.startswith('AQP-'):
+                gain *= 0.7
+
+        elif question_type == 'correlation':
+            # Correlation questions: df.corr() is straightforward and reliable
+            if operator == 'NL2Code':
+                gain *= 1.5
+            elif operator == 'NL2SQL':
+                gain *= 0.7
+            elif operator.startswith('AQP-'):
+                gain *= 0.4
+
         elif question_type == 'filter':
             # Filter questions: SQL is better than AQP
             if operator == 'NL2SQL':
@@ -387,6 +426,14 @@ class FSMRouter:
 
             # Cost-benefit score with separate cost and latency weights
             score = ig / (self.ALPHA * cost + self.BETA * latency)
+
+            # Cross-verification boost: in Verification state, prefer a different operator
+            if self.state == FSMState.VERIFICATION and self.step_records:
+                last_op = self.step_records[-1].get('operator')
+                if last_op == 'NL2SQL' and op == 'NL2Code':
+                    score *= 1.5
+                elif last_op == 'NL2Code' and op == 'NL2SQL':
+                    score *= 1.5
 
             if score > best_score:
                 best_score, best_op = score, op

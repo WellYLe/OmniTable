@@ -72,9 +72,25 @@ def _parquet_to_sqlite(df: pd.DataFrame, tmp_dir: str) -> str:
     # Convert object columns containing lists/bytes to strings to avoid BLOB serialization
     df = df.copy()
     df.columns = _dedupe_columns(df.columns)
+    def _safe_stringify(x):
+        if isinstance(x, bytes):
+            try:
+                decoded = x.decode('utf-8')
+                if decoded.isprintable() or '\n' in decoded or '\t' in decoded:
+                    return decoded
+            except (UnicodeDecodeError, ValueError):
+                pass
+            return None
+        elif hasattr(x, 'dtype') and hasattr(x, 'tolist'):
+            # numpy array
+            return str(x.tolist())
+        elif isinstance(x, (list, dict)):
+            return str(x)
+        return x
+
     for col in df.columns:
         if df[col].dtype == object:
-            df[col] = df[col].apply(lambda x: str(x) if isinstance(x, (list, bytes, dict)) else x)
+            df[col] = df[col].apply(_safe_stringify)
     conn = sqlite3.connect(db_path)
     df.to_sql('data', conn, if_exists='replace', index=False)
     conn.execute('CREATE VIEW w AS SELECT * FROM data')

@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["encounter", "id"], "aggregation_column": null, "filter_columns": ["encounter"], "filter_hint": "encounter = 201509080033", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by encounter via SQL, then retrieve the id. No AQP needed."}

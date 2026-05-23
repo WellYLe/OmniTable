@@ -134,6 +134,11 @@ SQL:"""
 
 
 QUERY_CODE = """Only output the Python code, nothing else. Save result in `df`.
+IMPORTANT output rules:
+- If the question expects a single value (name, number, date), use print() to output ONLY that final value at the end.
+- If the question expects a list of values, print them comma-separated.
+- Only assign intermediate results to `df` for multi-step computation.
+- Do NOT print the entire DataFrame — extract and print the specific answer value.
 Title: {title}
 /*
 {table}

@@ -19,7 +19,7 @@ SMALL_TABLE_THRESHOLD = 500
 
 def _table_text_to_sqlite(table_text: list, tmp_dir: str) -> tuple:
     """Convert inline table_text (list of lists) to a SQLite db. Returns (db_path, row_count)."""
-    headers = [str(h).strip() for h in table_text[0]]
+    headers = [str(h).strip().replace('\n', ' ').replace('\xa0', ' ') for h in table_text[0]]
     rows = table_text[1:]
 
     # Deduplicate and fill empty column names

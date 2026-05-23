@@ -1,0 +1,1 @@
+{"question_type": "sum", "relevant_columns": ["protein", "calories"], "aggregation_column": "calories", "filter_columns": ["protein"], "filter_hint": "protein >= 6.57", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 30 rows, which is very small. A full scan is trivial and will give an exact answer. No sampling or AQP is needed."}

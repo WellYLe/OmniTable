@@ -23,7 +23,7 @@ class LLMQuestionClassifier:
             question: 问题文本
 
         Returns:
-            question_type: 'aggregation' | 'filter' | 'join' | 'complex' | 'unknown'
+            question_type: 'aggregation' | 'count' | 'correlation' | 'filter' | 'join' | 'complex' | 'unknown'
         """
         # 检查缓存
         if question in self._cache:
@@ -33,7 +33,9 @@ class LLMQuestionClassifier:
         prompt = f"""Classify this table question into ONE category:
 
 Categories:
-- aggregation: SUM, AVG, COUNT, MAX, MIN, TOTAL
+- aggregation: SUM, AVG, TOTAL, MAX, MIN
+- count: COUNT, "how many", "number of", counting with conditions
+- correlation: correlation coefficient between columns
 - filter: find/list/show rows matching conditions
 - join: combine multiple tables
 - complex: GROUP BY, ORDER BY, ranking
@@ -59,7 +61,7 @@ Output ONLY ONE word (the category):"""
     def _parse_response(self, response):
         """解析 LLM 响应"""
         response = response.strip().lower()
-        valid_types = ['aggregation', 'filter', 'join', 'complex', 'unknown']
+        valid_types = ['aggregation', 'count', 'correlation', 'filter', 'join', 'complex', 'unknown']
 
         for qtype in valid_types:
             if qtype in response:

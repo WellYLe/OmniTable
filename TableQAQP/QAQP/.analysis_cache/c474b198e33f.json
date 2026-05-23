@@ -1,0 +1,1 @@
+{"question_type": "count", "relevant_columns": ["low"], "aggregation_column": null, "filter_columns": ["low"], "filter_hint": "low IS NULL", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT with a filter for NULL values in the 'low' column. With only 48 rows total, a full scan is trivial and more accurate than sampling. No AQP needed."}

@@ -1,0 +1,40 @@
+{
+  "*": [
+    {
+      "question": "who was the first person to receive the award?",
+      "sql": "SELECT Winner FROM w ORDER BY Year ASC LIMIT 1;"
+    },
+    {
+      "question": "which team had the most transfers away?",
+      "sql": "SELECT \"From\" FROM w GROUP BY \"From\" ORDER BY COUNT(*) DESC LIMIT 1;"
+    },
+    {
+      "question": "how many teams have not won a single title?",
+      "sql": "SELECT COUNT(*) FROM w WHERE Titles = '0' OR Titles IS NULL;"
+    },
+    {
+      "question": "how many companies are there?",
+      "sql": "SELECT COUNT(DISTINCT Builder) FROM w;"
+    },
+    {
+      "question": "what is the number of locomotives that entered service in 1983?",
+      "sql": "SELECT COUNT(*) FROM w WHERE \"Entered service\" LIKE '%1983';"
+    },
+    {
+      "question": "what year did she act in the most movies?",
+      "sql": "SELECT Year FROM w GROUP BY Year ORDER BY COUNT(*) DESC LIMIT 1;"
+    },
+    {
+      "question": "how many more total medals did japan win compared to iraq?",
+      "sql": "SELECT (SELECT Total FROM w WHERE Nation = 'Japan') - (SELECT Total FROM w WHERE Nation = 'Iraq') AS difference;"
+    },
+    {
+      "question": "the total number of wildcat wins",
+      "sql": "SELECT COUNT(*) FROM w WHERE Result LIKE 'W%';"
+    },
+    {
+      "question": "how many total runs were scored by the opposing teams during this period?",
+      "sql": "SELECT SUM(\n    CAST(SUBSTR(Score, INSTR(Score, '–') + 1) AS INTEGER)\n) AS total_opponent_runs\nFROM w;"
+    }
+  ]
+}

@@ -60,7 +60,29 @@
       "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\qaqp_dsv4_05141529.log' -Tail 100\")",
       "Bash(powershell -Command \"Get-Content 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\zoomer_dsv4_05041241.log' -Tail 100\")",
       "Bash(powershell -Command \"Select-String -Path 'c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\4kwikitq\\\\zoomer_dsv4_05041241.log' -Pattern 'Overall accuracy|Total tasks|Correct:'\")",
-      "Bash(grep -n \"062_Trump\\\\|realDonaldTrump\\\\|b'p\\\\\\\\\\\\\\\\\\\\*a0\" \"c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\databench\\\\dev\\\\qaqp_dsv4_05141525.log\")"
+      "Bash(grep -n \"062_Trump\\\\|realDonaldTrump\\\\|b'p\\\\\\\\\\\\\\\\\\\\*a0\" \"c:\\\\Users\\\\11326\\\\Desktop\\\\Data agent\\\\TableQAQP\\\\QAQP\\\\databench\\\\dev\\\\qaqp_dsv4_05141525.log\")",
+      "Bash(sed \"s/\\\\].*✗.*/] W/\")",
+      "Read(//tmp/**)",
+      "Bash(awk '{if\\($2==\"C\" && $4==\"C\"\\) print \"both_correct\"; else if\\($2==\"W\" && $4==\"W\"\\) print \"both_wrong\"; else if\\($2==\"C\" && $4==\"W\"\\) print NR\" zoomer_wins\"; else print NR\" qaqp_wins\"}')",
+      "Bash(awk '{if\\(/CORRECT/\\) print \"C\"; else print \"W\"}')",
+      "Bash(awk '{if\\(/✓/\\) print \"C\"; else print \"W\"}')",
+      "Bash(awk '{if\\($1==\"C\" && $2==\"C\"\\) bc++; else if\\($1==\"W\" && $2==\"W\"\\) bw++; else if\\($1==\"C\" && $2==\"W\"\\) zw++; else qw++} END{print \"both_correct:\", bc; print \"both_wrong:\", bw; print \"zoomer_only_correct:\", zw; print \"qaqp_only_correct:\", qw}')",
+      "Bash(awk '{if\\($1==\"C\" && $2==\"W\"\\) print NR}')",
+      "Bash(awk '{if\\($1==\"W\" && $2==\"C\"\\) print NR}')",
+      "Bash(awk -F'round ' '{print $2}')",
+      "Bash(awk '{print $1}')",
+      "Bash(sed \"s/.*\\\\[//\")",
+      "Bash(sed \"s/\\\\].*//\")",
+      "Bash(sed \"s/.*\\\\[WikiTQ4k-//\")",
+      "Bash(grep -E \"pred='\\\\[|\\\\\\\\\\\\\\\\n\")",
+      "Bash(sort -t'/' -k1 -rn)",
+      "Bash(awk -F'[- :]' '{print NR, $0}')",
+      "Bash(awk '{split\\($0, a, \" \"\\); time=a[2]; gsub\\(/.*2026-05-17 /, \"\", time\\); gsub\\(/,.*/, \"\", time\\); print NR, time}')",
+      "Bash(awk 'NR>1{split\\(prev,a,\":\"\\); split\\($2,b,\":\"\\); t1=a[1]*3600+a[2]*60+a[3]; t2=b[1]*3600+b[2]*60+b[3]; diff=t2-t1; if\\(diff>60\\) print NR, prev, $2, diff\"s\"} {prev=$2}')",
+      "Bash(awk -F'Time: ' '{print $2}')",
+      "Bash(awk -F's' '{print $1}')",
+      "Bash(awk '{sum+=$1; count++} END {print \"dev: count=\" count \" avg=\" sum/count \"s total=\" sum \"s\"}')",
+      "Bash(awk '{sum+=$1; count++} END {print \"train: count=\" count \" avg=\" sum/count \"s total=\" sum \"s\"}')"
     ]
   }
 }

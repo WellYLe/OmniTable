@@ -1,0 +1,1 @@
+{"question_type": "row_match", "relevant_columns": ["popularity"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple maximum value query with no filters. The exact maximum can be found directly via SQL without sampling. No AQP needed."}
