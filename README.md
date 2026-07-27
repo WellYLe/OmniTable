@@ -5,15 +5,13 @@ tables. It combines sampling, reasoning, execution, and answer verification in
 one pipeline, with an optional finite-state router that selects a suitable
 processing path for each question.
 
-This repository is intentionally self-contained for the primary experiment
-suite: the core implementation, benchmark adapters, prompts, local benchmark
-data, and the Python AQP++ backend all live under this directory. Runtime paths
-are derived from the repository location, and no credentials or
-machine-specific absolute paths are stored in source control.
+The primary experiment suite is self-contained under `TableQAQP/QAQP`: the
+core implementation, benchmark adapters, prompts, local benchmark data, and
+the Python AQP++ backend are bundled together. Runtime paths are derived from
+the repository location, while credentials are supplied only through the
+environment.
 
 ## Supported benchmarks
-
-The unified runner supports:
 
 - **TQA-Bench**
 - **LongTableBench**
@@ -24,9 +22,10 @@ The unified runner supports:
 
 ## Setup
 
-Python 3.9 or newer is recommended.
+Python 3.9 or newer is recommended. Starting from the repository root:
 
 ```text
+cd TableQAQP/QAQP
 python -m venv .venv
 python -m pip install -r requirements.txt
 ```
@@ -47,7 +46,8 @@ its path outside this repository.
 
 ## Running experiments
 
-All experiments use one entry point:
+The following commands assume the working directory is
+`TableQAQP/QAQP`. All experiments use the same entry point.
 
 ```text
 # TQA-Bench
@@ -68,28 +68,31 @@ python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --no-fsm
 ```
 
 To check the environment, data access, SQLite input, and QAQP initialization
-without sending an LLM request, add `--validate-only` and use a small sample:
+without sending an LLM request, add `--validate-only`:
 
 ```text
 python experiment_multi.py --benchmark tqa --scale 32k --samples 1 --validate-only
 ```
 
-Experiment outputs are written to `experiments/qaqp_multi` by default. This
-runtime directory is ignored by Git.
+Experiment outputs are written to `TableQAQP/QAQP/experiments/qaqp_multi`
+relative to the repository root. The runtime directory is ignored by Git.
 
 ## Repository layout
 
 ```text
-QAQP/
-├── agent/               QAQP agents, FSM router, and AQP operators
-├── benchmarks/          Benchmark loaders and answer matching
-├── data/                Repository-local benchmark data
-├── prompt/              Benchmark-aware prompts
-├── third_party/aqppp/   Bundled Python AQP++ implementation
-├── experiment_multi.py  Unified experiment entry point
-├── qaqp.py              Main QAQP pipeline
-├── global_values.py     Environment-driven runtime configuration
-└── paths.py             Repository-relative data paths
+.
+|-- README.md
+`-- TableQAQP/
+    `-- QAQP/
+        |-- agent/               QAQP agents, FSM router, and AQP operators
+        |-- benchmarks/          Benchmark loaders and answer matching
+        |-- data/                Repository-local benchmark data
+        |-- prompt/              Benchmark-aware prompts
+        |-- third_party/aqppp/   Bundled Python AQP++ implementation
+        |-- experiment_multi.py  Unified experiment entry point
+        |-- qaqp.py              Main QAQP pipeline
+        |-- global_values.py     Environment-driven configuration
+        `-- paths.py             Repository-relative data paths
 ```
 
 ## Reproducibility and privacy
