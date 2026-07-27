@@ -1,0 +1,4 @@
+ShiftID,Name,StartTime,EndTime,ModifiedDate
+I,Day,07:00:00,15:00:00,two thousand and eight.four.thirty
+II,Evening,15:00:00,23:00:00,two thousand and eight.four.thirty
+III,Night,23:00:00,07:00:00,two thousand and eight.four.thirty

@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["area"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-K query requiring the exact largest values. With only 517 rows, a full scan is trivial and ensures exact results. No sampling or AQP is needed."}

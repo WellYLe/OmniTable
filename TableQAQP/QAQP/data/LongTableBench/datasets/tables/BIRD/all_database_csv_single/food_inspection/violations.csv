@@ -1,0 +1,105 @@
+business_id,date,violation_type_id,risk_category,description
+81277,2016-05-23,103154,Low Risk,Unclean or degraded floors walls or ceilings
+1700,2014-02-18,103120,Moderate Risk,Moderate risk food holding temperature
+86765,2016-07-28,103133,Moderate Risk,Foods not protected from contamination
+69520,2014-11-10,103149,Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+4935,2014-12-03,103120,Moderate Risk,Moderate risk food holding temperature
+4683,2016-02-22,103142,Low Risk,Unclean nonfood contact surfaces
+81540,2016-03-23,103120,Moderate Risk,Moderate risk food holding temperature
+4986,2016-03-14,103121,Moderate Risk,Inadequate procedures or records for time as a public health control
+19002,2016-09-29,103120,Moderate Risk,Moderate risk food holding temperature
+7055,2016-05-25,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+79923,2014-09-02,103161,Low Risk,Low risk vermin infestation
+78501,2015-09-09,103131,Moderate Risk,Moderate risk vermin infestation
+2063,2015-01-29,103145,Low Risk,Improper storage of equipment utensils or linens
+68890,2015-06-08,103145,Low Risk,Improper storage of equipment utensils or linens
+4434,2014-01-16,103161,Low Risk,Low risk vermin infestation
+1000,2015-03-25,103154,Low Risk,Unclean or degraded floors walls or ceilings
+4804,2015-11-13,103116,Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+68483,2014-09-29,103157,Low Risk,Food safety certificate or food handler card not available
+81906,2016-05-25,103120,Moderate Risk,Moderate risk food holding temperature
+82453,2016-09-23,103103,High Risk,High risk food holding temperature
+85924,2016-09-29,103129,Moderate Risk,Insufficient hot water or running water
+10625,2015-01-21,103131,Moderate Risk,Moderate risk vermin infestation
+984,2014-11-03,103161,Low Risk,Low risk vermin infestation
+60825,2015-09-10,103119,Moderate Risk,Inadequate and inaccessible handwashing facilities
+28976,2016-01-27,103156,Low Risk,Permit license or inspection report not posted
+39810,2016-03-08,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+62943,2016-09-02,103114,High Risk,High risk vermin infestation
+3819,2015-06-10,103120,Moderate Risk,Moderate risk food holding temperature
+34611,2015-11-04,103149,Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+66297,2016-02-29,103120,Moderate Risk,Moderate risk food holding temperature
+4531,2014-06-10,103150,Low Risk,Improper or defective plumbing
+4434,2014-08-12,103120,Moderate Risk,Moderate risk food holding temperature
+70216,2015-03-25,103149,Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+69752,2015-12-23,103119,Moderate Risk,Inadequate and inaccessible handwashing facilities
+19641,2016-06-16,103120,Moderate Risk,Moderate risk food holding temperature
+64308,2014-09-17,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+65561,2014-10-16,103139,Low Risk,Improper food storage
+63258,2016-06-07,103156,Low Risk,Permit license or inspection report not posted
+39295,2014-09-15,103156,Low Risk,Permit license or inspection report not posted
+2360,2014-07-30,103148,Low Risk,No thermometers or uncalibrated thermometers
+36589,2015-05-28,103119,Moderate Risk,Inadequate and inaccessible handwashing facilities
+62978,2014-01-02,103150,Low Risk,Improper or defective plumbing
+38112,2013-10-28,103121,Moderate Risk,Inadequate procedures or records for time as a public health control
+27949,2014-06-18,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+18047,2015-04-29,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+68042,2016-02-24,103131,Moderate Risk,Moderate risk vermin infestation
+2004,2016-06-02,103120,Moderate Risk,Moderate risk food holding temperature
+39608,2014-04-18,103157,Low Risk,Food safety certificate or food handler card not available
+66925,2016-08-24,103102,High Risk,Unclean hands or improper use of gloves
+320,2015-04-29,103145,Low Risk,Improper storage of equipment utensils or linens
+85925,2015-12-16,103145,Low Risk,Improper storage of equipment utensils or linens
+2764,2015-12-16,103156,Low Risk,Permit license or inspection report not posted
+20327,2015-10-14,103120,Moderate Risk,Moderate risk food holding temperature
+23068,2014-04-28,103131,Moderate Risk,Moderate risk vermin infestation
+4703,2016-09-19,103105,High Risk,Improper cooling methods
+75662,2014-04-02,103142,Low Risk,Unclean nonfood contact surfaces
+68998,2015-03-10,103154,Low Risk,Unclean or degraded floors walls or ceilings
+7216,2016-09-24,103131,Moderate Risk,Moderate risk vermin infestation
+65677,2015-01-02,103154,Low Risk,Unclean or degraded floors walls or ceilings
+77427,2014-04-01,103120,Moderate Risk,Moderate risk food holding temperature
+45,2014-09-09,103149,Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+4978,2014-08-26,103161,Low Risk,Low risk vermin infestation
+86350,2016-02-09,103119,Moderate Risk,Inadequate and inaccessible handwashing facilities
+62064,2014-07-11,103120,Moderate Risk,Moderate risk food holding temperature
+3881,2016-05-11,103132,Moderate Risk,Improper thawing methods
+64377,2016-09-22,103150,Low Risk,Improper or defective plumbing
+10470,2014-06-10,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+76545,2016-02-05,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+63663,2014-04-24,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+77580,2015-10-23,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+5038,2015-01-26,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+76437,2016-03-29,103154,Low Risk,Unclean or degraded floors walls or ceilings
+2535,2013-11-26,103124,Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+64835,2015-10-22,103131,Moderate Risk,Moderate risk vermin infestation
+54,2013-10-08,103120,Moderate Risk,Moderate risk food holding temperature
+1193,2014-04-22,103142,Low Risk,Unclean nonfood contact surfaces
+80045,2016-06-06,103156,Low Risk,Permit license or inspection report not posted
+33386,2016-05-12,103109,High Risk,Unclean or unsanitary food contact surfaces
+36589,2014-03-06,103138,Low Risk,Improper storage use or identification of toxic substances
+18686,2016-06-23,103154,Low Risk,Unclean or degraded floors walls or ceilings
+26379,2014-05-29,103132,Moderate Risk,Improper thawing methods
+79390,2015-10-19,103105,High Risk,Improper cooling methods
+84394,2016-08-30,103133,Moderate Risk,Foods not protected from contamination
+28863,2014-06-10,103157,Low Risk,Food safety certificate or food handler card not available
+38885,2013-12-03,103120,Moderate Risk,Moderate risk food holding temperature
+65529,2015-06-05,103154,Low Risk,Unclean or degraded floors walls or ceilings
+2709,2016-02-17,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+76725,2015-02-11,103116,Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+38566,2016-03-14,103103,High Risk,High risk food holding temperature
+61816,2014-03-27,103142,Low Risk,Unclean nonfood contact surfaces
+34126,2016-05-27,103103,High Risk,High risk food holding temperature
+7488,2014-04-29,103154,Low Risk,Unclean or degraded floors walls or ceilings
+84543,2015-11-17,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+61514,2016-01-06,103149,Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+32654,2015-02-26,103154,Low Risk,Unclean or degraded floors walls or ceilings
+65857,2014-04-18,103154,Low Risk,Unclean or degraded floors walls or ceilings
+74722,2015-04-07,103116,Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+415,2014-01-24,103139,Low Risk,Improper food storage
+3536,2015-05-19,103139,Low Risk,Improper food storage
+67371,2013-10-29,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+60544,2016-09-29,103157,Low Risk,Food safety certificate or food handler card not available
+60042,2014-03-03,103154,Low Risk,Unclean or degraded floors walls or ceilings
+70685,2014-02-18,103144,Low Risk,Unapproved or unmaintained equipment or utensils
+32845,2014-08-14,103120,Moderate Risk,Moderate risk food holding temperature

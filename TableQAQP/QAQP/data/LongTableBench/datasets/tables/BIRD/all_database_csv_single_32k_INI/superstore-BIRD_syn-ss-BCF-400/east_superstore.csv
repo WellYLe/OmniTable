@@ -1,0 +1,124 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Region,Product ID,Sales,Quantity,Discount,Profit,index
+4.74×10^+03,CA-2011-152443,two thousand and thirteen.five.twenty-one,MMXIII-V-XXVI,Standard Class,FG-14260,East,OFF-BI-10001071,4.48×10^+02,7,0.00×10^+00,two hundred and nineteen point four five one four,95.0
+4.73×10^+03,CA-2011-127523,two thousand and thirteen.five.eleven,MMXIII-V-XVIII,Standard Class,BG-11695,East,OFF-AP-10004249,3.59×10^+01,3,0.00×10^+00,nine point six nine five seven,87.0
+4.73×10^+03,CA-2011-155271,two thousand and thirteen.five.four,MMXIII-V-IV,Same Day,AA-10480,East,FUR-FU-10001473,2.75×10^+01,2,0.00×10^+00,nine point eight eight five six,79.0
+4.70×10^+03,CA-2011-167724,two thousand and thirteen.four.thirteen,MMXIII-IV-XVIII,Standard Class,BF-11170,East,OFF-LA-10002368,7.83×10^+00,3,0.00×10^+00,three point six zero one eight,58.0
+8.10×10^+03,CA-2018-157987,two thousand and eighteen.nine.two,MMXVIII-IX-VI,Standard Class,AC-10615,East,FUR-CH-10003379,1.28×10^+03,5,1.00×10^-01,two hundred and thirteen point seven three five,
+9.11×10^+03,CA-2017-141957,two thousand and seventeen.seven.twenty-one,MMXVII-VII-XXI,Same Day,JG-15310,East,OFF-ST-10002276,6.67×10^+01,1,2.00×10^-01,four point one six eight,
+4.76×10^+03,CA-2011-147914,two thousand and thirteen.six.four,MMXIII-VI-IX,Standard Class,MP-17470,East,OFF-PA-10001685,1.62×10^+01,2,2.00×10^-01,five point eight eight one two,113.0
+4.72×10^+03,CA-2011-140228,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,GB-14530,East,OFF-ST-10002214,2.71×10^+01,3,2.00×10^-01,two point zero three two two,71.0
+9.09×10^+03,CA-2016-159779,two thousand and sixteen.nine.twenty-five,MMXVI-IX-XXIX,Standard Class,SB-20185,East,OFF-BI-10002735,6.86×10^+01,2,0.00×10^+00,thirty-two point two five one four,
+8.53×10^+03,CA-2018-136448,two thousand and eighteen.nine.sixteen,MMXVIII-IX-XVIII,First Class,AS-10090,East,TEC-AC-10003628,4.80×10^+01,2,2.00×10^-01,fourteen point three nine five two,
+5.72×10^+03,CA-2012-137925,two thousand and fourteen.eleven.thirty,MMXIV-XII-IV,Standard Class,JL-15235,East,FUR-BO-10001608,6.81×10^+02,12,2.00×10^-01,forty-two point five eight eight,
+5.92×10^+03,CA-2013-123666,two thousand and fifteen.three.twenty-seven,MMXV-III-XXXI,Standard Class,SP-20545,East,OFF-ST-10001522,4.60×10^+02,5,0.00×10^+00,eighteen point three nine eight,
+4.71×10^+03,CA-2011-118976,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,MY-18295,East,OFF-ST-10000877,4.98×10^+02,9,0.00×10^+00,one hundred and twenty-nine point three seven eight six,67.0
+7.54×10^+03,CA-2016-102281,two thousand and sixteen.ten.twelve,MMXVI-X-XIV,First Class,MP-17470,East,OFF-AR-10003514,1.99×10^+01,5,0.00×10^+00,six point five six seven,
+8.96×10^+03,CA-2015-138450,two thousand and fifteen.ten.eighteen,MMXV-X-XXII,Standard Class,EH-13765,East,OFF-ST-10003479,1.87×10^+02,6,2.00×10^-01,minus thirty-five point zero four six,
+4.78×10^+03,CA-2011-128146,two thousand and thirteen.six.twenty-one,MMXIII-VI-XXV,Standard Class,DB-13060,East,TEC-PH-10004539,1.32×10^+03,7,0.00×10^+00,three hundred and fifty-seven point one nine one one,128.0
+4.73×10^+03,CA-2011-166086,two thousand and thirteen.five.seven,MMXIII-V-XII,Standard Class,CT-11995,East,FUR-TA-10003469,1.94×10^+02,2,3.00×10^-01,minus thirty-eight point eight five,81.0
+4.75×10^+03,US-2011-135881,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,GT-14710,East,OFF-BI-10000829,1.80×10^+01,5,2.00×10^-01,five point eight three seven,101.0
+4.74×10^+03,US-2011-114188,two thousand and thirteen.five.twenty,MMXIII-V-XXII,Second Class,RF-19345,East,OFF-AP-10000124,3.33×10^+01,4,0.00×10^+00,nine point three one eight four,92.0
+4.76×10^+03,CA-2011-151946,two thousand and thirteen.six.four,MMXIII-VI-IX,Standard Class,BT-11440,East,FUR-FU-10002878,5.70×10^+01,2,0.00×10^+00,twenty-one point zero seven five two,114.0
+4.74×10^+03,CA-2011-152443,two thousand and thirteen.five.twenty-one,MMXIII-V-XXVI,Standard Class,FG-14260,East,OFF-AP-10001293,2.46×10^+02,6,0.00×10^+00,sixty-eight point eight four six four,97.0
+4.71×10^+03,US-2011-150119,two thousand and thirteen.four.twenty-three,MMXIII-IV-XXVII,Standard Class,LB-16795,East,FUR-CH-10002965,2.81×10^+02,2,3.00×10^-01,minus twelve point zero five eight eight,63.0
+4.72×10^+03,CA-2011-135755,two thousand and thirteen.five.three,MMXIII-V-X,Standard Class,NC-18415,East,OFF-BI-10003981,1.09×10^+01,3,2.00×10^-01,three point nine four nine eight,78.0
+4.76×10^+03,CA-2011-111003,two thousand and thirteen.six.one,MMXIII-VI-VI,Standard Class,CR-12625,East,OFF-AR-10002135,2.89×10^+02,6,0.00×10^+00,eighty-three point eight six eight,112.0
+4.71×10^+03,US-2011-112564,two thousand and thirteen.four.twenty-three,MMXIII-IV-XXIV,First Class,TS-21160,East,OFF-BI-10004876,2.50×10^+00,3,7.00×10^-01,minus one point seven five one four,61.0
+9.00×10^+03,CA-2017-119865,two thousand and seventeen.six.twenty-one,MMXVII-VI-XXVI,Standard Class,AS-10090,East,OFF-BI-10001553,3.66×10^+01,5,2.00×10^-01,twelve point seven nine six,
+4.79×10^+03,CA-2011-154963,two thousand and thirteen.six.twenty-two,MMXIII-VI-XXVII,Standard Class,AA-10645,East,TEC-PH-10004093,8.28×10^+01,3,4.00×10^-01,minus fifteen point one seven six seven,
+1.02×10^+04,US-2018-169488,two thousand and eighteen.nine.seven,MMXVIII-IX-IX,First Class,AA-10375,East,OFF-PA-10002659,1.69×10^+01,5,0.00×10^+00,seven point seven seven four,
+4.78×10^+03,CA-2011-141278,two thousand and thirteen.six.twenty-one,MMXIII-VI-XXIV,First Class,RM-19375,East,OFF-AR-10003056,2.14×10^+01,5,0.00×10^+00,six point two zero six,130.0
+6.49×10^+03,CA-2013-163804,two thousand and fifteen.twelve.three,MMXV-XII-IX,Standard Class,DB-13270,East,TEC-PH-10000441,6.30×10^+02,5,0.00×10^+00,one hundred and seventy-six point three eight six,
+4.74×10^+03,US-2011-114188,two thousand and thirteen.five.twenty,MMXIII-V-XXII,Second Class,RF-19345,East,OFF-AR-10004511,3.85×10^+01,9,0.00×10^+00,eleven point nine four one two,93.0
+8.58×10^+03,CA-2017-145177,two thousand and seventeen.eleven.ten,MMXVII-XI-XIV,Standard Class,PP-18955,East,OFF-PA-10001776,2.22×10^+01,3,2.00×10^-01,seven point five zero eight seven,
+4.71×10^+03,US-2011-150119,two thousand and thirteen.four.twenty-three,MMXIII-IV-XXVII,Standard Class,LB-16795,East,OFF-BI-10000145,7.49×10^+00,8,7.00×10^-01,minus five point two four one six,64.0
+9.04×10^+03,CA-2018-123043,two thousand and eighteen.eight.twenty-four,MMXVIII-VIII-XXIX,Standard Class,AH-10195,East,OFF-BI-10000138,3.74×10^+00,1,2.00×10^-01,one point three one zero four,
+9.53×10^+03,CA-2016-128013,two thousand and sixteen.eight.nine,MMXVI-VIII-XVI,Standard Class,MF-18250,East,OFF-PA-10001815,1.44×10^+02,3,0.00×10^+00,sixty-nine point one seven seven six,
+4.75×10^+03,US-2011-135881,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,GT-14710,East,OFF-SU-10003002,5.04×10^+00,2,0.00×10^+00,zero point one five one two,102.0
+4.77×10^+03,CA-2011-113929,two thousand and thirteen.six.sixteen,MMXIII-VI-XXI,Standard Class,CK-12205,East,OFF-EN-10003286,4.14×10^+01,5,0.00×10^+00,nineteen point four five eight,124.0
+4.75×10^+03,CA-2011-105872,two thousand and thirteen.five.thirty,MMXIII-VI-VI,Standard Class,JG-15160,East,OFF-BI-10003684,7.04×10^+01,4,2.00×10^-01,twenty-six point three eight eight,
+4.76×10^+03,CA-2011-151946,two thousand and thirteen.six.four,MMXIII-VI-IX,Standard Class,BT-11440,East,OFF-AP-10001626,1.56×10^+01,4,0.00×10^+00,four point zero four five six,115.0
+4.73×10^+03,CA-2011-166086,two thousand and thirteen.five.seven,MMXIII-V-XII,Standard Class,CT-11995,East,FUR-CH-10004675,8.72×10^+02,4,0.00×10^+00,two hundred and forty-four point two four nine six,83.0
+4.76×10^+03,CA-2011-133270,two thousand and thirteen.six.six,MMXIII-VI-IX,First Class,BM-11785,East,OFF-AR-10002656,1.34×10^+01,2,0.00×10^+00,four point nine four three two,118.0
+1.00×10^+04,US-2015-105137,two thousand and fifteen.ten.ten,MMXV-X-X,Same Day,RB-19435,East,TEC-MA-10002694,1.02×10^+02,2,7.00×10^-01,minus seventy-one point three nine five eight,
+4.74×10^+03,US-2011-114188,two thousand and thirteen.five.twenty,MMXIII-V-XXII,Second Class,RF-19345,East,FUR-FU-10000076,1.40×10^+02,7,0.00×10^+00,sixty point one three nine eight,94.0
+5.57×10^+03,CA-2012-156510,two thousand and fourteen.nine.twenty-five,MMXIV-IX-XXIX,Standard Class,EH-13990,East,OFF-BI-10000822,1.08×10^+01,2,0.00×10^+00,five point one six four eight,
+4.77×10^+03,CA-2011-108147,two thousand and thirteen.six.eight,MMXIII-VI-XIII,Standard Class,RD-19480,East,OFF-BI-10003876,6.85×10^+01,2,2.00×10^-01,twenty-five point six eight,122.0
+4.73×10^+03,CA-2011-114181,two thousand and thirteen.five.ten,MMXIII-V-XIV,Second Class,AF-10885,East,OFF-AR-10000716,2.23×10^+01,5,2.00×10^-01,five point three zero one,86.0
+4.77×10^+03,CA-2011-159520,two thousand and thirteen.six.six,MMXIII-VI-XI,Standard Class,GT-14635,East,OFF-BI-10003982,1.50×10^+02,9,2.00×10^-01,fifty point four seven one one,119.0
+8.04×10^+03,CA-2017-169943,two thousand and seventeen.five.nineteen,MMXVII-V-XXIV,Standard Class,BN-11515,East,OFF-AP-10001563,2.43×10^+02,5,0.00×10^+00,seventy point four four one,
+4.73×10^+03,CA-2011-166086,two thousand and thirteen.five.seven,MMXIII-V-XII,Standard Class,CT-11995,East,OFF-BI-10001078,1.61×10^+01,3,0.00×10^+00,seven point nine zero eight six,
+4.74×10^+03,CA-2011-152443,two thousand and thirteen.five.twenty-one,MMXIII-V-XXVI,Standard Class,FG-14260,East,OFF-PA-10003022,1.79×10^+01,3,0.00×10^+00,eight point seven nine zero six,96.0
+5.86×10^+03,CA-2013-101630,two thousand and fifteen.two.nineteen,MMXV-II-XXIII,Second Class,CK-12760,East,OFF-LA-10004425,8.67×10^+00,3,0.00×10^+00,four point zero seven four nine,
+4.72×10^+03,CA-2011-115056,two thousand and thirteen.five.two,MMXIII-V-II,Same Day,AR-10510,East,OFF-AP-10003971,2.61×10^+01,3,2.00×10^-01,one point nine six zero two,76.0
+8.03×10^+03,US-2017-154361,two thousand and seventeen.three.fourteen,MMXVII-III-XIX,Standard Class,HZ-14950,East,FUR-FU-10004020,2.19×10^+01,5,2.00×10^-01,six point two nine zero five,
+4.77×10^+03,CA-2011-113929,two thousand and thirteen.six.sixteen,MMXIII-VI-XXI,Standard Class,CK-12205,East,OFF-AR-10003772,3.50×10^+01,4,0.00×10^+00,ten point five,125.0
+9.52×10^+03,CA-2018-128944,two thousand and eighteen.six.nineteen,MMXVIII-VI-XXI,Second Class,KH-16330,East,TEC-AC-10001553,1.22×10^+02,9,2.00×10^-01,one point five two nine one,
+4.77×10^+03,CA-2011-113929,two thousand and thirteen.six.sixteen,MMXIII-VI-XXI,Standard Class,CK-12205,East,OFF-BI-10002852,3.96×10^+01,3,2.00×10^-01,fourteen point three three seven six,126.0
+4.72×10^+03,CA-2011-140228,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,GB-14530,East,OFF-ST-10001128,1.78×10^+02,2,2.00×10^-01,minus thirty-seven point seven three three two,72.0
+4.71×10^+03,CA-2011-122070,two thousand and thirteen.four.twenty-two,MMXIII-IV-XXIV,Second Class,AH-10030,East,OFF-BI-10004970,9.91×10^+00,3,2.00×10^-01,three point three four five three,60.0
+6.68×10^+03,CA-2014-136511,two thousand and sixteen.three.twenty-three,MMXVI-III-XXV,Second Class,MZ-17515,East,OFF-SU-10003505,3.48×10^+02,3,0.00×10^+00,seventeen point three seven nine,
+4.82×10^+03,CA-2011-109904,two thousand and thirteen.seven.fourteen,MMXIII-VII-XVII,Second Class,BF-10975,East,OFF-AR-10004999,1.79×10^+01,3,0.00×10^+00,four point four eight five,
+8.83×10^+03,CA-2017-101336,two thousand and seventeen.eleven.thirteen,MMXVII-XI-XVIII,Standard Class,CK-12760,East,OFF-ST-10003455,7.75×10^+01,5,0.00×10^+00,twenty point one six three,
+6.38×10^+03,CA-2013-145177,two thousand and fifteen.eleven.eleven,MMXV-XI-XV,Standard Class,PP-18955,East,TEC-PH-10000376,4.20×10^+01,7,4.00×10^-01,minus nine point seven nine zero two,
+8.84×10^+03,CA-2018-139416,two thousand and eighteen.three.twenty-seven,MMXVIII-III-XXIX,Second Class,AG-10270,East,FUR-FU-10003832,1.50×10^+01,2,2.00×10^-01,one point five zero zero eight,
+4.70×10^+03,CA-2011-122336,two thousand and thirteen.four.thirteen,MMXIII-IV-XVII,Second Class,JD-15895,East,OFF-AR-10000122,1.79×10^+01,4,2.00×10^-01,one point one one six,54.0
+4.70×10^+03,CA-2011-122336,two thousand and thirteen.four.thirteen,MMXIII-IV-XVII,Second Class,JD-15895,East,TEC-PH-10000702,7.19×10^+01,12,4.00×10^-01,eight point three nine one six,57.0
+4.72×10^+03,CA-2011-134061,two thousand and thirteen.four.twenty-nine,MMXIII-V-IV,Standard Class,LL-16840,East,FUR-FU-10001424,1.75×10^+01,2,0.00×10^+00,five point nine three six four,74.0
+8.40×10^+03,CA-2015-138317,two thousand and fifteen.six.twenty-one,MMXV-VI-XXV,Standard Class,NW-18400,East,OFF-BI-10000069,9.01×10^+00,2,7.00×10^-01,minus seven point two zero four eight,
+5.76×10^+03,CA-2012-129042,two thousand and fourteen.twelve.twelve,MMXIV-XII-XVII,Standard Class,EM-13960,East,OFF-AR-10001662,8.22×10^+00,3,0.00×10^+00,two point two one nine four,
+4.75×10^+03,US-2011-135881,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,GT-14710,East,OFF-AP-10002118,2.08×10^+02,1,0.00×10^+00,fifty-six point two zero three two,103.0
+9.54×10^+03,CA-2018-133067,two thousand and eighteen.five.four,MMXVIII-V-X,Standard Class,MY-18295,East,OFF-BI-10002897,2.20×10^+00,2,7.00×10^-01,minus one point five four one four,
+4.72×10^+03,CA-2011-118304,two thousand and thirteen.four.twenty-nine,MMXIII-V-IV,Standard Class,KH-16360,East,TEC-PH-10000376,2.00×10^+01,2,0.00×10^+00,five point one nine four eight,75.0
+4.75×10^+03,CA-2011-100391,two thousand and thirteen.five.twenty-five,MMXIII-V-XXIX,Standard Class,BW-11065,East,OFF-PA-10001471,1.46×10^+01,2,0.00×10^+00,six point seven two five two,105.0
+4.72×10^+03,CA-2011-132983,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,DS-13180,East,TEC-AC-10000736,1.60×10^+02,2,0.00×10^+00,fifty-seven point five nine two eight,73.0
+6.22×10^+03,CA-2013-159912,two thousand and fifteen.eight.thirty,MMXV-IX-IV,Standard Class,GB-14530,East,FUR-TA-10004152,2.42×10^+02,4,4.00×10^-01,minus fifty-six point four four eight,
+7.24×10^+03,US-2014-122672,two thousand and sixteen.eleven.four,MMXVI-XI-IX,Standard Class,HG-14965,East,TEC-AC-10002323,7.07×10^+01,4,2.00×10^-01,minus six point one eight eight,
+4.71×10^+03,CA-2011-118976,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,MY-18295,East,OFF-BI-10001628,2.09×10^+01,2,0.00×10^+00,nine point three eight seven,66.0
+7.94×10^+03,CA-2017-136329,two thousand and seventeen.seven.nine,MMXVII-VII-XIII,Standard Class,JD-15895,East,FUR-FU-10000723,1.65×10^+02,4,0.00×10^+00,fourteen point eight seven five two,
+4.76×10^+03,CA-2011-151946,two thousand and thirteen.six.four,MMXIII-VI-IX,Standard Class,BT-11440,East,FUR-BO-10003272,3.54×10^+02,2,2.00×10^-01,minus forty-four point one nine six,116.0
+4.88×10^+03,CA-2011-157721,two thousand and thirteen.nine.two,MMXIII-IX-V,First Class,JM-16195,East,FUR-FU-10002116,7.07×10^+01,1,0.00×10^+00,four point nine four nine seven,
+4.76×10^+03,CA-2011-103429,two thousand and thirteen.five.thirty,MMXIII-VI-I,First Class,LW-16825,East,OFF-PA-10001712,4.00×10^+01,4,0.00×10^+00,seventeen point nine eight two,110.0
+4.75×10^+03,CA-2011-143413,two thousand and thirteen.five.twenty-four,MMXIII-V-XXX,Standard Class,RP-19390,East,OFF-PA-10002319,1.16×10^+02,3,0.00×10^+00,fifty-six point nine seven seven two,104.0
+4.71×10^+03,CA-2011-122070,two thousand and thirteen.four.twenty-two,MMXIII-IV-XXIV,Second Class,AH-10030,East,OFF-EN-10004773,2.48×10^+02,8,0.00×10^+00,one hundred and twenty-one point four four one six,59.0
+4.71×10^+03,US-2011-150119,two thousand and thirteen.four.twenty-three,MMXIII-IV-XXVII,Standard Class,LB-16795,East,FUR-CH-10002965,2.81×10^+02,2,3.00×10^-01,minus twelve point zero five eight eight,62.0
+4.71×10^+03,US-2011-150119,two thousand and thirteen.four.twenty-three,MMXIII-IV-XXVII,Standard Class,LB-16795,East,FUR-FU-10002191,2.23×10^+01,4,2.00×10^-01,seven point eight one seven six,65.0
+9.23×10^+03,CA-2018-100111,two thousand and eighteen.nine.twenty,MMXVIII-IX-XXVI,Standard Class,SV-20365,East,OFF-FA-10000304,4.36×10^+00,2,0.00×10^+00,one point seven eight seven six,
+4.73×10^+03,CA-2011-116666,two thousand and thirteen.five.eight,MMXIII-V-X,First Class,KT-16480,East,TEC-CO-10001449,1.80×10^+03,5,4.00×10^-01,two hundred and thirty-nine point nine nine six,84.0
+4.76×10^+03,CA-2011-111003,two thousand and thirteen.six.one,MMXIII-VI-VI,Standard Class,CR-12625,East,OFF-BI-10001072,4.55×10^+01,3,0.00×10^+00,twenty point nine two zero eight,111.0
+6.02×10^+03,CA-2013-152408,two thousand and fifteen.five.sixteen,MMXV-V-XXII,Standard Class,TT-21220,East,OFF-BI-10002393,1.38×10^+01,3,2.00×10^-01,four point four seven seven two,
+4.76×10^+03,CA-2011-103429,two thousand and thirteen.five.thirty,MMXIII-VI-I,First Class,LW-16825,East,TEC-PH-10003505,4.64×10^+02,5,0.00×10^+00,one hundred and thirty-four point five six,108.0
+4.77×10^+03,CA-2011-159520,two thousand and thirteen.six.six,MMXIII-VI-XI,Standard Class,GT-14635,East,OFF-SU-10001664,1.71×10^+01,2,0.00×10^+00,four point four five six four,120.0
+5.80×10^+03,CA-2012-101889,two thousand and fourteen.twelve.twenty-seven,MMXIV-XII-XXXI,Standard Class,DB-13120,East,OFF-EN-10003286,1.99×10^+01,3,2.00×10^-01,six point seven zero six eight,
+4.74×10^+03,US-2011-105767,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,AR-10510,East,OFF-BI-10000848,3.28×10^+00,2,7.00×10^-01,minus two point six two five six,98.0
+5.09×10^+03,CA-2011-121167,two thousand and thirteen.eleven.twenty-eight,MMXIII-XI-XXX,Second Class,MO-17500,East,OFF-BI-10003676,1.72×10^+01,2,2.00×10^-01,six point zero three six eight,
+7.29×10^+03,CA-2014-138611,two thousand and sixteen.eleven.fourteen,MMXVI-XI-XVII,Second Class,CK-12595,East,TEC-PH-10000011,1.20×10^+02,10,4.00×10^-01,fifteen point nine nine two,
+9.00×10^+03,CA-2015-166744,two thousand and fifteen.nine.twenty,MMXV-IX-XXIV,Standard Class,DN-13690,East,FUR-FU-10004952,1.64×10^+02,3,0.00×10^+00,fifty point nine zero eight two,
+4.72×10^+03,CA-2011-135755,two thousand and thirteen.five.three,MMXIII-V-X,Standard Class,NC-18415,East,OFF-BI-10004828,4.02×10^+01,3,2.00×10^-01,fourteen point five six three eight,77.0
+6.15×10^+03,US-2013-100720,two thousand and fifteen.seven.seventeen,MMXV-VII-XXII,Standard Class,CK-12205,East,TEC-PH-10001425,1.44×10^+02,3,4.00×10^-01,minus twenty-eight point seven nine six four,
+4.77×10^+03,CA-2011-108147,two thousand and thirteen.six.eight,MMXIII-VI-XIII,Standard Class,RD-19480,East,OFF-ST-10003470,1.68×10^+03,6,0.00×10^+00,eighty-three point eight four four,123.0
+4.72×10^+03,CA-2011-118976,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,MY-18295,East,OFF-AR-10004752,5.34×10^+00,2,0.00×10^+00,one point four nine five two,68.0
+8.69×10^+03,CA-2017-161473,two thousand and seventeen.four.one,MMXVII-IV-V,Standard Class,TB-21175,East,OFF-BI-10003305,1.44×10^+01,3,2.00×10^-01,four point six six four four,
+1.01×10^+04,CA-2018-161340,two thousand and eighteen.five.twenty-eight,MMXVIII-VI-I,Standard Class,AM-10360,East,FUR-BO-10004709,1.16×10^+02,4,5.00×10^-01,minus sixty-four point nine three seven six,
+4.72×10^+03,CA-2011-118976,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,MY-18295,East,OFF-LA-10000452,3.15×10^+00,1,0.00×10^+00,one point five one two,69.0
+4.77×10^+03,CA-2011-104402,two thousand and thirteen.six.seventeen,MMXIII-VI-XXIII,Standard Class,DB-13660,East,TEC-MA-10000423,6.60×10^+01,3,0.00×10^+00,thirty-one point zero zero five nine,127.0
+8.89×10^+03,CA-2017-140018,two thousand and seventeen.eleven.twenty-one,MMXVII-XI-XXVI,Standard Class,CK-12205,East,FUR-FU-10001876,7.80×10^+01,3,2.00×10^-01,fifteen point five nine zero four,
+7.23×10^+03,CA-2014-104136,two thousand and sixteen.eleven.one,MMXVI-XI-IV,Second Class,BCF-20065,East,OFF-PA-10004243,1.90×10^+02,10,0.00×10^+00,ninety-one point zero five six,
+4.72×10^+03,CA-2011-140228,two thousand and thirteen.four.twenty-eight,MMXIII-V-III,Standard Class,GB-14530,East,OFF-LA-10001613,6.91×10^+00,3,2.00×10^-01,two point five zero five six,70.0
+5.78×10^+03,CA-2012-127453,two thousand and fourteen.twelve.nineteen,MMXIV-XII-XX,First Class,JK-15370,East,OFF-AP-10002906,3.55×10^+00,2,2.00×10^-01,zero point four four four,
+8.96×10^+03,CA-2016-127173,two thousand and sixteen.nine.twenty-six,MMXVI-X-III,Standard Class,GM-14500,East,TEC-MA-10002859,6.30×10^+02,7,0.00×10^+00,two hundred and ninety-six point zero six seven one,
+9.48×10^+03,CA-2015-146990,two thousand and fifteen.eleven.seven,MMXV-XI-VIII,First Class,BP-11095,East,OFF-PA-10000246,3.02×10^+01,3,0.00×10^+00,thirteen point eight eight two eight,
+4.78×10^+03,CA-2011-128146,two thousand and thirteen.six.twenty-one,MMXIII-VI-XXV,Standard Class,DB-13060,East,OFF-AR-10001919,3.76×10^+00,2,0.00×10^+00,one point zero nine zero four,129.0
+4.75×10^+03,CA-2011-103429,two thousand and thirteen.five.thirty,MMXIII-VI-I,First Class,LW-16825,East,OFF-BI-10004233,2.56×10^+01,2,2.00×10^-01,eight point nine five four four,
+4.75×10^+03,US-2011-105767,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,AR-10510,East,TEC-PH-10003092,5.52×10^+01,2,4.00×10^-01,minus ten point one one seven eight,100.0
+6.96×10^+03,US-2014-118941,two thousand and sixteen.eight.twelve,MMXVI-VIII-XII,Same Day,BB-11545,East,OFF-AR-10004078,1.75×10^+01,3,0.00×10^+00,five point two five six,
+4.76×10^+03,CA-2011-103429,two thousand and thirteen.five.thirty,MMXIII-VI-I,First Class,LW-16825,East,OFF-AP-10001005,2.36×10^+02,3,0.00×10^+00,seventy-seven point eight six three five,109.0
+8.50×10^+03,CA-2016-139962,two thousand and sixteen.twelve.thirteen,MMXVI-XII-XX,Standard Class,Dp-13240,East,OFF-BI-10004738,3.79×10^+01,2,0.00×10^+00,eighteen point nine four,
+4.74×10^+03,CA-2011-164224,two thousand and thirteen.five.eighteen,MMXIII-V-XX,Second Class,TT-21070,East,FUR-FU-10000308,1.49×10^+02,3,2.00×10^-01,three point seven three zero eight,90.0
+6.23×10^+03,CA-2013-155481,two thousand and fifteen.nine.two,MMXV-IX-VI,Standard Class,DK-13225,East,OFF-PA-10004675,3.05×10^+01,6,2.00×10^-01,nine point nine zero six,
+4.70×10^+03,CA-2011-122336,two thousand and thirteen.four.thirteen,MMXIII-IV-XVII,Second Class,JD-15895,East,OFF-FA-10002780,3.10×10^+01,13,2.00×10^-01,ten point zero seven two four,56.0
+4.74×10^+03,CA-2011-164224,two thousand and thirteen.five.eighteen,MMXIII-V-XX,Second Class,TT-21070,East,OFF-PA-10001526,1.59×10^+01,4,2.00×10^-01,five point seven seven six eight,91.0
+4.73×10^+03,CA-2011-166086,two thousand and thirteen.five.seven,MMXIII-V-XII,Standard Class,CT-11995,East,OFF-AR-10002578,8.64×10^+00,3,0.00×10^+00,two point five zero five six,82.0
+4.75×10^+03,US-2011-105767,two thousand and thirteen.five.twenty-three,MMXIII-V-XXVII,Standard Class,AR-10510,East,OFF-AR-10001246,2.12×10^+01,9,2.00×10^-01,two point three eight one four,99.0
+4.76×10^+03,CA-2011-151946,two thousand and thirteen.six.four,MMXIII-VI-IX,Standard Class,BT-11440,East,FUR-FU-10002191,1.40×10^+01,2,0.00×10^+00,six point seven zero zero eight,117.0
+7.41×10^+03,CA-2014-145226,two thousand and sixteen.twelve.eight,MMXVI-XII-X,Second Class,DL-13315,East,FUR-FU-10004952,1.09×10^+02,2,0.00×10^+00,thirty-three point nine three eight eight,

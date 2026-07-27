@@ -1,0 +1,86 @@
+Id,PostTypeId,AcceptedAnswerId,CreaionDate,Score,ViewCount,Body,OwnerUserId,LasActivityDate,Title,Tags,AnswerCount,CommentCount,FavoriteCount,LastEditorUserId,LastEditDate,CommunityOwnedDate,ParentId,ClosedDate,OwnerDisplayName,LastEditorDisplayName
+539,1,4183.0,2010-07-23 06:17:10.0,34,9369.0,"<p>In answering <a href=""http://stats.stackexchange.com/questions/206/discrete-and-continuous"" rel=""nofollow"">this question on discrete and continuous data</a> I glibly asserted that it rarely makes sense to treat categorical data as continuous.</p>
+
+<p>On the face of it that seems self-evident, but intuition is often a poor guide for statistics, or at least mine is. So now I'm wondering: is it true? Or are there established analyses for which a transform from categorical data to some continuum is actually useful? Would it make a difference if the data were ordinal?</p>
+",174.0,2013-11-02 11:31:09.0,Does it ever make sense to treat categorical data as continuous?,<categorical-data><continuous-data><data-transformation>,8.0,2,15.0,,,,,,,
+548,1,559.0,2010-07-23 10:51:52.0,5,571.0,"<p>In an answer to <a href=""http://stats.stackexchange.com/questions/539/does-it-ever-make-sense-to-treat-categorical-data-as-continuous"" rel=""nofollow"">this question about treating categorical data as continuous</a>, optimal scaling was mentioned. How does this method work and how is it applied?</p>
+",266.0,2010-07-23 16:30:41.0,How can I use optimal scaling to scale an ordinal categorical variable?,<categorical-data><data-transformation><optimal-scaling>,1.0,0,,190.0,2010-07-23 11:06:32.0,,,,,
+375,1,,2010-07-21 04:34:45.0,7,437.0,"<blockquote>
+  <p><strong>Possible Duplicate:</strong><br>
+  <a href=""http://stats.stackexchange.com/questions/30/testing-random-variate-generation-algorithms"">Testing random variate generation algorithms</a>  </p>
+</blockquote>
+
+
+
+<p>What's a good way to test a series of numbers to see if they're random (or at least psuedo-random)? Is there a good statistical measure of randomness that can be used to determine how random a set is?</p>
+
+<p>More importantly, how can one <em>prove</em> a method of generating numbers is psuedo-random?</p>
+",252.0,2010-07-26 20:12:15.0,Testing (and proving) the randomness of numbers,<random-generation><proof><randomness>,0.0,1,0.0,190.0,2010-07-26 11:26:49.0,,,2013-01-08 20:43:45.0,,
+9,2,,2010-07-19 19:16:27.0,13,,"<p><a href=""http://incanter.org/"">Incanter</a> is a Clojure-based, R-like platform (environment + libraries) for statistical computing and graphics. </p>
+",50.0,2010-07-19 19:16:27.0,,,,3,,,,2010-07-19 19:16:27.0,3.0,,,
+7,1,18.0,2010-07-19 19:15:59.0,76,5808.0,"<p>I've been working on a new method for analyzing and parsing datasets to identify and isolate subgroups of a population without foreknowledge of any subgroup's characteristics.  While the method works well enough with artificial data samples (i.e. datasets created specifically for the purpose of identifying and segregating subsets of the population), I'd like to try testing it with live data.</p>
+
+<p>What I'm looking for is a freely available (i.e. non-confidential, non-proprietary) data source.  Preferably one containing bimodal or multimodal distributions or being obviously comprised of multiple subsets that cannot be easily pulled apart via traditional means.  Where would I go to find such information?</p>
+",38.0,2013-12-28 06:53:10.0,Locating freely available data samples,<dataset><sample><population><teaching>,24.0,3,79.0,253.0,2013-09-26 21:50:36.0,2010-07-20 20:50:48.0,,,,
+62158,4,,2013-06-20 02:40:30.0,0,,"In Bayesian statistics a prior distribution formalizes information or knowledge (often subjective), available before a sample is seen, in the form of a probability distribution. A distribution with large spread is used when little is known about the parameter(s), while a more narrow prior distribution represents a greater degree of information. ",805.0,2013-06-21 00:22:08.0,,,,0,,805.0,2013-06-21 00:22:08.0,,,,,
+31,1,,2010-07-19 19:28:44.0,66,175495.0,"<p>After taking a statistics course and then trying to help fellow students, I noticed one subject that inspires much head-desk banging is interpreting the results of statistical hypothesis tests.  It seems that students easily learn how to perform the calculations required by a given test but get hung up on interpreting the results.  Many computerized tools report test results in terms of ""p values"" or ""t values"".</p>
+
+<p>How would you explain the following points to college students taking their first course in statistics:</p>
+
+<ul>
+<li><p>What does a ""p-value"" mean in relation to the hypothesis being tested?  Are there cases when one should be looking for a high p-value or a low p-value?</p></li>
+<li><p>What is the relationship between a p-value and a t-value?</p></li>
+</ul>
+",13.0,2014-07-19 03:34:11.0,What is the meaning of p values and t values in statistical tests?,<hypothesis-testing><t-test><p-value><interpretation><intuition>,10.0,3,56.0,919.0,2013-10-13 16:33:10.0,,,,,
+769,1,,2010-07-27 12:46:48.0,2,247.0,"<p>When does data analysis cease to be statistics ?</p>
+
+<p>Are the following examples all applications of statistics ?: computer vision, face recognition, compressed sensing, lossy data compression, signal processing.</p>
+",327.0,2010-07-27 16:00:22.0,What types of data analysis do not count as statistics?,<theory>,2.0,4,1.0,,,,,,,
+6,1,,2010-07-19 19:14:44.0,152,29229.0,"<p>Last year, I read a blog post from <a href=""http://anyall.org/"">Brendan O'Connor</a> entitled <a href=""http://anyall.org/blog/2008/12/statistics-vs-machine-learning-fight/"">""Statistics vs. Machine Learning, fight!""</a> that discussed some of the differences between the two fields.  <a href=""http://andrewgelman.com/2008/12/machine_learnin/"">Andrew Gelman responded favorably to this</a>:</p>
+
+<p>Simon Blomberg: </p>
+
+<blockquote>
+  <p>From R's fortunes
+  package: To paraphrase provocatively,
+  'machine learning is statistics minus
+  any checking of models and
+  assumptions'.
+  -- Brian D. Ripley (about the difference between machine learning
+  and statistics) useR! 2004, Vienna
+  (May 2004) :-) Season's Greetings!</p>
+</blockquote>
+
+<p>Andrew Gelman:</p>
+
+<blockquote>
+  <p>In that case, maybe we should get rid
+  of checking of models and assumptions
+  more often. Then maybe we'd be able to
+  solve some of the problems that the
+  machine learning people can solve but
+  we can't!</p>
+</blockquote>
+
+<p>There was also the <a href=""http://projecteuclid.org/euclid.ss/1009213726""><strong>""Statistical Modeling: The Two Cultures""</strong> paper</a> by Leo Breiman in 2001 which argued that statisticians rely too heavily on data modeling, and that machine learning techniques are making progress by instead relying on the <em>predictive accuracy</em> of models.</p>
+
+<p>Has the statistics field changed over the last decade in response to these critiques?  Do the <em>two cultures</em> still exist or has statistics grown to embrace machine learning techniques such as neural networks and support vector machines?</p>
+",5.0,2014-05-29 03:54:31.0,The Two Cultures: statistics vs. machine learning?,<machine-learning>,15.0,5,137.0,22047.0,2013-06-07 06:38:10.0,2010-08-09 13:05:50.0,,,,
+5,2,,2010-07-19 19:14:43.0,81,,"<p>The R-project</p>
+
+<p><a href=""http://www.r-project.org/"">http://www.r-project.org/</a></p>
+
+<p>R is valuable and significant because it was the first widely-accepted Open-Source alternative to big-box packages.  It's mature, well supported, and a standard within many scientific communities.</p>
+
+<ul>
+<li><a href=""http://www.inside-r.org/why-use-r"">Some reasons why it is useful and valuable</a> </li>
+<li>There are some nice tutorials <a href=""http://gettinggeneticsdone.blogspot.com/search/label/ggplot2"">here</a>.</li>
+</ul>
+",23.0,2010-07-19 19:21:15.0,,,,3,,23.0,2010-07-19 19:21:15.0,2010-07-19 19:14:43.0,3.0,,,
+4,1,135.0,2010-07-19 19:13:31.0,13,5224.0,"<p>I have two groups of data.  Each with a different distribution of multiple variables.  I'm trying to determine if these two groups' distributions are different in a statistically significant way.  I have the data in both raw form and binned up in easier to deal with discrete categories with frequency counts in each.  </p>
+
+<p>What tests/procedures/methods should I use to determine whether or not these two groups are significantly different and how do I do that in SAS or R (or Orange)?</p>
+",23.0,2010-09-08 03:00:19.0,Assessing the significance of differences in distributions,<distributions><statistical-significance>,5.0,2,2.0,,,,,,,
+30,1,55.0,2010-07-19 19:28:34.0,7,705.0,"<p>Which methods are used for testing random variate generation algorithms?</p>
+",69.0,2011-05-12 18:38:27.0,Testing random variate generation algorithms,<algorithms><hypothesis-testing><random-variable><random-generation>,8.0,2,7.0,919.0,2010-08-25 14:12:54.0,,,,,
+67815,4,,2013-08-20 01:44:34.0,0,,"Refers to the normal distribution, the Gaussian continuous probability distribution.",21599.0,2013-08-20 02:12:01.0,,,,0,,805.0,2013-08-20 02:12:01.0,,,,,

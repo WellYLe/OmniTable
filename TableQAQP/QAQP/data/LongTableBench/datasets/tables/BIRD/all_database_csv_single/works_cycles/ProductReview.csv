@@ -1,0 +1,12 @@
+ProductReviewID,ProductID,ReviewerName,ReviewDate,EmailAddress,Rating,Comments,ModifiedDate
+1,709,John Smith,2013-09-18 00:00:00.0,john@fourthcoffee.com,5,"I can't believe I'm singing the praises of a pair of socks, but I just came back from a grueling
+3-day ride and these socks really helped make the trip a blast. They're lightweight yet really cushioned my feet all day. 
+The reinforced toe is nearly bullet",2013-09-18 00:00:00.0
+2,937,David,2013-11-13 00:00:00.0,david@graphicdesigninstitute.com,4,"A little on the heavy side, but overall the entry/exit is easy in all conditions. I've used these pedals for 
+more than 3 years and I've never had a problem. Cleanup is easy. Mud and sand don't get trapped. I would like 
+them even better if there was a we",2013-11-13 00:00:00.0
+3,937,Jill,2013-11-15 00:00:00.0,jill@margiestravel.com,2,"Maybe it's just because I'm new to mountain biking, but I had a terrible time getting use
+to these pedals. In my first outing, I wiped out trying to release my foot. Any suggestions on
+ways I can adjust the pedals, or is it just a learning curve thing?",2013-11-15 00:00:00.0
+4,798,Laura Norman,2013-11-15 00:00:00.0,laura@treyresearch.net,5,"The Road-550-W from Adventure Works Cycles is everything it's advertised to be. Finally, a quality bike that
+is actually built for a woman and provides control and comfort in one neat package. The top tube is shorter, the suspension is weight-tuned and th",2013-11-15 00:00:00.0

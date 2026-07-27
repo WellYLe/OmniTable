@@ -1,0 +1,64 @@
+TransactionID,ProductID,ReferenceOrderID,ReferenceOrderLineID,TransactionDate,TransactionType,Quantity,ActualCost,ModifiedDate
+1.91×10^+05,9.21×10^+02,7.06×10^+04,two,two thousand and fourteen.four.thirteen,S,one,5.00×10^+00,two thousand and fourteen.four.thirteen
+1.16×10^+05,9.29×10^+02,5.60×10^+04,one,two thousand and thirteen.nine.eleven,S,one,3.00×10^+01,two thousand and thirteen.nine.eleven
+2.02×10^+05,8.07×10^+02,7.01×10^+04,zero,two thousand and fourteen.five.ten,W,eight,0.00×10^+00,two thousand and fourteen.five.ten
+1.83×10^+05,8.06×10^+02,6.52×10^+04,zero,two thousand and fourteen.three.twenty-seven,W,twenty-four,0.00×10^+00,two thousand and fourteen.three.twenty-seven
+1.89×10^+05,9.30×10^+02,7.01×10^+04,one,two thousand and fourteen.four.seven,S,one,3.50×10^+01,two thousand and fourteen.four.seven
+1.98×10^+05,9.47×10^+02,7.19×10^+04,twenty-three,two thousand and fourteen.five.one,S,two,6.80×10^+01,two thousand and fourteen.five.one
+1.44×10^+05,7.12×10^+02,6.12×10^+04,sixteen,two thousand and thirteen.eleven.thirty,S,two,6.00×10^+00,two thousand and thirteen.eleven.thirty
+1.13×10^+05,8.73×10^+02,5.53×10^+04,eight,two thousand and thirteen.eight.thirty,S,five,1.00×10^+00,two thousand and thirteen.eight.thirty
+1.87×10^+05,7.99×10^+02,6.58×10^+04,zero,two thousand and fourteen.four.two,W,one,0.00×10^+00,two thousand and fourteen.four.two
+1.25×10^+05,9.49×10^+02,4.80×10^+04,zero,two thousand and thirteen.ten.seven,W,five,0.00×10^+00,two thousand and thirteen.ten.seven
+1.17×10^+05,8.33×10^+02,4.58×10^+04,zero,two thousand and thirteen.nine.fourteen,W,two,0.00×10^+00,two thousand and thirteen.nine.fourteen
+2.02×10^+05,8.26×10^+02,7.00×10^+04,zero,two thousand and fourteen.five.nine,W,ten,0.00×10^+00,two thousand and fourteen.five.nine
+2.13×10^+05,3.19×10^+02,3.61×10^+03,three,two thousand and fourteen.seven.eight,P,five hundred and fifty,4.90×10^+01,two thousand and fourteen.seven.eight
+1.68×10^+05,7.11×10^+02,6.61×10^+04,four,two thousand and fourteen.two.nine,S,one,3.50×10^+01,two thousand and fourteen.two.nine
+1.46×10^+05,3.00×10^+00,5.41×10^+04,zero,two thousand and thirteen.twelve.six,W,two hundred and fifty,0.00×10^+00,two thousand and thirteen.twelve.six
+1.21×10^+05,8.76×10^+02,5.70×10^+04,forty,two thousand and thirteen.nine.thirty,S,four,7.20×10^+01,two thousand and thirteen.nine.thirty
+1.19×10^+05,8.27×10^+02,4.66×10^+04,zero,two thousand and thirteen.nine.twenty-two,W,five,0.00×10^+00,two thousand and thirteen.nine.twenty-two
+2.08×10^+05,8.18×10^+02,7.18×10^+04,zero,two thousand and fourteen.five.twenty-six,W,nine,0.00×10^+00,two thousand and fourteen.five.twenty-six
+1.68×10^+05,9.82×10^+02,6.60×10^+04,one,two thousand and fourteen.two.nine,S,one,7.69×10^+02,two thousand and fourteen.two.nine
+1.04×10^+05,9.24×10^+02,5.36×10^+04,thirty-three,two thousand and thirteen.seven.thirty-one,S,two,1.85×10^+02,two thousand and thirteen.seven.thirty-one
+1.32×10^+05,9.66×10^+02,5.90×10^+04,nine,two thousand and thirteen.ten.thirty,S,three,1.72×10^+03,two thousand and thirteen.ten.thirty
+1.13×10^+05,9.16×10^+02,5.53×10^+04,sixteen,two thousand and thirteen.eight.thirty,S,three,3.90×10^+01,two thousand and thirteen.eight.thirty
+1.27×10^+05,3.41×10^+02,1.06×10^+03,one,two thousand and thirteen.ten.fifteen,P,three,4.70×10^+01,two thousand and thirteen.ten.fifteen
+1.55×10^+05,9.35×10^+02,1.60×10^+03,one,two thousand and fourteen.one.one,P,five hundred and fifty,3.10×10^+01,two thousand and fourteen.one.one
+1.19×10^+05,9.45×10^+02,4.67×10^+04,zero,two thousand and thirteen.nine.twenty-three,W,twenty-two,0.00×10^+00,two thousand and thirteen.nine.twenty-three
+1.20×10^+05,8.01×10^+02,4.71×10^+04,zero,two thousand and thirteen.nine.twenty-nine,W,one,0.00×10^+00,two thousand and thirteen.nine.twenty-nine
+1.41×10^+05,5.12×10^+02,1.25×10^+03,one,two thousand and thirteen.eleven.twenty-five,P,five hundred and fifty,3.70×10^+01,two thousand and thirteen.eleven.twenty-five
+1.50×10^+05,9.29×10^+02,6.27×10^+04,two,two thousand and thirteen.twelve.twenty-three,S,one,3.00×10^+01,two thousand and thirteen.twelve.twenty-three
+2.09×10^+05,8.11×10^+02,7.22×10^+04,zero,two thousand and fourteen.five.thirty,W,seven,0.00×10^+00,two thousand and fourteen.five.thirty
+1.74×10^+05,8.99×10^+02,6.73×10^+04,four,two thousand and fourteen.three.one,S,one,2.47×10^+02,two thousand and fourteen.three.one
+2.02×10^+05,9.30×10^+02,7.26×10^+04,two,two thousand and fourteen.five.ten,S,one,3.50×10^+01,two thousand and fourteen.five.ten
+2.05×10^+05,8.71×10^+02,7.33×10^+04,three,two thousand and fourteen.five.nineteen,S,one,1.00×10^+01,two thousand and fourteen.five.nineteen
+1.83×10^+05,8.36×10^+02,6.53×10^+04,zero,two thousand and fourteen.three.twenty-seven,W,two,0.00×10^+00,two thousand and fourteen.three.twenty-seven
+1.53×10^+05,8.83×10^+02,6.32×10^+04,twenty-five,two thousand and thirteen.twelve.thirty-one,S,four,3.50×10^+01,two thousand and thirteen.twelve.thirty-one
+1.97×10^+05,7.83×10^+02,7.18×10^+04,twenty-four,two thousand and fourteen.five.one,S,one,1.65×10^+03,two thousand and fourteen.five.one
+1.94×10^+05,8.35×10^+02,6.83×10^+04,zero,two thousand and fourteen.four.twenty-four,W,three,0.00×10^+00,two thousand and fourteen.four.twenty-four
+1.91×10^+05,8.70×10^+02,7.05×10^+04,two,two thousand and fourteen.four.twelve,S,one,5.00×10^+00,two thousand and fourteen.four.twelve
+1.00×10^+05,9.82×10^+02,5.35×10^+04,two,two thousand and thirteen.seven.thirty-one,S,one,5.54×10^+02,two thousand and thirteen.seven.thirty-one
+1.47×10^+05,9.22×10^+02,6.18×10^+04,one,two thousand and thirteen.twelve.nine,S,one,4.00×10^+00,two thousand and thirteen.twelve.nine
+2.10×10^+05,4.51×10^+02,3.28×10^+03,seventeen,two thousand and fourteen.six.eleven,P,three,3.70×10^+01,two thousand and fourteen.six.eleven
+1.78×10^+05,7.46×10^+02,6.37×10^+04,zero,two thousand and fourteen.three.twelve,W,three,0.00×10^+00,two thousand and fourteen.three.twelve
+1.99×10^+05,9.25×10^+02,7.19×10^+04,thirty-three,two thousand and fourteen.five.one,S,six,1.85×10^+02,two thousand and fourteen.five.one
+1.04×10^+05,8.10×10^+02,4.18×10^+04,zero,two thousand and thirteen.eight.two,W,two,0.00×10^+00,two thousand and thirteen.eight.two
+1.16×10^+05,8.82×10^+02,5.59×10^+04,one,two thousand and thirteen.nine.eight,S,one,5.40×10^+01,two thousand and thirteen.nine.eight
+1.46×10^+05,8.07×10^+02,5.40×10^+04,zero,two thousand and thirteen.twelve.five,W,three,0.00×10^+00,two thousand and thirteen.twelve.five
+1.70×10^+05,7.11×10^+02,6.66×10^+04,three,two thousand and fourteen.two.eighteen,S,one,3.50×10^+01,two thousand and fourteen.two.eighteen
+1.33×10^+05,9.53×10^+02,5.90×10^+04,fifteen,two thousand and thirteen.ten.thirty,S,three,8.75×10^+02,two thousand and thirteen.ten.thirty
+1.87×10^+05,7.06×10^+02,6.58×10^+04,zero,two thousand and fourteen.four.one,W,one,0.00×10^+00,two thousand and fourteen.four.one
+1.42×10^+05,8.74×10^+02,6.09×10^+04,four,two thousand and thirteen.eleven.twenty-six,S,one,9.00×10^+00,two thousand and thirteen.eleven.twenty-six
+1.57×10^+05,7.15×10^+02,6.37×10^+04,two,two thousand and fourteen.one.six,S,one,5.00×10^+01,two thousand and fourteen.one.six
+1.24×10^+05,9.34×10^+02,5.73×10^+04,two,two thousand and thirteen.ten.one,S,one,2.90×10^+01,two thousand and thirteen.ten.one
+1.57×10^+05,9.22×10^+02,6.38×10^+04,one,two thousand and fourteen.one.eight,S,one,4.00×10^+00,two thousand and fourteen.one.eight
+1.76×10^+05,8.89×10^+02,6.28×10^+04,zero,two thousand and fourteen.three.four,W,thirty,0.00×10^+00,two thousand and fourteen.three.four
+1.88×10^+05,8.39×10^+02,6.61×10^+04,zero,two thousand and fourteen.four.three,W,forty-six,0.00×10^+00,two thousand and fourteen.four.three
+1.34×10^+05,9.29×10^+02,5.91×10^+04,one,two thousand and thirteen.ten.thirty,S,one,3.00×10^+01,two thousand and thirteen.ten.thirty
+1.67×10^+05,7.07×10^+02,6.59×10^+04,two,two thousand and fourteen.two.six,S,one,3.50×10^+01,two thousand and fourteen.two.six
+1.57×10^+05,9.75×10^+02,6.38×10^+04,one,two thousand and fourteen.one.seven,S,one,1.70×10^+03,two thousand and fourteen.one.seven
+1.09×10^+05,9.77×10^+02,5.48×10^+04,one,two thousand and thirteen.eight.twenty,S,one,5.40×10^+02,two thousand and thirteen.eight.twenty
+1.62×10^+05,9.30×10^+02,6.50×10^+04,two,two thousand and fourteen.one.twenty-seven,S,one,3.50×10^+01,two thousand and fourteen.one.twenty-seven
+1.79×10^+05,8.03×10^+02,6.39×10^+04,zero,two thousand and fourteen.three.thirteen,W,four,0.00×10^+00,two thousand and fourteen.three.thirteen
+1.85×10^+05,8.80×10^+02,6.94×10^+04,fifty-four,two thousand and fourteen.three.thirty-one,S,twelve,3.30×10^+01,two thousand and fourteen.three.thirty-one
+1.52×10^+05,9.22×10^+02,6.29×10^+04,two,two thousand and thirteen.twelve.twenty-seven,S,one,4.00×10^+00,two thousand and thirteen.twelve.twenty-seven
+1.42×10^+05,5.32×10^+02,5.31×10^+04,zero,two thousand and thirteen.eleven.twenty-six,W,one hundred and sixty,0.00×10^+00,two thousand and thirteen.eleven.twenty-six

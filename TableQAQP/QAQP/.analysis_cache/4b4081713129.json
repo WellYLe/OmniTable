@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["business_id", "score"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a row matching question to find the business with the highest score. With only 192 rows, a full scan is efficient and accurate. No sampling or AQP needed."}

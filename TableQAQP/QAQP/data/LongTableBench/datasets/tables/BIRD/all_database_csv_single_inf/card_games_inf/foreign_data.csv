@@ -1,0 +1,808 @@
+id,flavorText,language,multiverseid,name,text,type,uuid
+76931,"""Meu soberano dragão é imortal. A maioria dos dragões não é."" — Kadri, guerreiro de Dromoka",Portuguese (Brazil),396678.0,Vitória Duradoura,Destrua a criatura atacante ou bloqueadora alvo. Revigorar 1. (Escolha uma criatura com a menor resistência entre as que você controla e coloque um marcador +1/+1 nela.),Mágica Instantânea,b7fefa73-d5bf-5fb1-88b3-e08e570f1381
+29262,,Japanese,,レガシーの兵器,,,74bfe9ec-9aca-552e-b8e9-10a763d518c2
+136916,"""별들의 경로는 그것들을 측량하는 도구들 만큼이나 믿을만하지.""",Korean,448893.0,별 연구가,"별 연구가가 전장에 들어올 때, 당신이 마법물체를 조종한다면, 카드 한 장을 뽑는다.",생물 — 인간 기능공,98b0f626-2ced-5719-b1b9-d5745efdfca5
+78563,安塔卡的现身融化了黑山的冰川，迫使其元素或迁徙或适应。,Chinese Simplified,394786.0,针叶林神行客,辟邪（此生物不能成为由对手所操控之咒语或异能的目标。）,生物～元素,fdf5f7bc-5c8b-5afb-873b-f45e3a2d18a7
+114275,"Dans le lourd silence de la Krosia, puiser du mana est comme sonner l'heure du repas.",French,169344.0,Terrains de chasse,"Seuil — À chaque fois qu'un adversaire joue un sort, vous pouvez mettre en jeu une carte de créature de votre main. (Vous avez le seuil tant qu'il y a sept cartes ou plus dans votre cimetière.)",Enchantement,00ce940b-8ade-5680-aa7a-0ff5e654cb06
+206173,,German,131289.0,Gesichtsloser Metzler,"Wenn der Gesichtslose Metzler ins Spiel kommt, entferne eine andere Kreatur deiner Wahl ganz aus dem Spiel.
+Wenn der Gesichtslose Metzler das Spiel verlässt, bringe die so ganz aus dem Spiel entfernte Karte unter der Kontrolle ihres Besitzers ins Spiel zu","Kreatur — Nachtmahr, Schrecken",c99ac9a1-c307-510c-840e-8fc0c49c963c
+59276,No estará satisfecha hasta que la suya sea la cabeza más alta en los cielos.,Spanish,498441.0,Giganta azote del cielo,Alcance.,Criatura — Gigante,b97549e9-0b87-5b96-9ea1-1b3495dcb6f7
+180097,"""넌 그것을 죽일 수 없다, 결코. 그것은 학살당한 사람들의 피가 대지를 적신 곳에서 자라난다."" —신록의 태양의 사제, 아티우루",Korean,441038.0,정글 괴물,{3}{B}{G}: 정글 괴물을 당신의 무덤에서 당신의 손으로 되돌린다.,생물 — 정령,0b03d1e9-4c22-5d0a-b45f-548ec32c0dc2
+219161,,German,210660.0,Knurrer-Rudel,"Multibonus {1}{G} (Du kannst zusätzlich beliebig oft {1}{G} bezahlen, sowie du diesen Zauberspruch wirkst.)
+Das Knurrer-Rudel kommt mit X +1/+1-Marken ins Spiel, wobei X die Anzahl ist, wie oft du seine Bonuskosten bezahlt hast.",Kreatur — Bestie,e817e712-7d3d-5e57-98e2-2cd5196cafbe
+177847,,German,111707.0,Golgari-Gildenmagier,"({B/G} kann entweder mit {B} oder mit {G} bezahlt werden.)
+{4}{B}, opfere eine Kreatur: Bringe eine Kreaturenkarte deiner Wahl aus deinem Friedhof auf deine Hand zurück.
+{4}{G}: Lege eine +1/+1-Marke auf eine Kreatur deiner Wahl.","Kreatur — Elf, Schamane",09a6caee-5d4c-5ecb-94cb-3a87f7f716f4
+99477,,German,,Fluch der Eisenklaue,"Die verzauberte Kreatur erhält -0/-1 und kann nicht zum Blocken von Kreaturen deklariert werden, deren Stärke größer oder gleich der Widerstandskraft der verzauberten Kreatur ist.",Verzaubere Kreatur,452a2552-9c83-5c5c-afcb-579741d24fd9
+198864,パーティーの終わり。,Japanese,477609.0,不協和音の笛吹き,不協和音の笛吹きが死亡したとき、白の０/１のヤギ・クリーチャー・トークンを１体生成する。,クリーチャー — ゾンビ・サテュロス,f6a4b7f1-41fb-5422-a019-036886c84dce
+175281,,Spanish,,Relámpago feral,,,ce467c38-9365-52a9-8988-ee5fe6ddd342
+104699,雙方目光交匯，誰都沒有向後退卻。「我懂，」士兵低聲道。「我們彼此拚命，不就是為了在這裡求得生存嗎？」,Chinese Traditional,482229.0,禁忌友誼,派出一個1/1紅色，具敏捷異能的恐龍衍生生物和一個1/1白色人類／士兵衍生生物。,巫術,80499d53-40ce-5438-a578-467e2b4980ec
+141794,"""La tua luce non può affievolirsi adesso.""",Italian,470089.0,Saggio della Savana,"Quando il Saggio della Savana entra nel campo di battaglia, guadagni 2 punti vita.",Creatura — Chierico Felino,966742da-a549-5932-981f-62ea54e3dcde
+217700,,Portuguese (Brazil),,Serpente Tolariana,,,050a8d8f-eb5a-531d-acd6-9a7f85e8a1a2
+62204,È tutto e nulla.,Italian,502972.0,Il Pifferaio Prismatico,"Se Il Pifferaio Prismatico è il tuo comandante, scegli un colore prima che inizi la partita. Il Pifferaio Prismatico è del colore scelto.
+Partner (Puoi avere due comandanti se entrambi hanno partner.)",Creatura Leggendaria — Polimorfo,38cea5f8-c06a-5b0d-a736-a27027d723ad
+38272,"« Parcours le monde et tu trouveras ton âme ; parcours ton âme et tu découvriras le monde. »
+—Journal d'Azusa",French,93643.0,Don de vie,"À chaque fois qu'un terrain arrive en jeu, vous pouvez gagner 1 point de vie.",Enchantement,7bafd9e0-6d35-5ff8-a145-2fa293cd585f
+132223,Les sages tendent toujours l'oreille aux chuchotements du pouvoir.,French,371728.0,Précepteur démoniaque,Cherchez une carte dans votre bibliothèque et mettez cette carte dans votre main. Mélangez ensuite votre bibliothèque.,Rituel,3f3f8d24-bafc-5e89-b5b5-52e4a1173cfa
+227927,,Chinese Simplified,494701.0,特裘如典范,"特裘如典范也是僧侣、浪客、战士和法术师。
+增幅{3}
+当特裘如典范进战场时，若它已增幅，则展示你牌库顶的六张牌。你可以将其中一张与之具共通生物类别的牌置于你手上。将其余的牌以随机顺序置于你的牌库底。",生物 ～妖精,cbcc15f4-7db2-5e22-866c-362f916e11ab
+60802,「随着冲突愈演愈烈，眼下越来越难维持城市完整不至毁坏。这样的机械平衡还能维持多久？」,Chinese Simplified,502018.0,资深建筑师斯勒姆,每当你施放灵气，武具或载具咒语时，抓一张牌。,传奇生物 ～矮人／参谋,f9b5b1df-a6cc-5bd0-a53c-925a6263325c
+155645,,Italian,163786.0,Maestro Arciere di Lys Alana,"Raggiungere (Questa creatura può bloccare le creature con volare.)
+Ogniqualvolta giochi una magia Elfo, puoi fare infliggere dal Maestro Arciere di Lys Alana 2 danni a una creatura bersaglio con volare.",Creatura — Arciere Elfo,a3ab23a8-5077-548a-9b15-6ca99aaabf90
+117196,,Portuguese (Brazil),388870.0,Vigia do Poleiro,"Voar
+Metamorfose — Revele um card branco na sua mão. (Você pode conjurar este card com a face voltada para baixo como uma criatura 2/2 por {3}. Volte sua face para cima a qualquer momento pagando seu custo de metamorfose.)
+Quando Vigia do Poleiro é voltad",Criatura — Ave Soldado,e4ba6ef9-7d05-5598-8a49-a75b8e4dd0d8
+42290,"„Wer sich nicht unterwirft, der wird vertilgt.""",German,405906.0,Ezuris Hetzjagd,"Bringe für jede Kreatur, die deine Gegner kontrollieren, einen 4/4 grünen Bestie-Kreaturenspielstein ins Spiel. Jede dieser Bestien kämpft gegen eine unterschiedliche dieser Kreaturen.",Hexerei,eee7ae22-2b8a-594c-8b67-4e5fa148159e
+200135,,Korean,477990.0,불가사의한 현신,"당신의 종료단 시작에, 당신은 다른 부여마법 한 개를 희생할 수 있다. 그렇게 한다면, 당신의 서고에서 전환마나비용이 희생한 부여마법의 전환마나비용에 1을 더한 것과 같은 생물 카드 한 장을 찾아, 전장에 놓은 후, 당신의 서고를 섞는다.",부여마법,6ef2dc1f-3ca3-5fed-a53a-92aaca6728ce
+106683,仮面は彼の正体を隠すためのものではない。臓物が目に入らないようにするためのものだ。,Japanese,438961.0,跳ね散らす凶漢,"先制攻撃
+解鎖（あなたはこのクリーチャーを、＋１/＋１カウンターが１個置かれた状態で戦場に出してもよい。これの上に＋１/＋１カウンターが置かれているかぎり、これではブロックできない。）",クリーチャー — 人間・戦士,b9c83afe-679c-5bcd-ba38-91b66558c34a
+97599,"""No luchamos por el territorio ni por venganza. Es por la libertad, simple y llanamente.""—Ruric Thar, cacique del clan Ghor",Spanish,368070.0,Estallido de fuerza,Pon un contador +1/+1 sobre la criatura objetivo y enderézala.,Instantáneo,b1397a7c-1175-5fef-b1d8-701336901330
+171284,日は昇るが、世界は未だ闇を感じています。 マラクの到来を祈るのです――彼らは世界と我々の心に暁をもたらすでしょう。 ――ベトエイ修道女、「聖者の奇跡」,Japanese,141625.0,夜明けのマラク,"飛行
+{W}{W}{W}：夜明けのマラクを再生する。",クリーチャー — 天使,51ef8916-29ba-524d-b142-524e7b4edd29
+136314,"""Queste sale colme di storia sono sotto la mia protezione.""",Italian,448271.0,Sacerdote dei Nani,"Quando il Sacerdote dei Nani entra nel campo di battaglia, guadagni 1 punto vita per ogni creatura che controlli.",Creatura — Chierico Nano,5370de30-c805-5376-8336-7b75542bebbf
+6709,,Spanish,,Serpiente de mar,,,4aefa1eb-4f0c-5fa7-b6bc-b8b67b836da4
+222809,"« Le ciel est une autre mer. Il contient ses courants, la vie, et la promesse de possibilités infinies. »",French,204413.0,Voltigeur marosophe,"À chaque fois que le Voltigeur marosophe ou qu'un autre allié arrive sur le champ de bataille sous votre contrôle, vous pouvez faire que les créatures Allié que vous contrôlez acquièrent le vol jusqu'à la fin du tour.",Créature : ondin et sorcier et allié,5b7a3834-b00d-5414-aa8a-038df96ef271
+82468,这是艾紫培多年来首次求援。,Chinese Simplified,413953.0,领受神言,展示你牌库顶的五张牌。你可以将其中一张生物或结界牌置于你手上。将其余牌置入你的坟墓场。,法术,97287c11-04d5-5576-a532-0e535c754bfa
+53082,"« Pour moi, la plus petite souris s'exprime plus clairement que tous les badauds du festival de la Rue d'étain. »",French,483548.0,Chuchoteur de bête,"À chaque fois que vous lancez un sort de créature, piochez une carte.",Créature : elfe et druide,4e290f26-3109-53c2-9e16-67d7e8a13ab4
+16750,« La fidélité prend souvent fin avec l'espoir. » — Ange déchue,French,163142.0,Dévotion dévoyée,"À chaque fois qu'un permanent est renvoyé dans la main d'un joueur, ce joueur se défausse d'une carte de sa main.",Enchantement,c21e3947-024f-562d-94f3-02daa3338301
+69204,"„Der Obzedat hat dich zu einem bestimmten Zweck wiederbelebt. Vergeude seine Gnade nicht."" —Teysa Karlov, Große Gesandte der Orzhov",German,369390.0,Obzedats Hilfe,Bringe eine bleibende Karte deiner Wahl aus deinem Friedhof ins Spiel zurück.,Hexerei,5c62efa6-2d16-58d9-b3b6-6ed790c3c1cf
+21296,"""Puedes decirme lo que quiero saber o hablar con el señor de la sumisión. ¿Por qué no te lo pones fácil?"".",Spanish,425554.0,Apresar,Gira la criatura objetivo. No se endereza durante el próximo paso de enderezar de su controlador.,Instantáneo,b9a4ff4c-8d4a-524a-856b-54434337acf4
+113354,,Italian,381335.0,Chimera Cacciatempeste,"Volare
+{2}{U}{R}: Profetizza 1, poi rivela la prima carta del tuo grimorio. La Chimera Cacciatempeste prende +X/+0 fino alla fine del turno, dove X è il costo di mana convertito di quella carta. (Per profetizzare 1, guarda la prima carta del tuo grimorio,",Creatura — Chimera,fdad4a7c-736f-5ea6-9a2e-a3ebcfc88040
+36210,,French,379080.0,Chimère inconcevable,"À chaque fois qu'un adversaire lance un sort, vous pouvez échanger le contrôle de la Chimère inconcevable contre celui de ce sort. Si vous faites ainsi, vous pouvez choisir de nouvelles cibles pour le sort. (Si le sort devient un permanent, vous contrôlez",Créature-enchantement : chimère,0eb32ad2-4528-5ea3-ad77-76407333c37e
+176083,その街は彼の祖先の埋葬地の上に建てられている。 墓が失われて年月が経ったが、彼の確固たる番は変わらない。,Japanese,112693.0,誓いを立てた巨人,"警戒
+あなたがコントロールする他のクリーチャーは、＋０/＋２の修整を受けるとともに警戒を持つ。",クリーチャー — 巨人・兵士,a7b117de-9a95-5e69-a702-fb738b49bc0b
+41276,"Die Schlackenarbeiter verschwendeten keine Zeit, ihren eigenen Flammenpuls zu erschaffen, um das Gebiet von den Unkompleatierten zu säubern.",German,390418.0,Peitschlodern,Das Peitschlodern fügt jeder Nichtartefaktkreatur 2 Schadenspunkte zu.,Hexerei,60cc34ab-6ab2-50af-8dce-33c01a181a32
+136848,"Ее пророчества изумляют ее саму даже тогда, когда она их произносит.",Russian,449448.0,Вещунья,"Когда Вещунья выходит на поле битвы, предскажите 2. (Посмотрите две верхние карты вашей библиотеки, затем положите любое количество из них в низ вашей библиотеки, а остальные на верх вашей библиотеки в любом порядке.)",Существо — Человек Чародей,aef0f3ec-f3f1-512f-8c49-d0759cef1fd7
+198775,"""하늘에 돌풍과 갈매기들이 없기를.""
+—멜레티스 기도문",Korean,477854.0,짜증나는 갈매기,"섬광
+비행",생물 — 조류,17250fe8-0786-502f-b42a-722a7599130f
+9044,「你的性命是向铬铜林借来的。多珍惜着点。」,Chinese Simplified,81687.0,泰几朗复生师,{G}，{T}，牺牲一个树林：重生目标生物。,生物～巨魔／祭师,abf6a77c-2185-5ccc-acbe-8dc8ce29160e
+80336,Ni siquiera la muerte mitiga la perseverancia de los caballeros de Nimboscuro.,Spanish,473594.0,Legión perdida,"Cuando la Legión perdida entre al campo de batalla, adivina 2. (Mira las dos primeras cartas de tu biblioteca, luego pon cualquier cantidad de ellas en el fondo de tu biblioteca y el resto en la parte superior en cualquier orden.)",Criatura — Caballero espíritu,a5837977-dd65-5900-beed-b2159f4a5b68
+216713,Certains sorts chantent une douce mélodie. D'autres rugissent.,French,461879.0,Summum de la destruction,"Cherchez dans votre bibliothèque et/ou votre cimetière une carte de créature avec un coût converti de mana inférieur ou égal à X et mettez-la sur le champ de bataille. Si vous cherchez dans votre bibliothèque de cette manière, mélangez-la. Si X est supéri",Rituel,76f9f095-f516-5dfd-899e-75ba4a662630
+40720,Un soleil brûlant qui ne se couche jamais.,French,390710.0,Titan solaire,"Vigilance
+À chaque fois que le Titan solaire arrive sur le champ de bataille ou qu'il attaque, vous pouvez renvoyer sur le champ de bataille depuis votre cimetière une carte de permanent ciblée avec un coût converti de mana inférieur ou égal à 3.",Créature : géant,4a3fed93-b4ac-5a03-9de1-061d6744b1ed
+178348,,German,,Kartätsche,,,7f8a1b36-24a8-527c-9a4e-22e0fdb1cdd7
+151559,,Italian,,Golem di Sabbia,,,d8518a67-189b-5cc9-b6f5-cc99579a3f9f
+106258,怪兽之王哥斯拉,Chinese Simplified,482533.0,雄威化身兹罗塔,"践踏
+对由你操控的生物而言，利用其力量来决定是否受到致命伤害，而不是防御力。",传奇生物 ～恐龙,bf553e3b-7b79-5cf1-a40e-a0115baa6b81
+135554,"Alcune sette sciamaniche proteggono le varie stagioni, adoperandosi ognuna per preservare il ciclo della natura.",Italian,384797.0,Sciamana della Primavera,"Quando la Sciamana della Primavera entra nel campo di battaglia, pesca una carta.",Creatura — Sciamano Elfo,20fc62e0-c584-51a3-83f1-cdbc68799402
+220719,,Chinese Simplified,437962.0,拥财狂欢,"每当一个由对手操控的生物死去时，派出一个无色珍宝衍生神器，且具有「{T}，牺牲此神器：加一点任意颜色的法术力到你的法术力池中。」
+在你的维持开始时，若你操控十个或更多个珍宝，你便赢得此盘游戏。",结界,b2c955c0-7f0b-5748-ab5d-98af82d8c682
+91848,,Spanish,460190.0,Arconte del triunvirato,"Vuela.
+Siempre que el Arconte del triunvirato ataque, detén hasta dos permanentes objetivo que no sean tierra que controlen tus oponentes. (Hasta tu próximo turno, esos permanentes no pueden atacar ni bloquear y sus habilidades activadas no pueden activar",Criatura — Arconte,a2581d9a-5cd8-50fd-8713-fe7d8a7cecce
+170276,,Spanish,,Lince Brillante,,,fb7bd218-c8fe-5781-bc5a-551dcbbf4b0a
+115614,「発明とは、覆すこと。」 ――ピア・ナラー,Japanese,419288.0,独創の火花,クリーチャー１体を対象とする。あなたのライブラリーの一番上のカードを追放する。あなたは「独創の火花はそのクリーチャーに、その追放したカードの点数で見たマナ・コストに等しい点数のダメージを与える。」を選んでもよい。そうしないなら、ターン終了時まで、あなたはそのカードをプレイしてもよい。,ソーサリー,bbe5d9df-576a-527a-b9c2-fa9c01f3768c
+54804,"« Alors que le reste du monde mortel était en guerre, la noble dame Azami et ses étudiants consultaient des parchemins. Leur recherche révéla des sorts primordiaux pour le combat. »
+—Observations sur la Guerre des kami",French,85764.0,Entrave-pensée,Contrecarrez le sort ciblé dont le coût converti de mana est de 4 ou moins.,Éphémère,df9fc4a1-8a2e-5b8e-8a46-17ac1ec559a1
+39450,La Yavimaya éclaire le chemin le plus rapide vers la bataille.,French,377047.0,Feux de la Yavimaya,Les créatures que vous contrôlez ont la célérité.Sacrifiez les Feux de la Yavimaya : La créature ciblée gagne +2/+2 jusqu'à la fin du tour.,Enchantement,5db06886-aeb6-5034-a30e-d3f11f92ecd9
+65452,,Spanish,128128.0,Éter pulsante,"Ondear 4 (Cuando juegues este hechizo, puedes mostrar las primeras cuatro cartas de tu biblioteca. Puedes jugar cualquier carta mostrada con el mismo nombre que este hechizo sin pagar su coste de maná. Pon el resto en el fondo de tu biblioteca.)
+Regresa e",Instantáneo,d5210648-65ab-569a-a13d-6c342ee19a10
+114464,機体技師の殿堂に戦果が展示される者もいる。ギラプールの街路で才能を示す者もいる。,Japanese,419173.0,変速の名手,"先制攻撃
+変速の名手が機体１つに搭乗するたび、ターン終了時まで、その機体は先制攻撃を得る。",クリーチャー — ドワーフ・操縦士,ff1947a9-823d-50f7-8a63-ff3d65d2a292
+187163,"Al no ser bienvenido en las colonias golgari, encontró su propio lugar tenebroso desde el cual representar al Enjambre.",Spanish,365663.0,Trol del viaducto,"Defensor.
+Alcance. (Esta criatura puede bloquear criaturas con la habilidad de volar.)
+{1}{B}{G}: Regenera el Trol del viaducto.",Criatura — Trol,3e0da6f3-6cc2-56ab-990f-e5348cd51e4d
+39974,,Spanish,378157.0,Calderas ízzet,"Las Calderas ízzet entran al campo de batalla giradas.Cuando las Calderas ízzet entren al campo de batalla, regresa una tierra que controles a la mano de su propietario.{T}: Agrega {U}{R} a tu reserva de maná.",Tierra,7e8c0bfc-7c68-54c0-a4bb-8f86bc0793a1
+55035,"« Les nezumi devinrent aussi doués dans les arts du samouraï que les humains et les kitsune. Mais aucun seigneur ne voulait d'eux. Ils finirent par vendre leur épée au meilleur prix. »
+—L'histoire de Kamigawa",French,85668.0,Ronin nezumi,"Bushido 1 (Quand cette créature bloque ou devient bloquée, elle gagne +1/+1 jusqu'à la fin du tour.)",Créature : rat et samouraï,50b1de8e-ddfa-57e9-a6a8-52d164e55f0b
+189836,"„Er ist ein Geist, der nie das Leben kennen gelernt hat."" —Die Parabeln der Seherin",German,174639.0,Schauderfürst des Wandertriebs,"Der Schauderfürst des Wandertriebs ist unblockbar.
+Immer wenn der Schauderfürst des Wandertriebs einem Spieler Kampfschaden zufügt, zeigt dieser Spieler die Karten auf seiner Hand offen vor. Bestimme eine Karte davon. Dieser Spieler entfernt diese Karte g","Kreatur — Geist, Avatar",e89eb08b-08cc-5d2c-9758-54f839bf17d4
+201179,「お前を止めることができるのは神々だけ、とでも思ったのか？」,Japanese,375051.0,解消,呪文１つを対象とし、それを打ち消す。占術１を行う。（あなたのライブラリーの一番上のカードを見る。あなたはそのカードをあなたのライブラリーの一番下に置いてもよい。）,インスタント,ab5494a6-fca4-5993-82b5-f721511c7b4b
+155617,「研究当代与过往的崇高灵魂；修剪逸出血缘主干的秘密。」 ～金叶高位德鲁伊缇拉,Chinese Simplified,164232.0,传承德鲁伊,横置三个由你操控且未横置的地精：加{G}{G}{G}到你的法术力池中。,生物～地精／德鲁伊,29dddc60-20f2-57f0-ae13-a32b3854ac30
+29267,,Italian,179400.0,Maschera dell'Intolleranza,"All'inizio del mantenimento di ogni giocatore, se ci sono almeno quattro tipi di terra base tra le terre che quel giocatore controlla, la Maschera dell'Intolleranza gli infligge 3 danni.",Artefatto,de3e1298-8494-54ca-9bf2-a33d85755ac5
+25031,,Portuguese (Brazil),428803.0,Marcha // Vitória,"A criatura alvo recebe +X/+0 até o final do turno, sendo X o seu poder.",Mágica Instantânea,ce891eb4-0423-53ab-aed8-5964f57dd50c
+201623,,Chinese Simplified,373922.0,残酷的许瞳涅娅,"死触
+{6}{B}{B}：蛮化3。（如果此生物未蛮化，则在其上放置三个+1/+1指示物且它蛮化。）
+当残酷的许瞳涅娅蛮化时，消灭所有非蛇发妖的生物。",传奇生物～蛇发妖,a3b74065-fa6f-5f01-986d-7007a7a26663
+222427,,Japanese,203826.0,カビーラの福音者,カビーラの福音者か他の同盟者があなたのコントロール下で戦場に出るたび、あなたは色を１色選んでもよい。 そうした場合、あなたがコントロールする同盟者はターン終了時までプロテクション（その選ばれた色）を得る。,クリーチャー — 人間・クレリック・同盟者,c8f53013-c530-5e16-9dab-18268035a4c5
+105524,,Japanese,481017.0,威厳あるレオサウルス,"変容{1}{R/W}{R/W}（あなたがこの呪文をこれの変容コストで唱えるなら、あなたがオーナーであり人間でないクリーチャー１体を対象とし、これをそれの上か下に置く。これらは、一番上のクリーチャーに、その下にある能力すべてを加えたものに変容する。）
+このクリーチャーが変容するたび、ターン終了時まで、他の、あなたがコントロールしているクリーチャーは＋２/＋１の修整を受ける。",クリーチャー — 恐竜・猫,59e38a29-d0b7-5450-b867-dfdac5c17072
+125460,"Es gibt nur wenige Auswege, um dem Todeszeichen zu entkommen: mit einem Dämon zu verhandeln, sich in einem legendären Jungbrunnen zu waschen oder vorsorglich zu sterben.",German,221814.0,Todeszeichen,Zerstöre eine grüne oder weiße Kreatur deiner Wahl.,Hexerei,fe4dd6c4-2db7-5634-9ec6-5a7e0e01cb47
+139466,"이단심문관들은 경전과 철학, 그리고 도끼의 날을 예리하게 세우는 방법을 배운다.",Korean,468465.0,황야의 이단심문관,{2}{W}: 황야의 이단심문관은 턴종료까지 선제공격을 얻는다. (이 생물은 선제공격이 없는 생물보다 먼저 전투피해를 입힌다.),생물 — 인간 병사,c5d34f95-1670-5766-b824-c4d580d76cb0
+106571,その背中は魔女の大釜のように煮え立ち、それとまったく同程度の悪臭を放つ。,Japanese,438905.0,ただれたイモリ,ただれたイモリが死亡したとき、対戦相手がコントロールしているクリーチャー１体を対象とする。ターン終了時まで、それは－１/－１の修整を受ける。あなたが「泥沼煎じの魔女」という名前のクリーチャーをコントロールしているなら、それは代わりに－４/－４の修整を受ける。,クリーチャー — サラマンダー,5fb53a0a-8b27-5e64-9078-ac5a57e29564
+92328,,Spanish,460824.0,Experimento uno,"Evolucionar. (Siempre que una criatura entre al campo de batalla bajo tu control, si la fuerza o la resistencia de esa criatura es mayor que la de esta criatura, pon un contador +1/+1 sobre esta criatura.)
+Remover dos contadores +1/+1 del Experimento uno:",Criatura — Cieno humano,e3245657-74cf-5ce6-bd2e-01540eddf4e2
+29040,Der Boden bebte und verwandelte sich in tausende schmächtiger Krieger. Dieser Kampf war noch lange nicht vorbei.,German,179040.0,Goblin-Schützengräben,"{2}, opfere ein Land: Bringe zwei 1/1 rote und weiße Goblin, Soldaten-Spielsteine ins Spiel.",Verzauberung,270cd359-5064-5017-ac0e-c31242000fe1
+173141,,Portuguese (Brazil),,Mago Interferidor,,,d85ee5f6-7334-57fc-b5af-2df8a3b12836
+216973,,Chinese Traditional,463787.0,寰錄多美代,"由對手操控的咒語和異能無法讓你棄牌或犧牲永久物。
++1：選擇一個非地牌的名稱，然後展示你牌庫頂的四張牌。將其中所有具該名稱的牌置於你手上，其餘則置入你的墳墓場。
+−3：將目標牌從你的墳墓場移回你手上。",傳奇鵬洛客 ～多美代,f5d4e818-4fe5-557f-8967-e41be29a8edd
+86046,"""Conheci uma criatura que é a encarnação de um sonho de liberdade selvagem. Todas as tentativa de pôr-lhe rédeas ou de domesticá-la falharam, a um custo terrível."" — Cineréia",Portuguese (Brazil),182035.0,Égua Maligna,"Toda vez que Égua Maligna sofre dano, ela causa uma quantidade correspondente de dano à criatura ou ao jogador alvo.",Criatura — Elemental,6ab82d81-c24a-59a8-9b3f-e2b77d1fa260
+117059,「可能我的戰術不太光彩，但戰場上輸了更不光彩。」,Chinese Traditional,387132.0,瑪爾都仇刃兵,{B}：瑪爾都仇刃兵獲得死觸異能直到回合結束。（它對生物造成的任何數量傷害都足以消滅後者。）,生物～人類／戰士,89cd914c-63e1-5c45-87b3-c28359a9014e
+184751,"""O menor dos deuses sobrepujará o mais forte dos mortais e a morte reinará sobre todos."" — Inscrição da Cripta de Agadeem",Portuguese (Brazil),216947.0,Guardião de Ninhada,As criaturas do tipo Prole Eldrazi que você controla recebem +2/+1.,Criatura — Zangão Eldrazi,b3403270-5f2c-5db1-84f5-5c18cf937720
+1827,« Les léonins sont parvenus à régner sur les plaines en dominant les cieux. » —Raksha Lionceaudor,French,149974.0,Patrouille chasseciel,"Vol, initiative (Cette créature ne peut être bloquée que par des créatures avec le vol ou la portée, et elle inflige des blessures de combat avant les créatures sans l'initiative.)",Créature : chat et chevalier,db398a18-0d81-50ba-bc86-a7de52a1be7f
+190165,"""Vamos a necesitar una puerta más grande."" —Bowen, capitán de la guardia de Bárrenton",Spanish,172874.0,Arieteros boggart,"Prisa.
+Debilitar. (Esta fuente hace daño a las criaturas en forma de contadores -1/-1.)",Criatura — Guerrero trasgo,1db97a52-161e-5922-bd27-2310ab3f4cee
+49360,,German,451408.0,Duplikant,"Einprägen — Wenn der Duplikant ins Spiel kommt, kannst du eine Nichtspielsteinkreatur deiner Wahl ins Exil schicken.
+Solange eine Karte, die mit dem Duplikanten ins Exil geschickt wurde, eine Kreaturenkarte ist, hat der Duplikant die Stärke, Widerstandskr",Artefaktkreatur — Gestaltwandler,4e686eb6-5a0f-57e1-bfae-6b5d57d5e5ef
+13967,,Portuguese (Brazil),,Diamante Celeste,,,6c80de5b-efbe-5323-a934-7ff4773f757a
+185393,"""A algunos ya no se les puede salvar, pero todos pueden servir al Alma del mundo."" —Trostani",Spanish,365486.0,Juicio de Trostani,"Exilia a la criatura objetivo, luego repuebla. (Pon en el campo de batalla una ficha que es una copia de una ficha de criatura que controlas.)",Instantáneo,072810c9-d48f-5f30-b37c-bcfa9e3a2e68
+97394,,Portuguese (Brazil),367636.0,Tirano Dragão Avérneo,"Voar, atropelarToda vez que Tirano Dragão Avérneo causar dano de combate a um jogador, ganhe o controle de todos os artefatos que aquele jogador controla.No início de sua manutenção, se você controlar vinte ou mais artefatos, você vencerá o jogo.",Criatura — Dragão,7d88b6d9-c6f0-5326-ad91-dc643c4485d4
+119859,"Nelle perverse profondità del Gran Colosseo, la sua anima splende come una torcia nella notte più buia.",Italian,167327.0,Cavaliere Bianco,"Attacco improvviso, protezione dal nero",Creatura — Cavaliere,227ea980-8fd8-5266-adc8-41415ebeeef5
+149776,,French,,Onguent de soins,,,60ceaabd-1890-5146-bce2-446467de56f1
+108700,,Italian,,Golem di Metallo,,,216c366c-c7f9-5a99-be05-3cdc801cbc9f
+132588,"— Мы взберемся на вот эти утесы, перейдем Шаткий Мост, а потом проложим себе путь вниз, по склонам вулкана на другой стороне.— Но ведь самый короткий путь лежит через каньон?— Да.— Так, может, нам надо...— Не надо.",Russian,372998.0,Каньонный Минотавр,,Существо — Минотавр Воин,10a98c62-bda4-5ef6-aeef-bee4501502e9
+218352,,Italian,,Rovine Bruciate,,,9733a606-9856-5077-a0fa-27d52dad1d80
+54731,,Chinese Simplified,85423.0,筛遍河砂,"抓两张牌，然后弃一张牌。
+若你本回合中使用过名称为寻遍深水的咒语，以及名称为探遍迷雾的咒语，你可以从你的牌库中搜寻一张名称为忌话图的牌，并将其放置进场，然后将你的牌库洗牌。",瞬间～古咒,39514909-56f3-5a74-ba89-bbffba1a92db
+128665,ジャングルを抜ける一番手っ取り早い方法は、サイを煽ってその踏み跡を走ることだ。,Japanese,264318.0,暴走するサイ,トランプル （このクリーチャーが、自身をブロックしているすべてのクリーチャーを破壊するのに十分なダメージを割り振る場合、あなたはそれの残りのダメージを防御プレイヤーかプレインズウォーカーに割り振ってもよい。）,クリーチャー — サイ,bf99e023-cf03-540c-aaaa-660842493cde
+196432,,French,231943.0,Sentinelle de sombracier,"Flash (Vous pouvez lancer ce sort à tout moment où vous pourriez lancer un éphémère.)
+Vigilance
+La Sentinelle de sombracier est indestructible. (Les blessures mortelles et les effets qui disent « détruisez » ne la détruisent pas. Si son endurance est infé",Créature-artefact : golem,f71969ff-63fe-54b3-a63a-d4181b4c5625
+145834,"« Prosternez-vous et acceptez notre étreinte. » —Qal-Sha, prêtre de Norn",French,240374.0,Fumées étouffantes,Mettez un marqueur -1/-1 sur chaque créature attaquante.,Éphémère,780ab3a7-df81-548e-84d9-67e50c7a7b37
+872,「它是完美的哨兵。 该过关的人可以直接穿越。」 ～泰菲力,Chinese Simplified,147742.0,雾元素,"飞行（只有具飞行或延势异能的生物才能阻挡它。）
+当雾元素攻击或阻挡，在战斗结束时将它牺牲。",生物～元素,5d45d146-5a42-502e-affb-71f3e81cf7e0
+175236,,Spanish,,"Skarrg, los pozos de la furia",,,449cd0b7-55b5-593b-af0c-bc41567b54cd
+135881,Ein Symbol des Ehrgeizes in Zeiten der Skrupellosigkeit.,German,384249.0,Stab des Todesmagus,"Immer wenn du einen schwarzen Zauberspruch wirkst oder ein Sumpf unter deiner Kontrolle ins Spiel kommt, erhältst du 1 Lebenspunkt dazu.",Artefakt,a2b01e8d-2406-560e-8719-b066b0724486
+160983,,Japanese,,ドワーフ徴募兵,,,4f73102c-d004-5cba-8472-b1404f4435d5
+40093,,German,376843.0,Sejiri-Refugium,"Das Sejiri-Refugium kommt getappt ins Spiel.Wenn das Sejiri-Refugium ins Spiel kommt, erhältst du 1 Lebenspunkt dazu.{T}: Erhöhe deinen Manavorrat um {W} oder {U}.",Land,aea8f6ab-5990-5bb6-837c-a94bbc6f4a66
+14705,,Japanese,,真に暗き時間,,,ba15d277-31ed-529f-8adc-963c70f316a4
+182506,なぜ年老いたラクドスの教団員を見かけないのか、考えたことがあるか？,Japanese,458636.0,ラクドスの火輪使い,ラクドスの火輪使いが戦場に出たとき、対戦相手１人と、クリーチャーやプレインズウォーカー合わせて最大１体を対象とする。これは、その前者に２点のダメージと、その後者に２点のダメージを与える。,クリーチャー — 人間・ならず者,7dc13d61-a1b8-59a2-8061-a43265b0895e
+142272,"Las llamas de los fénix crepitan en silencio, por lo que pueden surcar el cañón discretamente.",Spanish,470011.0,Fénix inmortal,"Vuela. (Esta criatura no puede ser bloqueada excepto por criaturas que tengan la habilidad de volar o alcance.)
+Cuando el Fénix inmortal muera, regrésalo a la mano de su propietario.",Criatura — Fénix,1e4709d0-4e59-5ba4-a894-bb65f6194986
+87315,,French,,Geyser cérébral,,,1f3fe3e1-f4b1-5b42-9f70-3bdf29a543dd
+221895,楽観で継ぎ合わせた漂流物。,Japanese,436585.0,継ぎ当ての翼,"装備しているクリーチャーは飛行を持つ。
+装備{1}（{1}：あなたがコントロールしているクリーチャー１体を対象とし、これをそれにつける。装備はソーサリーとしてのみ行う。）",アーティファクト — 装備品,dcc549f3-63b6-5b8c-8159-3e5e7ba62e9e
+218009,,French,,Chiens de lave,,,cb9e1229-b847-520a-b152-a0283b16b129
+29640,食う側の次元が、四つの食われる側の次元と融合したとき、そこに何が起こるのか？,Japanese,196140.0,巨怪なオサムシ,"巨怪なオサムシは、可能なら毎ターン攻撃する。
+サイクリング {B/R} （{B/R}, このカードを捨てる：カードを１枚引く。）",クリーチャー — 昆虫,1b6edd72-e2ee-58af-97d5-1a139d5a8bfd
+50564,,Japanese,472152.0,層雲の踊り手,"飛行
+大変異{1}{U}（あなたはこのカードを、{3}で２/２クリーチャーとして裏向きに唱えてもよい。これの大変異コストで、いつでもこれを表向きにしてよい。そうしたなら、これの上に＋１/＋１カウンターを１個置く。）
+層雲の踊り手が表向きになったとき、インスタントかソーサリーである呪文１つを対象とし、それを打ち消す。",クリーチャー — ジン・モンク,b5eb5461-caeb-5dc8-8995-c00d4b71a981
+194783,就连最慈悲为怀的神明都投身战场与实界为敌，但哀痛使他们的心沉重无比。,Chinese Simplified,104892.0,丰足麒麟,"飞行
+每当你使用精怪或古咒咒语时，你可以获得与该牌之总法术力费用等量的生命。",传奇生物～麒麟／精怪,1c9dd6de-a49a-5a07-a8b6-b083b932ea98
+51985,,Japanese,484817.0,様相ねじり、カスリル,様相ねじり、カスリルが戦場に出たとき、あなたの墓地にあるクリーチャー・カードが飛行を持っているなら、あなたがコントロールしているクリーチャー１体の上に飛行カウンターを１個置く。先制攻撃、二段攻撃、接死、呪禁、破壊不能、絆魂、威迫、到達、トランプル、警戒について、この手順を繰り返す。その後、これによりクリーチャーの上に置かれたカウンター１個につき、様相ねじり、カスリルの上に＋１/＋１カウンターを１個置く。,伝説のクリーチャー — ナイトメア・昆虫,5b5d1ee3-86ab-5507-bd72-b67397a83053
+30124,"„Das Ätherium verschleierte meine Sicht, verstopfte meine Ohren und machte meine Haut gefühllos. Jetzt kann ich wieder fühlen, jetzt kann ich endlich lernen.""",German,196926.0,Vedalken-Ketzer,"Immer wenn der Vedalken-Ketzer einem Gegner Schaden zufügt, kannst du eine Karte ziehen.","Kreatur — Vedalken, Räuber",378fa6e1-5590-5ecd-9cdc-82f493b1e30b
+87796,,German,,Erwachen der Wälder,"Alle Wälder werden zu grünen 1/1 Kreaturen. Sie zählen immer noch als Länder, und Du kannst sie für Mana tappen - allerdings nicht in dem Zug, in dem sie ins Spiel kommen.",Verzauberung,38ceae78-28bb-5938-90cd-6189e119bd87
+218616,「最好的探险队，就是一整队的我。」,Chinese Simplified,211026.0,爪尔变形兽,你可以使爪尔变形兽当成战场上任一伙伴生物的复制品来进入战场。,生物～变形兽／伙伴,805e5277-8346-5fa8-833b-dad4566b3881
+4686,,Italian,,Tentacoli della Terra,,,351fb2b3-b3ce-561c-8c2c-ee525b7c0cb2
+206481,私に軍隊なぞいらぬ。 私にはジャムーラがある。,Japanese,131550.0,獣たちの女帝ジョルレイル,"{2}{G}, {T}, カードを２枚捨てる：プレイヤー１人を対象とする。ターン終了時まで、そのプレイヤーがコントロールするすべての土地は３/３のクリーチャーである。それらは土地でもある。",伝説のクリーチャー — 人間・スペルシェイパー,8d4ca109-7e0c-581f-9294-5c856ae4f961
+210606,,Spanish,,Desenterrar,,,2f8a6f9c-4a5e-5fe9-8437-4a267cfcd17b
+189980,"Nachdem seine Hände abgefallen waren und nur noch spitze Enden hervorragten, beschloss er, dass sein einziges Lebensziel ab jetzt der Krieg war.",German,174657.0,Aschenmoorgauner,Der Aschenmoorgauner kann nicht blocken.,"Kreatur — Elementarwesen, Krieger",2cc05e9e-5389-556d-9547-4a7f275776e2
+188283,"Só depois que a explosão de raiva passou Varv percebeu que tinha incendiado sua casa, destruído suas armas e matado seu amigo Furt.",Portuguese (Brazil),166485.0,Raiva Mal Orientada,O jogador alvo sacrifica uma permanente.,Feitiço,3f8bf6b4-37cb-57e2-9840-121cb437279f
+43627,「巧匠打造武器时必定会将心血甚至灵魂灌注其中～这一点非瑞克西亚人永远没法做到。」～梅梨莱,Chinese Simplified,405632.0,象族战锤,佩带此武具的生物得+3/+0且具有践踏与系命异能。佩带{3},神器～武具,303e30f7-97e4-52c2-b7e5-6bc3d2da2d39
+151878,,Japanese,398365.0,スカルガンの火の鳥,"狂喜３（このターンに対戦相手にダメージが与えられているなら、このクリーチャーは＋１/＋１カウンターが３個置かれた状態で戦場に出る。）
+飛行
+{R}{R}{R}：あなたの墓地にあるスカルガンの火の鳥をあなたの手札に戻す。この能力は、このターンに対戦相手にダメージが与えられているときにのみ起動できる。",クリーチャー — フェニックス,808dc5d0-6258-5218-8f84-691584449b26
+31951,"Algunos quemaron a sus muertos para tratar de detener a los llamamuertos. Pero los muertos regresaron, enfurecidos por su destino.",Spanish,296164.0,Poltergeist furioso,,Criatura — Espíritu,e932ffcc-00cb-5403-9707-1ee2a6e6a4e2
+141539,它「头」上装着五色镜片，能够透过超越常人感知的色相观察世界。,Chinese Simplified,469512.0,急跑草人,"{T}：加一点任意颜色的法术力。
+{T}：选择一种或多种颜色。目标生物成为该些颜色直到回合结束。",神器生物 ～稻草人,988dc032-6745-5ba0-aaec-b83924a0840c
+22726,,Spanish,425797.0,"Tezzeret, maestro del metal","+1: Muestra cartas de la parte superior de tu biblioteca hasta que muestres una carta de artefacto. Pon esa carta en tu mano y el resto en el fondo de tu biblioteca en un orden aleatorio.
+−3: El oponente objetivo pierde una cantidad de vidas igual al núme",Planeswalker — Tezzeret,d06214d2-4c33-55ce-a497-88a1608a0b9f
+10546,,Japanese,,キイェルドーの死者,,,2bf09a49-0b56-51f2-856d-4aeb0ccb6b2b
+96996,,Chinese Simplified,365888.0,身分遭窃,"将一个衍生物放进战场，此衍生物为目标神器或生物的复制品。
+暗码（然后你可以放逐此咒语牌，并赋码于一个由你操控的生物上。每当该生物对任一牌手造成战斗伤害时，其操控者可以施放所赋码之牌的复制品，且不需支付其法术力费用。）",法术,7caa711f-6581-5858-815a-f5b55c9d3129
+64872,A sobrevivência nos territórios selvagens de Naya preparou Tiyan para a vitória das civilizadas batalhas de Bant.,Portuguese (Brazil),193367.0,Forasteiro Nacatl,Proteção contra o azul,Criatura — Felino Batedor,a39b5b42-3852-512c-aa93-0d281f9468bf
+146135,«Все планы зарождаются в мечтах. Я намереваюсь пробудить их к жизни».,Russian,241027.0,Ведалкен-Побудитель,В начале вашего шага поддержки вы можете положить один жетон заряда на целевой артефакт.,Существо — Ведалкен Чародей,b8fdd6e6-2c6c-523e-85e9-7e58d565870b
+179977,"""위대한 강은 다스릴 수 없다.""",Korean,441026.0,세계 변형술사,"세계 변형술사가 공격할 때마다, 당신은 당신의 서고 맨 위의 카드 세 장을 당신의 무덤에 넣을 수 있다.
+세계 변형술사가 죽을 때, 당신의 무덤에 있는 모든 대지 카드를 전장에 탭된 상태로 놓는다.",생물 — 인어 주술사,ecc4ad08-01f3-5a24-947d-19e9b93adf9b
+124051,Días planeando. Semanas construyendo. Meses perfeccionando. Segundos aplastando.,Spanish,200706.0,Romper,Destruye el artefacto objetivo.,Instantáneo,2a837b8a-e9c9-5ee6-b086-17245aeed711
+5227,,Spanish,,Paladín del norte,,,fa8eeac1-7a5a-5116-b952-ed1e26c1c95a
+91539,,French,456151.0,Ghildmage de Korozda,"{1}{B}{G} : La créature ciblée gagne +1/+1 et acquiert l'intimidation jusqu'à la fin du tour. (Elle ne peut pas être bloquée excepté par des créatures-artefacts et/ou des créatures qui partagent une couleur avec elle.)
+{2}{B}{G}, sacrifiez une créature no",Créature : elfe et shamane,ffc0aaed-fea1-53a6-a557-57c6b7b803cf
+104777,,Russian,481719.0,Сказание о Вадроке,"Сказание о Вадроке наносит 5 повреждений, разделенных по вашему выбору между любым количеством целевых существ и/или planeswalker'ов. Если на разыгрывание этого заклинания были потрачены {W}{U}, то до вашего следующего хода те перманенты не могут атаковат",Волшебство,ff03a839-b8f5-5a82-b995-d5889491efe3
+110673,« Je peux vous faire danser comme une marionnette car votre sang n'a pour seul désir que celui de m'obéir. » —Olivia Voldaren,French,273035.0,Sang perfide,Acquérez le contrôle de la créature ciblée jusqu'à la fin du tour. Dégagez-la. Elle acquiert le piétinement et la célérité jusqu'à la fin du tour.,Rituel,ffdaaf00-7c99-58cd-9bdb-14a0485f21a9
+38739,,Spanish,378149.0,Gambito del ilusionista,"Lanza el Gambito del ilusionista solo durante el paso de declarar bloqueadores en el turno de un oponente.Remueve todas las criaturas atacantes del combate y enderézalas. Después de esta fase, hay una fase de combate adicional. Cada una de esas criaturas ",Instantáneo,3ef01acd-efa4-535e-a888-fff649e86d3f
+85347,Torletronc ne se rappelait pas qu'il avait tant de nœuds.,French,181768.0,Salve perforante,"Flétrissure (Cette source inflige des blessures aux créatures sous la forme de marqueurs -1/-1.)
+La Salve perforante inflige 3 blessures à une cible, créature ou joueur.",Éphémère,797378c6-2b54-558a-8be7-3964d2802f08
+60899,"""Maré de Turbilhão! Maré de Turbilhão! Amarrem-se ao chão!""",Portuguese (Brazil),501741.0,Adentrar o Turbilhão,"Reforçar {1}{U} (Você pode pagar um custo adicional de {1}{U} ao conjurar esta mágica.)
+Devolva a permanente alvo que não seja um terreno para a mão de seu dono. Se esta mágica foi reforçada, compre um card.",Mágica Instantânea,18aab64b-89f8-580b-8521-e4bcab8843af
+52939,,Russian,484531.0,Искривление Хаоса,"Владелец целевого перманента втасовывает его в свою библиотеку, затем показывает верхнюю карту своей библиотеки. Если это карта перманента, он кладет ее на поле битвы.",Мгновенное заклинание,217ffe9b-06b8-55e1-8a47-0f61a55448d3
+195420,「如果连大海都想模拟你的长处，你就知道自己获取了真正的力量。」 ～纽若克密探范科沃,Chinese Simplified,232328.0,水银巨兽,你可以使水银巨兽当成战场上任一生物的复制品来进入战场，且它依旧是7/7。,生物～变形兽,27b26876-de5f-5ce5-b8ce-56a49f87b40e
+123294,サイザの軍団の馬は、十分に鍛える必要がある。 落馬した騎手は、地面に激突するまでに何マイルも落下することになるからだ。,Japanese,199864.0,空中浮遊,あなたがコントロールするクリーチャーは飛行を持つ。,エンチャント,a008bdb4-fa47-53d9-aeed-d6485d8291ce
+150229,,Portuguese (Brazil),,Maldição de Teferi,,,c1769e4e-fa28-5b5b-832a-459a04038ce2
+186333,El Enjambre callejero es la clase trabajadora que hace funcionar el ciclo eterno de la vida y la muerte de los golgari.,Spanish,365580.0,Escarabajo esclavo,"Carroñar {5}{G}. ({5}{G}, exiliar esta carta de tu cementerio: Pon sobre la criatura objetivo una cantidad de contadores +1/+1 igual a la fuerza de esta carta. Activa la habilidad de carroñar como un conjuro.)",Criatura — Insecto,bfac6c0b-94c9-5356-b827-e2f225aea6a5
+175139,,Italian,,Plasmapioggia Soratami,,,b3ddb1f9-6118-542b-a38a-a29c171b43ae
+85509,「生けるカカシは自然の秩序のまがい物じゃ。 死んだやつならいい帽子になるじゃろ。」,Japanese,181068.0,枝細工下げの古老,"枝細工下げの古老は－１/－１カウンターが１個置かれた状態で場に出る。
+{G}, 枝細工下げの古老から－１/－１カウンターを１個取り除く：アーティファクト１つかエンチャント１つを対象とし、それを破壊する。",クリーチャー — ツリーフォーク・シャーマン,9a7ee7b0-f244-5341-91a1-efe45e2cb2f0
+208888,Un ultimo ciuffo di paradiso in un mondo decaduto.,Italian,133328.0,Piuma del Paradiso,"Mentre la Piuma del Paradiso entra in gioco, scegli un colore.
+Ogniqualvolta un giocatore gioca una magia del colore scelto, puoi guadagnare 1 punto vita.
+{T}: Aggiungi un mana del colore scelto alla tua riserva di mana.",Artefatto,5ae08f1b-0360-5c61-84e2-8d9a27564a3e
+171331,"Mentre le fasce muscolari della creatura si contraevano, Hanna vide un'inquietante compattezza nella carne increspata delle altre. Non capiva cosa significasse, ma esortò Sisay a mantenere la nave a una distanza di sicurezza.",Italian,141604.0,Tramutante Nerboruto,Tutti i Tramutanti prendono +1/+1.,Creatura — Tramutante,fc4efdf9-68e0-5e5d-af7d-6522aec8a570
+177839,,German,111700.0,Aufsammelkrabbler,"({B/G} kann entweder mit {B} oder mit {G} bezahlt werden.)
+Verursacht Trampelschaden
+Bringe am Ende deines Zuges alle Kreaturenkarten aus deinem Friedhof, die in diesem Zug aus dem Spiel auf deinen Friedhof gelegt wurden, auf deine Hand zurück.","Kreatur — Insekt, Schrecken",c6fe3337-c030-5027-bd04-8a3efc82c974
+126620,每個拼圖所缺的那一塊。,Chinese Traditional,225926.0,電壓鑰匙,{1}，{T}：重置目標神器。,神器,2d733393-59e3-546e-b6ec-03d52ef8b6ec
+4891,,German,,Dryaden aus dem Shanodin,Waldtarnung,Beschwörung von Nymphen,70d4774d-b73c-51f9-a1f2-c92643db53e6
+97135,"Обнаружив незваных гостей на своем складе, Гэвен растерялся. Кого же звать на помощь — крысолова или экзорциста?",Russian,367936.0,Обитатель Сточных Канав,,Существо — Зомби Крыса,faf78a13-4585-53bc-8c96-3756ffd7a281
+171335,当这生物的肌腱抽动时，哈娜发现其它个体的肌肉颤动出现了混乱却一致的规律。 她不知道这代表的意义为何，但立即警告西赛让船保持安全距离。,Chinese Simplified,141469.0,肌腱裂片妖,所有裂片妖得+1/+1。,生物～裂片妖,fc4efdf9-68e0-5e5d-af7d-6522aec8a570
+54422,"""Quando o Kami do Silêncio Absoluto passa, as paredes perdem seus segredos. Os pergaminhos perdem seus ensinamentos. As tapeçarias perdem sua beleza. Onde havia significado, há apenas silêncio"".
+— Sensei Hisoka",Portuguese (Brazil),86928.0,Pureza Silenciosa,Destrói o encantamento alvo.,Mágica Instantânea - Arcana,37817393-5a5a-5f05-a148-e0cfcd701930
+142472,Basri prosigue el legado de su diosa y difunde sus enseñanzas por todo el Multiverso.,Spanish,485849.0,Acólita de Basri,"Vínculo vital. (El daño hecho por esta criatura también hace que ganes esa misma cantidad de vidas.)
+Cuando la Acólita de Basri entre al campo de batalla, elige hasta otras dos criaturas objetivo que controlas y pon un contador +1/+1 sobre cada una.",Criatura — Clérigo felino,0019b544-ed73-5c43-80d0-0826d38d709c
+86324,,Portuguese (Brazil),,Bêncão Angelical,,,0c1cf88e-67ca-516a-b59e-8a45585741f0
+193479,,Chinese Simplified,410334.0,怪诞树木,"结附于地
+当怪诞树木进战场时，探查。（将一个无色线索衍生神器放进战场，且其具有「{2}，牺牲此神器：抓一张牌。」）
+所结附的地具有「{T}：加两点任意颜色的单色法术力到你的法术力池中。」",结界～灵气,0ef495aa-3817-5e3c-a63a-c3c7439575da
+222071,,German,435706.0,Magisches Fernrohr,"Sowie das Magische Fernrohr ins Spiel kommt, schaue dir die Karten auf der Hand eines Gegners an und bestimme dann einen beliebigen Kartennamen.
+Aktivierte Fähigkeiten von Quellen mit dem bestimmten Namen können nicht aktiviert werden, außer es sind Manaf",Artefakt,3438d2d9-4e87-573a-bc3f-28e703fe47ee
+90878,"« Dansez, et apportez l'annelure C'est le cordon ombilical qui nous relie à Gaia et nous engraisse avec les trésors de la terre. »",French,145641.0,Sacres de l'abondance,"Au début de l'étape de pioche de chaque joueur, ce joueur pioche une carte.
+Chaque joueur peut jouer un terrain supplémentaire pendant chacun de ses tours.",Enchantement,d6b0363a-4129-5cc5-a2af-433bf03bc973
+67930,「剣士らよ、俺に続け！我らの射手や魔道士を守るために、相手の戦列と交戦に入る。この任務に失敗は許されん！」,Japanese,386413.0,歴戦の歩兵,{T}：攻撃クリーチャー１体を対象とする。それはターン終了時まで＋１/＋１の修整を受ける。,クリーチャー — 人間・兵士,983bbcb6-3f58-592f-8fa3-cff4c69df841
+176603,彼女の冷たい嘆き声は通りや軒先に響き渡り、不運な者を見つけてはその血を凍らせる。,Japanese,112659.0,叫び回るバンシー,"飛行
+叫び回るバンシーが場に出たとき、クリーチャー１体を対象とする。それはターン終了時まで－２/－２の修整を受ける。",クリーチャー — スピリット,b33f22d5-f922-582c-ac8d-f9f788a8723e
+118570,,German,387308.0,Schlächter der Horde,"Fliegend
+Opfere eine andere Kreatur: Der Schlächter der Horde erhält bis zum Ende des Zuges entweder Wachsamkeit, Lebensverknüpfung oder Eile (du entscheidest).",Kreatur — Dämon,733231e4-96f4-5fe3-badc-19c8190423ec
+4595,,French,,Convulsion cérébrale,,,66a85f82-ac1f-520f-b052-6a1360b2423c
+86244,I suoi piccoletti portano gioia a coloro che sono realmente depravati.,Italian,181520.0,Spaventamegera,"{1}, Sacrifica uno Spaventapasseri: Pesca una carta.
+{4}, {T}: Rimetti in gioco una carta creatura artefatto bersaglio dal tuo cimitero.",Creatura Artefatto — Spaventapasseri,4696cb7b-484d-5035-afba-9829d160cba8
+22689,「これは霊気や発明だけの問題ではない。テゼレットの策謀を阻止するのだ。」 ――黄金のたてがみのアジャニ,Japanese,425753.0,鼓舞する咆哮,あなたがコントロールする各クリーチャーの上に＋１/＋１カウンターをそれぞれ１個置く。,ソーサリー,2bbd85a2-ab7e-5bb4-97f7-991b44d8ec2d
+213715,,Portuguese (Brazil),,Vigília de Abutres,,,2775346b-ea42-5667-a281-9e444eb20a98
+138655,,Japanese,448786.0,ヴァレロンの有印剣,"装備しているクリーチャーは＋２/＋０の修整を受け、警戒を持ち、それの他のタイプに加えて騎士でもある。
+装備しているクリーチャーが攻撃するたび、警戒を持つ白の２/２の騎士・クリーチャー・トークンを１体攻撃している状態で生成する。
+装備{3}",アーティファクト — 装備品,07eee774-c636-56e3-8f85-b9867a96517f
+121435,Entre los boggarts hay una única ley: todos los nuevos tesoros y experiencias deben ser compartidos. Aquellos que atesoran sus dones cometen el único pecado realmente imperdonable.,Spanish,156632.0,Boggart exiliado,"Cuando el Boggart exiliado vaya a un cementerio desde el juego, descarta una carta.",Criatura — Bribón trasgo,db70e6d9-f309-57bf-87e0-cbab571be038
+161393,"Was ohne Wurzeln wächst, kann nicht entwurzelt werden. —Lehre der Nantuko",German,175963.0,Nantuko-Lehrmeister,"{2}{G}, {T}: Eine Kreatur deiner Wahl erhält +X/+X bis zum Ende des Zuges, wobei X die Stärke dieser Kreatur ist.","Kreatur — Insekt, Druide",4245e4e3-60d4-574a-a8ac-6b0633ead32b
+104909,復仇這條道路必將獨自前行。,Chinese Traditional,482250.0,以獸為兵,{2}，犧牲一個生物：以獸為兵對任意一個目標造成2點傷害。,結界,377f94bd-0dd7-5c2c-a2e9-026e34168125
+85216,「如果有一个溜进了你的烟囱，就得找条够长的灯芯与整桶的燃料才能把他赶出来。」 ～大精灵亥迪,Chinese Simplified,180851.0,煤烟小恶魔,"飞行
+每当任一牌手使用一个非黑色咒语时，该牌手失去1点生命。",生物～小恶魔,8802f614-decd-542e-a829-c6ef1c7ae6fe
+125115,"«— Уф, чуть было ни пропала! — воскликнула Алиса, немало испуганная резкой переменой, но очень обрадованная тем, что уцелела».
+— Льюис Кэрролл, Приключения Алисы в стране чудес",Russian,225466.0,Уменьшение,Целевое существо становится 1/1 до конца хода.,Мгновенное заклинание,c44db315-feb5-5d80-a603-830228051222
+118768,最威猛的巨兽骑士引领进攻，冲破无数长矛和坚固路障，就好像它们是纸糊丝制的。,Chinese Simplified,386866.0,玛尔都驯骑师,每当玛尔都驯骑师攻击时，目标生物本回合不能进行阻挡。,生物～半兽人／战士,81645c5f-c3c9-52b9-993d-ac7629fe612d
+53452,"Lo que algunos ven como ""distracción"" es en realidad ""comprensión de lo incomprensible"".",Spanish,483351.0,Quimista mercurial,"{U}, {T}: Roba dos cartas.
+{R}, {T}, descartar una carta: El Quimista mercurial hace una cantidad de daño a la criatura objetivo igual al coste de maná convertido de la carta descartada.",Criatura — Hechicero humano,9ac2b9b5-395f-56bd-92b6-f2cf6a54b4d4
+198475,멜레티스에서 가장 총명한 자들은 마법과 철학으로 저명한 학교인 데카티아의 스승들 밑에서 공부한다.,Korean,477824.0,정예 지도관,"정예 지도관이 전장에 들어올 때, 카드 한 장을 뽑은 후, 카드 한 장을 버린다.",생물 — 인간 마법사,ed54f11c-cdae-5c26-ae32-06dda743f23a
+146001,卡恩的造物已成了他的主宰。,Chinese Simplified,241322.0,感知染污,"结附于生物
+你操控所结附的生物。
+所结附的生物具有侵染异能。 （它会以-1/-1指示物的方式对生物造成伤害，并以中毒指示物的方式对牌手造成伤害。）",结界～灵气,d227b963-34b4-5e8d-ad5b-99c619636704
+206403,"«Ой ой ой, бо-бо туточки, Ой ой ой, чтой-то рядышком, Надо бамц и умц, и бо-бо пройдет», песнь Троллей",Russian,131847.0,Узденский Тролль,{R}: Регенерировать Узденского Тролля.,Существо — - Тролль,209558c1-aaec-500c-8b56-ef8501a9fd95
+87998,,Italian,,L'Alveare,,,4b55478c-f41b-514f-9937-a785341d60b7
+55544,"我らの足元の塵もかつては頑強たる文明なり。我々も未来の世代のために道を与えんか。
+――金之尾師範",Japanese,86460.0,蟲の饗宴,土地１つを対象とし、それを破壊する。それが伝説の土地である場合、それのコントローラーは他の土地を１つ生け贄に捧げる。,ソーサリー — 秘儀,116530b5-f830-5141-9f11-23eaa6ac3c46
+107870,,Spanish,,Lava Abrasadora,,,3f245e3d-b773-52e3-9910-4247079ae02e
+169536,,Italian,,Ricupero,,,dcf7f3c0-9049-528b-bc94-5e6dffcfbcad
+160082,I giovani nomadi aspirano a due ruoli nella tribù: quella del sacerdote e quella del guerriero. Il loro sogno segreto è di diventare entrambi.,Italian,176605.0,Zelota Mistico,Soglia - Lo Zelota Mistico prende +1/+1 e ha volare (hai soglia fintanto che ci sono almeno sette carte nel tuo cimitero).,Creatura — Mistico Nomade,d0eafb42-228f-5aff-8e9b-060db88e6963
+73359,,Chinese Simplified,445355.0,眨眼即逝,"增幅{1}{U}（你施放此咒语时可以额外支付{1}{U}。）
+将目标非地永久物移回其拥有者手上。如果此咒语已增幅，则抓一张牌。",瞬间,16241138-6d2a-52a1-8e04-2e76738c6bf7
+186317,골가리 곤충 중에는 수백 년을 살면서 끝없이 자라는 것들도 있다.,Korean,357500.0,죽은다리 거대곤충,"섭취 {4}{G}{G} ({4}{G}{G}, 당신의 무덤에서 이 카드를 추방한다: 생물 한 개를 목표로 정한다. 이 카드의 공격력만큼의 +1/+1 카운터를 그 생물에 올려놓는다. 당신이 집중마법을 발동할 수 있는 시기에만 섭취 능력을 활성화할 수 있다.)",생물 — 곤충,03db94d3-2c73-50c6-81fb-14e497990dad
+171035,,Portuguese (Brazil),,Ídolo Quimérico,,,ae0be565-65fb-5d6e-93f5-485bcbea35ce
+12748,,Japanese,,深淵の狩人,,,6320df7d-8ffd-5f36-970f-68a188c2917f
+208629,,German,133115.0,Thelonischer Einsiedler,"Alle Saprolinge erhalten +1/+1.
+Morph {3}{G}{G} (Du kannst diese Karte verdeckt für {3} als eine 2/2 Kreatur spielen. Decke sie zu einem beliebigen Zeitpunkt für ihre Morph-Kosten auf.)
+Wenn der Thelonische Einsiedler aufgedeckt wird, bringe vier 1/1 grün","Kreatur — Elf, Schamane",989491ed-7968-57b9-9af3-c770484b89f9
+152031,伤害他们者很快就会学到教训。,Chinese Simplified,398027.0,布莱雅各天鹅,"飞行
+如果某来源将对布莱雅各天鹅造成伤害，则防止该伤害。该来源的操控者抓若干牌，其数量等同于以此法所防止的伤害。",生物～鸟 ／精怪,57933a16-5019-5e79-8c74-a278082feba2
+26939,"Ab und zu, wenn sie gerade mal nicht von Lava verbrannt, von Steinlawinen begraben oder von Drachen verschlungen werden, erleben Goblins auch einmal Augenblicke des Ruhms in der Schlacht.",German,187636.0,Goblin-Todeskämpfer,Verursacht Trampelschaden,"Kreatur — Goblin, Krieger",fea4f333-e0ba-50f8-aac0-428e5211ff1a
+69296,,French,369214.0,"Ruric Thar, l'insoumis","Vigilance, portée
+Ruric Thar, l'insoumis attaque à chaque tour si possible.
+À chaque fois qu'un joueur lance un sort non-créature, Ruric Thar inflige 6 blessures à ce joueur.",Créature légendaire : ogre et guerrier,4e92b500-0869-5cbc-b699-fc193feb9c22
+40735,只有欧瑞克长者才通晓的咒语大量失传；但由于战争的刺激，下一代发展出更加强大的术法。,Chinese Simplified,390065.0,真实信念,由你操控的生物具有连击与系命异能。,结界,29946c53-8df7-5e30-8071-300e23cfe184
+45316,,French,421857.0,Défiance du clan,"Choisissez l'un ou plus —
+• La Défiance du clan inflige X blessures à une créature avec le vol ciblée.
+• La Défiance du clan inflige X blessures à une créature sans le vol ciblée.
+• La Défiance du clan inflige X blessures à un joueur ciblé.",Rituel,4a148649-817b-55f0-9edc-9e83beb7f174
+124829,,Chinese Traditional,225771.0,騎士模範,"先攻 （此生物會比不具先攻異能的生物提前造成戰鬥傷害。）
+由你操控的其他騎士生物得+1/+1且不會毀壞。 （致命傷害以及註明「消滅」的效應都不會將它們消滅。）",生物～人類／騎士,80d75282-1408-5037-8b67-12f7c237905e
+185019,"Contiene un susurro de Iona: ""Resiste"".",Spanish,217064.0,Frasco corazón de ángel,"Siempre que recibas daño, puedes poner esa misma cantidad de contadores de carga sobre el Frasco corazón de ángel.
+{2}, {T}, remover cuatro contadores de carga del Frasco corazón de ángel: Gana 2 vidas y roba una carta.",Artefacto,6e19885e-a466-5c76-bf49-ee333cafcfbc
+222173,Les falaises résonnent et les branches tremblent quand retentit le rugissement de la vie.,French,436015.0,Mont enraciné,"Le Mont enraciné arrive sur le champ de bataille engagé à moins que vous ne contrôliez une montagne ou une forêt.
+{T} : Ajoutez {R} ou {G} à votre réserve.",Terrain,a31b60ce-aa8e-573b-847f-ffde6e50df54
+182060,"「对于飞行生物而言，没有双眼视觉多少会有点不便，但这个缺点能靠回声定位来弥补。」
+～析米克研究纪录",Chinese Simplified,459627.0,空行造妖,"飞行
+{2}{G}{U}：演化1。（如果此生物上没有+1/+1指示物，则在其上放置一个+1/+1指示物。）",生物 ～造妖／突变体,4ab1d468-b666-50cc-b255-359b6d7bc6b4
+20281,,German,98711.0,Shivanisches Riff,"{T}: Erhöhe deinen Manavorrat um {1}.
+{T}: Erhöhe deinen Manavorrat um {U} oder {R}. Das Shivanische Riff fügt dir 1 Schadenspunkt zu.",Land,1edcb8b5-6049-5546-a8c1-c73f6735e03a
+191151,"Der Geist ist dazu fähig, sich seine eigenen Monster zu erschaffen.",German,410762.0,Paranoider Sprengelwächter,"Delirium — Der Paranoide Sprengelwächter erhält +1/+0 und hat Erstschlag, solange dein Friedhof vier oder mehr unterschiedlichen Kartentypen enthält.","Kreatur — Mensch, Soldat",d95a3cd9-1435-5369-af37-44584d831183
+113614,"""Nuestros antepasados una vez volaron así: despreocupados, sin necesitar nada excepto un nido tibio y un estómago lleno. Nuestro intelecto puede ser más agobio que bendición"". —Comandante Eesha",Spanish,170639.0,Halcón colasol,Vuela.,Criatura — Ave,46c195e8-e30c-54b1-8bb5-6765eabf8bc7
+60493,,French,498954.0,Commune des sans guilde,"La Commune des sans guilde arrive sur le champ de bataille engagée.
+Quand la Commune des sans guilde arrive sur le champ de bataille, renvoyez un terrain que vous contrôlez dans la main de son propriétaire.
+{T} : Ajoutez {C}{C}.",Terrain,26b6712d-7345-5472-b8e0-6c15088f79d2
+156719,,Italian,160123.0,Mox di Cromo,"Imprimere Quando la Mox di Cromo entra in gioco, puoi rimuovere dal gioco una carta non artefatto, non terra bersaglio presente nella tua mano (La carta rimossa viene impressa su questo artefatto.)
+{T}: Aggiungi alla tua riserva un mana di un qualsiasi co",Artefatto,3b84c096-d20b-54a2-b09e-959bb5ff5e94
+123839,"Jariad queimou tanto as pestanas, passando de pergaminho a pergaminho, que a ardência de sua busca incendiou seu laboratório.",Portuguese (Brazil),199185.0,Inquisição Ardente,Cada jogador compra três cards e descarta três cards aleatórios.,Feitiço,fee99076-d8da-53dc-a4c7-b261883305f3
+116020,,German,418537.0,Wuchernder Mechakoloss,"Verursacht Trampelschaden
+Wenn der Wuchernde Mechakoloss ins Spiel kommt, verteile vier +1/+1-Marken auf eine beliebige Anzahl an Kreaturen deiner Wahl, die du kontrollierst.",Artefaktkreatur — Konstrukt,026df6af-8896-560f-b0a5-156ea2a9a28d
+121111,Os sonhos dos gigantes são longos como o tempo e profundos como a terra. Por isso são estimados pelas fadinas caça-sonhos.,Portuguese (Brazil),156971.0,Soneca Pulverilhante,"Encantar criatura virada
+A criatura encantada não é desvirada durante a etapa de desvirar de seu controlador.",Encantamento — Aura,daafe653-0e32-544c-8796-10f08be61c10
+17965,,Japanese,99370.0,突撃ペガサス,"飛行 （このクリーチャーは飛行を持たないクリーチャーによってブロックされない。）
+先制攻撃 （このクリーチャーは先制攻撃を持たないクリーチャーよりも先に戦闘ダメージを与える。）",クリーチャー — ペガサス,c134fe6c-eac8-59d3-918a-5a97e0d28ee4
+128219,就是好玩。 他不需要别的理由。,Chinese Simplified,263028.0,疯狂莽夫,当疯狂莽夫进战场时，消灭目标神器。,生物～人类／战士,a02c4ee8-969f-5f46-a714-727aa535dab8
+54964,,Spanish,87142.0,Kami de la locura,"Vuela.
+Migración de almas 5 (Cuando esto vaya a un cementerio desde el juego, puedes regresar la carta de Espíritu objetivo con coste de maná convertido de 5 o menos de tu cementerio a tu mano.)",Criatura - Espíritu,49866d76-aa9d-51b4-b745-5e7d9bb0ee77
+38336,,Italian,94044.0,"Sakiko, Madre dell'Estate","Ogniqualvolta una creatura che controlli infligge danno da combattimento a un giocatore, aggiungi altrettanti {G} alla tua riserva di mana. Questo mana non provoca danni da eccesso di mana. Fino alla fine del turno, questo mana non si svuota dalla tua ris",Creatura Leggendaria - Sciamano Serpente,a9bd8c82-007c-51de-8228-1d885fb8d19e
+112146,선택이 보이는 것처럼 간단한 경우는 매우 드물다.,Korean,381547.0,다크라 신비주의자,"{U}, {T}: 각 플레이어는 자신의 서고 맨 위의 카드 한 장을 공개한다. 당신은 공개한 카드들을 소유자의 무덤에 넣을 수 있다. 그렇게 하지 않으면, 각 플레이어는 카드를 한 장씩 뽑는다.",생물 — 인어 마법사,b707ed88-dacb-5aae-b889-b4f817c18702
+44475,,Spanish,423141.0,Huellas del ciervo,"Siempre que robes una carta, puedes poner un contador de huella sobre las Huellas del ciervo.
+{2}{W}, remover cuatro contadores de huellas de las Huellas del ciervo: Crea una ficha de criatura Elemental blanca 4/4 con la habilidad de volar. Activa esta ha",Encantamiento tribal — Elemental,fb2a8164-b04b-570b-b325-6e48d4833104
+26689,Зачем довольствоваться обычной огромностью?,Russian,188849.0,Мощное Появление,"Каждый раз, когда существо с силой 5 или больше входит в игру под вашим контролем, вы можете положить на него два жетона +1/+1.",Чары,37e877fd-b36a-5a4c-81a5-6fd941ac925a
+85498,La ira justa templa un alma humilde.,Spanish,180707.0,Acuchillador hojas gemelas,"Debilitar. (Esta fuente hace daño a las criaturas en forma de contadores -1/-1.)
+{1}{G}: El Acuchillador hojas gemelas obtiene +2/+2 hasta el final del turno. Juega esta habilidad sólo una vez cada turno.",Criatura — Guerrero elfo,a4da26e1-a546-5d54-84fb-d2407ace0542
+209147,,French,,Réassortiment,,,7f2288a2-7217-5cfc-b04d-6d410cb8dea9
+105975,"""이 땅이 우리 것이 아니라는 건 그리 어렵지 않게 알아차릴 수 있지.""
+—둥지 관리인, 가비",Korean,481321.0,진화하는 야생지,"{T}, 진화하는 야생지를 희생한다: 당신의 서고에서 기본 대지 카드 한 장을 찾아, 탭된 채로 전장에 놓은 후, 당신의 서고를 섞는다.",대지,c818af25-ca69-596a-8902-1483205fd27d
+149308,虽然冰雪时代已经结束，其遗宝依旧沉睡于新阿基夫。,Chinese Simplified,466455.0,阿肯的星盘,"（{S}能以产自雪境永久物的一点法术力来支付。）
+当阿肯的星盘进战场时，抓一张牌。
+{1}，{T}：加一点任意颜色的法术力。",雪境神器,cdd2af65-c719-5ec1-8146-b0560b4b9979
+25841,"«Это настоящее святотатство принуждать исполина пахать. Я помолюсь о том, чтобы он помнил, кто хозяин этой земли». — Сайина, эльфийская целительница богов",Russian,188743.0,Впряженный Плугозверь,"Цикл {2} ({2}, сбросьте эту карту: возьмите карту.)",Существо — Зверь,842b9905-8c3b-570b-b67a-4217a8ac0fae
+126609,"«Почему ни одна беда не приходит одна?»
+— Гизульф, выживший участник экспедиции",Russian,225430.0,Трискелион,"Трискелион выходит на поле битвы с тремя жетонами +1/+1 на нем.
+Удалите один жетон +1/+1 с Трискелиона: Трискелион наносит 1 повреждение целевому существу или игроку.",Артефактное Существо — Конструкция,e3f675c9-4dad-520a-a92b-3019fd272076
+131753,,French,371681.0,Baleine colossale,"Traversée des îles (Cette créature ne peut pas être bloquée tant que le joueur défenseur contrôle au moins une île.)À chaque fois que la Baleine colossale attaque, vous pouvez exiler une créature ciblée que le joueur défenseur contrôle jusqu'à ce que la B",Créature : baleine,bb181d19-884a-5933-9126-9f32b6802a5c
+131472,"Una vez que un grifo centinela adopta un territorio como suyo, solo la muerte puede obligarlo a abandonar su puesto.",Spanish,373282.0,Grifo centinela,Vuela.Vigilancia. (Esta criatura no se gira al atacar.),Criatura — Grifo,21d3b92c-6f6c-56a2-bc5b-9659b22f0d79
+60055,暗黒の刻に、尽きせぬ炎によりて打ち出されたるもの。,Japanese,499621.0,天使の武装,"装備しているクリーチャーは＋２/＋２の修整を受け飛行を持ち、他の色やタイプに加えて白の天使でもある。
+装備{4}（{4}：あなたがコントロールしているクリーチャー１体を対象とする。これをそれにつける。装備はソーサリーとしてのみ行う。）",アーティファクト — 装備品,41fe3375-7a5f-5577-8d74-20b70bf358cb
+8223,,German,,Obsidian-Golem,,Artefaktkreatur,64bcff7d-96c5-5cb2-bde3-dd8adf39cc5d
+73187,"É o pégaso quem escolhe seu ginete, levando os dignos às nuvens e todos os outros ao chão.",Portuguese (Brazil),444800.0,Pégaso Veloz,"Voar
+Toda vez que Pégaso Veloz ataca, outra criatura atacante alvo ganha voar até o final do turno.",Criatura — Pégaso,884271cd-5fd1-5ed8-9645-1f5345793c6e
+18634,"""De todo lo que perdí, lo que más extraño es mi mente.""",Spanish,99922.0,Coerción,El oponente objetivo muestra su mano. Elige una carta de ahí. Ese jugador descarta esa carta.,Conjuro,239e1bb3-187d-586b-9de9-23d919c47c3c
+193649,收割永不停息。,Chinese Simplified,410351.0,镰手稻草人 // 夺来镰刀,当镰手稻草人死去时，将它在你的操控下移回战场且已转化。,神器生物～稻草人,1e379538-8581-5690-80a1-4ecf8b30946c
+25709,L'Ordre de l'Œil tourné vers le Ciel sert sans le savoir les plans d'une force maléfique en semant peur et méfiance partout sur Bant.,French,188478.0,Chevalier de l'Œil tourné vers le Ciel,{3}{G} : Le Chevalier de l'Œil tourné vers le ciel gagne +3/+3 jusqu'à la fin du tour. Ne jouez cette capacité qu'une seule fois par tour.,Créature : humain et chevalier,0e0b0712-9a36-5fe8-b751-02da8a00c454
+154598,,German,,Unterirdischer Hangar,"Der Unterirdische Hangar kommt getappt in Spiel.
+{T}: Lege eine Lager-Marke auf den Unterirdischen Hangar.
+{T}, entferne eine beliebige Anzahl an Lager-Marken: Erhöhe Deinen Manavorrat um ein schwarzes Mana für jede so entfernte Lager-Marke.",Land,ab421e7e-7e06-57cd-9138-27163b98a0a1
+25733,"Le calice était un don du sphinx Tameron, qui espérait que quiconque y boirait vivrait suffisamment longtemps pour décrypter la sagesse des sphinx.",French,188481.0,Calice de marbre,{T} : Vous gagnez 1 point de vie.,Artefact,ea409957-eaf7-5f77-aeed-d03fe0a08344
+114684,領事府の技師たちが安全な霊気収集手段を開発したが、改革派は常に注意深いというわけではない。,Japanese,419195.0,上天の貿易風,あなたがコントロールするパーマネント１つと、あなたがコントロールしていないパーマネント１つを対象とし、それらをオーナーの手札に戻す。,インスタント,3f20f026-afad-5796-bfe8-d8ba042d6f5e
+178737,"""프테로돈들은 그들의 하늘을 침범하는 것을 용서하지 않지. 심지어 구름마저도 허락을 받아야 해."" —태양 제국 궁수, 마휘즈",Korean,440902.0,태양볏 프테로돈,"비행
+당신이 다른 공룡을 조종하는 한 태양볏 프테로돈은 경계를 가진다.",생물 — 공룡,5c1b905d-d6fc-5efd-b3bb-79e7bf0d8a30
+56827,"""Quizá querían pertenecer al bando ganador para variar."" —Mátoc, lavamante",Spanish,260782.0,Insurrección,Endereza todas las criaturas y gana el control de ellas hasta el final del turno. Ganan la habilidad de prisa hasta el final del turno.,Conjuro,5e78af35-bc8a-5c8b-bed1-d406f55882d4
+182490,,Chinese Simplified,459670.0,首席凡妮法,{T}，牺牲另一个生物：从你的牌库中搜寻一张生物牌，且此牌之总法术力费用须为所牺牲之生物的总法术力费用加1，将之放进战场，然后将你的牌库洗牌。只可以于你能施放法术的时机下起动此异能。,传奇生物 ～妖精／流浆／法术师,9dab4d0a-75a4-50b1-a4cc-a307b7d054a9
+67768,「血には生命がある。生命には炎がある。炎には我らの主の栄光への道がある！」,Japanese,368579.0,スカースダグの信者,"{R}, {T}, クリーチャーを１体生け贄に捧げる：クリーチャー１体かプレイヤー１人を対象とする。スカースダグの信者はそれに２点のダメージを与える。",クリーチャー — 人間・シャーマン,f1b27730-d23c-5d9e-86ed-106cece1fa6b
+30410,"«Сангрит — это бьющееся сердце дракона. Поэтому неудивительно, что грудь многих глупцов разорвалась, пытаясь его удержать». — Сархан Воль",Russian,196091.0,Последствия Сангрита,"Зачаровать существо
+Зачарованное существо получает +3/-3.",Чары — Аура,9e09d571-eb38-5e44-b23d-46d817ea63be
+108603,"« Chacun d'entre vous deviendra mon serviteur. J'aurais aimé que vous puissiez vivre, et vous voir morts. » — Tsabo Tavoc, générale des Phyrexians.",French,185578.0,Zombie vodalian,Protection contre le vert,Créature : ondin et zombie,84417e9d-98e0-592e-aca5-b4dff3107db5
+57812,Un soberano justo es una bendición para su reino.,Spanish,498258.0,Corte de la gracia,"Cuando la Corte de la gracia entre al campo de batalla, te conviertes en el monarca.
+Al comienzo de tu mantenimiento, crea una ficha de criatura Espíritu blanca 1/1 con la habilidad de volar. Si eres el monarca, en vez de eso, crea una ficha de criatura Á",Encantamiento,09a62abf-030f-5190-b06c-b03e0498e354
+148044,「この完璧な体を、なぜ捨ててしまうんだ？」,Japanese,465313.0,墓変わり,"多相（このカードは常にすべてのクリーチャー・タイプである。）
+墓変わりが戦場に出たとき、あなたの墓地からクリーチャー・カード１枚を対象とする。あなたはそれをあなたの手札に戻してもよい。",クリーチャー — 多相の戦士,f14d46ff-58c5-5b31-9471-fa1c1be65e50
+172820,"« C'est fini, tu ne sacrifieras plus de mortels dragons pour satisfaire ton éternelle faim.» — Darigaaz, à Riss.",French,185209.0,Insolence,"À chaque fois que la créature enchantée devient engagée, l'Insolence inflige 2 blessures au contrôleur de la créature.",Enchanter : créature,a0136e48-0c39-54e6-b647-bb84eccc68e0
+69979,Les instruments de torture inventés par les Rakdos sont uniques dans le sens où ils leur permettent de « souffrir » en même temps que leurs victimes.,French,122788.0,Lien d'angoisse,"En tant que coût supplémentaire pour jouer le Lien d'angoisse, payez X points de vie.
+Chaque autre joueur perd X points de vie.",Rituel,c6fa7a15-ab2c-57fc-b23e-b4b52c733c34
+159312,,Spanish,248462.0,Vaina de nacimiento,"({G/P} puede pagarse con {G} o con 2 vidas.)
+{1}{G/P}, {T}, sacrificar una criatura: Busca en tu biblioteca una carta de criatura con coste de maná convertido igual a 1 más el coste de maná convertido de la criatura sacrificada, pon esa carta en el campo ",Artefacto,d0bcc0c4-1735-58d6-8645-900bc9ae3a63
+106355,"식물 야수 형상, 비오란테",Korean,482463.0,"죽음의 정점, 네스로이","돌연변이화 {4}{G/W}{B}{B}
+치명타, 생명연결
+이 생물이 돌연변이화할 때마다, 당신의 무덤에 있는 생물 카드들을 총 공격력이 10 이하가 되도록 원하는 수만큼 목표로 정한다. 그 카드들을 전장으로 되돌린다.",전설적 생물 — 고양이 나이트메어 야수,6f8ddb82-805d-573a-beca-5d8f369c8108
+158890,"« Tu sers Phyrexia. Tes fragments le serviront mieux autre part. » —Azax-Azog, thane démon",French,247890.0,Dislocation,"({B/P} peut être payé au choix avec {B} ou 2 points de vie.)
+La créature ciblée gagne -5/-5 jusqu'à la fin du tour.",Éphémère,26db94e4-32a5-5f8d-8347-179ac7348575
+103359,,Portuguese (Brazil),,Golem Soldeviano,,,c27e8144-7edb-58e6-a219-d3472f15b116
+152728,,French,,Témoin sincère,,,f17a0ae5-41dc-56e6-97c3-e2608287b539
+151017,,Spanish,,Maro,,,d9cea628-64aa-556b-ae31-3c2dfa90c01a
+77588,"""Si insinua nelle più piccole fenditure della montagna, riemergendo libero e integro. Non esistono luoghi fuori dalla sua portata. Cosa potrebbe ostacolare l'aria stessa?"" —Chanyi, monaco Ojutai",Italian,396056.0,Elementale dell'Ascendenza,Volare,Creatura — Elementale,957c93f1-b13f-5319-a5c6-0fda7db0ad50
+141138,,Russian,469192.0,Покров Лета,"Возьмите карту, если оппонент разыграл синее или черное заклинание в этом ходу. Заклинания под вашим контролем не могут быть отменены в этом ходу. Вы и перманенты под вашим контролем получаете Порчеустойчивость от синего и от черного до конца хода. (Вы и ",Мгновенное заклинание,cac60691-1936-55c1-a907-0fd3ef048fa9
+183177,,Korean,458952.0,조화의 광장,"조화의 광장이 전장에 들어올 때, 당신이 관문을 두 개 이상 조종한다면, 당신은 생명 3점을 얻는다.
+{T}: {C}를 추가한다.
+{T}: 당신이 조종하는 관문이 생산할 수 있는 유형의 마나 한 개를 추가한다.",대지,554c74b1-91c2-581b-a7b8-799e91bf47e9
+51091,«Слова лгут. Люди лгут. Земля же говорит правду».,Russian,472831.0,Гармония,Возьмите три карты.,Волшебство,85201978-b068-5c7e-a633-302960f87c8a
+222931,,Japanese,203890.0,バーラ・ゲドの盗賊,バーラ・ゲドの盗賊か他の同盟者が１体あなたのコントロール下で戦場に出るたび、プレイヤー１人を対象とする。そのプレイヤーは自分の手札のカードを、あなたがコントロールする同盟者の総数に等しい枚数公開する。 あなたはそのうちの１枚を選ぶ。 そのプレイヤーはそのカードを捨てる。,クリーチャー — 人間・ならず者・同盟者,eca011d2-7116-5ff5-94b3-46bd3591530c
+89844,A benção traz proteção ao abençoado e leveza à pedra.,Portuguese (Brazil),144183.0,Presente de Granito,"Lampejo (Você poderá jogar esta mágica a qualquer momento em que puder jogar uma mágica instantânea.)
+ Encantar Criatura
+ A criatura encantada recebe +0/+2.",Encantamento — Aura,969794bb-95b2-57c3-95a0-a0dddad288f6
+96015,,Italian,454010.0,Espansione // Esplosività,Copia una magia istantaneo o stregoneria bersaglio con costo di mana convertito pari o inferiore a 4. Puoi scegliere nuovi bersagli per la copia.,Istantaneo,f2f6904a-e7f7-524c-9077-feab5f2e4577
+163613,かつて知識の中心であった海門だが、今では失われたものの思い出でしかない。,Japanese,408803.0,海門の残骸,"{T}：あなたのマナ・プールに{C}を加える。（{C}は無色マナを表す。）
+{2}{C}, {T}：カードを１枚引く。この能力はあなたの手札にカードがないときにのみ起動できる。",土地,5b34a47a-af85-5ebb-9f9a-e253ef389863
+150738,,Japanese,,ボガーダンの鎚,,,cd91a286-01b6-5945-b61b-24829496ee58
+189222,"L'Aurore avait transformé les cabotins Nibb et Gyik en maraudeurs sauvages. Cependant, ils n'étaient toujours pas très doués de leurs mains.",French,173358.0,Incendiaires boggarts,"Traversée des plaines
+{2}{R}, sacrifiez les Incendiaires boggarts : Détruisez l'épouvantail ciblé ou la plaine ciblée.",Créature : gobelin et gredin,84037f69-a0bf-541e-a889-11400ee419f5
+122119,"""Depois que Titia tirou a ferrugem de seus olhos, descobriu algo maravilhoso: o fogo havia transformado a cabra em algo com um cheiro apetitoso."" — Um conto da Titia Larva",Portuguese (Brazil),157124.0,Piropiche,Piropiche causa 2 pontos de dano à criatura ou ao jogador alvo.,Mágica Instantânea Tribal — Goblin,4fbef074-c393-53f9-8647-15284ceee46b
+139208,,Russian,468999.0,Ангельский Дар,"Зачаровать существо
+Когда Ангельский Дар выходит на поле битвы, возьмите карту.
+Зачарованное существо имеет Полет.",Чары — Аура,b6645784-7dc1-568a-b039-628d2da0d97d
+215314,"「就连神明也得屈膝听令。」
+～尼可波拉斯",Chinese Simplified,463348.0,终谋始动,"此咒语不能被反击。
+抓两张牌，然后囤兵X，X为你的手牌数量。（在一个由你操控的军队上放置X个+1/+1指示物。如果你未操控军队，则先派出一个0/0黑色灵俑／军队衍生物。）",瞬间,6be49a63-db65-5954-a5da-68bc29ede7e5
+66338,,Italian,,Cicatrici del Veterano,,,d77bacbe-6859-5eb7-9864-2bd9e96b42ab
+186502,"„Indem sie die ganze Welt mit der Stadt überbauten, nahmen sie sich selbst jegliche Fluchtmöglichkeit.""",German,355875.0,Wilde Bändigerin,"Immer wenn die Wilde Bändigerin angreift, erhält jede andere Kreatur, die du kontrollierst, +X/+X bis zum Ende des Zuges, wobei X gleich der Stärke der Wilden Bändigerin ist.","Kreatur — Mensch, Schamane",a7df1656-dff2-532a-89ab-a53fa444ede6
+64466,闪晶的尖刺使这精灵变得更强壮，但并未让他变得更聪明。,Chinese Simplified,192736.0,狂愤,"生物结界
+受此结界的生物得+2/+2且不能进行阻挡。",结界～灵气,ac5f2a3d-a266-5895-90bb-60a33aef5600
+199697,У Нессийского леса всегда есть защитники.,Russian,478454.0,Дар Силы,Целевое существо получает +3/+3 и Захват до конца хода.,Мгновенное заклинание,6c0b2969-16e4-5d29-b622-64c2165320cd
+111741,,French,,Pyrotechnie,,,07026f13-6640-5f36-b2ae-f72426b6bb13
+56477,"""Le has fallado a Gerrard; le has fallado al Legado; te has fallado a ti mismo; yo ya no puedo hacer nada más."" —Volrath, a Karn",Spanish,260711.0,Propaganda,Las criaturas no pueden atacarte a menos que su controlador pague {2} por cada criatura que controla que te está atacando.,Encantamiento,07e2fedc-9f47-5a4c-b2db-a96d849eefc1
+6049,,Japanese,,呪われた拷問台,,,4afaf6e0-73d8-5687-be18-8895cc132af8
+212606,,German,,Schwefelige Dämpfe,"Immer wenn ein roter Zauberspruch Schaden zufügt, fügt er 1 Schadenspunkt mehr zu.",Verzauberung,37eef8e7-c32e-536c-b217-83840bf80444
+174767,,Italian,,"Higure, il Vento Immobile",,,53e99791-fe46-5651-8f2c-2a773e267571
+162807,,Chinese Simplified,407792.0,强令奥札奇,"虚色（此牌没有颜色。）
+当你施放强令奥札奇时，你可以支付{1}{C}。若你如此作，则获得目标生物的操控权直到回合结束，重置该生物，且它获得敏捷异能直到回合结束。（{C}代表无色法术力。）
+敏捷",生物～奥札奇,8a49fac3-7e0c-5532-b03f-428a63251a13
+61996,"""Attraverso di me, la voce del Gran Maestro scuoterà questo mondo.""",Italian,503451.0,"Ishai, Dracofona Ojutai","Volare
+Ogniqualvolta un avversario lancia una magia, metti un segnalino +1/+1 su Ishai, Dracofona Ojutai.
+Partner (Puoi avere due comandanti se entrambi hanno partner.)",Creatura Leggendaria — Monaco Uccello,38380e04-8d4f-5f33-b86a-ab667e98949f
+125827,,Chinese Simplified,226122.0,独眼巨人角斗士,每当独眼巨人角斗士攻击时，你可以让它对目标由防御牌手操控的生物造成伤害，其数量等同于前者的力量。 若你如此作，则该生物对独眼巨人角斗士造成伤害，其数量等同于该生物的力量。,生物～独眼巨人／战士,ccb03d42-21bb-5cac-a673-6d9141129fdb
+216643,,French,461811.0,Bontu l'Éternelle-déesse,"Menace
+Quand Bontu l'Éternelle-déesse arrive sur le champ de bataille, sacrifiez n'importe quel nombre d'autres permanents, puis piochez autant de cartes.
+Quand Bontu l'Éternelle-déesse meurt ou est mise en exil depuis le champ de bataille, vous pouvez la",Créature légendaire : zombie et dieu,7877d2ca-9220-5e0d-840e-68c6b5975b52
+147625,"""해 봐, 꼭 해야겠다면.""",Korean,465525.0,부정의 힘,"당신의 턴이 아니라면, 당신은 이 주문의 마나 비용을 지불하는 대신 당신의 손에서 청색 카드 한 장을 추방할 수 있다.
+생물이 아닌 주문을 목표로 정한다. 그 주문을 무효화한다. 그 주문이 이런 식으로 무효화되면, 그 주문을 소유자의 무덤에 넣는 대신 추방한다.",순간마법,9e4849c5-fd8e-523b-829d-6445471867e2
+38145,"""Los ogros que no adoptaron la adoración de los oni fueron exiliados, malditos, forzados al ostracismo, esperando el día en que los oni volvieran por ellos.""
+—La historia de Kamigawa",Spanish,94516.0,Ogro recluso,"Siempre que un jugador juegue un hechizo, gira el Ogro recluso.",Criatura - Guerrero ogro,0d6f7756-6501-532b-8f2b-d61d40fee3af
+7340,,French,,Élémental de feu,,,03c06c2f-77af-59d1-86b5-0bf492f9a4e5
+43828,,French,406299.0,Dépression de jungle,"La Dépression de jungle arrive sur le champ de bataille engagée.Quand la Dépression de jungle arrive sur le champ de bataille, vous gagnez 1 point de vie.{T} : Ajoutez {B} ou {G} à votre réserve.",Terrain,35d2f74a-fc69-54e8-840c-dd200cdd97b2
+38823,,German,376921.0,"Uyo, Stille Prophetin","Fliegend{2}, bringe zwei Länder, die du kontrollierst, auf die Hand ihrer Besitzer zurück: Kopiere einen Spontanzauber oder eine Hexerei deiner Wahl. Du kannst neue Ziele für die Kopie bestimmen.","Legendäre Kreatur — Mondvolk, Zauberer",7b793548-82aa-56ef-9366-dd820b2e8447
+141600,只有在你放棄搜尋時，洞窟才會露出其間的秘密。,Chinese Traditional,469798.0,隱密洞窟,"{T}：加{C}。
+{1}，{T}，犧牲隱密洞窟：抽一張牌。只能於你操控五個或更多地時起動此異能。",地,b70c9550-362c-5fa0-a5c1-1da1128d76db
+162196,«Иди за мной. Постарайся не топтать. И не поддавайся желанию дать им пинка».,Russian,409219.0,Усмирительница Порождений,"Когорта — {T}, поверните неповернутого Союзника под вашим контролем: поверните целевое существо.",Существо — Человек Чародей Союзник,88763199-e109-5253-ac65-2e032826bc80
+124189,"""I centauri sono realmente liberi. Non saranno mai domati dalla tentazione né controllati dalla paura. Vivono in totale armonia, un'impresa non ancora realizzata dalla nostra gente."" —Ramal, saggio di Westgate",Italian,200474.0,Corsiera Centaura,,Creatura — Guerriero Centauro,a5cf3057-7e30-51ca-884c-7598b045e0eb
+166003,,Italian,288604.0,Mare di Mercurio,"Quando viaggi tra i piani fino al Mare di Mercurio o all'inizio del tuo mantenimento, profetizzare 4. (Per profetizzare 4, guarda le prime quattro carte del tuo grimorio, poi mettine un qualsiasi numero in fondo al tuo grimorio e le altre in cima in quals",Piano — Mirrodin,e7f950f6-3dd2-55f4-b6a5-f1b27d15d679
+202393,,Chinese Simplified,373759.0,倪勒娅的密使,"神授{5}{G}（如果你支付此牌的神授费用来施放它，则它便是具「结附于生物」的灵气咒语。如果它未结附于生物上，就会再度成为生物。）
+践踏
+所结附的生物得+3/+3且具有践踏异能。",结界生物～猫,0641c111-ef7e-5ab4-b8b1-48483a4f9f63
+129001,,German,331978.0,Ajani der Rudelrufer,"+1: Lege eine +1/+1-Marke auf bis zu eine Kreatur deiner Wahl.
+-3: Eine Kreatur deiner Wahl erhält Flugfähigkeit und Doppelschlag bis zum Ende des Zuges.
+-8: Bringe X 2/2 weiße Katze-Kreaturenspielsteine ins Spiel, wobei X gleich deiner Lebenspunktezahl i",Planeswalker — Ajani,73a51320-80f3-526b-86ec-35e116533b6e
+73858,,Russian,445136.0,"Казаров, Чистокровный Сенгир","Полет
+Каждый раз, когда существу под контролем оппонента наносятся повреждения, положите один жетон +1/+1 на Казарова, Чистокровного Сенгира.
+{3}{R}: Казаров наносит 2 повреждения целевому существу.",Легендарное Существо — Вампир,0ede6c77-0b09-5fc7-924a-d1ffb34ee0dc
+4197,"In das Tor zu jedem Kithkin-Marktflecken ist eine hinterhältige Falle eingebaut, um unerwünschte Besucher in eine Fallgrube stürzen zu lassen, aus der es kein Entkommen gibt.",German,490329.0,Mystisches Tor,"{T}: Erzeuge {C}.
+{W/U}, {T}: Erzeuge {W}{W}, {W}{U} oder {U}{U}.",Land,19deb0b2-2876-5afd-b32e-764bb83b5835
+64227,Hinter jedem Horizont stecken neue Chancen.,German,193142.0,Weltlicher Rat,"Domäne Betrachte die obersten X Karten deiner Bibliothek, wobei X gleich der Anzahl an Standardlandtypen unter den Ländern ist, die du kontrollierst. Nimm eine dieser Karten auf deine Hand und lege den Rest in beliebiger Reihenfolge unter deine Bibliothek",Spontanzauber,ecb0c495-0a0b-5fbc-a611-ab84ab6c13fa
+54199,在战时，净化仪式依旧有效；但现在是由神来决定要清理什么，而不再是由狐人决定。,Chinese Simplified,85205.0,净空,消灭所有结界。,法术～古咒,cbc25f97-1c2c-59e1-9067-9a2b8b6b9980
+180389,,Russian,441473.0,Арка Ораски,"Возвышение (Если под вашим контролем есть десять или больше перманентов, вы получаете благословение города до конца партии.)
+{T}: добавьте {C} в ваше хранилище маны.
+{5}, {T}: возьмите карту. Активируйте эту способность, только если у вас есть благословен",Земля,0b10bbf7-5ce1-5913-838c-67660bd87a0c
+93378,"Il décide non seulement si, mais aussi où et quand la foudre va frapper à nouveau.",French,117921.0,Chronarque d'Izzet,"Quand le Chronarque d'Izzet arrive en jeu, renvoyez la carte d'éphémère ou de rituel ciblée depuis votre cimetière dans votre main.",Créature : humain et sorcier,edc9a91c-7bef-5722-8793-1b78cf0769ad
+219827,"""A força do sol canta em nossos corações! Jamais tive tanto orgulho de meu lar e de meu povo."" — Huatli",Portuguese (Brazil),436976.0,Rugido de Convocação,As criaturas que você controla recebem +1/+1 até o final do turno. Desvire-as.,Mágica Instantânea,b596de8a-9c3c-5aae-a67b-f916dcc135d8
+41589,Sólo la mente de los eldrazi funciona de la retorcida forma que se requiere para abrir los edros y obtener el poder que hay dentro.,Spanish,391514.0,Edro piedra del sueño,"{T}: Agrega {3} a tu reserva de maná.
+{3}, {T}, sacrificar el Edro piedra del sueño: Roba tres cartas.",Artefacto,4bde0528-3779-506f-afe4-3010618f4743
+96641,Sa calcolare gli interessi fino a sei decimali anche nel bel mezzo di un duello all'ultimo sangue.,Italian,367083.0,Cavaliere dell'Impegno,"Cautela
+Estorsione (Ogniqualvolta lanci una magia, puoi pagare {W/B}. Se lo fai, ogni avversario perde 1 punto vita e tu guadagni altrettanti punti vita.)",Creatura — Cavaliere Umano,4b19bd55-06b7-53b1-91b1-2f571ff747aa
+27488,,Spanish,,Nobles brutos,,,a3aa07a1-553e-5b70-a6f1-a5257247524c
+216333,,Chinese Simplified,463484.0,薇薇安的方舟神弓,{X}，{T}，弃一张牌：检视你牌库顶的X张牌。你可以将其中一张总法术力费用等于或小于X的生物牌放进战场。将其余的牌以随机顺序置于你的牌库底。,传奇神器,93ef91a8-df9c-5705-b1f0-df3abe2e2b0d
+151471,,Portuguese (Brazil),,Totem Sorridente,,,577b32b0-9bd6-5e14-8ee2-4be20893ebf9
+8723,"Necrogen hat anregende Wirkung auf einige Emotionen in den Hirnen der Moriok: Hass, Aggression und vor allem Gier.",German,80940.0,Fleischbepfropfer,Wirf eine Artefaktkarte aus deiner Hand ab: Der Fleischbepfropfer erhält +2/+2 bis zum Ende des Zuges.,"Kreatur — Mensch, Krieger",1bb8d310-0fab-542d-b81b-811b826e47e8
+169035,,Japanese,,タラスの商人,,,0eb7db17-9d5e-5d7c-ba08-4159877ba814
+12296,,French,,Dragon de la perle,,,84042482-ccfb-5df0-8c71-10771306e836
+2426,Las batallas se ganan por los detalles.,Spanish,150437.0,Punzada,"Puedes girar o enderezar el artefacto, criatura o tierra objetivo.
+Roba una carta.",Instantáneo,7b259873-da0b-5e3c-982e-986bf2504820
+215365,,Chinese Traditional,463650.0,離群影法師達夫黎,"在每位對手的維持開始時，若該玩家的手牌為一張或更少，則離群影法師達夫黎對其造成2點傷害。
+−1：目標玩家棄一張牌。",傳奇鵬洛客 ～達夫黎,450bcf93-03fd-59f8-a8ed-1ac506f2786c
+63947,"„Der Vogel hatte die Form eines Mannes, war jedoch jeglicher Einzelheiten beraubt. Warum findet man in den Texten nichts darüber?"" —Belator von Esper",German,193107.0,Avior-Pionier,"Fliegend
+Domäne Die Widerstandskraft des Avior-Pioniers ist gleich der Anzahl an Standardlandtypen unter den Ländern, die du kontrollierst.","Kreatur — Vogel, Soldat",11b45ee3-86f5-592a-a427-21b2934d8d7a
+122290,"Obwohl sie alle Kreaturen beschützen, haben viele Baumhirten ein besonders großes Herz für die empfindsamen Kithkin.",German,154558.0,Wächter von Cloverdell,"Wenn der Wächter von Cloverdell ins Spiel kommt, bringe drei 1/1 weiße (Kithkin, Soldat)-Kreaturspielsteine ins Spiel.
+{G}, opfere einen Kithkin: Du erhältst 1 Lebenspunkt dazu.","Kreatur — Baumhirte, Schamane",e15bc5ce-e372-510d-87bf-79883c5fc1e9
+51257,,Japanese,472250.0,氷羽のエイヴン,"飛行
+変異{1}{G}{U}（あなたはこのカードを、{3}で２/２クリーチャーとして裏向きに唱えてもよい。これの変異コストで、いつでもこれを表向きにしてよい。）
+氷羽のエイヴンが表向きになったとき、他のクリーチャー１体を対象とする。あなたはそれをオーナーの手札に戻してもよい。",クリーチャー — 鳥・シャーマン,dceb6d2b-80eb-583a-8931-b10a03663082
+192760,稻草人最多只能警示「請速離」。,Chinese Traditional,410592.0,應激衝動,直到回合結束，目標生物得+2/+1且獲得踐踏異能。,瞬間,3dd6a6c8-e927-5e2e-a9ea-0b2b4fc5501d
+54270,"„Von euch ist noch keiner ein Samurai. Verteidigt euer Heim mit Ehre, sterbt für euren Zweck, und dann werdet ihr vielleicht dieses Titels würdig sein.""
+—General Takeno",German,85896.0,Unbeugsamer Wille,"Du kannst den Unbeugsamen Willen immer dann spielen, falls du auch einen Spontanzauber spielen könntest.
+Die verzauberte Kreatur erhält +1/+2.",Kreaturenverzauberung,af638154-c327-5cf3-93c6-27d2741b2f32
+22124,,Chinese Traditional,424164.0,秘藏備品,"反抗～在你的結束步驟開始時，若本回合中曾有由你操控的永久物離開戰場，則派出一個1/1無色自動機衍生神器生物。
+{1}，犧牲一個生物：占卜1。",結界,6cb2fe85-24ed-5d2e-817d-2d62431002a0
+38751,,Italian,377470.0,"Lu Xun, Scholar General","Cavalierato (Questa creatura non può essere bloccata tranne che da creature con cavalierato.)Ogniqualvolta Lu Xun, Scholar General infligge danno a un avversario, puoi pescare una carta.",Creatura Leggendaria — Soldato Umano,73680c45-a35e-5161-b30d-e423cede0872
+20061,すでに手から離されたにもかかわらず、それは今でも敵を掴んでいる。,Japanese,99226.0,ドラゴンの爪,いずれかのプレイヤーが赤の呪文をプレイするたび、あなたは１点のライフを得てもよい。,アーティファクト,17206311-c336-58b1-84ce-ca9b0de656e6
+50864,"""Questo mondo sarà governato dai suoi legittimi sovrani, non da questi ripugnanti usurpatori.""",Italian,471893.0,Dragoniere Reietto,"All'inizio del tuo mantenimento, se controlli sei o più terre, crea una pedina creatura Drago 5/5 rossa con volare.",Creatura — Sciamano Umano,2134983f-fef9-53cd-a342-963bb0076744
+161179,,French,176279.0,Missile dévastateur,"Le Missile dévastateur inflige 4 blessures au joueur ciblé.
+Flashback {9}{R} (Vous pouvez jouer cette carte depuis votre cimetière pour son coût de flashback. Retirez-la ensuite de la partie.)",Rituel,ec623ebf-5716-56b4-839e-654949f55167
+62860,,Japanese,502629.0,ベラドンナの収穫者,土地が１つ対戦相手のコントロール下で戦場に出るたび、そのプレイヤーは１点のライフを失う。ベラドンナの収穫者の上に＋１/＋１カウンターを１個置く。,クリーチャー — エルフ・シャーマン,32577336-fc50-5c2d-b86d-0d8abc257e5a
+88726,타르커에서 용은 거대한 폭풍에서 태어난다. 이 폭풍은 우진의 존재에 묶여있다.,Korean,393125.0,무시무시한 각성,"당신의 무덤에 있는 생물 카드를 목표로 정한다. 그 카드를 전장으로 되돌린다. 그 생물이 용이라면, 그 생물에 +1/+1 카운터 두 개를 올려놓는다.",집중마법,2de3a528-ff43-5617-96f6-726e92299569
+187990,,German,166008.0,Strandpatrouille,"Fliegend
+Inselumwandlung {2} ({2}, wirf diese Karte aus deiner Hand ab: Durchsuche deine Bibliothek nach einer Inselkarte, zeige diese Karte offen vor und nimm sie auf deine Hand. Mische danach deine Bibliothek.)","Kreatur — Vogel, Soldat",cac6f843-75c2-5065-897c-82b962e2cdbf
+38981,,Italian,377612.0,Tentazione dell'Immortalità,"Tentazione allettante — Rimetti sul campo di battaglia una carta creatura dal tuo cimitero. Ogni avversario può rimettere sul campo di battaglia una carta creatura dal proprio cimitero. Per ogni giocatore che lo fa, rimetti sul campo di battaglia una cart",Stregoneria,b9bae13c-1ee3-54ab-b67d-e2dcd1b2a146
+200917,« Les meilleures leçons ne sont pas celles que j'enseigne. Ce sont celles que les élèves tirent de leur propre expérience. »,French,374595.0,Doyen du clan Lagonna,"Quand le Doyen du clan Lagonna arrive sur le champ de bataille, si vous contrôlez un enchantement, vous gagnez 3 points de vie.",Créature : centaure et conseiller,f5c5872a-1a4c-57f6-afac-c9582e8a6ff5
+14108,,Spanish,,Circulo de protección: Negro,,,e4aff119-2578-5b1b-92c1-ab83bfc9bcef
+125716,"「月の下に生まれし第二の児は、誘惑によろめき、心中の闇に力を求めるであろう。」
+――星辰党写本",Japanese,226409.0,邪悪なる力,"エンチャント（クリーチャー）
+エンチャントされているクリーチャーは＋２/＋１の修整を受ける。",エンチャント — オーラ,5107689d-417b-5eab-bd26-6b5fb370eb6a
+77465,,German,395446.0,Entweiherin der Toten,"Ausschlachten (Wenn diese Kreatur ins Spiel kommt, kannst du eine Kreatur opfern.)
+Wenn die Entweiherin der Toten eine Kreatur ausschlachtet, bringe alle Kreaturen, die deine Gegner kontrollieren und deren Widerstandskraft niedriger ist als die Widerstand","Kreatur — Naga, Zauberer",551df7ec-f2ad-54e7-82f0-a1454e80c9f3
+35388,Die Eldrazi löschen Leben nicht einfach aus … sie ersetzen es.,German,402989.0,Diener der Leere,"Fahl (Diese Karte hat keine Farbe.){1}{G}, lege eine Karte, die ein Gegner besitzt, aus dem Exil auf den Friedhof dieses Spielers: Bringe einen 1/1 farblosen Eldrazi-Brut-Kreaturenspielstein ins Spiel. Er hat „Opfere diese Kreatur: Erhöhe deinen Manavorra","Kreatur — Eldrazi, Verwerter",59ac3c52-803d-561b-975a-231ffd06f3ab
+136163,"« Là-haut, la vie est simple. Adopte la voie de la montagne et elle te récompensera. Combat-la et elle te détruira. » —Kezim, pyromancien sybarite",French,384305.0,Frappe sismique,La Frappe sismique inflige à la créature ciblée un nombre de blessures égal au nombre de montagnes que vous contrôlez.,Éphémère,65c48806-83ee-5479-8096-2875dc3fa207
+28592,"D'un seul geste, elle peut rendre obsolète des milliers d'années de cartes marines.",French,179113.0,Shamane des brisants,{T}: Le type du terrain ciblé devient le type de terrain de base de votre choix jusqu'à la fin du tour.,Créature : ondin,3470dcab-0237-51f8-b58d-e66f071f17fe
+103593,"Fuori dalle mura di Drannith, dove i danni collaterali non sono un problema, le Giubbe Ramate sono libere di usare metodi più potenti.",Italian,480565.0,Freccia Divina,La Freccia Divina infligge 4 danni a una creatura attaccante o bloccante bersaglio.,Istantaneo,d1af5b4e-78d3-576d-af87-ab17648ea361
+78027,,French,395799.0,Avemain rapace,"Vol
+Exploitation (Quand cette créature arrive sur le champ de bataille, vous pouvez sacrifier une créature.)
+Quand l'Avemain rapace exploite une créature, vous piochez deux cartes et vous perdez 2 points de vie.",Créature : oiseau et shamane,d057cdee-e74f-5d30-90ed-98a1e1243f38
+29881,A profusão de mana puro na qual os fragmentos mergulharam trouxe uma sensação de unidade até mesmo à cadeia alimentar selvagem de Jund.,Portuguese (Brazil),196605.0,Pastor Micótico,"Toda vez que Pastor Micótico ou outra criatura que você controla com poder maior ou igual a 5 for colocado no cemitério vindo do jogo, você pode ganhar 5 pontos de vida.",Criatura — Fungo,05a2a90a-085d-5d11-8c0f-f1fa52e9a695
+20990,"""이 디자인의 약점은 반복적이고 강력한 타격에 버티지 못하는 것이다.""",Korean,424971.0,해체,"마법물체나 부여마법을 목표로 정한다. 그 목표를 파괴한다.
+봉기 — 당신이 조종한 지속물이 이 턴에 전장을 떠났다면, 당신은 생명 3점을 얻는다.",순간마법,89dc417b-c18b-5490-9448-e80426fb1827
+215989,,Chinese Traditional,463751.0,至善阿耶尼,"由你操控的生物具有警戒異能。
++1：你獲得3點生命。
+−2：在每個由你操控的生物上各放置一個+1/+1指示物，並在每個由你操控的其他鵬洛客上各放置一個忠誠指示物。",傳奇鵬洛客 ～阿耶尼,d52aebee-9ea7-5bf6-897f-e34c45e5edb2
+154676,"« La force prend des formes variées, mais si vous avez la force de l'âme, les autres suivront. »Galanda Tuquerelle",French,164265.0,Verdict de Tuquerelle,"Vous gagnez 10 points de vie. Ensuite, si vous avez plus de points de vie qu'un adversaire, mettez en jeu un jeton de créature 5/5 blanche Géant et Guerrier.",Rituel tribal : géant,87fd49d7-1291-5803-b2aa-f5f9e7851be2
+56662,,Spanish,260749.0,Protector de los nezumi,"Ofrenda de rata (Puedes lanzar esta carta en cualquier momento en que pudieras lanzar un instantáneo sacrificando una Rata y pagando la diferencia entre los costes de maná de esto y la Rata sacrificada. El coste de maná incluye el color.)
+Siempre que un p",Criatura legendaria — Espíritu,fb642680-f5fb-5477-84d7-338e4aa6e0c5
+13754,,French,,Diamant du charbon,,,0ddce71f-4e8a-5058-b746-33f977a99f18
+149883,,Spanish,,Sidar Jabari,,,86e6bd5e-5b30-5747-9b7a-2f9ba8d4bd74
+193874,,Italian,411694.0,Pista della Preda,"Mentre la Pista della Preda entra nel campo di battaglia, puoi rivelare una carta Montagna o Foresta dalla tua mano. Se non lo fai, la Pista della Preda entra nel campo di battaglia TAPpata.
+{T}: Aggiungi {R} o {G} alla tua riserva di mana.",Terra,0ec60fc3-dd1d-5b44-b3c6-9227c83ab72b
+213633,,Spanish,,Amuleto funerario,,,57f26343-1699-5b5e-a60d-b85c5e7268d8
+38278,"""El caparazón se abre como la sonrisa de un loco,
+y el misterio se asoma.""
+—Pelaje-nevado, poeta kitsune",Spanish,94499.0,Hilador de vida,"{T}, Sacrificar tres Espíritus: Busca en tu biblioteca una carta de Espíritu legendario y ponla en juego. Luego baraja tu biblioteca.",Criatura - Espíritu,7c35c5f7-9b55-5d53-a7f5-dbdb679d204b
+152682,,Japanese,,チョー＝アリムの暴れ者,,,051d56e9-d7d3-53fd-95ac-d93cfd24c10e
+94708,,Portuguese (Brazil),454659.0,Corrente Direta,"Corrente Direta causa 2 pontos de dano a qualquer alvo.
+Recarregar (Você pode conjurar este card de seu cemitério descartando um card além de pagar seus outros custos. Depois, exile este card.)",Feitiço,ec48568e-d830-5226-b2e5-115b94253659
+140970,"「如果見到粗心妖精誤困蛛網，我們只能讓他聽天由命。切勿怪罪蜘蛛遵從本性。」
+～陶拉里亞昆蟲學家德林博汀",Chinese Traditional,469735.0,龐巨蜘蛛,延勢（此生物能阻擋具飛行異能的生物。）,生物 ～蜘蛛,82041177-5a26-584a-a882-cbb61c19357a
+125394,,Russian,225394.0,Черный Рыцарь,"Первый удар (Это существо наносит боевые повреждения раньше существ без Первого удара.)
+Защита от белого (Ни один белый объект не может блокировать это существо, делать его своей целью, наносить ему повреждения и зачаровывать его.)",Существо — Человек Рыцарь,804be284-c4a8-509f-bd0f-1201ae67b049
+202467,« Je croyais qu'il me tournait le dos ! » « Un centaure en a deux ! »,French,374598.0,Déferlement sauvage,La créature ciblée gagne +2/+2 jusqu'à la fin du tour. Dégagez cette créature.,Éphémère,59028d57-fe27-58dd-a33e-6de2d654584c
+219769,他在血禁仪式引致的兴奋状态下，抛弃了所有领航工具，单靠信念驾驶舰船靠岸。,Chinese Simplified,437867.0,暮影宗徒马仁费恩,每当一个或数个由你操控且非衍生物的吸血鬼攻击时，派出一个1/1白色，具系命异能的吸血鬼衍生生物。,传奇生物 ～吸血鬼／僧侣,2dcd3003-17c8-5ae2-b033-5ad923f64f40
+210108,,Chinese Traditional,394125.0,無形滋養,顯化你的牌庫頂牌，然後在其上放置一個+1/+1指示物。（顯化某張牌的流程是，將該牌面朝下地放進戰場，當成2/2生物。如果該牌是生物牌，則可隨時支付其魔法力費用使其翻回正面。）,巫術,2d8b6a22-d59c-5cbc-bd84-82c2be5a94a0
+22683,,Chinese Simplified,425702.0,英勇卫士阿耶尼,"+2：在至多一个目标生物上放置两个+1/+1指示物。
++1：从你的牌库顶开始展示牌，直到展示出一张生物牌为止。将该牌置于你手上，并将其余的牌以随机顺序置于你的牌库底。
+−11：在目标生物上放置X个+1/+1指示物，X为你的总生命。该生物获得践踏异能直到回合结束。",鹏洛客～阿耶尼,4a254341-f3dc-51e0-860f-b8f66eb55431
+87994,,German,,Urzas Sonnenbrille,Weißes Mana in Deinem Manavorrat kannst Du nach Belieben entweder als weißes oder rotes Mana verwenden.,Artefakt,ffa18105-36b4-5bb2-94d6-4a5e2d588b32
+177471,"Andere Gilden verlangen Maut von Reisenden, die ihr Gebiet durchqueren, nur das Haus Dimir nicht. Sie holen sich ihren Anteil im Geheimen, immer eine Münze pro Beutel.",German,111649.0,Dimir-Beutelschneider,"Immer wenn der Dimir-Beutelschneider einem Spieler Kampfschaden zufügt, wirft dieser Spieler eine Karte aus seiner Hand ab und du ziehst eine Karte.",Kreatur — Geist,fc519b02-d387-58ef-9c50-4c32685e920c
+44902,,Spanish,423202.0,Engendro tirano,"Vuela, arrolla.
+Siempre que el Engendro tirano haga daño de combate a un jugador, gana el control de todos los artefactos que controla ese jugador.
+Al comienzo de tu mantenimiento, si controlas veinte o más artefactos, ganas el juego.",Criatura — Dragón,01566e31-570d-562b-97e0-201e8d6de2b0
+3631,,Japanese,490851.0,テラストドン,テラストドンが戦場に出たとき、クリーチャーでないパーマネント最大３つを対象とする。あなたはそれらを破壊してもよい。これにより墓地に置かれたパーマネント１つにつき、それのコントローラーは緑の３/３の象・クリーチャー・トークンを１体生成する。,クリーチャー — 象,692a1ec9-9d61-5265-b83a-7fad214a3df1
+106262,"King César, gardien ancestral",French,482412.0,Ligre maître-chasseur,"Mutation {2}{W}
+À chaque fois que cette créature subit une mutation, les autres créatures que vous contrôlez gagnent +X/+X jusqu'à la fin du tour, X étant le nombre de mutations subies par cette créature.",Créature : chat,9648c4a5-4e32-53d3-8332-95e8cdf2d69b
+66624,,Japanese,227453.0,遍歴のカゲロウ獣,"飛行
+待機４―{1}{U} （これをあなたの手札から唱えるのではなく、{1}{U}を支払って時間カウンターを4個置いた状態で追放してよい。 あなたのアップキープの開始時に、時間カウンターを１個取り除く。 最後の１個を取り除いたとき、あなたはそれをマナ・コストを支払わずに唱える。）",クリーチャー — イリュージョン,42366536-cb4d-501c-b818-1e5b685c7b37
+127137,"""Durante muito tempo, os amphin construíram secretamente sua sociedade. Enquanto os habitantes da superfície brigavam por fronteiras ordinárias, eles se expandiam pacientemente, construindo suas cavernas-templo de amonite. Atualmente, os sacerdotes amphin",Portuguese (Brazil),264414.0,Degolador Amphin,,Criatura — Salamandra Ladino,1c5a40c9-1e5f-5fd0-8269-9cbc46a69612
+190344,アケノテブクロは強力な秘薬だが、その樹液から得られるアケノヒカリは生命そのものに他ならない。,Japanese,174100.0,アケノヒカリの注入,アケノヒカリの注入をプレイするために{G}が支払われている場合、あなたはＸ点のライフを得る。アケノヒカリの注入をプレイするために{W}が支払われている場合、あなたはＸ点のライフを得る。 （{G}{W}が支払われている場合、両方を行う。）,ソーサリー,c5b723b0-e7a3-52b1-808c-fb56d3730d4b
+122239,De medroso a poderoso.,Portuguese (Brazil),156931.0,Proporções Épicas,"Lampejo
+Encantar criatura
+A criatura encantada recebe +5/+5 e tem atropelar.",Encantamento — Aura,25abbac9-2e6e-5e2e-9c0f-c16655283610
+6323,,Portuguese (Brazil),,Cruzada,,,ff21a76c-2d99-58b5-8314-79b04833e098
+182372,"Die Statuten der Orzhov schützen die Rechte der Geister, und die Verfechter der Statuten können sich stets auf die Hilfe der Geister verlassen.",German,457587.0,Gebieterische Oligarchin,"Wachsamkeit
+Seelenwandlung 1 (Wenn diese Kreatur stirbt, erzeuge einen 1/1 weißen und schwarzen Geist-Kreaturenspielstein mit Flugfähigkeit.)","Kreatur — Mensch, Kleriker",bd0d0b32-5705-57be-88a2-e66c284d730e
+169853,"« Vu d'ici, tout a l'air d'un dîner. »",French,287729.0,Ombre de sanglier,"Enchanter : créature
+La créature enchantée gagne +3/+3.
+Armure totémique (Si la créature enchantée devait être détruite, à la place, retirez-lui toutes ses blessures et détruisez cette aura.)",Enchantement : aura,1a229caf-eed5-5add-a111-ed0bc53070ca
+19965,彼女の根は、彼女と森の願望とをつないでいる。,Japanese,99511.0,ヤヴィマヤの女魔術師,ヤヴィマヤの女魔術師は、場に出ているエンチャント１つにつき+1/+1の修整を受ける。,クリーチャー — 人間・ドルイド,e12636fa-34eb-581e-a26f-2461227acbd1
+113267,"Nos portões acrosanos, os hoplitas reviveram as táticas das tropas irregulares infames de Quiteon Iora.",Portuguese (Brazil),381718.0,Resistência Desesperada,"Esforço — Resistência Desesperada custa {R}{W} a mais para ser conjurado para cada alvo além do primeiro.
+Qualquer número de criaturas alvo recebe +2/+0 e ganha iniciativa e vigilância até o final do turno.",Feitiço,309215af-9e17-5680-8eb5-0a6288bc7179
+87684,,French,,Hydre de pierre,,,9d8085a2-be17-551e-b080-6fbf467a64a0
+202764,刻拉諾斯喜怒無常，隨時準備施以處罰和預言。,Chinese Traditional,374037.0,氳形預示,展示你牌庫頂的五張牌，並分成兩堆。由一位對手選擇其中一堆。將該堆牌置於你手上，另一堆則置入你的墳墓場。,瞬間,84fc40d8-d24b-52ff-8440-24370a58c1e3
+171155,"I discepoli del Tabernacolo incanalano le emanazioni della Valle di Pendrell, diffondendo la sua pretesa paradossale di essere sia venerata che abbandonata.",Italian,140648.0,Magus del Tabernacolo,"Tutte le creature hanno ""All'inizio del tuo mantenimento, sacrifica questa creatura a meno che tu non paghi {1}.""",Creatura — Mago Umano,b850f2ec-afa5-5ecf-9fbe-5fd5a4382011
+177730,"""La legge ha calmato il suo cuore selvaggio. Dove un tempo ardeva la furia, ora brilla la paziente fiamma dell'ordine."" —Razia",Italian,112457.0,Tutore di Sol-Dimora,"Ogniqualvolta il Tutore di Sol-Dimora infligge danno da combattimento, guadagni un pari ammontare di punti vita.
+{1}{R}: Il Tutore di Sol-Dimora prende +1/+0 fino alla fine del turno.",Creatura — Soldato Gigante,c4c283d1-38e1-54c1-8f78-9fb2cdd3c9c2
+117178,拉玛苏是鞑契的神秘旅人，终年高飞于万里长空，穿行世界。没人知道他们目的何在，不过常常能在历史剧变或转捩前夕见到他们的身影。,Chinese Simplified,386982.0,高年拉玛苏,飞行,生物～拉玛苏,b0bc7985-4f23-5b8b-9bda-738994b208db
+13565,,Portuguese (Brazil),,Ciganos de Pradesh,,,c0a47ab0-9c32-5edd-9149-dc3c740e6a3c
+157839,,Spanish,,Perca del Belbe,,,8e3897ca-c61a-5678-b6c8-934f35507dbb
+17050,"« J'aime les éclairs. C'est ma meilleure invention depuis le rocher. » —Toggo, forgeur d'armes gobelin",French,163192.0,Choc,"Le Choc inflige 2 blessures à une cible, créature ou joueur.",Éphémère,1b9c897b-892b-5d33-8068-07b2c4527613
+17487,"„An allem Unfug, der passiert, sind nicht etwa nur die schuld, die ihn tun, sondern auch die, die ihn nicht verhindern."" —Erich Kästner",German,162909.0,Verteidigungsraster,Während des Zuges jedes Spielers kosten die Zaubersprüche anderer Spieler beim Ausspielen je {3} mehr.,Artefakt,3a54328a-52c9-59f3-b80e-8ccc4e7cb287
+42072,,Japanese,391412.0,平穏な茂み,"平穏な茂みはタップ状態で戦場に出る。
+{T}：あなたのマナ・プールに{G}を加える。
+サイクリング{G}（{G}, このカードを捨てる：カードを１枚引く。）",土地,c6160903-65e2-59b9-9b32-ebe2a605b066
+114707,"Судьи на Ярмарке пользуются таким авторитетом, что простой кивок одобрения может всю жизнь вдохновлять изобретателя, а пренебрежительная отмашка — разрушить карьеру.",Russian,419989.0,Церемониальный Отказ,Отмените целевое бесцветное заклинание.,Мгновенное заклинание,1d04b55f-5403-54fc-8813-e6b1757fc41b
+29787,,Chinese Simplified,196448.0,谷地拉奈兽,循环山脉{2}，循环树林{2} （{2}，弃掉此牌：从你的牌库中搜寻一张山脉或树林牌，展示该牌，并置于你手上。 然后将你的牌库洗牌。）,生物～野兽,af72ecf0-310e-508c-a1bb-b16e5035c067
+150380,,German,,Wildschatten,Fliegend,Beschwörung eines Nachtschrats,aca595c5-6dc5-520f-ac82-e61400ec4cbd
+145606,"""이 팔은 아직 쓸모가 아주 많아. 누가 이렇게 좋은 물건을 버리겠어?""",Korean,488756.0,릴리아나의 폐품수집가,"각 종료단 시작에, 이번 턴에 생물이 죽었다면, 당신은 당신이 조종하는 릴리아나 플레인즈워커 한 개에 충성 카운터 한 개를 올려놓을 수 있다.",생물 — 인간 마법사,b27208c9-8b0e-5e02-b11f-e343aabef0a9
+111101,,German,273497.0,Spinnenvermehrung,"Bringe für jede Kreatur-Karte in deinem Friedhof einen 1/2 grünen Spinne-Kreaturenspielstein mit Reichweite ins Spiel.
+Rückblende {6}{B} (Du kannst diese Karte aus deinem Friedhof für ihre Rückblendekosten wirken. Schicke sie danach ins Exil.)",Hexerei,b8e1bf7a-5029-5e79-b364-895d22ce52f9
+194099,Los caminos de los kami cruzaban Kamigawa como cicatrices hechas por un cirujano loco.,Spanish,105988.0,Arar atravesando Reito,Recolectar Regresa cualquier número de llanuras que controles a la mano de su propietario. La criatura objetivo obtiene +1/+1 hasta el final del turno por cada llanura que hayas regresado de esta manera.,Instantáneo - Arcano,a06a05bf-e2ab-5618-89a0-57e4f8289424
+167658,"""I canyon nelle terre ostili di Foberos non sono altro che cancelli per l'Ade.""—Mirinthes, capitano di Akros",Italian,399834.0,Cinghiale Spinato,"Fintanto che è il tuo turno, il Cinghiale Spinato prende +2/+0 e ha attacco improvviso. (Infligge danno da combattimento prima delle creature senza attacco improvviso.)",Creatura — Cinghiale,bacfb7d9-b212-540f-b419-9922436b72b9
+30480,"„Ich verstehe eure Ängste. Ich bedauere eure Zweifel. Ich werde euch von beidem befreien.""",German,340523.0,Erbarmen des Engels,Du erhältst 7 Lebenspunkte dazu.,Spontanzauber,5d324527-2765-5ac0-94da-4a8e623a432d
+39417,板金鎧、胸の皮膚、胸郭、心臓――そんなものはすべて、魂に直接触れられる魔道士が相手では役に立たない。,Japanese,377723.0,死のわしづかみ,クリーチャー１体かプレイヤー１人を対象とする。死のわしづかみはそれにＸ点のダメージを与える。あなたはＸ点のライフを得る。,ソーサリー,2b5b30a9-2a1e-5262-a973-0077d1a31166
+59033,,Chinese Simplified,500215.0,海岸劫掠者,"践踏
+每当海岸劫掠者攻击时，防御牌手每操控一个地，它便得+1/+0直到回合结束。
+返场{4}{R}{R}（{4}{R}{R}，从你的坟墓场放逐此牌：为每位对手各进行以下流程～派出一个衍生复制品，且其本回合若能攻击该对手，便须如此作。它们获得敏捷异能。在下一个结束步骤开始时，将它们牺牲。起动的时机视同法术。）",生物 ～人类／海盗,61075dde-1e37-5814-b5a4-131e97ba6587
+74104,"Il versatile ""guanto di fuoco"" è una delle prime magie che imparano i giovani maghi Ghitu.",Italian,444085.0,Pugno Infuocato Esperto,"Quando il Pugno Infuocato Esperto entra nel campo di battaglia, infligge X danni a una creatura bersaglio controllata da un avversario, dove X è il numero di Maghi che controlli.",Creatura — Mago Umano,3234646e-b009-5eb9-9a18-5a6e64e389d9
+222959,,German,204163.0,Blutschauderer,"Der Blutschauderer kann nicht blocken.
+Der Blutschauderer hat Eile, solange mindestens ein Gegner 10 Lebenspunkte oder weniger hat.
+Landung — Immer wenn ein Land unter deiner Kontrolle ins Spiel kommt, kannst du den Blutschauderer aus deinem Friedhof zurü","Kreatur — Vampir, Geist",43c48749-6978-59eb-8560-0fd120092e18
+171912,,German,140522.0,Lavakernelementar,"Verschwinden 1 (Diese bleibende Karte kommt mit einer Zeitmarke ins Spiel. Entferne zu Beginn deines Versorgungssegments eine Zeitmarke von ihr. Wenn die letzte Zeitmarke entfernt wird, opfere die bleibende Karte.)
+Immer wenn eine Kreatur, die du kontroll",Kreatur — Elementarwesen,4d549d62-2427-594d-95f5-28d3fa6b8799
+200664,仇恨雖能為你達成目標提供助力，但也會令你屈從其間無法自拔。,Chinese Traditional,479150.0,仇世惡魔,"飛行，踐踏
+每當仇世惡魔對任一玩家造成戰鬥傷害時，該玩家犧牲一個生物。",生物 ～惡魔,3365d3cb-d481-5d77-aa47-910cc85392ec
+4710,,Italian,,Re dei Goblin,,,0001e0d0-2dcd-5640-aadc-a84765cf5fc9
+225894,"""첫 굉음이 들릴 때 꽉 붙잡고 네가 아끼는 신에게 기도하는 게 좋을 거야.""
+—바다 관문 함정수색꾼, 니스 달",Korean,493550.0,온두식 역전 // 온두 하늘폐허,"대지가 아닌 지속물을 모두 파괴한다.
+대지
+{T}: {W}를 추가한다.",집중마법,8c2835f3-d8fc-5755-8194-89bf5f2ffeff
+118516,"""Essas estradas são desoladas e mutáveis. Siga-me ou morra no deserto.""",Portuguese (Brazil),388621.0,Guia Azban,"Vínculo com a vida (O dano causado por esta criatura faz com que você ganhe uma quantidade equivalente de pontos de vida.)
+Metamorfose {2}{W}{B}{G} (Você pode conjurar este card com a face voltada para baixo como uma criatura 2/2 por {3}. Volte sua face p",Criatura — Humano Guerreiro,49b03c62-9c50-525f-aa26-63e666065b1c
+92332,,German,460798.0,Weise des Wirbels,"Weiterentwicklung (Immer wenn eine andere Kreatur unter deiner Kontrolle ins Spiel kommt und falls deren Stärke oder Widerstandskraft höher ist, lege eine +1/+1-Marke auf diese Kreatur.)
+{T}: Erzeuge {G} für jede +1/+1-Marke auf der Weisen des Wirbels.","Kreatur — Elf, Druide",78e7ce1d-15f3-5eae-abf8-ca1b3b3172cd
+28574,« Que tout le monde se calme. Il n'y a rien ici que nous n'ayons déjà vu. » — Sissay.,French,179110.0,Réponse excédée,Contrecarrez le sort ciblé s'il partage une couleur avec une créature que vous contrôlez.,Éphémère,919eef1a-8343-58ce-9462-e8a4fe36e3c5
+199473,Mogis può attizzare una piccola fiamma di risentimento trasformandola in un incendio di follia.,Italian,477416.0,Presagio di Tradimento,Prendi il controllo di una creatura bersaglio fino alla fine del turno. STAPpa quella creatura. Ha rapidità fino alla fine del turno. Profetizza 1.,Stregoneria,937db07f-6d46-5c77-aee8-f81070c2d843
+58737,「完化不会一蹴而就。我们再试一次。」,Chinese Simplified,500178.0,血肉雕匠刻兹杰,"{T}，牺牲三个其他神器和／或生物：检视你牌库顶的三张牌。将其中两张置于你手上，另一张则置入你的坟墓场。
+拍档（你可将两个具有拍档异能的生物共同用作指挥官。）",传奇生物 ～人类／神器师,bdd9052c-faea-54ee-b3a3-e580de04706f
+99819,"Jusqu'à la fin, tout ce qu'entreprit Oketra fut pour les autres.",French,431304.0,Dernière miséricorde d'Oketra,Votre total de points de vie devient égal à votre total de points de vie de départ. Les terrains que vous contrôlez ne se dégagent pas pendant votre prochaine étape de dégagement.,Rituel,41a9cf25-26c4-5337-80ec-a79d505b304a
+199444,"「炎を纏いし者、彼女は群衆の中で燃える弧を踊る。」
+――メレティスの詩人、プセミラ",Japanese,477667.0,山岳猛火のオリアード,"{2}{R}, カード１枚を捨てる：カードを１枚引く。",クリーチャー・エンチャント — ニンフ,dda5d473-b744-50e5-94ed-72d9114071d3
+143498,"Фиолетовое знамя дома Весс — символ смерти повсюду, где оно развевается.",Russian,487505.0,Знаменосец Лилианы,"Миг
+Когда Знаменосец Лилианы выходит на поле битвы, возьмите X карт, где X — количество существ, умерших под вашим контролем в этом ходу.",Существо — Зомби Рыцарь,93dfcf2c-1714-51b8-8e92-4213a27fa3e5
+220508,Ни один замок из железа не устоит перед каменной волей Враски.,Russian,437343.0,Дорогая Добыча,"В качестве дополнительной стоимости разыгрывания Дорогой Добычи пожертвуйте артефакт или существо.
+Возьмите две карты.",Мгновенное заклинание,39b61b96-9a8e-5376-b6f4-0fdc8b7ea736
+24754,祀徒相信牠身上藏有刻法涅本尊才知曉的祕密。但大多數想要解開祕密的人都成了牠的盤中餐。,Chinese Traditional,429590.0,謎翼龍獸,"飛行
+謎翼龍獸的力量等同於你墳墓場中瞬間與巫術牌的數量加總。",生物～龍獸,4c94dd1a-dff7-54d6-8693-fa88cf57798f
+153776,,German,,Gerrards Kriegerschar,"Verursacht Trampelschaden, Eile",Kreatur — Soldat,4c2f8959-64ab-55aa-81d0-67fa656e9d08
+176801,"Les mages d'Izzet acquièrent souvent leurs composants magiques de sources douteuses, et la puissance de leurs sorts est toujours imprévisible.",French,111928.0,Carboniser,"Carboniser inflige 4 blessures à une cible, créature ou joueur, et vous inflige 2 blessures.",Éphémère,e4ffc6c2-a498-5bdb-8f26-3179fe3eeac6
+112999,「众神视我们为蝼蚁。其中或蕴含着智慧。」 ～哲人珀里索菲娅,Chinese Simplified,380561.0,渎圣灾难,消灭目标结界或地。,法术,4cc2c070-9ae6-52bf-9eda-363324c8af79
+219240,,Chinese Simplified,211104.0,探索新机,"每当一个由你操控的生物成为横置时，你可以在探索新机上放置一个探索指示物。
+只要探索新机上有四个或更多探索指示物，就于每位其他牌手的重置步骤中重置所有由你操控的生物。",结界,dbc247d7-e679-59cf-9b11-fd2796790adf
+178804,,French,440300.0,Marée déferlante,"La Marée déferlante a le flash tant que vous contrôlez un ondin.
+Renvoyez la créature ciblée dans la main de son propriétaire.
+Piochez une carte.",Rituel,eebc4ecf-5de1-5a58-8c7e-5c9b45eb139b
+98361,,Italian,367225.0,Colosso di Macerie,"La forza e la costituzione del Colosso di Macerie sono pari al numero di terre che controlli.
+Impeto sanguinario — {1}{R}{G}, Scarta il Colosso di Macerie: Una creatura attaccante bersaglio prende +X/+X fino alla fine del turno, dove X è pari al numero di",Creatura — Elementale,af722f5f-55e5-5949-a467-b9677793c134
+177460,"Os soldados rasos Dimir nunca vêem ou ouvem seu mestre de guilda. Todas as ordens são dadas através de misteriosos necrosábios que aparecem das sombras, anunciam o comando de forma sintetizada e se evaporam nas trevas em seguida.",Portuguese (Brazil),112862.0,Consulta aos Necrosábios,Escolha um O jogador alvo compra dois cards; ou o jogador alvo descarta dois cards.,Feitiço,5b2c7849-7049-50d7-9642-5a0aef702353
+153859,,Portuguese (Brazil),,Queda de Mercádia,,,cfd17e89-e40a-5268-9276-f158163253f4
+165538,"As bestas deWirewood não pareciam se importar com a chegada dos elfos. Na verdade, elas mal percebiam que eles estavam no caminho.",Portuguese (Brazil),168941.0,Desembestar,"Até o final do turno, a criatura alvo ganha atropelar e ""{G}: Regenera esta criatura.""",Mágica Instantânea,37013baa-7288-5639-9052-5d2dd29fdaac
+152213,,Chinese Simplified,426115.0,幽灵之攫,"将目标生物置于其拥有者的牌库顶。
+返照{7}{U}（你可以从你的坟墓场施放此牌，并支付其返照费用，然后将它放逐。）",法术,b96adaf5-394a-530c-820a-b9515b65873d
+216253,,Chinese Traditional,463740.0,孢光德魯伊,"當孢光德魯伊進戰場時，選擇一項～
+•在目標生物上放置一個+1/+1指示物。
+•增殖。（選擇任意數量的永久物和／或玩家，然後為其已有之每種指示物各多放置一個同類的指示物。）",生物 ～妖精／德魯伊,633f54dd-6b69-5eb6-b1fe-6a144a207a73
+113687,,French,169246.0,Lueur de perspicacité,"Regardez les X cartes du dessus de votre bibliothèque. Mettez une de ces cartes dans votre main et le reste au-dessous de votre bibliothèque.
+Flashback — {1}{U}, retirez de la partie X cartes bleues de votre cimetière. (Vous ne pouvez pas retirer la Lueur",Éphémère,7796a097-7b69-5ba8-bfce-10fd15291fce
+115127,"«Все мои создания неспособны превзойти скорость пикирования этих суматошных крылатых тварей. Может, мне показать такого зверя на Ярмарке?» — Виприкти, конструктор топтеров",Russian,420031.0,Крикун Литейной,"Полет
+Крикун Литейной получает +1/+0, пока вы контролируете артефакт.",Существо — Летучая_мышь,662d0b2e-9cf0-56e6-bb80-a00a024124f0
+186665,,Italian,356439.0,Sfera di Detenzione,"Quando la Sfera di Detenzione entra nel campo di battaglia, puoi esiliare un permanente non terra bersaglio che non si chiama Sfera di Detenzione e tutti gli altri permanenti con lo stesso nome di quel permanente.
+Quando la Sfera di Detenzione lascia il c",Incantesimo,fbe1c72e-a3dd-5561-87f5-f5cb786cdbb8
+82481,緑の太陽が頂点にかかると、ファイレクシアの預言は伝承の樹の上で熱を帯びた。,Japanese,414209.0,緑の太陽の頂点,あなたのライブラリーから、点数で見たマナ・コストがＸ以下の緑のクリーチャー・カード１枚を探し、それを戦場に出し、その後あなたのライブラリーを切り直す。緑の太陽の頂点をオーナーのライブラリーに加えて切り直す。,ソーサリー,4a9893ea-e327-5c46-810d-99903fd7a952
+47790,,French,434095.0,Cavernes du Sacrifice,"Les Cavernes du Sacrifice arrivent sur le champ de bataille engagées.
+Quand les Cavernes du Sacrifice arrivent sur le champ de bataille, vous gagnez 1 point de vie.
+{T} : Ajoutez {B} ou {R} à votre réserve.",Terrain,b341d6e7-8966-5b3b-83f5-3047d8229d8e
+22247,,French,424545.0,Moissonneur de l'Éthersphère,"Vol
+Quand le Moissonneur de l'Éthersphère arrive sur le champ de bataille, vous gagnez {E}{E} (deux marqueurs « énergie »).
+Payez {E} : Le Moissonneur de l'Éthersphère acquiert le lien de vie jusqu'à la fin du tour.
+Pilotage 1 (Engagez n'importe quel nomb",Artefact : véhicule,b211495f-7ff6-55d7-8a1e-d6b4075b2963
+115580,"Stadtbeamte sandten einst zwanzig glänzende Kampfmaschinen aus, um ein Gremlin-Nest zu zerstören. Bald schon waren sie sich ihres Fehlers bewusst.",German,418493.0,Korrosiver Gremlin,"{2}{R}, opfere den Korrosiven Gremlin: Zerstöre ein Artefakt deiner Wahl.",Kreatur — Gremlin,b7f64991-5dd3-5397-81e4-e708e6490801
+14318,,Spanish,,Luz de las estrellas,,,769251bb-f938-5f0e-9cd7-9c19d0353cb4
+83079,A Ordem de Santo Traft encontrou novas forças com o apoio de Sigarda.,Portuguese (Brazil),416117.0,Auxílio de Sigarda,"Você pode conjurar mágicas de Aura e Equipamento como se tivessem lampejo.
+Toda vez que um Equipamento entra no campo de batalha sob o seu controle, você pode anexá-lo à criatura alvo que você controla.",Encantamento,0506e6a0-df3a-56f5-8e03-7656006cd5ac
+216292,弓箭手眼见同伴在塔下阵亡心痛不已，但她依旧坚守阵地，静待敌人进入射程。,Chinese Simplified,463480.0,沉稳瞄准,重置目标生物。直到回合结束，它得+1/+4且获得延势异能。,瞬间,211a1eee-e2d2-5f01-8f15-35c6d5d2ca52
+223486,「现在我懂了为何此地被称为碎颅隘口。 岩石落了整晚，就像锤头敲打铁砧一样。 难怪这里的巨人随时都在生气。」 ～巴勒格使者蜜特,Chinese Simplified,204766.0,碎颅巨人,,生物～巨人／战士,2e26814d-3aaa-5940-b5c4-21d224b0878f
+163029,,German,408187.0,Tyrann von Valakut,"Schwall {3}{R}{R} (Du kannst diesen Zauberspruch für seine Schwall-Kosten wirken, falls du oder ein Teamkamerad in diesem Zug bereits einen anderen Zauberspruch gewirkt hat.)
+Fliegend
+Wenn der Tyrann von Valakut ins Spiel kommt und falls seine Schwall-Kos",Kreatur — Drache,4284b1e1-99fd-5756-affe-df411cb086d1
+90955,,German,144946.0,Nacatl-Kriegsrudel,"Das Nacatl-Kriegsrudel muss von genau einer Kreatur geblockt werden, falls möglich.
+ Immer wenn das Nacatl-Kriegsrudel angreift, bringe X Spielsteine getappt und angreifend ins Spiel, die Kopien des Nacatl-Kriegsrudels sind, wobei X gleich der Anzahl an K","Kreatur — Katze, Krieger",77590295-4c6c-5f4f-bde4-9eb6a49bcb3b
+156746,"Jahrhundertlang, bis sich die Gezeiten der Quecksilbersees erhoben, um alle aufgehenden Sonnen zu begrüßen, schien das Licht Mirrodins einzig auf die Golems.",German,73283.0,Kobaltgolem,{1}{U}: Der Kobaltgolem erhält Flugfähigkeit bis zum Ende des Zuges.,Artefaktkreatur — Golem,0e2d748e-016a-5067-aee1-3caab8e69c6a
+26796,"Los monjes de Topa vagan por Bant, animando a los Ignorados a encontrar su lugar en la sociedad con el combate honrado.",Spanish,187867.0,Asceta topano,Girar una criatura enderezada que controlas: El Asceta topano obtiene +1/+1 hasta el final del turno.,Criatura — Monje humano,5c2af4fe-8cda-50f8-9004-59d81da92335
+17008,"Tandis que les armées s'affrontaient sur la plaine de Jamuraa, les bêtes rôdaient dans les hauteurs, comptant leurs futures proies.",French,163185.0,Furie des crêtes,{R} : La Furie des crêtes gagne +1/+0 jusqu'à la fin du tour.,Créature : bête,79daf872-b5ad-5dc2-b210-bbc60c13d28e
+152454,悪い方は、そいつがお前に突き立てた短剣で判別できる。,Japanese,426485.0,邪悪な双子,"あなたは邪悪な双子を、これが「{U}{B}, {T}：このクリーチャーと同じ名前を持つクリーチャー１体を対象とし、それを破壊する。」を得ることを除き、戦場にあるクリーチャー１体のコピーとして戦場に出してもよい。",クリーチャー — 多相の戦士,d1963e10-3944-5e1d-a507-da771bd9c516
+96680,"Fondées par les Azorius pour cartographier la Citerraine, les escouades Nav de Boros sillonnent les quartiers les plus insalubres.",French,366580.0,Commandos de l'escouade Nav,"Bataillon — À chaque fois que les Commandos de l'escouade Nav et au moins deux autres créatures attaquent, les Commandos de l'escouade Nav gagnent +1/+1 jusqu'à la fin du tour. Dégagez-les.",Créature : humain et soldat,6b2fe06e-eb5a-58ee-8703-fe525bcb8a0e
+52876,,Russian,484522.0,Душа Иннистрада,"Смертельное касание
+{3}{B}{B}: верните не более трех целевых карт существ из вашего кладбища в вашу руку.
+{3}{B}{B}, изгоните Душу Иннистрада из вашего кладбища: верните не более трех целевых карт существ из вашего кладбища в вашу руку.",Существо — Аватара,34ac22ce-9c1c-5543-80fb-a7d9df8d98a8
+215556,"「我們為擊倒暴君而戰鬥，同時也為了那些溫順的生物而戰鬥；牠們無法理解是何等災難降臨自己世界。」
+～薇薇安瑞德",Chinese Traditional,463716.0,樹棲食草獸,"延勢
+當樹棲食草獸進戰場時，你可以將一張地牌從你手上橫置放進戰場。",生物 ～野獸,ff209b2c-1d8c-5749-8659-43ddf24a3320
+164795,,German,167745.0,Kopfspielchen,Ein Gegner deiner Wahl legt die Karten aus seiner Hand oben auf seine Bibliothek. Durchsuche die Bibliothek dieses Spielers nach genauso vielen Karten. Dieser Spieler nimmt diese Karten auf seine Hand und mischt dann seine Bibliothek.,Hexerei,80a3b164-5676-5b46-8bbe-2b86a5df2f46
+201151,"Ver uma quimera lá no alto é presságio de boa sorte, simplesmente porque ver uma mais de perto é presságio de desmembramento.",Portuguese (Brazil),375699.0,Quimera Costeira,"Voar
+{1}{W}: Quimera Costeira pode bloquear uma criatura adicional neste turno.",Criatura — Quimera,48936cb2-3369-590b-b84e-bac5ac03c0a7
+212102,,German,,Beseitigung,"Zerstöre eine nicht-schwarze Nicht-Artefaktkreatur Deiner Wahl. Diese Kreatur kann in diesem Zug nicht regenerieren.
+Umwandlung 2",Spontanzauber,c206713e-69db-5c66-9013-208bdfce8197
+206617,,Japanese,131564.0,ニコル・ボーラス,"飛行
+あなたのアップキープの開始時に、あなたが{U}{B}{R}を支払わないかぎり、ニコル・ボーラスを生け贄に捧げる。
+ニコル・ボーラスがいずれかの対戦相手にダメージを与えるたび、そのプレイヤーは自分の手札を捨てる。",伝説のクリーチャー — エルダー・ドラゴン,e995afce-526a-5dac-b7ab-d68ea80bc3aa
+189161,Sua foice fora forjada na pira funerária de outro cinzeríneo.,Portuguese (Brazil),172146.0,Estripador da Foice,Murchar (Esta fonte causa dano a criaturas na forma de marcadores -1/-1.),Criatura — Elemental Guerreiro,ec96ffa4-97be-54bd-97fd-8bdd15809c56
+142725,"曇りなき
+静けき心
+調和せむ",Japanese,486651.0,穏やかな光の聖域,{5}{W}：クリーチャー１体を対象とし、それをタップする。この能力を起動するためのコストは、あなたがコントロールしている祭殿１つにつき{1}少なくなる。,伝説のエンチャント — 祭殿,71279c87-cb41-5410-b588-5196eea5a34d
+205434,,Portuguese (Brazil),175480.0,Bruma Psicótica,"Bruma Psicótica causa 1 ponto de dano a cada criatura e a cada jogador.
+Loucura {1}{B} (Você pode jogar este card pagando seu custo de loucura no momento em que o descarta de sua mão.)",Mágica Instantânea,e2ee3a3f-3025-56e7-8742-a7085d65531b
+106637,,Japanese,438938.0,龍詞の咆哮,"龍詞の咆哮を唱えるための追加コストとして、あなたはあなたの手札からドラゴン・カード１枚を公開してもよい。
+クリーチャー１体を対象とする。龍詞の咆哮はそれに３点のダメージを与える。龍詞の咆哮を唱えた時点であなたがドラゴン・カードを公開したかドラゴンをコントロールしていたなら、龍詞の咆哮はそのクリーチャーのコントローラーに３点のダメージを与える。",インスタント,b38f158d-05c4-53cb-88d9-1eae6560af4d
+168618,,Italian,401532.0,Angelo dell'Egida,"Volare (Questa creatura non può essere bloccata tranne che da creature con volare o raggiungere.)Quando l'Angelo dell'Egida entra nel campo di battaglia, un altro permanente bersaglio ha indistruttibile fintanto che controlli l'Angelo dell'Egida. (Gli eff",Creatura — Angelo,278ab11d-bcfe-518c-a961-5d386300ca74
+70723,,French,122907.0,Hussard céleste,"Vol
+Quand le Hussard céleste arrive en jeu, dégagez toutes les créatures que vous contrôlez.
+Prévision — Engagez deux créatures blanches et/ou bleues dégagées que vous contrôlez. Révélez le Hussard céleste depuis votre main : Piochez une carte. (Ne jouez ",Créature : humain et chevalier,8227868c-ce2c-5cb7-8259-fb74b9fc1b1f
+98509,,Spanish,368136.0,Maga del gremio de Vizkopa,"{1}{W}{B}: La criatura objetivo gana la habilidad de vínculo vital hasta el final del turno.{1}{W}{B}: Siempre que ganes vidas este turno, cada oponente pierde esa misma cantidad de vidas.",Criatura — Hechicero humano,2121deba-edd4-5782-8e00-207d10e2da6b
+170910,,German,,Jolraels Gefallen,"Du kannst Jolraels Gefallen immer dann spielen, wenn Du auch einen Spontanzauber spielen könntest.
+{1}{G}: Regeneriere die verzauberte Kreatur.",Kreaturenverzauberung,afca6947-a88d-5e82-9a37-e203bffe550b
+125717,"""Nascido sob a lua, o segundo filho sucumbirá à tentação e buscará poder nos cantos negros do coração.""
+— Códice de Constellari",Portuguese (Brazil),225164.0,Força Profana,"Encantar criatura
+A criatura encantada recebe +2/+1.",Encantamento — Aura,5107689d-417b-5eab-bd26-6b5fb370eb6a
+1371,"« L'patron a dit d'les dresser. J'ai dressé l'premier à attaquer — l'a mangé Flugg. Pis l'deuxième à courir vite — l'est parti. J'ai réussi » —Dlig, spéléologue gobelin",French,150131.0,Rampe-conduit,{1}{R} : La créature ciblée ne peut pas bloquer le Rampe-conduit ce tour-ci.,Créature : insecte,91ea7dc6-6498-5ecf-853f-0090ae00fbfb
+33190,その輝きを超えることができるのは、アラシンの城壁を焦がす太陽だけである。,Japanese,446445.0,忍耐の鱗王,"飛行
+あなたがコントロールしている他のクリーチャー１体の上に＋１/＋１カウンターが１個以上置かれるたび、あなたは忍耐の鱗王の上に＋１/＋１カウンターを１個置いてもよい。",クリーチャー — ドラゴン,dcee0eef-6403-5caa-9df6-45adf00d7554
+23734,「真實的企圖不在腦中，而在心裡。」 ～野心之神芭圖,Chinese Traditional,429488.0,活取真心,目標對手展示其手牌。你選擇其中一張非傳奇且非地的牌。該玩家棄掉該牌。,巫術,26df36e6-21ac-588c-9c61-3ee13f463a59
+20441,「盗むことのできるあらゆる物の中で、機会が一番価値がある。」,Japanese,442291.0,呪い捕らえ,呪い捕らえを生け贄に捧げる：インスタントかソーサリーである呪文１つを対象とする。それのコントローラーが{1}を支払わないかぎり、それを打ち消す。,クリーチャー — マーフォーク・ウィザード,82e2eb8e-f9c7-57c7-b702-a6f953676e08
+144749,它连影子都是绚丽霓虹。,Chinese Simplified,487889.0,虹彩魔像,{2}：加一点任意颜色的法术力。,神器生物 ～魔像,0d677bb4-77d4-5834-8ea2-c9792dc57d5e
+185424,"« C'est interdit. Inutile de demander pourquoi. » —Sergiu, magistrat du Lac d'opale",French,356041.0,Révocation,Contrecarrez le sort ciblé.,Éphémère,ee08823a-35d8-532f-aef8-eee8a3ef682f
+175772,,Japanese,,森の熊,,クリーチャー — 熊,15a8f0ec-7112-5009-bf9f-163a736d2ba5
+77205,"„Warum ihn jetzt essen? Eines Tages wird er zu einem wahren Festschmaus heranwachsen."" —Ojutai, aus dem Drakonischen übersetzt",German,395284.0,Uralter Karpfen,,Kreatur — Fisch,b2fc0f64-a59a-51ce-acb6-602f490b0f31
+169639,"""Quello che stai tentando non è contro la legge. Però, è decisamente sciocco.""",Italian,288219.0,Eliminare,Neutralizza una magia bersaglio.,Istantaneo,780a9d0d-d51c-5dfc-b76a-1ed42591c54f
+129743,Renvoyé. Voilà ma réponse.,French,331609.0,Désinvocation,Renvoyez la créature ciblée dans la main de son propriétaire.,Éphémère,13076da1-5077-57a8-81b0-ea8f8b961928
+118350,Das Sirren seiner Pfeile erinnert an das Zischen einer Schlange.,German,387453.0,Sagu-Bogenschütze,"Reichweite (Diese Kreatur kann fliegende Kreaturen blocken.)
+Morph {4}{G} (Du kannst diese Karte verdeckt für {3} als eine 2/2 Kreatur wirken. Decke sie zu einem beliebigen Zeitpunkt für ihre Morph-Kosten auf.)","Kreatur — Naga, Bogenschütze",b044519a-9cc9-5fcd-9fdd-c34ea72366d8
+155624,"«Легко идти по следу порчеглаза. Изъяны, которые он оставляет, выведут вас сами».",Russian,164533.0,Охотящаяся Троица,"Положите в игру три фишки существа 1/1 зеленый Эльф Воин.
+Упрочнение 3 {3}{G} ({3}{G}, Сбросьте эту карту: Положите три жетона +1/+1 на целевое существо.)",Племенное Волшебство — Эльф,22807b67-5993-5a75-9389-be824b01f32c
+12329,,Portuguese (Brazil),,Reverter Dano,,,121f4121-f11d-5e67-a5ad-16425d3f813c
+99672,,Korean,431886.0,규탄의 천사,"비행, 경계
+{2}{W}, {T}: 다른 생물을 목표로 정한다. 그 생물을 추방한다. 다음 종료단 시작에 그 카드를 소유자의 조종하에 전장으로 되돌린다.
+{2}{W}, {T}, 규탄의 천사를 분전시킨다: 다른 생물을 목표로 정한다. 규탄의 천사가 전장을 떠날 때까지 그 생물을 추방한다. (분전한 생물은 당신의 다음 언탭단에 언탭되지 않는다.)",생물 — 천사,910022e0-4598-52f3-85a7-032c2f92bb9d
+151697,「如首道晨光般冲破黑暗，破敌于不备。」 ～空猎者纲领,Chinese Simplified,398084.0,侦卫空猎者,"飞行
+连击（此生物能造成先攻伤害以及普通战斗伤害。）",生物～猫／骑士,6cf5d509-0c16-5b6c-845d-0dbdc1f779fe
+167289,「目覚めても逃れられない悪夢もあるのだよ。」――アショク,Japanese,400285.0,苛まれし思考,苛まれし思考を唱えるための追加コストとして、クリーチャーを１体生け贄に捧げる。プレイヤー１人を対象とする。そのプレイヤーは生け贄に捧げたクリーチャーのパワーに等しい枚数のカードを捨てる。,ソーサリー,8155547f-1b96-5090-9f66-4f747772345d
+133259,,Chinese Simplified,370998.0,广林多头龙,广林多头龙进战场时上面有X个+1/+1指示物。当广林多头龙死去时，你可以将若干+1/+1指示物以任意方法分配至任意数量由你操控的生物上，指示物的数量等同于广林多头龙上+1/+1指示物的数量。,生物～多头龙,79e60c6e-c744-5acf-8ba3-df08f4379582
+80645,,German,473351.0,Funkenspalter,"Aufblitzen
+Dieser Zauberspruch kostet beim Wirken für jede angreifende Kreatur, die du kontrollierst, {1} weniger.
+Wenn der Funkenspalter ins Spiel kommt, lege ihn an eine Kreatur deiner Wahl an, die du kontrollierst.
+Die ausgerüstete Kreatur erhält +1/+1",Legendäres Artefakt — Ausrüstung,2786262b-6aac-5ed3-8ed1-ff3db07ab3a5
+131722,,Spanish,373245.0,Deshacer,Contrarresta el hechizo objetivo.,Instantáneo,81f4f75d-e355-5307-808a-7b51b90cf33c
+96512,「ここは通さん……無料では。」,Japanese,368318.0,聖堂の護衛,防衛強請（あなたが呪文を１つ唱えるたび、あなたは{W/B}を支払ってもよい。そうした場合、各対戦相手はそれぞれ１点のライフを失い、あなたはその点数分のライフを得る。）,クリーチャー — 人間・兵士,4b210ccc-11d0-5bbe-9511-4aff34d2994a
+214488,,Japanese,430045.0,勝利の伝令,"飛行（このクリーチャーは飛行や到達を持たないクリーチャーによってはブロックされない。）
+勝利の伝令が攻撃するたび、ターン終了時まで、攻撃クリーチャーは飛行と絆魂を得る。（これらのクリーチャーがダメージを与えると、さらにあなたはその点数分のライフを得る。）",クリーチャー — 天使,5096041e-97ff-5bd7-8ff6-31e675c9773b
+30372,"„Zu ängstlich zum Angreifen, zu weise zum Unterordnen? Das war mal."" —Sedris, König der Verräter",German,196957.0,Nahtaugen-Sceada,"Fliegend, Eile","Kreatur — Zombie, Sceada",e0d7cb90-c354-5aca-8762-dd9c36c6e227
+195304,「她在我懷裡逐漸變冷，我立誓要讓焚毀敵營的篝火遠遠高過她的葬火。」,Chinese Traditional,232066.0,為逝者守夜,每當由你操控的一個生物從戰場進入墳墓場時，你可以支付{X}。 若你如此作，則你獲得X點生命。,結界,53366845-32f2-5329-813e-d7f61fb3dab3
+49591,"Nei freddi tunnel della città sepolta, le false notizie si diffondono da Mantoscuro come macchie d'olio.",Italian,452190.0,Cancello della Gilda Dimir,"Il Cancello della Gilda Dimir entra nel campo di battaglia TAPpato.
+{T}: Aggiungi {U} o {B}.",Terra — Cancello,154f4503-05ea-52dd-9686-5affaad31674
+212720,,German,,Flußpferdbulle,Inseltarnung,Beschwörung eines Flußpferds,b9447280-d6a4-51d7-b80d-a4dee792ce4e
+123915,"La mayoría de los trasgos pasan por disparar la catapulta, pero pocos logran el preciado título de Sujetador de Munición.",Spanish,200689.0,Artillería trasga,{T}: La Artillería trasga hace 2 puntos de daño a la criatura o jugador objetivo y 3 puntos de daño a ti.,Criatura — Guerrero trasgo,bc901968-77d1-54ae-8535-29e50ebbac33
+95048,"O que os Golgari não conseguem por meio de sua paciente expansão pelo submundo, eles tomam em ousadas expedições à superfície.",Portuguese (Brazil),454693.0,Salteadores Golgari,"Ímpeto
+Necronutrimento — Salteadores Golgari entra no campo de batalha com um marcador +1/+1 para cada card de criatura em seu cemitério.",Criatura — Elfo Guerreiro,39f82ac4-e3c2-5713-8b6c-061259d7f650
+101807,,Spanish,,Escarabajo verde,,,8e44adfb-7dae-561e-a792-2cc415963f1a
+44091,,French,421682.0,Malédiction de vengeance,"Enchanter : joueur
+À chaque fois que le joueur enchanté lance un sort, mettez un marqueur « rancune » sur la Malédiction de vengeance.
+Quand le joueur enchanté perd la partie, vous gagnez X points de vie et piochez X cartes, X étant le nombre de marqueurs",Enchantement : aura et malédiction,cece9bed-ae2e-5a64-8e8a-fee58fcbeb6d
+175697,,Chinese Simplified,,Zodiac Pig,,,e7567865-e5fb-5256-99fd-327a1e005ce4
+229043,,German,495697.0,"Drana, der letzte Bluthäuptling","Fliegend
+Immer wenn Drana, der letzte Bluthäuptling, angreift, bestimmt der verteidigende Spieler eine nichtlegendäre Kreaturenkarte in deinem Friedhof. Bringe sie mit einer zusätzlichen +1/+1-Marke ins Spiel zurück. Die Kreatur ist zusätzlich zu ihren an","Legendäre Kreatur — Vampir, Kleriker",c7333229-7fcc-53df-aeec-7f6107204d4c
+43784,"Verlassen, aber nicht unbewohnt.",German,405923.0,Geisterviertel,"{T}: Erhöhe deinen Manavorrat um {1}.{T}, opfere das Geisterviertel: Zerstöre ein Land deiner Wahl. Dessen Beherrscher kann seine Bibliothek nach einer Standardland-Karte durchsuchen, diese ins Spiel bringen und dann seine Bibliothek mischen.",Land,6c0a9f78-23da-52f8-86a1-2c07ba67776b
+92452,,Japanese,118191.0,月の祈祷,"あなたはプレイヤー１人につき１点のライフを得る。
+憑依 （この呪文カードが解決後にいずれかの墓地に置かれたとき、クリーチャー１体を対象とする。このカードをそれに憑依している状態でゲームから取り除く。）
+月の祈祷が憑依しているクリーチャーがいずれかの墓地に置かれたとき、あなたはプレイヤー１人につき１点のライフを得る。",ソーサリー,1e304047-5c93-5c74-ae0d-c92ce79d2320
+95952,,German,453230.0,Versichern // Versammeln,Lege eine +1/+1-Marke auf eine Kreatur deiner Wahl. Die Kreatur erhält Unzerstörbarkeit bis zum Ende des Zuges.,Spontanzauber,30151a21-89a0-5e95-9c50-18569875cdab
+33116,発明の賜物が革命の業物になった。,Japanese,446408.0,ショック,クリーチャー１体かプレインズウォーカー１体かプレイヤー１人を対象とする。ショックはそれに２点のダメージを与える。,インスタント,cb669bd2-a529-5305-8d99-2792a96a97d2
+146858,"Memnarch entwickelte einige Myr so, dass sie den Gleichmachern folgten und abgefallene Teile wieder anmontierten. Mirran-Partisanen konnten diesen Instinkt gut ausnutzen.",German,240643.0,Schweißender Myr,"Einprägen — {T}: Schicke eine Artefaktkarte deiner Wahl aus einem Friedhof ins Exil.
+Der Schweißende Myr hat alle aktivierten Fähigkeiten von allen Karten, die durch ihn ins Exil geschickt wurden.",Artefaktkreatur — Myr,9684e32f-0a83-5aeb-af19-cc217cf3157a
+27537,,German,,Königliches Dekret,"Kumulative Versorgung: {W}
+Immer wenn ein Gebirge, ein Sumpf eine rote bleibende Karte oder eine schwarze bleibende Karte getappt wird, fügt das Königliche Dekret den Beherrscher dieser bleibenden Karte 1 Schadenspunkt zu.",Verzauberung,28c6ea87-7f8d-5794-b2b6-a92c1edd1481
+174660,,Spanish,,Fragmentado veloz,,,278a49cd-5ed3-5b4d-a1db-f44ec344339e
+229157,,German,495103.0,Ebene,,Standardland — Ebene,45260a6a-bb6a-521c-98c3-cd6643ac4f46
+122608,,Russian,156315.0,Смертельный Двузубец,"Снаряженное существо получает +2/+2.
+Каждый раз, когда снаряженное существо попадает из игры на кладбище, вы можете положить в игру карту существа из вашей руки и прикрепить к ней Смертельный Двузубец.
+Снарядить {2}",Артефакт — Снаряжение,9166e6c8-922b-55c9-9547-5fef623ebd42
+144796,,Korean,487117.0,불꽃사냥꾼 마스티코어,"이 주문을 발동하기 위한 추가비용으로, 카드 한 장을 버린다.
+플레인즈워커로부터 보호
+{1}: 플레인즈워커를 목표로 정한다. 불꽃사냥꾼 마스티코어는 그 플레인즈워커에게 피해 1점을 입힌다.
+{3}: 불꽃사냥꾼 마스티코어는 턴종료까지 무적을 얻는다.",마법물체 생물 — 마스티코어,7c9c19c2-27ee-5de1-b048-b69b3591d86f
+145788,,Japanese,488386.0,精神迷わせの秘本,"{T}, 精神迷わせの秘本の上にページ・カウンターを１個置く：占術１を行う。
+{2}, {T}, 精神迷わせの秘本の上にページ・カウンターを１個置く：カードを１枚引く。
+精神迷わせの秘本の上にページ・カウンターが４個以上置かれているとき、これを追放する。そうしたなら、あなたは４点のライフを得る。",アーティファクト,9f07875a-ab6b-5feb-97b3-f83c13080343
+227808,,Chinese Traditional,495005.0,妮莎的贊迪肯,"結附於地
+所結附的地是4/4，具敏捷與延勢異能的元素生物。它仍然是地。
+當所結附的地死去時，將該地牌移回其擁有者手上。",結界 ～靈氣,2ea8424b-129c-5b24-a638-ae36bbc03474
+139017,O senhor inquestionável das montanhas de Shiv.,Portuguese (Brazil),450485.0,Dragão de Shiva,"Voar (Esta criatura só pode ser bloqueada por criaturas com voar ou alcance.)
+{R}: Dragão de Shiva recebe +1/+0 até o final do turno.",Criatura — Dragão,fd890cf5-a0d5-55f3-b510-55fe1368aeac
+57556,,German,260609.0,Riff der Schiffe des Grauens,"{T}: Erhöhe deinen Manavorrat um {1}.
+{1}, {T}: Lege eine Speichermarke auf das Riff der Schiffe des Grauens.
+{1}, entferne X Speichermarken vom Riff der Schiffe des Grauens: Erhöhe deinen Manavorrat um X Mana einer beliebigen Kombination aus {U} und/oder",Land,7353a864-9641-5372-934f-113ec44098b0
+21376,Su existencia al borde de la muerte les da a los etergénitos una actitud inusual ante el riesgo.,Spanish,425562.0,Demolición arriesgada,Destruye la criatura o Vehículo objetivo.,Conjuro,6aaf7352-c868-5594-8883-7b90f04ad793
+38846,"""Tutto ciò che viene segnato da Yawgmoth muore. Non c'è scampo.""—Tsabo Tavoc, generale di Phyrexia",Italian,377312.0,Annichilire,Distruggi una creatura non nera bersaglio. Non può essere rigenerata.Pesca una carta.,Istantaneo,697059bf-0372-582e-a590-d2bf0aa782d6
+229139,,German,495737.0,Verlassenes Monument,"Farblose Kreaturen, die du kontrollierst, erhalten +2/+2.
+Immer wenn du eine bleibende Karte für {C} tappst, erzeuge ein zusätzliches {C}.
+Immer wenn du einen farblosen Zauberspruch wirkst, erhältst du 2 Lebenspunkte dazu.",Legendäres Artefakt,bece5558-8292-58ec-b2e5-9705ee174c97
+160013,,German,175733.0,Geweihter Heiler,"{T}: Verhindere die nächsten 2 Schadenspunkte, die in diesem Zug einer Kreatur oder einem Spieler deiner Wahl zugefügt würden.
+Grenzwert {T}: Verhindere die nächsten 4 Schadenspunkte, die in diesem Zug einer Kreatur oder einem Spieler deiner Wahl zugefügt",Kreatur — Kleriker,c692ab84-5894-56e9-b45c-c3065c900db2
+212339,,Italian,,Baraonda,,,d35fa5e6-ebb5-53ef-bd11-43dd028fcb07
+186178,,Portuguese (Brazil),356938.0,Espasmo de Rua,"Espasmo de Rua causa X pontos de dano à criatura alvo sem voar que você não controla.
+Sobrecarga {X}{X}{R}{R} (Você pode conjurar esta mágica pagando seu custo de sobrecarga. Se fizer isso, altere seu texto substituindo todas as ocorrências de ""a criatura",Mágica Instantânea,35ab4fa1-c10c-5606-9918-4692e4b193df
+164602,"""Seja lógico em tudo. Não permita que o instinto nem que a paixão enevoem sua mente."" —O Livro da Introspecção, Volume II",Portuguese (Brazil),168784.0,Palavras de Vento,"{1}: Na próxima vez em que você fosse comprar um card neste turno, ao invés disto cada jogador devolve uma permanente que ele próprio controla para a mão de seu dono.",Encantamento,454f5658-5f95-5ef7-80a3-05e0be13c7df
+139224,"""Seguitemi! Spezzate questa linea e le altre cadranno!""",Italian,467881.0,Fante del Battaglione,"Quando il Fante del Battaglione entra nel campo di battaglia, puoi passare in rassegna il tuo grimorio per un qualsiasi numero di carte chiamate Fante del Battaglione, rivelarle, aggiungerle alla tua mano e poi rimescolare il tuo grimorio.",Creatura — Soldato Umano,055a4663-72d6-540b-85b7-6d9d749904df
+190455,"""Mi rifiuto di morire... non certo per mano di uno come te.""",Italian,173813.0,Elite del Fortincanto,"Persistere (Quando questa creatura viene messa in un cimitero dal gioco, se non aveva segnalini -1/-1, rimettila in gioco sotto il controllo del suo proprietario con un segnalino -1/-1.)",Creatura — Esploratore Elfo,64b3993c-b507-5a58-ba57-fdd31c6d4d14
+56717,"Cuando se pierden los estribos, es fácil perder la cabeza.",Spanish,260760.0,Extraer la mente,Cada otro jugador descarta una carta. Roba una carta por cada carta descartada de esta manera.,Conjuro,7941ce6a-ba67-504d-8ebd-45c405bc2b8c
+144827,,Portuguese (Brazil),487379.0,Cavernas Sanguinárias,"Cavernas Sanguinárias entra no campo de batalha virado.
+Quando Cavernas Sanguinárias entra no campo de batalha, você ganha 1 ponto de vida.
+{T}: Adicione {B} ou {R}.",Terreno,8b2d5936-e7bf-5e53-a5b4-aabab907b95f
+36241,Pochi osano avventurarsi fino alle Isole Dakra. Coloro che ne fanno ritorno sono trasformati per sempre.,Italian,379248.0,Discepolo della Sfinge,"Volare
+Ispirazione — Ogniqualvolta il Discepolo della Sfinge viene STAPpato, pesca una carta.",Creatura — Mago Umano,56b3abec-0acb-5fca-bcfe-d5a24b421445
+60750,,German,501005.0,Oreskos-Erforscherin,"Wenn die Oreskos-Erforscherin ins Spiel kommt, durchsuche deine Bibliothek nach bis zu X Ebene-Karten, wobei X gleich der Anzahl an Spielern ist, die mehr Länder kontrollieren als du. Zeige die Karten offen vor, nimm sie auf deine Hand und mische dann dei","Kreatur — Katze, Späher",1652156f-edf3-5f21-b137-adf2758d1fc4
+128087,"""É hora da canção 'Bate, bate'!""",Portuguese (Brazil),264509.0,Chefe Goblin,"Ímpeto (Esta criatura pode atacar e {T} assim que entra sob seu controle.)
+As outras criaturas do tipo Goblin que você controla recebem +1/+1 e têm ímpeto.",Criatura — Goblin,d053271a-bd05-574b-90a7-32783d27732b
+20838,,Italian,424588.0,Modifica Aerea,"Incanta creatura o Veicolo
+Fintanto che il permanente incantato è un Veicolo, è una creatura in aggiunta ai suoi altri tipi.
+La creatura incantata prende +2/+2 e ha volare.",Incantesimo — Aura,83d72830-8e68-5d6c-a8b7-69d8ff0e7d38
+84349,"""Sugadores de sangue, uivadores, monstros do além... não importa muito. Não vou precisar enfrentá-los sozinho.""",Portuguese (Brazil),416246.0,Capitão do Povoado,"Toda vez que Capitão do Povoado ataca ou bloqueia, os outros Humanos que você controla recebem +1/+1 até o final do turno.",Criatura — Humano Guerreiro,610d888d-dea6-5621-b108-475aaf587b68
+147259,形態多變，忠心唯一。,Chinese Traditional,466504.0,異形助拳人,"化形（此牌是所有生物類別。）
+當異形助拳人進戰場時，派出一個2/2無色，具化形異能的變形獸衍生生物。",生物 ～變形獸,5bd742b5-c9c1-5942-a868-8a791ef99348
+109287,"""Parece que esta será uma noite tranquila.""",Portuguese (Brazil),272633.0,Sentinela de Thraben // Milícia de Thraben,"Vigilância
+Toda vez que outra criatura que você controla morre, você pode transformar Sentinela de Thraben.",Criatura — Humano Soldado,f33004f5-507c-5e10-b22a-64e2a6d2da90
+195688,"""Você se diz sábio, mas eu não vejo nada aqui além de desejos baratos.""",Portuguese (Brazil),230864.0,Memoricído,"Nomeie um card que não seja um terreno. Procure um número qualquer de cards com aquele nome no cemitério, na mão e no grimório do jogador alvo e exile-os. Depois, aquele jogador embaralha seu próprio grimório.",Feitiço,847187d7-03ad-51aa-98e4-bbd6fefbdd08
+148384,,Japanese,465347.0,ゴブリンの技師,"ゴブリンの技師が戦場に出たとき、あなたは「あなたのライブラリーからアーティファクト・カード１枚を探し、それをあなたの墓地に置き、その後あなたのライブラリーを切り直す。」を選んでもよい。
+{R}, {T}, アーティファクト１つを生け贄に捧げる：あなたの墓地から点数で見たマナ・コストが３以下のアーティファクト・カード１枚を対象とし、それを戦場に戻す。",クリーチャー — ゴブリン・工匠,89e56452-be00-5008-b088-189fbba2ec6e
+44557,再小的悔恨种子也能开出救赎之花。,Chinese Simplified,421046.0,化剑为犁,放逐目标生物。其操控者获得等同于其力量的生命。,瞬间,488fa58a-db5b-520e-84ae-0c79a2988f48
+132790,,Chinese Traditional,371082.0,伐卡茲禍害,飛行每當伐卡茲禍害或另一個龍在你的操控下進戰場時，它對目標生物或玩家造成X點傷害，X為由你操控的龍數量。{R}：伐卡茲禍害得+1/+0直到回合結束。,生物～龍,4bf888ed-8055-5767-82fb-5074e12bc365
+158389,,Portuguese (Brazil),248009.0,Karn Liberto,"+4: O jogador alvo exila um card da própria mão.
+-3: Exile a permanente alvo.
+-14: Recomece o jogo, deixando no exílio todos os cards de permanente que não sejam Auras exilados com Karn Liberto. Depois, coloque todos aqueles cards no campo de batalha sob ",Planeswalker — Karn,8130be98-f21c-5977-be37-823d59751a07
+188653,"Doyo sospechaba que los boggarts estaban conspirando contra su cosecha, así que segó todo su grano para que nada entorpeciera la visión.",Spanish,172685.0,Furtivo de Pradera Brumosa,"Vínculo vital, protección contra coste de maná convertido de 3 o mayor.",Criatura — Bribón kithkin,2c1b0e97-9df8-5d28-b8ee-87f9ecaf3271
+128118,"Когда он запомнил, где у копья острый конец, ему доверили нести караульную службу.",Russian,264761.0,Гоблин-Копейщик,,Существо — Гоблин Воин,5599f803-81b7-5d9b-91a0-574d450cec56
+223206,,Chinese Simplified,204731.0,苏拉卡劫掠者,地落～每当一个地在你的操控下进战场时，苏拉卡劫掠者获得威吓异能直到回合结束。 （它只能被神器和／或与它有共通颜色的生物阻挡。）,生物～苏拉卡,bff3824b-c13c-5f41-ac17-dad318306a5a
+226691,« Chut. »,French,492682.0,Museleur de Drana,"Quand le Museleur de Drana arrive sur le champ de bataille, une créature ciblée qu'un adversaire contrôle gagne -X/-X jusqu'à la fin du tour, X étant le nombre de créatures dans votre groupe. (Votre groupe est composé de jusqu'à un clerc, un gredin, un gu",Créature : vampire et gredin,f28c3b12-31c7-5286-b461-60757029d43a
+199950,"„Der weitsichtige Kruphix erhaschte einen Blick auf das Ende: Heliods Speer, niedergeworfen und zerbrochen.""
+—*Die Kosmogonie*",German,476702.0,Rückkehr zur Natur,"Bestimme eines —
+• Zerstöre ein Artefakt deiner Wahl.
+• Zerstöre eine Verzauberung deiner Wahl.
+• Schicke eine Karte deiner Wahl aus einem Friedhof ins Exil.",Spontanzauber,562a6d1b-f445-5ea2-805b-9a53f6555931
+86820,,Italian,,Custode della Fiamma,,,bc580b31-a4ef-5b30-99d0-b3638cf17769
+156383,,Italian,160067.0,Incitare alla Guerra,"Scegli una delle opzioni seguenti Le creature controllate da un giocatore bersaglio attaccano in questo turno, se possono; oppure le creature che controlli guadagnano attacco improvviso fino alla fine del turno.
+Intrecciare {2} (Scegli entrambe se paghi i",Istantaneo,43f364aa-7c2c-5600-8b5e-a60243e9b6f1
+117596,"Muito depois da morte, os espíritos dos Renegados continuam buscando redenção em meio aos Abzan.",Portuguese (Brazil),388673.0,Ancestral Renegado,"Sobreviver {1}{B}({1}{B}, {T}: Coloque um marcador +1/+1 nesta criatura. Use sobreviver somente como um feitiço.)",Criatura — Espírito Guerreiro,8255a511-c747-5359-986f-8a38967e817d
+115333,I mecenati eteridi ricorrono a qualsiasi mezzo per garantire la vittoria dei loro protetti.,Italian,418996.0,Netta Conclusione,Distruggi una creatura bersaglio. Guadagni 1 punto vita per ogni artefatto che controlli.,Istantaneo,3186d105-afba-5641-bc56-eb93583edad8
+52600,,Italian,483730.0,Cavalieri di Gavony,"Cautela
+Mentre i Cavalieri di Gavony entrano nel campo di battaglia, scegli un tipo di creatura.
+Le creature Umano che controlli hanno protezione dalle creature del tipo scelto.",Creatura — Cavaliere Umano,1faa563a-e348-5679-9f6f-7070e4975b07
+63053,,German,502490.0,Grabgewölbe der Champions,"Das Grabgewölbe der Champions kommt getappt ins Spiel, es sei denn, du hast zwei oder mehr Gegner.
+{T}: Erzeuge {W} oder {B}.",Land,85838ea7-58ee-55b4-901c-813223f550c1
+94197,"소문은 까마귀처럼 도시를 떠다니며, 무작위로 고른 것처럼 시민들 위에 내려앉는다.",Korean,454349.0,속삭이는 신비주의자,"당신이 순간마법 또는 집중마법 주문을 발동할 때마다, 비행을 가진 1/1 청색 조류 환영 생물 토큰 한 개를 만든다.",생물 — 인간 마법사,12584dbf-8696-59d0-b292-3f3ec1910c49

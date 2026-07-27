@@ -137,8 +137,8 @@ def load_longtablebench_tasks(
     Load LongTableBench questions as QAQP-compatible task dicts.
 
     Args:
-        ltb_root:      Root of LongTableBench repo
-                       (e.g. 'C:/Users/.../LongTableBench')
+        ltb_root:      Root of LongTableBench data
+                       (e.g. 'data/LongTableBench')
         split:         Context-window size label: '32k' or '16k'
         kind:          'single' or 'multi'
         limit:         Max questions to load (None = all)

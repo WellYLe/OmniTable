@@ -1,1 +1,0 @@
-{"question_type": "exists", "relevant_columns": ["feathers"], "aggregation_column": null, "filter_columns": ["feathers"], "filter_hint": "feathers = 1", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple existence check. With only 101 rows, a full scan is trivial and provides an exact answer. No sampling or AQP is needed."}

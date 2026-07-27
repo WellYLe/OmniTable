@@ -1,0 +1,220 @@
+id,superhero_name,full_name,gender_id,eye_colour_id,hair_colour_id,skin_colour_id,race_id,publisher_id,alignment_id,height_cm,weight_kg
+359,Jack Bauer,,1,1,1,1,1.0,1.0,1.0,,
+362,James Bond,,1,7,6,1,24.0,23.0,1.0,183.0,
+749,X-Man,Nate Grey,1,7,9,1,1.0,13.0,1.0,175.0,61.0
+472,Mister Freeze,Victor Fries,1,1,1,1,24.0,4.0,2.0,183.0,86.0
+353,Ink,Eric Gitter,1,7,1,1,42.0,13.0,1.0,180.0,81.0
+87,Big Daddy,Damon Macready,1,1,1,1,1.0,8.0,1.0,0.0,0.0
+7,Absorbing Man,,1,7,1,1,24.0,13.0,2.0,193.0,122.0
+301,Greedo,-,1,22,1,14,48.0,5.0,2.0,170.0,0.0
+201,Cyborg Superman,Henry Henshaw,1,7,4,1,13.0,4.0,2.0,0.0,0.0
+649,Spider-Woman IV,,2,23,31,1,1.0,13.0,2.0,178.0,58.0
+406,Kool-Aid Man,,1,4,1,23,1.0,1.0,1.0,,
+213,Darth Maul,-,1,35,1,24,15.0,5.0,2.0,170.0,0.0
+60,Azazel,-,1,33,4,23,45.0,13.0,2.0,183.0,67.0
+111,Black Panther,T'Challa,1,9,4,1,24.0,13.0,1.0,183.0,90.0
+689,Thunderbird III,,1,9,4,1,1.0,13.0,1.0,175.0,74.0
+119,Bling!,,2,1,1,1,1.0,13.0,1.0,168.0,68.0
+434,Luna,Luna Maximoff,2,1,1,1,24.0,13.0,1.0,0.0,0.0
+306,Green Goblin IV,Phillip Benjamin Urich,1,14,9,1,1.0,13.0,1.0,178.0,79.0
+286,Ghost Rider,,1,23,1,1,17.0,13.0,1.0,188.0,99.0
+535,Plantman,-,1,14,13,1,42.0,13.0,2.0,183.0,87.0
+220,Deadshot,Floyd Lawton,1,9,9,1,24.0,4.0,2.0,185.0,91.0
+615,Shocker,Herman Schultz,1,9,9,1,24.0,13.0,2.0,175.0,79.0
+398,Kid Flash II,Bartholomew Allen II,1,1,1,1,1.0,4.0,1.0,0.0,0.0
+98,Bizarro,Bizarro,1,4,4,31,9.0,4.0,3.0,191.0,155.0
+184,Claire Bennet,Claire Bennet,2,7,6,1,1.0,15.0,1.0,0.0,0.0
+409,Kraven the Hunter,,1,9,4,1,24.0,13.0,2.0,183.0,106.0
+126,Bloodwraith,Sean Dolan,1,31,1,1,1.0,13.0,2.0,3050.0,0.0
+147,Bumbleboy,,1,1,1,1,1.0,13.0,1.0,,
+180,Chewbacca,-,1,7,9,1,,5.0,1.0,226.0,111.0
+751,Yellowjacket,,1,7,6,1,24.0,13.0,1.0,183.0,83.0
+540,Polaris,Lorna Sally Dane,2,14,14,1,42.0,13.0,1.0,170.0,52.0
+102,Black Canary,Dinah Drake Lance,2,7,6,1,41.0,4.0,1.0,170.0,59.0
+592,Sandman,-,1,9,9,1,24.0,13.0,3.0,185.0,203.0
+548,Punisher,Francis Castiglione,1,7,4,1,24.0,13.0,1.0,183.0,90.0
+331,Hela,-,2,14,4,1,7.0,13.0,2.0,213.0,225.0
+155,Captain Britain,Brian Braddock,1,7,6,1,24.0,13.0,1.0,198.0,116.0
+298,Gorilla Grodd,Grodd,1,33,4,1,22.0,4.0,2.0,198.0,270.0
+627,Siren II,,2,4,1,1,1.0,4.0,2.0,,
+390,K-2SO,,1,31,1,1,5.0,5.0,1.0,213.0,
+448,Marvel Girl,Rachel Anne Summers,2,14,23,1,1.0,13.0,1.0,170.0,56.0
+480,Mohinder Suresh,,1,1,1,1,1.0,15.0,1.0,,
+64,Bane,-,1,1,1,1,24.0,4.0,2.0,203.0,180.0
+66,Bantam,Roberto Velasquez,1,9,4,1,1.0,13.0,1.0,165.0,54.0
+734,Watcher,Uatu,1,1,1,1,1.0,13.0,1.0,0.0,0.0
+683,The Presence,-,1,1,1,1,21.0,4.0,3.0,0.0,0.0
+720,Violator,-,1,1,1,1,1.0,10.0,2.0,0.0,0.0
+702,Triton,-,1,14,1,14,34.0,13.0,1.0,188.0,86.0
+212,Darkstar,Laynia Petrovna,2,9,6,1,42.0,13.0,1.0,168.0,56.0
+458,Mephisto,-,1,31,4,1,1.0,13.0,2.0,198.0,140.0
+691,Thundra,Thundra,2,14,23,1,1.0,13.0,1.0,218.0,158.0
+85,Bi-Beast,-,1,4,1,1,5.0,13.0,1.0,229.0,158.0
+466,Micro Lad,Gim Allon,1,13,9,1,1.0,4.0,1.0,183.0,77.0
+329,He-Man,-,1,1,1,1,24.0,,1.0,0.0,0.0
+433,Luke Skywalker,Luke Skywalker,1,7,6,1,24.0,5.0,1.0,168.0,77.0
+545,Professor Zoom,Eobard Thawne,1,7,29,1,24.0,4.0,2.0,180.0,81.0
+424,Living Tribunal,-,3,7,1,12,12.0,13.0,3.0,0.0,0.0
+752,Yellowjacket II,Rita DeMara,2,7,29,1,24.0,13.0,1.0,165.0,52.0
+623,Silverclaw,Maria de Guadalupe Santiago,2,9,4,1,1.0,13.0,1.0,157.0,50.0
+407,Kratos,-,1,1,1,1,16.0,25.0,1.0,198.0,108.0
+656,Stargirl,Courtney Whitmore,2,7,6,1,24.0,4.0,1.0,165.0,62.0
+578,Rip Hunter,-,1,7,6,1,24.0,4.0,1.0,0.0,0.0
+464,Micah Sanders,Micah Sanders,1,9,4,1,1.0,15.0,1.0,0.0,0.0
+709,Valkyrie,Brunnhilde,2,7,6,1,1.0,13.0,1.0,191.0,214.0
+279,Galactus,,1,4,4,1,12.0,13.0,3.0,876.0,16.0
+44,Ares,-,1,23,4,1,21.0,4.0,3.0,208.0,162.0
+597,Scarecrow,Jonathan Crane,1,7,9,1,24.0,4.0,2.0,183.0,63.0
+77,Batwoman V,,2,14,23,1,24.0,4.0,1.0,178.0,
+141,Brother Voodoo,Jericho Drumm,1,9,11,1,24.0,13.0,1.0,183.0,99.0
+383,Jolt,Helen Takahama,2,7,4,1,1.0,13.0,1.0,165.0,49.0
+251,Ethan Hunt,,1,9,9,1,24.0,1.0,1.0,168.0,
+101,Black Bolt,Blackagar Boltagon,1,7,4,1,34.0,13.0,1.0,188.0,95.0
+75,Batman III,Terrence McGinnis,1,7,4,1,24.0,4.0,1.0,178.0,77.0
+10,Agent 13,Sharon Carter,2,7,6,1,1.0,13.0,1.0,173.0,61.0
+755,Zatanna,,2,7,4,1,24.0,4.0,1.0,170.0,57.0
+215,Dash,Dashiell Robert Parr,1,7,6,1,24.0,3.0,1.0,122.0,27.0
+211,Darkside,,3,1,1,1,1.0,1.0,2.0,,
+641,Spider-Carnage,Benjamin Reilly,1,1,1,1,52.0,13.0,2.0,0.0,0.0
+268,Fixer,Paul Norbert Ebersol,3,23,1,1,1.0,13.0,2.0,0.0,0.0
+631,Snowbird,Narya,2,31,6,1,1.0,13.0,1.0,178.0,49.0
+509,Nite Owl II,Daniel Dreiberg,1,1,1,1,1.0,4.0,1.0,0.0,0.0
+74,Batman II,Richard John Grayson,1,7,4,1,24.0,4.0,1.0,178.0,79.0
+602,Scorpion,MacDonald Gargan,1,9,9,1,24.0,13.0,2.0,211.0,310.0
+335,Hercules,Heracles,1,7,9,1,16.0,13.0,1.0,196.0,146.0
+91,Binary,Carol Susan Jane Danvers,2,7,6,1,1.0,13.0,1.0,180.0,54.0
+495,Mysterio,Quentin Beck,1,9,1,1,24.0,13.0,2.0,180.0,79.0
+214,Darth Vader,Anakin Skywalker,1,33,1,1,13.0,5.0,2.0,198.0,135.0
+425,Liz Sherman,Elizabeth Anne Sherman,2,1,1,1,1.0,3.0,1.0,0.0,0.0
+326,Hawkwoman,Shayera Hol,2,14,23,1,1.0,4.0,1.0,175.0,54.0
+210,Darkseid,Uxas,1,23,1,13,44.0,4.0,2.0,267.0,817.0
+723,Vision II,,3,23,1,1,1.0,13.0,1.0,191.0,135.0
+73,Batman,Bruce Wayne,1,7,4,1,24.0,4.0,1.0,188.0,95.0
+665,Superboy-Prime,Kal-El,1,7,5,1,37.0,4.0,2.0,180.0,77.0
+655,Starfire,Koriand'r,2,14,3,19,54.0,4.0,1.0,193.0,71.0
+619,Silk,-,2,9,4,1,24.0,13.0,1.0,0.0,0.0
+445,Mandarin,Khan,1,7,31,1,24.0,13.0,2.0,188.0,97.0
+42,Arclight,Philippa Sontag,2,30,22,1,1.0,13.0,2.0,173.0,57.0
+316,Han Solo,Han Solo,1,9,9,1,24.0,5.0,1.0,183.0,79.0
+138,Box IV,Madison Jeffries,3,9,10,1,1.0,13.0,1.0,0.0,0.0
+714,Venom III,MacDonald Gargan,1,9,9,1,52.0,13.0,2.0,229.0,334.0
+573,Renata Soliz,,2,1,1,1,1.0,7.0,1.0,,
+608,Shadowcat,Katherine Pryde,2,16,9,1,42.0,13.0,1.0,168.0,50.0
+115,Blackwing,Joseph Manfredi,1,7,4,1,1.0,13.0,2.0,185.0,86.0
+531,Phantom,Christopher Walker,1,1,1,1,1.0,4.0,1.0,0.0,0.0
+670,Swarm,Fritz von Meyer,1,33,1,33,42.0,13.0,2.0,196.0,47.0
+450,Master Chief,John-117,1,9,9,1,25.0,14.0,1.0,213.0,0.0
+624,Simon Baz,,1,9,4,1,24.0,4.0,1.0,,
+452,Matt Parkman,Matthew Parkman,1,1,1,1,1.0,15.0,1.0,0.0,0.0
+673,T-1000,Cyberdyne Systems Series 1000 Terminator,1,1,1,28,5.0,3.0,2.0,183.0,146.0
+483,Molten Man,Mark Raxton,1,12,12,1,1.0,13.0,2.0,196.0,248.0
+738,Wildfire,Drake Burroughs,1,1,1,1,1.0,4.0,1.0,0.0,0.0
+364,James T. Kirk,James Tiberius Kirk,1,16,9,1,24.0,20.0,1.0,178.0,77.0
+715,Venompool,-,1,1,1,1,52.0,13.0,,226.0,0.0
+428,Loki,Loki Laufeyson,1,14,4,1,7.0,13.0,2.0,193.0,236.0
+363,James Bond (Craig),James Bond,1,7,6,1,24.0,,1.0,183.0,0.0
+586,Rocket Raccoon,Rocket Raccoon,1,9,9,1,6.0,13.0,1.0,122.0,25.0
+252,Etrigan,Jason Blood,1,23,1,33,17.0,4.0,3.0,193.0,203.0
+365,Jar Jar Binks,-,1,33,1,20,23.0,5.0,1.0,193.0,0.0
+508,Nina Theroux,-,2,1,1,1,3.0,21.0,1.0,0.0,0.0
+377,JJ Powell,JJ Powell,1,1,1,1,1.0,2.0,1.0,0.0,0.0
+728,War Machine,James Rupert Rhodes,1,9,9,1,24.0,13.0,1.0,185.0,95.0
+325,Hawkman,Carter Hall,1,7,9,1,2.0,4.0,1.0,185.0,88.0
+205,Danny Cooper,,1,9,6,1,1.0,7.0,1.0,,
+222,Deathstroke,Slade Joseph Wilson,1,7,31,1,24.0,4.0,3.0,193.0,101.0
+657,Static,Virgil Ovid Hawkins,1,9,4,1,42.0,4.0,1.0,170.0,63.0
+419,Lex Luthor,Alexander 'Lex' Joseph Luthor,1,14,1,1,24.0,4.0,2.0,188.0,95.0
+625,Sinestro,Thaal Sinestro,1,4,4,23,36.0,4.0,3.0,201.0,92.0
+16,Alex Mercer,Alexander J. Mercer,1,1,1,1,24.0,25.0,2.0,0.0,0.0
+45,Ares,-,1,9,9,1,1.0,13.0,1.0,185.0,270.0
+229,Doctor Doom II,Kristoff Vernard,1,9,9,1,1.0,13.0,2.0,201.0,132.0
+647,Spider-Woman II,,2,1,1,1,1.0,13.0,1.0,,
+82,Ben 10,Benjamin Kirby Tennyson,1,1,1,1,1.0,4.0,1.0,0.0,0.0
+23,Ando Masahashi,Ando Masahashi,1,1,1,1,1.0,15.0,1.0,0.0,0.0
+61,Azrael,Michael Washington Lane,1,9,4,1,24.0,4.0,1.0,0.0,0.0
+94,Bird-Man,,1,1,1,1,24.0,13.0,2.0,,
+288,Giant-Man,Henry Jonathan Pym,1,1,1,1,24.0,13.0,1.0,0.0,0.0
+748,X-23,Laura Kinney,2,14,4,1,43.0,13.0,1.0,155.0,50.0
+217,Dazzler,Alison Blaire,2,7,6,1,42.0,13.0,1.0,173.0,52.0
+674,T-800,Cyberdyne Systems Series 800 Terminator Model 101,1,23,1,1,13.0,3.0,2.0,0.0,176.0
+382,Joker,Jack Napier,1,14,14,31,24.0,4.0,2.0,196.0,86.0
+304,Green Goblin II,Harold Osborn,1,7,3,1,1.0,13.0,2.0,178.0,77.0
+351,Indiana Jones,Henry Walton Jones Jr.,1,1,1,1,24.0,5.0,1.0,183.0,79.0
+151,Cameron Hicks,-,1,1,1,1,3.0,21.0,1.0,0.0,0.0
+320,Havok,,1,7,6,1,42.0,13.0,1.0,183.0,79.0
+167,Cat,Shirlee Bryant,2,7,6,1,1.0,13.0,1.0,173.0,61.0
+276,Franklin Storm,Dr. Franklin Storm,3,7,13,1,1.0,13.0,1.0,188.0,92.0
+258,Fallen One II,-,1,4,7,1,1.0,13.0,2.0,0.0,0.0
+56,Atom II,Raymond Palmer,1,9,3,1,24.0,4.0,1.0,183.0,81.0
+712,Venom,Edward Charles Allan Brock,1,7,29,1,52.0,13.0,2.0,191.0,117.0
+197,Crystal,Crystallia Amaquelin Maximoff,2,14,23,1,34.0,13.0,1.0,168.0,50.0
+384,Jubilee,Jubilation Lee,2,23,4,1,42.0,13.0,1.0,165.0,52.0
+89,Bill Harken,-,1,1,1,1,3.0,21.0,1.0,0.0,0.0
+747,Wyatt Wingfoot,Wyatt Wingfoot,1,9,4,1,1.0,13.0,1.0,196.0,117.0
+181,Chromos,,1,9,25,1,1.0,22.0,2.0,185.0,86.0
+533,Phantom Stranger,-,1,4,4,1,24.0,4.0,3.0,188.0,83.0
+357,Iron Monger,Obadiah Stane,1,7,1,1,1.0,13.0,2.0,0.0,2000.0
+43,Ardina,-,2,31,19,12,2.0,13.0,1.0,193.0,98.0
+610,Shatterstar,Gaveedra Seven,1,9,23,1,1.0,13.0,1.0,191.0,88.0
+606,Shadow King,Amahl Farouk,3,23,1,1,1.0,13.0,1.0,185.0,149.0
+453,Maverick,Christopher Bradley,1,7,4,1,1.0,13.0,1.0,193.0,110.0
+267,Firestorm II,Ronald Raymond,1,7,3,1,24.0,4.0,1.0,188.0,91.0
+186,Cloak,Tyrone Johnson,1,9,4,1,1.0,13.0,1.0,226.0,70.0
+536,Plastic Lad,,1,1,1,1,1.0,4.0,1.0,,
+581,Robin II,Jason Peter Todd,1,7,23,1,24.0,4.0,1.0,183.0,101.0
+237,Doppelganger,-,1,31,1,1,1.0,13.0,2.0,196.0,104.0
+52,Atlas,Erik Stephan Josten,1,7,9,1,21.0,4.0,2.0,198.0,126.0
+110,Black Manta,-,1,4,1,1,24.0,4.0,2.0,188.0,92.0
+136,Box,,1,1,1,1,1.0,13.0,1.0,,
+707,Vagabond,,2,7,29,1,1.0,13.0,1.0,168.0,54.0
+598,Scarlet Spider,Benjamin Reilly,1,7,6,1,24.0,13.0,1.0,178.0,74.0
+24,Angel,Liam,1,1,1,1,56.0,3.0,1.0,0.0,0.0
+352,Indigo,-,2,1,22,1,2.0,4.0,3.0,0.0,0.0
+8,Adam Monroe,-,1,7,6,1,1.0,15.0,1.0,0.0,0.0
+744,Wonder Man,Simon Williams,1,23,4,1,1.0,13.0,1.0,188.0,171.0
+713,Venom II,Angelo Fortunato,1,9,4,1,1.0,13.0,2.0,175.0,50.0
+249,Energy,-,2,1,1,1,1.0,7.0,1.0,0.0,0.0
+442,Man-Bat,Robert Kirkland Langstrom,1,9,9,1,24.0,4.0,3.0,0.0,0.0
+338,Hobgoblin,Roderick Kingsley,1,7,13,1,1.0,13.0,2.0,180.0,83.0
+108,Black Lightning,Jefferson Pierce,1,9,1,1,1.0,4.0,1.0,185.0,90.0
+502,Nebula,-,2,7,1,7,38.0,13.0,2.0,185.0,83.0
+273,Flash IV,Bartholomew Allen II,1,33,3,1,24.0,4.0,1.0,157.0,52.0
+354,Invisible Woman,,2,7,6,1,28.0,13.0,1.0,168.0,54.0
+663,Sunspot,Roberto DaCosta,1,9,4,1,42.0,13.0,1.0,173.0,77.0
+76,Battlestar,Lemar Hoskins,1,9,4,1,1.0,13.0,1.0,198.0,133.0
+600,Scarlet Witch,Wanda Maximoff,2,7,9,1,42.0,13.0,2.0,170.0,59.0
+447,Martian Manhunter,J'onn J'onzz,1,23,1,14,40.0,4.0,1.0,201.0,135.0
+630,Snake-Eyes,,1,1,1,1,6.0,13.0,2.0,,
+451,Match,Kent Connor,1,4,4,1,1.0,4.0,2.0,0.0,0.0
+430,Lucifer Morningstar,-,1,2,6,1,21.0,4.0,3.0,178.0,79.0
+179,Cheetah III,Barbara Ann Minerva,2,9,9,1,24.0,4.0,2.0,175.0,54.0
+250,ERG-1,,1,1,1,1,1.0,4.0,1.0,,
+55,Atom Girl,Salu Digby,2,4,4,1,1.0,4.0,1.0,168.0,54.0
+238,Dormammu,Dormammu,1,33,1,1,1.0,13.0,2.0,185.0,0.0
+701,Triplicate Girl,Luornu Durgo,2,22,9,1,1.0,4.0,1.0,168.0,59.0
+632,Sobek,Yurrd the Unknown,1,31,1,1,1.0,4.0,1.0,0.0,0.0
+313,Guardian,Dr. James McDonald Hudson,1,9,4,1,24.0,13.0,1.0,0.0,0.0
+157,Captain Epic,-,1,7,9,1,1.0,22.0,1.0,188.0,0.0
+333,Hellcat,,2,7,23,1,24.0,13.0,1.0,173.0,61.0
+1,3-D Man,Charles Chandler,1,9,13,1,1.0,13.0,1.0,188.0,90.0
+262,Fin Fang Foom,-,1,23,1,14,35.0,13.0,1.0,975.0,18000.0
+337,Hit-Girl,Mindy McCready,2,1,1,1,24.0,8.0,1.0,0.0,0.0
+240,Drax the Destroyer,Arthur Sampson Douglas,1,23,1,14,25.0,13.0,1.0,193.0,306.0
+117,Blade,Eric Brooks,1,9,4,1,56.0,13.0,1.0,188.0,97.0
+118,Blaquesmith,,3,4,1,1,1.0,13.0,1.0,,
+677,Taskmaster,-,1,9,9,1,24.0,13.0,2.0,188.0,99.0
+309,Green Lantern III,John Stewart,1,14,4,1,24.0,4.0,1.0,185.0,90.0
+575,Rhino,Aleksei Mikhailovich Sytsevich,1,9,9,1,28.0,13.0,2.0,196.0,320.0
+400,Killer Frost,-,2,7,6,7,24.0,4.0,2.0,0.0,0.0
+432,Luke Campbell,,1,1,1,1,1.0,15.0,2.0,,
+369,Jean-Luc Picard,-,1,1,1,1,24.0,20.0,1.0,0.0,0.0
+590,Sabretooth,Victor Creed,1,2,6,1,42.0,13.0,2.0,198.0,171.0
+541,Power Girl,Kara Zor-L,2,7,6,1,37.0,4.0,1.0,180.0,81.0
+699,Trickster,,1,7,6,1,24.0,4.0,,183.0,81.0
+150,Callisto,Callisto,2,7,4,1,1.0,13.0,2.0,175.0,74.0
+414,Lady Deathstrike,Yuriko Oyama,2,9,4,1,13.0,13.0,2.0,175.0,58.0
+34,Anti-Spawn,Jason Wynn,1,1,1,1,1.0,10.0,2.0,0.0,0.0
+679,Thanos,Thanos,1,23,1,22,18.0,13.0,2.0,201.0,443.0
+178,Cheetah II,Deborah Domaine,2,14,9,1,24.0,4.0,2.0,170.0,55.0
+263,Firebird,Bonita Juarez,2,9,4,1,1.0,13.0,1.0,165.0,56.0
+296,Goliath,,1,1,1,1,24.0,13.0,1.0,,

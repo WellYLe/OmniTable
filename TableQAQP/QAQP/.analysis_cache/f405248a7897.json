@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["first_name"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple listing of all owner first names with no aggregation or filtering. The table has only 14 rows, so a full scan is trivial and no sampling is needed."}

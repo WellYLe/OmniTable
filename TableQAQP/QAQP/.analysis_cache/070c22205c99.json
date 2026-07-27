@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["name", "Protein (g)"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple maximum value question on a very small table (58 rows). The entire table can be scanned quickly without sampling. No AQP needed."}

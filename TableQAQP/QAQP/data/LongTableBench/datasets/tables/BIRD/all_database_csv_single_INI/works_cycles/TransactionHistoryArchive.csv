@@ -1,0 +1,63 @@
+TransactionID,ProductID,ReferenceOrderID,ReferenceOrderLineID,TransactionDate,TransactionType,Quantity,ActualCost,ModifiedDate
+"forty-four thousand, four hundred and sixty-two",seven hundred and sixty-six,forty-eight thousand and forty-three,thirty-one,09.30.2012,S,4,five hundred and sixty-four point zero,09.30.2012
+"thirty-seven thousand, seven hundred and ninety-five",eight hundred and sixty-three,"forty-seven thousand, four hundred and fifty-eight",twenty-seven,07.31.2012,S,8,twenty-five point zero,07.31.2012
+"sixty-four thousand, one hundred and ninety-three",eight hundred and twenty-four,"thirty-two thousand, six hundred and twenty",zero,03.30.2013,W,3,zero point zero,03.30.2013
+"fifteen thousand, four hundred and sixty-seven",seven hundred and fifty-six,"forty-five thousand, three hundred and thirty-five",seven,01.01.2012,S,1,one thousand and fifty point zero,01.01.2012
+"eleven thousand, six hundred and eighty-six",seven hundred and fifty,"six thousand, six hundred and seventy-three",zero,11.11.2011,W,1,zero point zero,11.11.2011
+sixty-one thousand and thirty-four,eight hundred and fifty-nine,"forty-nine thousand, eight hundred and thirty-one",twelve,02.28.2013,S,10,fifteen point zero,02.28.2013
+"seventeen thousand, five hundred and sixteen",seven hundred and thirty-eight,"forty-five thousand, five hundred and fifty-six",seventeen,01.29.2012,S,1,two hundred and twenty point zero,01.29.2012
+"fifty-one thousand, nine hundred and seventy-four",eight hundred and fifty-eight,"forty-eight thousand, seven hundred and eighty-six",fourteen,11.30.2012,S,2,fifteen point zero,11.30.2012
+"sixty-one thousand, one hundred and twenty-two",seven hundred and eighty-two,"forty-nine thousand, eight hundred and thirty-six",two,02.28.2013,S,4,"one thousand, four hundred and seventy-five point zero",02.28.2013
+"fifty-four thousand, four hundred and sixty-nine",seven hundred and sixty,forty-nine thousand and ninety,eight,12.31.2012,S,1,five hundred and sixty-four point zero,12.31.2012
+"sixty-five thousand, two hundred and three",seven hundred and eight,"fifty thousand, two hundred and forty-two",eighteen,03.30.2013,S,8,twenty point zero,03.30.2013
+"eighteen thousand, seven hundred and ninety-six",three hundred and twenty-nine,eleven thousand and sixty-three,zero,02.17.2012,W,10,zero point zero,02.17.2012
+"seven thousand, one hundred and twenty-five",eight hundred and four,"four thousand, three hundred and forty",zero,09.17.2011,W,2,zero point zero,09.17.2011
+"sixty-six thousand, five hundred and eighty-one",five hundred and thirty-three,"thirty-two thousand, six hundred and eighty-nine",zero,03.31.2013,W,7,zero point zero,03.31.2013
+"eight thousand, three hundred and ninety-nine",seven hundred and fifty-five,"forty-four thousand, five hundred and thirty-eight",three,10.01.2011,S,3,one thousand and fifty point zero,10.01.2011
+"fifty-eight thousand, six hundred and five",eight hundred and thirty-one,"forty-nine thousand, five hundred and thirty-three",thirteen,01.28.2013,S,1,two hundred and fifty-eight point zero,01.28.2013
+"forty-six thousand, five hundred and eighty-eight",three hundred and fifty,"twenty-three thousand, five hundred and seventy",zero,10.21.2012,W,4,zero point zero,10.21.2012
+"two thousand, four hundred and fifty",seven hundred and forty-five,"forty-three thousand, nine hundred and sixteen",seven,07.01.2011,S,1,nine hundred and ninety-nine point zero,07.01.2011
+"fifty-five thousand, nine hundred and nine",seven hundred and ninety-four,"forty-nine thousand, two hundred and six",one,01.03.2013,S,1,"two thousand, one hundred and eighty-two point zero",01.03.2013
+"fourteen thousand, six hundred and seventy-four",five hundred and thirty-three,"eight thousand, eight hundred and ninety-seven",zero,12.31.2011,W,6,zero point zero,12.31.2011
+"eighty-seven thousand, nine hundred and ninety-five",eight hundred and thirty-three,"forty-one thousand, one hundred and twenty-four",zero,07.25.2013,W,1,zero point zero,07.25.2013
+"forty-nine thousand, eight hundred and eighty-nine",seven hundred and eighteen,"twenty-four thousand, nine hundred and nine",zero,11.13.2012,W,1,zero point zero,11.13.2012
+"thirty-two thousand, nine hundred and seventy-five",seven hundred and eighty,forty-seven thousand and forty,four,06.30.2012,S,5,"one thousand, four hundred and ninety-one point zero",06.30.2012
+"forty-two thousand, seven hundred and thirty",eight hundred and twenty,"twenty-two thousand, two hundred and fifty-three",zero,09.26.2012,W,1,zero point zero,09.26.2012
+"sixty-two thousand, two hundred and forty-three",eight hundred and four,"thirty thousand, nine hundred and fifty-three",zero,03.01.2013,W,9,zero point zero,03.01.2013
+"twenty-seven thousand, one hundred and sixty-three",seven hundred and twenty-nine,"forty-six thousand, six hundred and fourteen",fifty,05.30.2012,S,2,two hundred and fifty point zero,05.30.2012
+"eighty thousand, nine hundred and seventy-nine",eight hundred and sixty-four,"fifty-one thousand, seven hundred and seventy-six",twenty-five,06.30.2013,S,4,forty-one point zero,06.30.2013
+"eighty-seven thousand, seven hundred and seventy-eight",nine hundred and ninety-five,forty-one thousand and fifty-nine,zero,07.24.2013,W,3,zero point zero,07.24.2013
+"eighty-five thousand, eight hundred and five",nine hundred and ninety-four,"forty thousand, two hundred and seventy-one",zero,07.14.2013,W,10,zero point zero,07.14.2013
+"seventy-eight thousand, four hundred and fifty-three",seven hundred and eighty,"fifty-one thousand, six hundred and four",one,06.25.2013,S,1,"two thousand, three hundred and twenty point zero",06.25.2013
+"fifty thousand, six hundred and seventy-six",seven hundred and ninety-one,"forty-eight thousand, six hundred and seventy-six",one,11.24.2012,S,1,"two thousand, four hundred and forty-three point zero",11.24.2012
+"forty thousand, three hundred",seven hundred and sixty-two,"forty-seven thousand, six hundred and ninety-two",one,08.30.2012,S,3,five hundred and sixty-four point zero,08.30.2012
+"thirty-eight thousand, one hundred and twenty-four",three,"nineteen thousand, five hundred and twenty-three",zero,08.04.2012,W,70,zero point zero,08.04.2012
+"sixty-five thousand, eight hundred and thirty-three",seven hundred and seven,"fifty thousand, two hundred and eighty-nine",twenty-one,03.30.2013,S,4,twenty point zero,03.30.2013
+nine hundred and sixty-four,five hundred and thirty-four,five hundred and thirty-six,zero,06.15.2011,W,2,zero point zero,06.15.2011
+"eighteen thousand, two hundred and seventy-four",seven hundred and fifty-two,"forty-five thousand, six hundred and forty-two",one,02.07.2012,S,1,"three thousand, five hundred and seventy-eight point zero",02.07.2012
+"seventy-three thousand, four hundred",nine hundred and nine,"fifty-one thousand, one hundred and four",twenty-nine,05.30.2013,S,2,twenty-nine point zero,05.30.2013
+"fifteen thousand, five hundred and twenty-one",seven hundred and seventy,"forty-five thousand, three hundred and thirty-eight",fifteen,01.01.2012,S,4,five hundred and three point zero,01.01.2012
+"forty-two thousand, three hundred and seventy-six",three hundred and twenty-two,two hundred and fifty,three,09.21.2012,P,60,twenty-six point zero,09.21.2012
+"fifty-four thousand, five hundred and sixty",seven hundred and eighty-five,forty-nine thousand and ninety-three,seven,12.31.2012,S,1,seven hundred and seventy-eight point zero,12.31.2012
+nine hundred and seventy-two,seven hundred and fifty-three,"forty-three thousand, seven hundred and sixty",one,06.15.2011,S,1,"three thousand, five hundred and seventy-eight point zero",06.15.2011
+"seven thousand, four hundred and seventy-five",seven hundred and fifty-two,"forty-four thousand, four hundred and forty-six",one,09.25.2011,S,1,"three thousand, five hundred and seventy-eight point zero",09.25.2011
+"sixty-nine thousand, one hundred and fifteen",eight hundred and nineteen,"fifty thousand, six hundred and seventy-two",fifty-four,04.30.2013,S,2,one hundred and eighty-four point zero,04.30.2013
+"sixty-six thousand, eight hundred and ninety-five",seven hundred and ninety-seven,"fifty thousand, three hundred and seventy-five",one,04.03.2013,S,1,one thousand point zero,04.03.2013
+"fifty thousand, four hundred and sixty-seven",three hundred and twenty-nine,"twenty-five thousand, four hundred and seven",zero,11.21.2012,W,18,zero point zero,11.21.2012
+"fifty thousand, three hundred and thirty-three",three hundred and twenty-eight,"twenty-five thousand, two hundred and eighty-eight",zero,11.19.2012,W,14,zero point zero,11.19.2012
+"sixty-seven thousand, nine hundred and fifty-four",four hundred,"thirty-three thousand, eight hundred and sixty-one",zero,04.18.2013,W,4,zero point zero,04.18.2013
+"thirteen thousand, eight hundred and nineteen",five hundred and thirty-one,"eight thousand, one hundred and eighty-six",zero,12.14.2011,W,9,zero point zero,12.14.2011
+"sixty-three thousand, eight hundred and ninety-eight",seven hundred and ninety-three,"thirty-two thousand, three hundred and sixty-two",zero,03.26.2013,W,1,zero point zero,03.26.2013
+"seventy-three thousand, eight hundred and nine",nine hundred and eighty-eight,"fifty-one thousand, one hundred and twenty",thirty-eight,05.30.2013,S,3,four hundred and seven point zero,05.30.2013
+"eighteen thousand, six hundred and twenty-four",eight hundred and twenty-six,"ten thousand, nine hundred and twelve",zero,02.14.2012,W,1,zero point zero,02.14.2012
+"fifty-four thousand, three hundred and seventy-four",seven hundred and forty-three,forty-nine thousand and seventy-eight,fourteen,12.31.2012,S,1,nine hundred and eight point zero,12.31.2012
+"eighty thousand, six hundred and twenty",seven hundred and eighty-three,"fifty-one thousand, seven hundred and sixty-three",thirty-eight,06.30.2013,S,4,"one thousand, six hundred and fifty-two point zero",06.30.2013
+"sixteen thousand, nine hundred and eighty-one",three hundred and fifty,ten thousand and seventy-one,zero,01.27.2012,W,9,zero point zero,01.27.2012
+"eighteen thousand, two hundred and forty-two",eight hundred and seventeen,"ten thousand, six hundred and ten",zero,02.07.2012,W,3,zero point zero,02.07.2012
+"sixty-five thousand, two hundred and ninety-six",eight hundred and fifty-two,"fifty thousand, two hundred and forty-four",eleven,03.30.2013,S,2,forty-nine point zero,03.30.2013
+"fifty-two thousand, six hundred and thirty-one",eight hundred and nineteen,"twenty-six thousand, four hundred and twenty-eight",zero,12.09.2012,W,2,zero point zero,12.09.2012
+"four thousand, five hundred and sixteen",three hundred and sixteen,"two thousand, four hundred and sixty-five",zero,08.02.2011,W,14,zero point zero,08.02.2011
+"twelve thousand, six hundred and eighty-five",nine hundred and ninety-six,"seven thousand, five hundred and twenty-six",zero,11.30.2011,W,7,zero point zero,11.30.2011
+"seventy-nine thousand, four hundred",nine hundred and ten,"fifty-one thousand, seven hundred and eight",thirteen,06.30.2013,S,2,thirty-nine point zero,06.30.2013
+"sixty-one thousand, five hundred and ninety-nine",seven hundred and sixty-nine,"forty-nine thousand, eight hundred and sixty-four",fifteen,02.28.2013,S,4,five hundred and sixty-four point zero,02.28.2013
+"sixty thousand, seven hundred and sixty-three",eight hundred and twenty,"forty-nine thousand, eight hundred and twenty-one",seventeen,02.28.2013,S,5,two hundred and forty-four point zero,02.28.2013

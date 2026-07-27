@@ -1,0 +1,1687 @@
+Id,PostTypeId,AcceptedAnswerId,CreaionDate,Score,ViewCount,Body,OwnerUserId,LasActivityDate,Title,Tags,AnswerCount,CommentCount,FavoriteCount,LastEditorUserId,LastEditDate,CommunityOwnedDate,ParentId,ClosedDate,OwnerDisplayName,LastEditorDisplayName
+3445,1,,MMX-X-IX,two,3389.0,"<p>I have the following data, which is the output from the <a href=""http://bioinformatics.oxfordjournals.org/content/18/2/337.full.pdf+html"" rel=""nofollow"">MS Hudson</a> software. </p>
+
+<pre><code>segsites: 6 
+positions: 0.1256 0.3122 0.3218 0.4970 0.5951 0.7943 
+001010 
+110101 
+010100 
+001010 
+010100 
+</code></pre>
+
+<p>I want to make an R function to calculate the R-Squared across pairs separated by &lt;10% (the difference between positions of SNPs must be &lt; 0.10) of the simulated genomic region. </p>
+
+<p>How would I go about doing this?</p>
+",,14/04/2013,How to calculate the pairwise LD for the given data?,<r><correlation><genetics>,2.0,2.00×10^+00,,88.0,2013-04-14 10:54:52.0,zero.zero.zero,,zero,jacki,
+55237,1,5.52×10^+04,MMXIII-IV-V,four,281.0,"<p>I'm looking for recomendations of books on credit scoring. I'm interested in all aspects of this problem, but mostly in:
+1) Good features. How to build them? Which have been proved to be good?
+2) Neural networks. Their application to credit scoring problem. 
+3) I've chosen neural networks, but I'm interested in other methods as well. </p>
+",23957.0,15/08/2013,Good books/papers on credit scoring,<scoring>,2.0,1.00×10^+00,2.0,,zero,zero.zero.zero,,zero,zero,
+7516,2,,MMXI-II-XXII,eleven,,"<p>I think what you're looking for is a copula. You've got two marginal distributions (specified by either parametric or empirical cdfs) and now you want to specify the dependence between the two. For the bivariate case there are all kinds of choices, but the basic recipe is the same. I'll use a Gaussian copula for ease of interpretation. </p>
+
+<p>To draw from the Gaussian copula with correlation matrix $C$</p>
+
+<p>1) Draw $(Z=(Z_1, Z_2)\\sim N(0, C)$</p>
+
+<p>2) Set $U_i = \\Phi(Z_i)$ for $i=1, 2$ (with $\\Phi$ the standard normal cdf). Now $U_1, U_2\\sim U[0,1]$, but they're dependent.</p>
+
+<p>3) Set $Y_i = F_i^{-1}(U_i)$ where $F_i^{-1}$ is the (pseudo) inverse of the marginal cdf for variable $i$. This implies that $Y_i$ follow the desired distribution (this step is just inverse transform sampling).</p>
+
+<p>Voila! Try it for some simple cases, and look at marginal histograms and scatterpolots, it's fun. </p>
+
+<p>No guarantee that this is appropriate for your particular application though (in particular, you might need to replace the Gaussian copula with a t copula) but this should get you started. A good reference on copula modeling is Nelsen (1999), An Introduction to Copulas, but there are some pretty good introductions online too.</p>
+",26.0,22/02/2011,,,,3.00×10^+00,,,zero,zero.zero.zero,7515.0,zero,zero,
+86224,1,,MMXIV-II-XI,eight,160.0,"<p>I'm relatively new to bayesian statistics and have been using JAGS recently to build hierarchical bayesian models on different datasets. While I'm very satisfied of the results (compared to standard glm models), I need to explain to non-statisticians what the difference with standard statistical models is. Especially, I would like to illustrate why and when HBMs perform better than simpler models. </p>
+
+<p>An analogy would be useful, especially one that illustrates some key elements:</p>
+
+<ul>
+<li>the multiple levels of heterogeneity</li>
+<li>the need for more computations to fit the model</li>
+<li>the ability to extract more ""signal"" from the same data</li>
+</ul>
+
+<p>Note that the answer should really be an <strong>analogy</strong> enlightening to non-stats people, not an easy and nice-to-follow example.</p>
+",12565.0,20/02/2014,What is a good analogy to illustrate the strengths of Hierarchical Bayesian Models?,<bayesian><hierarchical-bayesian>,2.0,3.00×10^+00,2.0,12565.0,2014-02-12 07:57:08.0,zero.zero.zero,,zero,zero,
+35764,1,3.58×10^+04,MMXII-IX-VI,one,52.0,"<p>Consider sample space $\\Omega := \\{\\omega_1,\\omega_2\\,\\dotsc,\\omega_N\\}$. Define mapping $X:\\Omega \\rightarrow \\mathbb{R}$. </p>
+
+<p>A property of this $X$ is that $X(\\omega_i) = 1$ for all $i \\in \\{1,\\dotsc,N\\}$. </p>
+
+<p>Is $X$ a random variable?</p>
+",,06/09/2012,"If the image of $\\omega$ under $X$ is always the same number, can $X$ be a random variable?",<random-variable>,1.0,0.00×10^+00,,,2012-09-06 07:48:35.0,zero.zero.zero,,zero,user13253,user13253
+71914,1,,MMXIII-X-IV,six,1116.0,"<p>Hopefully this is a question that someone here can answer for me on the nature of decomposing sums of squares from a mixed-effects model fit with <code>lmer</code> (from the <a href=""http://cran.r-project.org/web/packages/lme4/index.html"">lme4</a> R package).</p>
+
+<p>First off I should say that I am aware of the controversy with using this approach, and in practise I would be more likely to use a bootstrapped LRT to compare models (as suggested by Faraway, 2006). However, I am puzzled at how to replicate the results, and so for my own sanity I thought I would ask here.</p>
+
+<p>Basically, I am getting to grips with using mixed-effects models fit by the <code>lme4</code> package. I know that you can use the <code>anova()</code> command to give a summary of sequentially testing the fixed-effects in the model. As far as I know this is what Faraway (2006) refers to as the 'Expected mean squares' approach. What I want to know is how are the sums of squares calculated?</p>
+
+<p>I know that I could take the estimated values from a particular model (using <code>coef()</code>), assume that they are fixed, and then make tests using the sums of squares of model residuals with and without the factors of interest. This is fine for a model containing a single within-subject factor. However, when implementing a split-plot design the sums of squares value I get is equivalent to the value produced by R using <code>aov()</code> with an appropriate <code>Error()</code> designation. However, this is <em>not</em> the same as the sums of squares produced by the <code>anova()</code> command on the model object, despite the fact that the F-ratios are the same. </p>
+
+<p>Of course this makes complete sense as there is no need for the <code>Error()</code> strata in a mixed-model. However, this must mean that the sums of squares are penalised somehow in a mixed-model in order to provide appropriate F-ratios. How is this achieved? And how does the model somehow correct the between-plot sum of squares but not correct the within-plot sum of squares. Evidently this is something that is necessary for a classical split-plot ANOVA that was achieved by designating different error values for the different effects, so how does a mixed-effect model allow for this?</p>
+
+<p>Basically, I want to be able to replicate the results from the <code>anova()</code> command applied to a lmer model object myself to verify the results and my understanding, however, at present I can achieve this for a normal within-subject design but not for the split-plot design and I can't seem to find out why this is the case.   </p>
+
+<p>As an example:</p>
+
+<pre><code>library(faraway)
+library(lme4)
+data(irrigation)
+
+anova(lmer(yield ~ irrigation + variety + (1|field), data = irrigation))
+
+Analysis of Variance Table
+           Df Sum Sq Mean Sq F value
+irrigation  3 1.6605  0.5535  0.3882
+variety     1 2.2500  2.2500  1.5782
+
+summary(aov(yield ~ irrigation + variety + Error(field/irrigation), data = irrigation))
+
+Error: field
+           Df Sum Sq Mean Sq F value Pr(&gt;F)
+irrigation  3  40.19   13.40   0.388  0.769
+Residuals   4 138.03   34.51               
+
+Error: Within
+          Df Sum Sq Mean Sq F value Pr(&gt;F)
+variety    1   2.25   2.250   1.578  0.249
+Residuals  7   9.98   1.426               
+</code></pre>
+
+<p>As can be seen above all the F-ratios agree. The sums of squares for variety also agree. However, the sums of squares for irrigation do not agree, however it appears the lmer output is scaled. So what does the anova() command actually do?</p>
+",24982.0,04/10/2013,What does the anova() command do with a lmer model object?,<r><anova><mixed-model><lmer>,0.0,5.00×10^+00,1.0,24982.0,2013-10-04 15:25:09.0,zero.zero.zero,,zero,zero,
+35989,2,,MMXII-IX-X,zero,,"<p>Finding turn points is a very difficult problem.  Having a covariate that is correlated at a leading time would help.  Covariates in conjunction with noticing a leveling off in the market index would be even better.</p>
+",11032.0,10/09/2012,,,,0.00×10^+00,,,zero,zero.zero.zero,35975.0,zero,zero,
+82440,2,,MMXIV-I-XVI,three,,"<p>I know it is a little late, but maybe it helps. To obtain the first term of your equation, it takes these steps: </p>
+
+<p>$\\sum_{\\mathbf{h}} p(\\mathbf{h} | \\mathbf{v})h_iv_j$ = $v_j \\sum_{h_1}...\\sum_{h_i}...\\sum_{h_n} p(h_1,...,h_i,...h_n | \\mathbf{v}) h_i$</p>
+
+<p>= $v_j \\sum_{h_i} \\sum_{\\mathbf{h_{\\_ i}}}p(h_i, \\mathbf{h_{\\_i}} | \\mathbf{v}) h_i$</p>
+
+<p>We have assumed that conditional independence between the hidden units, given the visible units, exists. Thus we can factorize the conditional joint probability distribution for the hidden states.</p>
+
+<p>= $v_j \\sum_{h_i} \\sum_{\\mathbf{h_{\\_ i}}} p(h_i | \\mathbf{v}) h_i \\: p(\\mathbf{h_{\\_ i}}|\\mathbf{v})$</p>
+
+<p>= $v_j \\sum_{h_i} p(h_i | \\mathbf{v}) h_i \\: \\sum_{\\mathbf{h_{\\_ i}}} p(\\mathbf{h_{\\_ i}}|\\mathbf{v})$</p>
+
+<p>The last term equals 1, since we are summing over all states. Thus what is left, is the first term. Since $h_i$ only takes states 1 and 0 we end up with:</p>
+
+<p>= $v_j \\: p(H_i = 1 | \\mathbf{v})$</p>
+
+<p>Cheers,</p>
+
+<p>Peter</p>
+",27204.0,16/01/2014,,,,0.00×10^+00,,27204.0,2014-01-16 09:10:53.0,zero.zero.zero,48162.0,zero,zero,
+28361,2,,MMXII-V-XII,one,,"<p>To answer your question as I understand it, although all your approaches are mathematical ways to get a value for t when an exact formula is given.  The answer will not be exact only because of the use of numerical methods to solve.  But in the presence of noise all your approaches could have problems depending on the magnitude of the noise.  I assume that the divisions are done to eliminate M from the equation so that you have reduced it to a matter of getting t and then since you can evaluate f(t,theta1) and then given that and S you can solve for M.  But in the presence of noise things work differently because say the noise is additive. Then S1= M* f( t, theta1)+e1 S2= M* f( t, theta2) +e2 and
+S1/S2 = [M* f( t, theta1)+e1]/[M* f( t, theta2)+e2]  Because of the noise you really have not eliminated M in the equation.  What could be worse is that the error could be large and in opposite sign to M * f and hence the denominator can be zero or near it. The accuracy of an estimate depends on what function of the random variables it is.  If the noise is very small probably all the approaches would work with some more than others.</p>
+",11032.0,12/05/2012,,,,0.00×10^+00,,11032.0,2012-05-12 18:03:23.0,zero.zero.zero,28354.0,zero,zero,
+60471,2,,MMXIII-V-XXX,one,,"<p>Why not simulate some data that is the same structure as your data, but without any correlation/relationships, then use that (probably do this multiple times) to see how your strategy behaves.  If you use the permutation test for each of the 93 variables then you will still have multiple comparison issues and are still likely to declare 4-5 correlations as significant when they really are not due to chance.</p>
+
+<p>To correct for multiple comparisons you would need to do something more along the lines of combining all your correlation measures (probably transformed to be on some similar scale) and comparing the combined measure to the permutation values.  Combinations to consider would be the maximum correlation (absolute value) or the mean correlation.</p>
+
+<p>Something more along the lines of the FDR would be to compare your strongest correlation to the strongest from the permuted distribution, then compare the 2nd strongest to the 2nd strongest from the permutations, etc.  </p>
+
+<p>Having a mixture of different correlation measures will complicate this, but you could either analyze the groups separately, or convert everything to be on a similar scale (p-value would be one) so that they are comparable.</p>
+",4505.0,30/05/2013,,,,6.00×10^+00,,,zero,zero.zero.zero,60460.0,zero,zero,
+111505,2,,MMXIV-VIII-XI,one,,"<p>The nested LASSO penalty (<a href=""http://dept.stat.lsa.umich.edu/~elevina/levina_zhu.pdf"" rel=""nofollow"">pdf</a>) could be employed but there are no R packages for it.</p>
+",53874.0,11/08/2014,,,,1.00×10^+00,,7290.0,2014-08-11 18:53:13.0,zero.zero.zero,74656.0,zero,zero,
+97940,2,,MMXIV-V-XVI,four,,"<p>In practice, I have run into this issue as well. In this case, I've found that substituting the value of 0 for some very small number can cause problems. Depending upon the value that you use, you will introduce a ""bias"" in the KL value. If you are using the KL value for hypothesis testing or some other use that involves a threshold, then this small value can bias your results. I have found that the most effective way to deal with this is to only consider computing the KL over a consistent hypothesis space X_i where BOTH P and Q are non-zero. Essentially, this limits the domain of the KL to a domain where both are defined and keeps you out of trouble when using the KL to perform hypothesis tests.</p>
+",39520.0,16/05/2014,,,,4.00×10^+00,,,zero,zero.zero.zero,97938.0,zero,zero,
+41539,1,4.16×10^+04,MMXII-X-XXX,zero,99.0,"<p>Can a confounding variable be correlated with the DV and not the IV?
+I have heard of the DV being corr. but I can't find IV in any textbooks.
+I found this def. in Wiki:
+<a href=""http://en.wikipedia.org/wiki/Confounding"" rel=""nofollow"">http://en.wikipedia.org/wiki/Confounding</a></p>
+",16393.0,30/10/2012,Can a confounding variable be correlated with the DV and not the IV?,<confounding><definition>,1.0,2.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+82071,1,,MMXIV-I-XIII,one,103.0,"<p>I'm regressing a continuous variable (y) on a categorical (x=0,1,2) variable.
+Is it possible (or even make sense?) to derive an elasicity of y on x?
+Thanks.</p>
+",37250.0,13/01/2014,Regression Elasticities with categorical variables,<regression>,2.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+51673,1,5.17×10^+04,MMXIII-III-VIII,zero,393.0,"<p>In a book I am reading, the author have calculated the Pearson $\\chi^2$ statistic value as 11.50 and degree of freedom = 9. The p-value stated is 0.241. I look it up in a $\\chi^2$ table but I only can see 4.168 (p=0.9) and 14.68 (p=0.1). So 11.50 lies somewhere in between (0.241). How does the author get 0.241. I thought we have to integrate the $\\chi^2$ curve to get this exact value, or either that he just took it from a computer program result? Or is there a quick way to get an estimate of the ""exact"" p-value from the table?</p>
+",20793.0,08/03/2013,How to find exact p-value of Pearson $\\chi^2$ test?,<chi-squared><pearson><self-study>,1.0,0.00×10^+00,,88.0,2013-03-08 12:50:26.0,zero.zero.zero,,zero,zero,
+9557,1,9.56×10^+03,MMXI-IV-XIV,five,1388.0,"<p>I was recently exposed to some statistical hypothesis testing methods (e.g. Friedman test) at work, and I would like to increase my knowledge on the topic.</p>
+
+<p>Can you suggest a good introduction to statistical significance / statistical hypothesis testing for a computer scientist? </p>
+
+<p>I am thinking of a PDF book or similar, but any other kind of help is welcome.</p>
+
+<p>Edit: I've already found <a href=""http://www.jerrydallal.com/LHSP/LHSP.HTM"">this</a> website but I was looking preferably for some which is easily printable.</p>
+
+<p>Thank you<br />
+Tunnuz</p>
+",4169.0,29/06/2011,What is a good introduction to  statistical hypothesis testing for computer scientists?,<hypothesis-testing><statistical-significance><p-value>,3.0,1.00×10^+00,4.0,4169.0,2011-04-14 12:17:05.0,zero.zero.zero,,zero,zero,
+95820,1,,MMXIV-IV-XXX,zero,34.0,"<p>I'm struggling to understand what $\\phi(x_{N+1})$ is in this excerpt of an algorithm (namely Linear Bayesian Regression embedded in other algorithm):</p>
+
+<p>$c_i = \\gamma_i / \\sum^L_{j} \\gamma_j$</p>
+
+<p>$V_i^{N+1} = ((V_i^N)^{-1}+\\beta \\phi(x_{N+1})^Tc_i \\phi(x_{N+1}))^{-1}$</p>
+
+<p>$\\theta_i^{N+1} =V_i ^ {N+1} ((V_i^N)^{-1}\\theta_i^N+\\beta \\phi(x_{N+1})^Tc_i r)$</p>
+
+<p>The authors say: </p>
+
+<blockquote>
+  <p>""...where $\\phi(x_i)$ denotes the feature vector of $x_i$ (...) The choice of $\\phi(x)$ depends on the task. In our experiments
+  however, a Gaussian basis function where the center is given by the
+  augmented state $x_i$ proved to be a good choice""</p>
+</blockquote>
+
+<p>I know what a Gaussian basis function is, but how does it yield a vector? I think that users with statistics and machine learning background will probably understand right away what $\\phi(x)$ is here, but let me know if you need more context.</p>
+",44723.0,30/04/2014,How to interpret basis function that yields vector in machine learning algorithm?,<machine-learning><function><radial-basis>,0.0,6.00×10^+00,,930.0,2014-04-30 14:23:14.0,zero.zero.zero,,zero,zero,
+110754,1,,MMXIV-VIII-V,zero,44.0,"<p>I can't find any worked (non-trivial) practical example for a likelihood ratio test, believe me I have spent hours looking. Here is a question I've been trying to complete but I can't get any further. Can anyone show me how to complete this, and also tell if I am on the right track with the work I have done?</p>
+
+<p><strong>Question</strong></p>
+
+<p>The average time between accidents on a road is 4 days. This year a random sample of accidents showed that the time between accidents was 2, 3, 6, 1 days. Is there evidence that the number of accidents has dropped on average? Use a likelihood ratio test.</p>
+
+<p><strong>Attempt</strong></p>
+
+<p>Our hypotheses are</p>
+
+<p>$H_0: \\lambda = 4$ </p>
+
+<p>$H_1: \\lambda &lt; 4$</p>
+
+<p>Where $\\lambda$ is the population mean time between accidents</p>
+
+<p>Our likelihood ratio test is</p>
+
+<p>$$\\phi = \\frac{\\sup_{\\lambda \\in \\Omega_{H_{0}}}L(\\lambda | \\underline x)}{\\sup_{\\lambda \\in \\Omega}L(\\theta|\\underline x)}$$</p>
+
+<p>Now, $L(\\lambda|\\underline x) = \\prod_{i=1}^4 f(x_i|\\lambda)$</p>
+
+<p>$= \\lambda^n e^{-\\lambda \\sum_{i=1}^n x_i}$</p>
+
+<p>$= \\lambda^n e^{-\\lambda n \\overline{x}}$</p>
+
+<p>So we have -
+$$\\phi = \\frac{\\sup_{\\lambda\\in \\Omega_{H_{0}}}\\lambda^n e^{-\\lambda n \\overline{x}}}{\\sup_{\\lambda\\in \\Omega}\\lambda^n e^{-\\lambda n \\overline{x}}}$$</p>
+
+<p>We only have one choice for $\\lambda$ in $H_0$ (although I'm not sure if I should be using $4$ or $\\frac{1}{4}$ for $\\lambda$) and $n=4$ giving us</p>
+
+<p>$$= \\frac{4^4 e^{-4 * 4 * \\overline{x}}}{\\sup_{\\lambda\\in \\Omega}\\lambda^4 e^{-\\lambda 4 \\overline{x}}}$$</p>
+
+<p>$$= \\frac{256 e^{-16 \\overline{x}}}{\\sup_{\\lambda\\in \\Omega}\\lambda^4 e^{-\\lambda 4 \\overline{x}}}$$</p>
+
+<p>I'm not sure what to do now. How do I deal with the sup in the denominator? Can I sub in $3$ for the $\\overline x$'s due to the random observations of $2, 3, 6$ and $1$? Has my work up to this point been correct?</p>
+",32524.0,05/08/2014,Likelihood ratio test to determine if average number of accidents has dropped?,<hypothesis-testing><maximum-likelihood><likelihood-ratio>,2.0,1.00×10^+00,,32524.0,2014-08-05 20:58:11.0,zero.zero.zero,,zero,zero,
+77761,2,,MMXIII-XI-XXVI,two,,"<p>AdaBoost is indeed susceptible to mislabeled data (aka noise).  Friedman et al's paper ""Additive logistic regression: a statistical view of boosting"" offers an explanation.</p>
+
+<p>However, C5.0's boosting is somewhat different from AdaBoost, e.g. additive rather than multiplicative weight adjustment of misclassified cases, with the goal of improving performance in the presence of moderate noise.</p>
+
+<p>C5.0 was released under GPL in Jan 2011.</p>
+",35354.0,26/11/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,77281.0,zero,zero,
+22011,2,,MMXII-I-XXXI,fifteen,,"<p>If I can add an example of when $R^2$ is dangerous.  Many years ago I was working on some biometric data and being young and foolish I was delighted when I found some statistically significant $R^2$ values for my fancy regressions which I had constructed using stepwise functions.  It was only afterwards looking back after my presentation to a large international audience did I realize that given the massive variance of the data - combined with the possible poor representation of the sample with respect to the population, an $R^2$ of 0.02 was utterly meaningless even if it was ""statistically significant""...</p>
+
+<p>Those working with statistics need to understand the data!</p>
+",6579.0,31/01/2012,,,,3.00×10^+00,,,zero,zero.zero.zero,13314.0,zero,zero,
+63337,1,,MMXIII-VII-IV,two,112.0,"<p>I would like to implement a BUGS/WINBUGS or JAGS model that specifies the likelihood node by marginalizing over two parameters.
+Is this feasible in BUGS/WINBUGS or JAGS?</p>
+
+<p>This is the posterior
+\\begin{align}
+&amp;P\\left( g_{x} , g_{y} | \\mathbf{a}\\right) \\propto P\\left( \\mathbf{a} | g_{x} , g_{y}\\right) P\\left( g_{x} , g_{y}\\right) 
+\\end{align}
+and here is the likelihood
+\\begin{align}
+&amp;P\\left( \\mathbf{a} | g_{x} , g_{y}\\right) = \\int_{\\boldsymbol{\\omega}_{R}}\\int_{\\boldsymbol{\\omega}_{T}}P\\left( \\mathbf{a} | g_{x} , g_{y} ,  \\boldsymbol{\\omega}_{R} , \\boldsymbol{\\omega}_{T}\\right)P\\left( \\boldsymbol{\\omega}_{R}\\right) P\\left( \\boldsymbol{\\omega}_{T}\\right)\\mathrm{d}\\boldsymbol{\\omega}_{R} \\mathrm{d}\\boldsymbol{\\omega}_{T}
+\\end{align}
+where
+\\begin{align}
+\\boldsymbol{\\omega}_{R} \\\\
+\\boldsymbol{\\omega}_{T} \\\\
+g_{x}\\\\
+g_{y} \\\\
+\\end{align}
+are all stochastic nodes</p>
+",27150.0,04/07/2013,How to define a BUGS/JAGS or WinBUGS model with a likelihood node that includes two integrals?,<jags><bugs><winbugs>,0.0,0.00×10^+00,,686.0,2013-07-04 14:18:14.0,zero.zero.zero,,zero,zero,
+50393,2,,MMXIII-II-XX,one,,"<p>As Simone said, it's usually not essential for each fold to be exactly the same size. It'd be perfectly reasonable to have six folds containing eight records and four containing seven records each. That's probably a better solution than having nine folds of size seven and shoving the excess into the last one.</p>
+
+<p>10-fold cross validation is usually a pretty reasonable choice, but you should be aware that there are a passel of related approaches (see <a href=""http://stats.stackexchange.com/questions/14474/compendium-of-cross-validation-techniques?rq=1"">this thread</a>), and some of those might better choices, depending on the particulars of your data set. For example, if your classes are very unbalanced, you may want to consider stratified cross-validation, which tries to distribute the classes evenly across the folds (e.g., if you have 16 examples of class A, they're ideally spread across all 10 folds, not lumped together into fold #1 and #2). </p>
+
+<p>Some other schemes, like 5x2 CV, also have relatively nice properties if you're doing inference on the cross-validation results.</p>
+",7250.0,20/02/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,43876.0,zero,zero,
+79543,2,,MMXIII-XI-XXV,zero,,"<p>i think ,you are questioning purpose of PCA by considering single case i.e. when your data set is having binary values.
+Now assume that your data set is having real values instead of binary values then i m sure PCA will do its task perfectly i.e. reducing the dimensionality, and thus the size</p>
+
+<p>In your case, if PCA is increasing size of data set then don't use it. </p>
+",,25/11/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,79542.0,zero,swapnil7,
+61644,1,,MMXIII-VI-XIII,one,61.0,"<p>The general problem is that I have an calculated variable that represents agreement across parts. The variable is a summation in the form (part/count of parts)^2 for possible parts. The summation variable is between 0 and 1. How would I go about testing for significant differences between calculated part agreement for two study conditions?</p>
+
+<p>The specific situation involves gestures that study participants used to accomplish a particular task. Here, agreement means the number of times a particular gesture was used over the total number of gestures for each task (squared as per above)--summed for all gestures per task. I would like to calculate whether or not agreement differs significantly per gesture across two groups (study compares two conditions) and am unsure how to approach this problem.   </p>
+",24725.0,13/06/2013,Statistical significance between groups of a summation variable,<statistical-significance>,1.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+88386,1,,MMXIV-III-I,zero,63.0,"<p>AFAIK, the model works in a following way:</p>
+
+<p>We have $S$ - all the sentences in our unlabeled copra.</p>
+
+<ol>
+<li>choose $N$ (~100000) most popular words from our unlabeled data = $PW$</li>
+<li>chose the hyperparameters $d_{dim} \\in [50...200]$ - the number of dimensions in our embedding and $w_{size}$ - window size</li>
+<li>initialize the $LT \\in M^{d_{dim} \\times N}$ (lookup table) matrix with the random numbers - it associates every word with it's $d_{dim}$-dimensional embedding.</li>
+<li>define the score function (NN in fact) $score(sentence) = U^T f(W \\times concat([LT(w_i) | w_i \\in sentence]) + b) $, where $w_i \\in sentence$ - every single word in the sentence, $concat$ - is the function that concatenates all vectors given, $f()$ - some nonlinear function (e.g. tanh).</li>
+<li>optimize function : $ L = \\sum \\limits_{sentence \\in S} \\sum \\limits_{s \\in wnds(w_{size}, sentence)} \\sum \\limits_{word \\in PW} max(0, 1-score(s) + score(s^{word}) $
+where $wnds(w, s)$ - all windows of size w in s and $s^{word}$ - corrupted sentence - with central word replaced with $word$.</li>
+</ol>
+
+<p>So we maximize the score of ""good"" (real) sentence pieces over the ""bad"" (corrupted) ones.</p>
+
+<p>The way of optimizing $W, b, U$ - is trivial, just like any other network: backpropagation to whatever - it is written in every paper. </p>
+
+<p>But the question is: in fact we must optimize the $LW$ to get embedding (the LW itself), isn't it? So what should we do to find it? Optimize all those $N$  embedding vectors (${d_{dim} \\times N}$ numbers) together with $W, b$ and $U$ ?</p>
+",41167.0,01/03/2014,"How to optimize neural words embedding (Colbert & Weston, 2008) vectors?",<optimization><nlp><deep-learning>,0.0,0.00×10^+00,,41167.0,2014-03-01 17:33:57.0,zero.zero.zero,,zero,zero,
+43833,1,,MMXII-XI-XVII,two,265.0,"<p>I am working in Excel and want to calculate the relative price level in 4 markets.</p>
+
+<p>I know a good method I can use when I am only looking at 2 markets</p>
+
+<pre><code>             USA    UK
+Bubble gum    4     6
+Lollypop      3 
+Chocolate bar 7     8
+</code></pre>
+
+<p>In the above example with 2 markets I would conclude that the price level is (6/4+7/8)/2 = 1,1875 higher in the UK than it is in the USA.</p>
+
+<p>We can express this as USA = 1 UK = 1,1875</p>
+
+<p>But how would I calculate this when we have four markets and don't have prices for all items in all markets?</p>
+
+<pre><code>             USA    UK    France    Germany
+Bubble gum    4     6       8
+Lollypop      3             5          4
+Chocolate bar 7     8      10
+</code></pre>
+
+<p>I need your help calculating the price levels in the example above. I'd like to do the calculations in Excel if possible.</p>
+",16947.0,17/04/2013,Calculate relative price levels in 4 markets?,<excel>,3.0,1.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+100978,2,,MMXIV-VI-III,three,,"<p>They define $\\tau$ &amp; $\\bar{y}$ too: $\\tau$ is the fraction of 1's in the population; $\\bar{y}$ is the observed fraction of 1's in the sample (based on prior information).</p>
+
+<p>You'd  typically use prior correction when you've sampled based on the outcome; which I'd guess you haven't here. But if you have, then $\\bar{y}=\\frac{450}{90450}$ &amp; you need to know or estimate $\\tau$ in some other way.</p>
+
+<p>Down-sampling, as described (quite correctly) in your last paragraph, can help if the full sample is too large for your computer's memory to hold or for its processor to deal with quickly, by sacrificing a little precision. But in this case you've fit the model on all the data already (I doubt it took very long).</p>
+
+<p>[What you describe in your edit is what I called down-sampling, &amp; you're applying the prior correction correctly. In medical statistics it's called a case&ndash;control design&mdash;see <a href=""http://stats.stackexchange.com/questions/67903/"">here</a>. You might want to do it when you have the response but not yet the predictors, &amp; there's an extra cost to measuring those. I don't know why you're calling it ""bias correction for a rare event"" though: it's a correction of the intercept for the deliberately introduced sampling bias. Section 5 of the paper deals with correcting the bias of maximum-likelihood estimates of log odds ratios &amp; predicted probabilities.]</p>
+",17230.0,04/06/2014,,,,1.00×10^+00,,17230.0,2014-06-04 09:28:54.0,zero.zero.zero,100974.0,zero,zero,
+76772,1,7.69×10^+04,MMXIII-XI-XVII,four,186.0,"<p>I have a sequence of numbers that grows super-exponentially:</p>
+
+<pre><code>0.993, 0.999, 1.037, 1.054, 1.195, 1.55, 2.953, 15.369, 815.687, 26492.118
+</code></pre>
+
+<p>I'd like to be able to plot the data in such a way that the viewer will be able to tell how the whole sequence increases: for my application, the first few values are especially important, but I'd still like to show the whole range.  So I tried a log scale (which stretches out small values), but the first five values still look pretty indistinguishable.</p>
+
+<p>I could take the log twice, but that would probably hurt interpretability and I couldn't display the two values that were less than one (because they'd be negative after the first log transformation).</p>
+
+<p>Right now I'm thinking about splitting it into two plots with different Y axes, but I thought I'd see what the community suggested.  Thanks in advance for your time.</p>
+",4862.0,20/11/2013,Displaying fine variation across multiple orders of magnitude,<data-visualization><data-transformation>,2.0,5.00×10^+00,0.0,,zero,zero.zero.zero,,zero,zero,
+6142,1,6.14×10^+03,MMXI-I-X,one,1064.0,"<p>I tried to group a set of elements and to calculate the row means</p>
+
+<p>If my list has more than one element, it works fine:</p>
+
+<pre><code>tapply(colnames(myMA), c(1,1,1,2,2,2,3,3,4,4), list)    
+myMAmean &lt;- sapply(myList, function(x) rowMeans(myMA[,x]))
+</code></pre>
+
+<p>However, in my data some of the rows are unique:</p>
+
+<pre><code>myList &lt;- tapply(colnames(myMA), c(1,1,1,2,2,2,3,3,4,5), list)
+myMAmean &lt;- sapply(myList, function(x) rowMeans(myMA[,x]))
+</code></pre>
+
+<p>Notice the 4 &amp; 5 it makes them as unique so if I run this it says</p>
+
+<pre><code>""Error in rowMeans(myMA[, x]) : 
+  'x' must be an array of at least two dimensions""
+</code></pre>
+
+<p>I don't want to run a loop. Is there any solutions for this?</p>
+",2725.0,10/01/2011,How to calculate the rowMeans with some single rows in data?,<r>,1.0,0.00×10^+00,,930.0,2011-01-10 22:03:29.0,zero.zero.zero,,zero,zero,
+62413,1,6.32×10^+04,MMXIII-VI-XXIII,three,166.0,"<p>I'm working on movie recommendation algorithm. The data set consists of about 40 million ratings (user, film, rating). I want to separate the ratings into two groups - training set and probe set. The training set will be used for training, probe set for checking that the algorithm doesn't overfit the data.</p>
+
+<p>My first plan was to try to follow this approach: <a href=""http://www.netflixprize.com/community/viewtopic.php?id=332"" rel=""nofollow"">http://www.netflixprize.com/community/viewtopic.php?id=332</a>. They create the probe set by taking the last 3 ratings from every user (and every user is guaranteed to have 20+ ratings). But the problem is, what if there is some really new film whose all ratings are in the probe set? The training algorithm wouldn't have any info about this film.</p>
+",27206.0,10/01/2014,How to treat rare / new items in the validation of a recommender system?,<machine-learning><sampling><recommender-system>,2.0,0.00×10^+00,,264.0,2014-01-10 13:04:09.0,zero.zero.zero,,zero,zero,
+162,2,,MMX-VII-XIX,fourteen,,"<ol>
+<li><p>If you carved your distribution (histogram) out
+of wood, and tried to balance it on
+your finger, the balance point would
+be the mean, no matter the shape of the distribution.</p></li>
+<li><p>If you put a stick in the middle of
+your scatter plot, and attached the
+stick to each data point with a
+spring, the resting point of the
+stick would be your regression line. [1]</p></li>
+</ol>
+
+<p>[1] this would technically be principal components regression. you would have to force the springs to move only ""vertically"" to be least squares, but the example is illustrative either way. </p>
+",74.0,09/04/2012,,,,4.00×10^+00,,74.0,2012-04-09 08:18:37.0,two thousand and twelve.eight.twenty-one,155.0,zero,zero,
+72198,1,,MMXIII-X-VIII,zero,31.0,"<p>I was reading this tutorial where they mentioned </p>
+
+<pre><code>Make predictions on the development set.
+Look at contingency table; where are the errors?
+What do you miss? Error analysis!
+What feature would the classifier need to get this right? What features are confusing the classifier?
+... If it never appears in the development set, it isn’t useful
+... If it doesn’t appear often, it isn’t useful
+Make a contingency table for that feature (should give you good information gain)
+Throw it into your classifier (accuracy should improve)
+</code></pre>
+
+<p>I didn't get how to see the contingency table and see which features are needed for the classifier to get it right? Like lets say I defined some features myself, I can tell that ok these features are not seen most of the time so throw them away. But how do I know which further features it need. Further what is meant by contingency table of a feature</p>
+",12329.0,08/10/2013,Confusion related to feature engineering,<feature-selection><feature-construction>,0.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+28172,2,,MMXII-V-X,zero,,"<p>Since I believe to have found the solution myself, I am gonna post it here.</p>
+
+<p>We are being given a hidden Markov model (as in HMM or LDS) with estimated transition and emission probabilities $p(h_t|h_{t-1})$ and $p(v_t|h_{t})$. In our case, $v_t$ is a concatenation of unobserved variables $u_t$ and observed ones $o_t$. The goal is to determine $p(u_t|o_{1:t})$. First we decompose this formula to go via $h_{1:t}$:</p>
+
+<p>$$\\np(u_t|o_{1:t}) = \\sum_{h_{t}} p(u_t|h_t, o_{1:t})p(h_t| o_{1:t}) \\\\\\n= \\sum_{h_{t}} p(u_t|h_t)p(h_t| o_{1:t}). \\\\\\n$$</p>
+
+<p>We can find $p(u_t|h_t)$ by marginalizing over $o_t$. For $p(h_t| o_{1:t})$ we notice that it is similar to the filtering recursion:</p>
+
+<p>$$\\np(h_t| o_{1:t}) = \\sum_{h_{t-1}} p(o_t|h_t)p(h_t|h_{t-1})p(h_{t-1}|o_{1:t-1}).\\n$$</p>
+
+<p>The first factor can be obtained by marginalization over $u_t$, the second is given, the third is a recursion.</p>
+
+<p>For a linear dynamical system, $p(v_t|h_t)$ is Gaussian and thus marginalization is straightforward.</p>
+",2860.0,10/05/2012,,,,0.00×10^+00,,,zero,zero.zero.zero,28101.0,zero,zero,
+94831,1,,MMXIV-IV-XXIII,two,85.0,"<p>similar questions have been asked but have not managed to get a conclusion from them.
+I am comparing two sets of samples, where ratios have been obtained for several analytes per sample. So the values are restricted to be in the [0,1] interval. One set of samples has been used as reference to set the limits for each analyte. In fact, the analytes are generally restricted to be in a range included within this interval (say between 0 and 0.27, or between 0.34 and 0.63, depending on analyte)
+I show an example where I have plotted the density plots for both sets of samples (reference in green) and also the QQplot. You can see that the possible ratios for this analyte are restricted to be less than 0.17. The limit was empirically set by the green distribution which is the reference. 
+Using R commands and the sm package to graphically compare distributions</p>
+
+<pre><code>length((X[[44]][,8]) 
+[1] 332
+length((X[[45]][,8])
+[1] 210
+sm.density.compare(c(X[[44]][,8],X[[45]][,8]),group=c(rep(1,length(X[[44]][,8])),rep(2,length(X[[45]][,8]))),model=""equal"",band=FALSE)
+</code></pre>
+
+<p><img src=""http://i.stack.imgur.com/nhBpf.png"" alt=""Density plots. Green is reference sample""></p>
+
+<p>Distributions seem normal but a normality test says otherwise:</p>
+
+<pre><code>shapiro.test(X[[44]][,8])
+
+        Shapiro-Wilk normality test
+
+data:  X[[44]][, 8] 
+W = 0.9693, p-value = 1.748e-06
+
+shapiro.test(X[[45]][, 8])
+
+       Shapiro-Wilk normality test
+
+data:  X[[45]][, 8] 
+W = 0.9782, p-value = 0.002443
+</code></pre>
+
+<p>From the density plot, visually I would say that the two distributions are not different, since they are both within my limits (between 0 and 0.17) and nearly overlapping. In fact the red distribution seems to follow pretty well the reference distribution, which is what I expected.</p>
+
+<p>But if I test this formally, I get that there is a significant shift in the distributions.</p>
+
+<pre><code>t.test(X[[44]][,8],X[[45]][,8]) #regardless of non-normality since sample size is rather large
+
+        Welch Two Sample t-test
+
+data:  X[[44]][, 8] and X[[45]][,8] 
+t = 4.7662, df = 470.761, p-value = 2.506e-06
+alternative hypothesis: true difference in means is not equal to 0 
+95 percent confidence interval:
+ 0.003906504 0.009387357 
+sample estimates:
+ mean of x  mean of y 
+0.06604217 0.05939524
+
+wilcox.test(X[[44]][,8],X[[45]][,8])
+
+        Wilcoxon rank sum test with continuity correction
+
+data:  X[[44]][, 8] and X[[45]][,8] 
+W = 44455.5, p-value = 6.545e-08
+alternative hypothesis: true location shift is not equal to 0
+
+ks.test(X[[44]][,8],X[[45]][,8])
+
+        Two-sample Kolmogorov-Smirnov test
+
+data:  X[[44]][, 8] and X[[45]][,8] 
+D = 0.2584, p-value = 6.951e-08
+alternative hypothesis: two-sided
+</code></pre>
+
+<p>I also used the method proposed by Harrell-Davis in case comparing quantiles would show that in fact they are similar, but also got statistical differences (see <a href=""http://www.r-bloggers.com/comparing-all-quantiles-of-two-distributions-simultaneously/"" rel=""nofollow"">http://www.r-bloggers.com/comparing-all-quantiles-of-two-distributions-simultaneously/</a>).</p>
+
+<pre><code>qcomhd(X[[44]][,8],X[[45]][,8], q = seq(.1, .9, by=.1))
+q  n1  n2      est.1      est.2 est.1_minus_est.2        ci.low      ci.up      p_crit p.value signif
+1 0.1 332 210 0.04670665 0.04048838       0.006218272  0.0026910365 0.00928384 0.016666667   0.001    YES
+2 0.2 332 210 0.05333198 0.04579936       0.007532620  0.0036450303 0.01091243 0.012500000   0.000    YES
+3 0.3 332 210 0.05827195 0.05148210       0.006789846  0.0038079921 0.01072252 0.010000000   0.000    YES
+4 0.4 332 210 0.06297303 0.05443425       0.008538777  0.0057801177 0.01134807 0.008333333   0.000    YES
+5 0.5 332 210 0.06700634 0.05719850       0.009807839  0.0071635533 0.01236572 0.007142857   0.000    YES
+6 0.6 332 210 0.07026849 0.06059111       0.009677378  0.0062359534 0.01242078 0.006250000   0.000    YES
+7 0.7 332 210 0.07382629 0.06592428       0.007902005  0.0037463285 0.01219320 0.005555556   0.000    YES
+8 0.8 332 210 0.07889714 0.07283984       0.006057305  0.0013907057 0.01080278 0.025000000   0.009    YES
+9 0.9 332 210 0.08528227 0.08124071       0.004041560 -0.0004749558 0.00909416 0.050000000   0.079     NO
+</code></pre>
+
+<p>It seems that I am kind of looking for a method that would say what I want to say, but maybe I am biasing my analysis. Is there a reasonable justification (maybe statistically sound) that I can say to back my idea of both samples being comparable?</p>
+
+<hr>
+
+<p>Thanks ever so much for your contributions. I did believe that I was going the wrong way. It seems indeed that could be an issue of not asking the right question. Effect sizes can be of great help in this context, asking ""how difference are they?"". Given that the distributions are not normal, I should probably not use differences in means and move to something like Cliff's delta or non-parametric approaches. Could another question to answer be ""how probable is that the second set of data comes from the same population as the first -reference- sample?"" Would that be an issue of goodnes of fit test? But I think I am trying to address that with the Kolmogorov-Smirnoff test, aren't I?</p>
+",44305.0,25/04/2014,Compare two samples,<r><distributions>,1.0,4.00×10^+00,,919.0,2014-04-23 15:41:35.0,zero.zero.zero,,zero,zero,
+29389,1,,MMXII-V-XXIX,one,242.0,"<p>Consider multivariate time series models that estimate potentially time-varying conditional means, variances, and correlations (one type of model might be a VAR(p)+Garch(1,1)+DCC Gaussian Copula model). I will simulate from one ""true"" distribution and compare other potential models to it. I don't particularly care about RMSE because I care just as much about the conditional covariance matrix as the conditional means. For the sake of simplicity, assume that the conditional mean and conditional covariance are sufficient to explain ""true"" distribution. </p>
+
+<p>I can calculate the conditional mean vector and conditional covariance matrix of each model and the true model at any given point in time. Alternately, I can calculate the forecasted conditional means and covariances on a rolling basis. </p>
+
+<ol>
+<li>Is there any reason to prefer the Kullback-Leibler divergence or Bhattacharyya distance as comparison methodologies or should I just do both? Alternately, is there a different method that is even more appropriate. </li>
+<li>In the constant multivariate Gaussian case, is it possible to make statistical inferences based on these comparison methodologies, such as that the divergence is not statistically bigger than zero or that the divergence of one is bigger than another? </li>
+<li>If I calculate the conditional means and variances at any given point in time, I could calculate the comparison statistic in each period. This would produce a time series of divergences/distances. Is it reasonable to make statistical inferences in this case by just assuming it is a typical time series?</li>
+</ol>
+",11623.0,03/09/2014,Multivariate time series model evaluation with conditional moments,<time-series><model-selection><kullback-leibler>,1.0,2.00×10^+00,,88.0,2012-06-04 10:36:07.0,zero.zero.zero,,zero,zero,
+86020,1,,MMXIV-II-X,one,60.0,"<p>Working on dissertation. Theory: in K-12 education putting more administrative authority in the state board of education is ""better"" that leaving it to the local boards.</p>
+
+<p>DV: data from 43 states on % kids graduating high school within 4 years.</p>
+
+<p>IVs: I have 37 different measures for the types of administrative authority- who is responsible for buying school books, setting school stop/start dates, etc.: 3 (state has complete control), 2 (shared/split) and 1 (locality has complete control).</p>
+
+<p>So I fire up SPSS, data from 43 states on % kids graduating high school within 4 years as my DV, plunk in the 37 IVs, use ""Enter"" as my method (I've been told stepwise is evil, evil, evil) and...</p>
+
+<blockquote> 
+    Model Summary<p>
+    R = .853<p>
+    R Square = .727<p>
+    Adjusted R Square = -.041<p>
+    Std. Error of the Estimate = .148600607125323<p>
+</blockquote> 
+
+<p>This might be ""good"" if it means the predictors are useless and the hypothesis is wrong (or at least cannot be proven with this data).</p>
+
+<p>It is ""bad"" if I am getting this because my model stinks. How can I determine which?</p>
+",39799.0,10/02/2014,"Negative Adjusted R Square is a ""good"" thing?",<regression>,0.0,3.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+113769,1,,MMXIV-VIII-XXX,one,43.0,"<p>One factor random effect model:</p>
+
+<p>$$y_{ij}=\\mu+\\tau_{i}+\\epsilon_{ij}\\quad i=1,2,\\ldots,a; 
+j=1,2,\\ldots,n$$</p>
+
+<p>where,</p>
+
+<p>$y_{ij}$ is the $j$th observation of $i$th treatment effect</p>
+
+<p>$\\mu$ is the overall mean</p>
+
+<p>$\\tau_{i}$ is the $i$th treatment effect and  $\\tau_{i}\\sim NID(0,\\sigma^2_{\\tau})$</p>
+
+<p>$\\epsilon_{ij}$ random error term and $\\epsilon_{ij}\\sim NID(0,\\sigma^2)$</p>
+
+<p>and that $\\tau_{i}$ and $\\epsilon_{ij}$ are independent.</p>
+
+<ul>
+<li>Why do we need the independence assumption of $\\tau_{i}$? Is that $\\tau_{i}$ are dependent for fixed effect model?</li>
+</ul>
+
+<p>And for random effect model it is written that : ""Testing hypotheses about individual treatment effect is meaningless,so instead we test hypotheses about the variance components $\\sigma^2_{\\tau})$,
+$$H_0:\\sigma^2_{\\tau}=0 $$ 
+$$H_1:\\sigma^2_{\\tau}\\ne 0 $$ ""</p>
+
+<ul>
+<li><p>Why is testing hypotheses about individual treatment effect  meaningless?</p></li>
+<li><p>Why do we assume $\\tau_{i}\\sim NID(0,\\sigma^2_{\\tau})$ ? Why not other distributional pattern except the normal distribution?</p></li>
+</ul>
+",31466.0,30/08/2014,Random Effect Model,<hypothesis-testing><normal-distribution><experiment-design><inference><random-effects-model>,1.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+3751,2,,MMX-X-XIX,five,,"<p>The nicest animation I know:
+<a href=""http://www.ms.uky.edu/~mai/java/stat/GaltonMachine.html"">http://www.ms.uky.edu/~mai/java/stat/GaltonMachine.html</a></p>
+
+<p>The simplest words I have read: <a href=""http://elonen.iki.fi/articles/centrallimit/index.en.html"">http://elonen.iki.fi/articles/centrallimit/index.en.html</a></p>
+
+<blockquote>
+  <p>If you sum the results of these ten
+  throws, what you get is likely to be
+  closer to 30-40 than the maximum, 60
+  (all sixes) or on the other hand, the
+  minumum, 10 (all ones).</p>
+  
+  <p>The reason for this is that you can
+  get the middle values in many more
+  different ways than the extremes.
+  Example: when throwing two dice: 1+6 =
+  2+5 = 3+4 = 7, but only 1+1 = 2 and
+  only 6+6 = 12.</p>
+  
+  <p>That is: even though you get any of
+  the six numbers equally likely when
+  throwing one die, the extremes are
+  less probable than middle values in
+  sums of several dice.</p>
+</blockquote>
+",1219.0,19/10/2010,,,,0.00×10^+00,,,zero,zero.zero.zero,3734.0,zero,zero,
+101576,1,1.06×10^+05,MMXIV-VI-VIII,one,47.0,"<p>The final theorem in Chapter 19 of Meyn and Tweedie's <a href=""http://probability.ca/MT/"" rel=""nofollow"">Markov Chains and Stochastic Stability</a> tells us that if the mean inter-arrival time $\\lambda$ of a GI/G/1 queue is greater than its mean service time $\\mu$, then the queue is positive Harris recurrent.</p>
+
+<blockquote>
+<b>Question</b>: What stability results are known for a continuous-time GI/G/1 queue for which $\\lambda=\\mu$, and in which the variances of the inter-arrival time and service time random variables are positive? Is it known that such a queue cannot be positive Harris recurrent? Regular? 
+</blockquote>
+
+<p>The Lyapunov function used in Meyn-Tweedie, which is an expected hitting time, is not going to work for $\\lambda=\\mu$.</p>
+
+<p>I searched in Morozov and Delgado's <a href=""http://link.springer.com/article/10.1134%2FS0005117909120066#page-1"" rel=""nofollow"">survey paper</a>, which claims that ""stability conditions of the classical GI/G/m queue are well known"", and in other surveys, but found no mention of the $\\lambda=\\mu$ case there.  </p>
+",46945.0,09/07/2014,Stability of a GI/G/1 queue with $\\rho=1$?,<stochastic-processes><queueing>,1.0,2.00×10^+00,0.0,,zero,zero.zero.zero,,zero,zero,
+114025,2,,MMXIV-IX-II,five,,"<p>I surmise that what you really mean is the density goes to zero at both the endpoints. For this, you need $\\alpha &gt; 1$ and $\\beta &gt; 1$. The closer that $\\alpha$ and $\\beta$ are to each other, the closer the distribution will be to symmetrical.</p>
+",1569.0,02/09/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,114004.0,zero,zero,
+7753,2,,MMXI-III-I,three,,"<p>Despite all of the good recommendations, I've not found anything radically better than the default Mac GUI. R-Studio shows promise, but it's not currently that much more customizable or featureful than R and, say, BBEdit to edit.</p>
+",1764.0,01/03/2011,,,,1.00×10^+00,,,zero,two thousand and eleven.three.one,5292.0,zero,zero,
+109299,1,,MMXIV-VII-XXV,one,52.0,"<p>I'm working on housing data set for a project for a undergraduate time series course.
+I'm trying to see if there is seasonality in the data.
+I used the following commands but do not know how to read the graphs to see if there is seasonality. </p>
+
+<pre><code>spec.pgram(data) #non-parametric estimate of the spectrum
+spec.pgram(data, log=""no"")
+</code></pre>
+
+<p><img src=""http://i.stack.imgur.com/t1o8m.png"" alt=""enter image description here""></p>
+
+<p>This is the data set I'm working with.
+<a href=""http://www.quandl.com/FRED/HOUST-Housing-Starts-Total-New-Privately-Owned-Housing-Units-Started"" rel=""nofollow"">http://www.quandl.com/FRED/HOUST-Housing-Starts-Total-New-Privately-Owned-Housing-Units-Started</a></p>
+",52760.0,25/07/2014,Checking for seasonality in data set,<time-series>,0.0,9.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+112827,1,1.13×10^+05,MMXIV-VIII-XXI,four,52.0,"<p>I've been looking for recommendations on whether it's better to use the sample standard deviation (SD) for a binomial distribution or use the analytic SD (or variance). It's for experiments with accuracy data so each subject contributes several binomial (correct or incorrect) responses resulting in an accuracy score between 0 an 1 (Ncorrect / Ntotal). I get the mean across subjects. Assuming each one contributes the same amount should I used the sample SD of the individual accuracy scores or use the analytic equation (<code>sqrt(pq / n</code>) where <code>n</code> is the number of responses / subject)?</p>
+
+<p>This is a query for descriptive purposes only. I could use a multi-level logistic regression to model but I'm just looking for simple descriptives.</p>
+
+<p><strong>Example:</strong> Each subject gets 20 tries at the task and there are 6 subjects with accuracy <code>0.95, 0.80, 0.80, 0.65, 0.90, 0.70</code>. The mean accuracy would be <code>0.8</code> and therefore the analytic SD of that accuracy is <code>sqrt(0.8 * 0.2 / 20) = 0.089</code>. However, the SD of those six numbers calculated on the sample is 0.114. Which is the better SD estimate to use?</p>
+",601.0,22/08/2014,Analytic or sample standard deviation with binomial data,<variance><binomial><standard-deviation><standard-error>,3.0,8.00×10^+00,,601.0,2014-08-21 22:13:33.0,zero.zero.zero,,zero,zero,
+47488,2,,MMXIII-I-XI,two,,"<p>The appropriate methodology for statistically testing your data would be a chi squared test on a contingency table. First, put your data in tabular form, which could look like this (I am using R, but any statistics package can do this):</p>
+
+<pre><code>obs &lt;- cbind(c(20,100),c(1000,10000))
+rownames(obs) &lt;- c(""takes action"",""takes no action"")
+colnames(obs) &lt;- c(""A"",""B"")
+obs
+</code></pre>
+
+<p>Result:</p>
+
+<pre><code>                  A     B
+takes action     20  1000
+takes no action 100 10000
+</code></pre>
+
+<p>Then you do the test:</p>
+
+<pre><code>chisq.test(obs)
+</code></pre>
+
+<p>Result:</p>
+
+<pre><code>        Pearson's Chi-squared test with Yates' continuity correction
+
+data:  obs 
+X-squared = 7.2933, df = 1, p-value = 0.006921
+</code></pre>
+
+<p>The p value is less than the conventional threshold of 0.05, so your data would be highly unlikely if the groups were in fact identical in their propensity to take the action. The group sizes should not matter for this test (unless there are less than five entries in some cell in the table above, in which case one should use Fisher's Exact Test). And we can calculate quickly that 20% in group A but only 10% in group B take the action.</p>
+
+<p>Now, that is the standard <em>statistical</em> treatment of your data. As to <em>why</em> there is a difference between your groups, that is a question of interpretation, and statistics will only be of limited use here... You will need to look at the exact nature of the action people take or do not take, at the different experiences you expose groups A and B to and so on. After all, if you expose people to different experiences, I assume that you hope to elicit different responses, otherwise why use different experiences, right?</p>
+
+<p>Good luck!</p>
+",1352.0,11/01/2013,,,,0.00×10^+00,,1352.0,2013-01-11 13:22:36.0,zero.zero.zero,47385.0,zero,zero,
+111095,2,,MMXIV-VIII-VII,zero,,"<p>The standard test to use for this type of study is McNemar's test.  The usual McNemar's test is for only 2 outcomes, but you can extend it for more, the R function <code>mcnemar.test</code> does this for 2 or more outcomes.  This basically just tests the null that the matrix of choices is symmetric, but does not give detail on where any differences occur.</p>
+
+<p>Another approach would be a proportional odds logistic regression where you use the ""before"" results as the predictor and the ""after"" results as the response variable. </p>
+",4505.0,07/08/2014,,,,2.00×10^+00,,,zero,zero.zero.zero,111087.0,zero,zero,
+20179,2,,MMXI-XII-XXII,one,,"<p>Your model (I think) is using the same slopes for all species, and perhaps this is why the boxplots look different.</p>
+
+<p>If the feature shows an allometric reln with the body mass, then there are various possible models about that relationship varies with species and individuals within a species. Species in different groups (eg Reptiles vs mammals vs birds) might share a relationship (= slope) but they could also be in different size ranges.</p>
+
+<p>I think you should add body mass to the second model and test for interaction terms between species and bodywt.</p>
+",8166.0,22/12/2011,,,,0.00×10^+00,,,zero,zero.zero.zero,8702.0,zero,zero,
+90280,2,,MMXIV-III-XVII,zero,,"<p>Definitely go for the log(deaths/distance) first - statistically speaking you are going to push your model towards stationarity by doing this, which loosely stabilises the variance (there is still of course volatility involved, but it doesn't allow your curve to deviate massivley from the mean function).</p>
+
+<p>This is common practice in pretty much all the regression type work out there, akin to talking about the use of first or second 'differences' to try normalising a distribution.</p>
+",37863.0,17/03/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,90211.0,zero,zero,
+81030,2,,MMXIV-I-II,five,,"<p>When <code>nnd</code> is 0 a unit change in <code>gonad</code> is associated with a $(\\exp(-1.5718 ) - 1)*100\\% \\approx -79 \\% $ decrease in the odds of <code>fullyspawned</code>. </p>
+
+<p>For every unit increase in <code>nnd</code> this effect of <code>gonad</code> increases by $(\\exp( 0.6407 ) - 1)*100\\% \\approx 90 \\%$. </p>
+
+<p>So, when <code>nnd</code> is 1 the odds ratio for <code>gonad</code> is $1.9^1 \\times .21 \\approx .4$, that is, a unit change in <code>gonad</code> is now associated with only a $-60\\%$ decrease in odds of <code>fullyspawned</code>. When <code>nnd</code> is 2 the odds ratio for <code>gonad</code> is $1.9^2 \\times .21 \\approx .76$, that is, a unit change in <code>gonad</code> is now associated with only a $-24\\%$ decrease in odds of <code>fullyspawned</code>.</p>
+
+<p>There are various examples on how to interpret interaction terms in this kind of model <a href=""http://www.maartenbuis.nl/publications/interactions.html"">here</a>.</p>
+",23853.0,02/01/2014,,,,1.00×10^+00,,,zero,zero.zero.zero,81022.0,zero,zero,
+1968,2,,MMX-VIII-XX,zero,,"<p>I haven't had the problem you're talking about for a while but I used to.  It might be that when you're selecting the output that you want you release your mouse drag somewhere off of the output (ie you're selecting a large region and you start at the bottom right and drag to the upper left and let go of the mouse somewhere in the explorer area).  I know when I did that it wouldn't go through with the copy.  I needed to release the drag inside of the output window to allow a copy to go through.  Like I said the version I'm using now doesn't have this problem so I can't actually test this but I believe that's how I fixed that problem before.</p>
+",1028.0,20/08/2010,,,,0.00×10^+00,,,zero,zero.zero.zero,498.0,zero,zero,
+57111,1,5.71×10^+04,MMXIII-IV-XXIV,one,73.0,"<p>The data I have is based on percentages. I have several variables on percent of children that have been immunized. So one column that is one kind of immunization, and is ordered by state. So for example in my data it shows that in Massachusetts, 53.3% of children have gotten the HPV4 vaccine. I want to correlate them with another column that has percent of children that have asthma by state, like in Massachusetts, 9.8% of kids have asthma. I'm not sure whether to treat the data as nominal or scale </p>
+",24564.0,24/04/2013,Not sure whether to treat my data as nominal or scale,<spss><nominal>,1.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+68257,1,,MMXIII-VIII-XXIV,two,82.0,"<p>I have two groups of participants, one group of psychosis patients and one group of controls. All of the participants complete a computer task that has three different conditions.</p>
+
+<p>So, I want to make both within- and between-groups comparisons. Since the differentiating factor between the groups is illness condition (something that can't be manipulated), I figured I run a mixed design ANOVA (split-plot ANOVA). Thus, labeling psychosis and healthy as two independent variables. Is this analysis right?</p>
+
+<p>If it is right, what do I call this type of design? Would it be appropriate to call it ""Quasi-experimental independent groups repeated measures design""? </p>
+",29512.0,24/08/2013,If I compare conditions within two preexisting groups is that a quasi-experimental design?,<spss><repeated-measures><experiment-design><group-differences>,0.0,1.00×10^+00,,7290.0,2013-08-24 22:00:34.0,zero.zero.zero,,zero,zero,
+11872,1,,MMXI-VI-XIII,twelve,1210.0,"<p>I would be interested in finding ways in R for efficiently updating a linear model when an observation or a predictor is added. biglm has an updating capability when adding observations, but my data are small enough to reside in memory (although I do have a large number of instances to update). There are ways to do this with bare hands, e.g., to update the QR factorization (see ""Updating the QR Factorization and the Least Squares Problem"", by Hammarling and Lucas), but I am hoping for an existing implementation.</p>
+",30.0,27/11/2013,Updating linear regression efficiently when adding observations and/or predictors in R,<r><regression><computational-statistics><linear-model>,4.0,0.00×10^+00,4.0,,zero,zero.zero.zero,,zero,zero,
+7921,2,,MMXI-III-V,five,,"<p>There are many notions of distance between probability distributions.  Which one to use depends on your goals.  <a href=""http://en.wikipedia.org/wiki/Total_variation_distance"">Total variation distance</a> is a natural way of measuring overlap between distributions.
+If you are working with multivariate Normals, the <a href=""http://en.wikipedia.org/wiki/Multivariate_normal_distribution#Kullback.E2.80.93Leibler_divergence"">Kullback-Leibler Divergence</a> is mathematically convenient.  Though it is not actually a distance (as it fails to be symmetric and fails to obey the triangle inequality), it upper bounds the total variation distance — see <a href=""http://en.wikipedia.org/wiki/Pinsker%27s_inequality"">Pinsker’s Inequality</a>.</p>
+",1670.0,05/03/2011,,,,1.00×10^+00,,,zero,zero.zero.zero,7912.0,zero,zero,
+11734,1,,MMXI-VI-VIII,two,272.0,"<p>I have implemented a three-way anova with type III sum of squares in c++. Since some of my experiments (observations) are more important (more informative), I want to give them a higher weight in my analysis. For example, an experiment which is very important has a weight of 10, and a relatively important one has a weight of 5, and so on. To implement it, I repeat such observations in respect to its corresponding weight, 10 times, 5 times, ...<br>
+I used the same concept in 2way anova, but there I used the conventional formulas of Sum of Squares, because my design was balanced. So there I just multiplied the value of each observation and the number of times I have seen that to the weight.<br>
+Here, repeating the items makes the design matrix so big and increase the computational complexity. Now the problem is that what if I don't want to repeat them, but use a weight matrix? and what if the weights are not integer values (so I really can't repeat one item 0.3 times)?<br>
+I found this formula <a href=""http://www.stat.umn.edu/pub/macanova/docs/manual/manchp03.pdf"" rel=""nofollow"">here</a>:  </p>
+
+<pre><code>H^=X(X'WX)-1XW
+</code></pre>
+
+<p>So I put my weights into W matrix and used this formula. To check if it works, I used the conventional method and repeated observations as often as the weight value, and gave it to MATLAB. But I got different SS values.</p>
+
+<p>Could you please kindly tell me how I should change this formula? </p>
+
+<p>Thanks,</p>
+",2885.0,08/06/2011,How to implement a weighted 3-way ANOVA in unbalanced design?,<anova><sums-of-squares><weighted-sampling>,0.0,0.00×10^+00,,88.0,2011-06-08 23:16:12.0,zero.zero.zero,,zero,zero,
+43655,2,,MMXII-XI-XV,one,,"<p>If by pooling the data you mean simply collapsing the data set together, that is total wrong and is just a case of Simpson’s paradox. Unfortunately often what people mean by pooling refers to pooling estimates or effect sizes and that can be justified – so there is possibility for confusion.</p>
+
+<p>The difficult judgement for something like this, is deciding whether a defensible likelihood can be defined that adequately reflects the commonalities <em>and</em> differences in this set of experiments or whether that is hopeless but still it is possible that all the experiments are assessing whether something has any effect or not (and possibly in the same direction). </p>
+
+<p>The former sets up the logical basis for combining the p_values - if there is no effect (NULL is true) then the p_values are an independent sample of Uniform(0,1) and in principal a NULL distribution for any function of them is defined and a cut off value will give the desired combined type one error rate. Now if there was an effect (in any or all of the experiments in the same or differing direction) the resulting power of various choices of combination function will vary. For instance, if one suspects a common small effect in the same direction in all of the studies, a sum type function will have more power. If one suspects only a few actually had an effect, a minimum type function would be preferred.<br>
+For the later, obtaining a defensible likelihood, let me first simplify the outcome to simply present versus absent - proportions. Usual assumptions would be for two parameters, Pc and Pt in each experiment, so Pc1,Pc2,Pc3,Pc4 and  Pt1,Pt2,Pt3,Pt4. Now it is <em>always</em> worthwhile to consider whether any of these <em>should be</em> common and assess this graphically and decide - no and do no pooling at all. </p>
+
+<p>Now what might be considered common here? Surely not any of the  Pc1,Pc2,Pc3,Pc4 but perhaps Pt1/Pc1,Pt2/Pc2,Pt3/Pc3,Pt4/Pc4 all equal R as common relative effects can be defensible (the parameters now are just 5 - R,Pc1,Pc2,Pc3,Pc4). More adventurously, you might instead think of these ratios differing haphazardly but coming from a common distribution. With that, the common thing is defined as the parameters in that distribution (aka a random effects distribution or mixing distribution). To get a sense of how to actual do something like this, either frequentist or Bayesian, you may wish to read <a href=""http://onlinelibrary.wiley.com/doi/10.1002/sim.2115/abstract"" rel=""nofollow"">O’Rourke and Altman. Statistics in Medicine 2005 </a></p>
+
+<p>Now you have survival data, so your less adventurous definition is still relative effects but the arbitrary control group parameters are now hazard functions which are more challenging than proportions.  </p>
+",14857.0,15/11/2012,,,,2.00×10^+00,,,zero,zero.zero.zero,43645.0,zero,zero,
+81989,2,,MMXIV-I-XII,four,,"<p>They are similar measures that try to quantify the same notion. Typically you use st. deviation since it has nice properties, if you make some assumption about the underlying distribution. </p>
+
+<p>On the other hand the absolute value in mean deviation causes some issues from a mathematical perspective since you can't differentiate it and you can't analyse it easily. Some discussion <a href=""http://mathworld.wolfram.com/MeanDeviation.html"" rel=""nofollow"">here</a>.</p>
+",37188.0,12/01/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,81986.0,zero,zero,
+96116,2,,MMXIV-V-II,two,,"<p>As opposed to a statistic, a pivotal statistic (or pivotal quantity) can depend on both the sample and parameters, but its distribution does not depend on any parameters. A good example is the standardized mean from a normal distribution:</p>
+
+<p>$\\frac{\\sqrt n(\\bar{X}-\\mu)}{\\sigma} \\sim  N(0,1)$</p>
+
+<p>This quantity depends on the sample and parameters, but its distribution does not depend on parameters so it is a pivotal quantity. When you are asked to construct a CI based on pivotal quantity, just use the critical values of the distribution of the pivotal quantity. So for the example I just gave (and using the approximate critical values for the standard normal), the 95% CI based on the pivotal quantity is:</p>
+
+<p>$-2\\leq\\frac{\\sqrt n(\\bar{X}-\\mu)}{\\sigma}\\leq2$</p>
+
+<p>In your example, you just need to construct this interval based on the approximate distribution of the pivotal quantity and then solve for $\\lambda^2$</p>
+",44107.0,02/05/2014,,,,1.00×10^+00,,44107.0,2014-05-02 15:52:23.0,zero.zero.zero,96111.0,zero,zero,
+37916,2,,MMXII-IX-XXIV,two,,"<p>Who has asked you to determine this?  This looks like homework and if it is it should be tagged as such.</p>
+
+<p>The answer to your question depends very much on what is meant by ""statistically significant"" in a regression context.  Looking at the last column as you suggest will meet one definition, but a rather simplistic definition.</p>
+
+<p>Your quoted output above does not include the rest of the summary which includes the overall F-test.  That p-value should be examined before the individual tests, it is possible to have an overall test tell you that nothing is significant, but then an individual test or 2 show significance due to alpha inflation from multiple testing.</p>
+
+<p>If status and verbal are correlated with each other then it is possible that either could be a very ""significant"" predictor of spending, but show up as redundant given the other.</p>
+",4505.0,24/09/2012,,,,2.00×10^+00,,,zero,zero.zero.zero,37912.0,zero,zero,
+26361,2,,MMXII-IV-XII,one,,"<p>Thought I should mention <a href=""http://luispedro.org/software/milksets"" rel=""nofollow"">milksets</a>, a Python wrapper around some UCI datasets. It appears to have 7 of the datasets, and produces them as a simple 2D Numpy array.</p>
+",741.0,12/04/2012,,,,0.00×10^+00,,,zero,zero.zero.zero,24261.0,zero,zero,
+83878,1,,MMXIV-I-XXX,zero,116.0,"<p>My aim is to detect malware by testing it with the extracted features. I have extracted the binary features of 150 malware files and 150 benign files by using the hex editor tool for unpacking the files and Netbeans for generating a dataset in an Excel sheet. Now I have Features of malware and benign datasets in separate sheets. </p>
+
+<p>Now I want to test a new file with the existing features to say whether it is a malware file or a benign file. For this, I'm working with the Weka tool. Can I achieve my goal with this tool? If not, which tool is better for my project? I just want to compare the new file automatically with those two malware and benign datasets when given as input and it should say if it is a malware file or a benign file. </p>
+",,26/05/2014,Feature-based malware detection using Weka,<machine-learning><weka>,0.0,1.00×10^+00,,20622.0,2014-05-26 09:23:49.0,zero.zero.zero,,zero,chakradhar.T,
+88123,1,8.87×10^+04,MMXIV-II-XXVII,zero,39.0,"<p>I am reading Chris Bishop's chapter on Expectation Propagation and there is the bit on how approximating factor graphs as shown in the images.</p>
+
+<p><img src=""http://i.stack.imgur.com/wkAVG.png"" alt=""enter image description here""></p>
+
+<p>So, the original joint distribution can be written as:</p>
+
+<p>$$
+p(x) = f_a(x_1, x_2) \\; f_b(x_2, x_3) \\; f_c(x_2, x_4)
+$$</p>
+
+<p>Now, the assumption is that each of these factors also factorise according to the variables they depend on, so we have an approximating distribution as:</p>
+
+<p>$$
+q(x) = \\widetilde{f}_{a1}(x_1) \\; \\widetilde{f}_{a2}(x_2) \\; \\widetilde{f}_{b2}(x_2) \\; \\widetilde{f}_{c2}(x_2) \\; \\widetilde{f}_{b3}(x_3) \\; \\widetilde{f}_{c4}(x_4)
+$$</p>
+
+<p>Now, just let us consider the original factor $f_a$. It has been split into $\\widetilde{f}_{a1}(x_1)$ and $\\widetilde{f}_{a2}(x_2)$. So, I am guessing the original factor which depended on both $x_1$ and $x_2$ can be approximated as a product of two unary variables i.e. $f_a(x_1, x_2) \\approx \\widetilde{f}_{a1}(x_1) \\widetilde{f}_{a2}(x_2)$.</p>
+
+<p>Now imagine that the original factor $f_a$ represented some joint probability as $P(x_1|x_2) P(x_2)$. Now imagine this $P(x_1|x_2)$ is a multivariate normal and $P(x_2)$ is a gamma distributed. They both represent priors in the joint distribution. Now, how does this relate to the approximating factors $\\widetilde{f}_{a1}(x_1)$ and $\\widetilde{f}_{a2}$? Can I give them whatever distributions I find suitable? For example, can I make $\\widetilde{f}_{a1}(x_1)$ a multivariate normal and $\\widetilde{f}_{a2}$ as a Gamma distribution? What about any other arbitrary distribution? Is it unto the user discretion to choose the appropriate factor forms?</p>
+
+<p>The reason I ask this is that ultimately the full approximate joint distribution has a form typically a multidimensional normal distribution and there must be some constraints on what can be chosen for these factor messages? This is on page 514-515 of the Bishop book. he does not speak much about the form of these factor messages?</p>
+
+<p>I did ask a similar question before but it did not get much attention. I tried to make some progress on it since then but so far have been unsuccessful.</p>
+",36540.0,04/03/2014,factorGraph approximations: Splitting variables,<probability><distributions><basic-concepts><graphical-model><approximation>,1.0,0.00×10^+00,,36540.0,2014-03-01 08:29:02.0,zero.zero.zero,,zero,zero,
+58984,2,,MMXIII-V-XIV,five,,"<p>It's a rule of thumb, as you say. </p>
+
+<p>I'd put it whimsically: the intercept doesn't know it's different, so its estimates feel free to misbehave. So yes, the intercept is included. Even more so, the intercept doesn't know if you don't care about it or regard it as uninteresting. </p>
+
+<p>I'd turn it round and ask for more information on your concerns. One thing I've often seen is people estimating an intercept that is far outside the data when re-parameterisation would give a better view. For example, people fit regressions to recent data with time in years as the predictor. Hence the intercept is the level at year 0 and is rarely well determined in that situation. Recasting the model to predicting from (year - 2000), or whatever, means that the intercept is the level at year 2000. It's more interesting and its uncertainty will look more sensible. </p>
+
+<p>Naturally, this may be a long way from what you are doing, but the definition of intercept is more a matter of convention than people often realise. </p>
+",22047.0,14/05/2013,,,,0.00×10^+00,,22047.0,2013-05-14 14:12:04.0,zero.zero.zero,58982.0,zero,zero,
+41584,2,,MMXII-X-XXXI,three,,"<p>1) Regarding <code>total employees and annual sales</code> features, as both are quantitative you may just use euclidean distance for them. Only don't forget to z-standardize both variables first, as soon as they are of different measure units. Upon the standardizing you indeed may try K-means clustering. This method of cluster analysis is implicitly based on euclidean distances between the objects (the companies); you don't have to compute the pairwise distances, especially as you have million of companies!</p>
+
+<p>2) You think you can't decide on the number of clusters beforehand, but you could always do it afterwards. Do properly K-means a number of times, specifying different number of clusters each time, say, from 20 to 2, and save the results (cluster membership variable) each time. Then compare the quality of these 19 solutions by some <em>internal clustering criteria</em> (I'd recommend Calinski–Harabasz or Davies–Bouldin, both based on ANOVA ideology). I'm not R user and cannot recommend a tested package, but use something like NBClust. There are also other ways to determine the ""right"" number of clusters with K-means, for example ""cross-validation"" by subsamples. Carefully read something on this topic before you apply.</p>
+
+<p>3) Regarding nominal variables such as <code>marketing, software</code>.</p>
+
+<ul>
+<li>One way is to recode the variables into series of dummy (1 vs 0)
+variables and perform still K-means clustering on those as if it were
+quantitative variables. This approach is not valid geometrically and
+logically, but heuristically it can be used, and indeed is being used
+by many. The proper way with dummies would be to compute Dice
+similarity measure (other similarity measures for binary features are
+permissible, too) and do clustering by some appropriate method (not
+K-means); however the problem in your case is that you have too many
+objects. It is impossible to create at once such a huge similarity
+matrix.</li>
+<li>In SPSS, there is two-step clustering procedure which can
+cluster huge number of objects and also allows nominal variables as
+well as quantitative. I believe that method to be a good choice for
+you. The method is just slightly modified BIRCH clustering method. I
+don't know if ""two-step clustering"" is implemented in R, but BIRCH
+should be implemented, I believe. I don't know if BIRCH can take
+nominal variables.</li>
+</ul>
+",3277.0,31/10/2012,,,,2.00×10^+00,,,zero,zero.zero.zero,41575.0,zero,zero,
+4504,2,,MMX-XI-XIII,four,,"<p>I prefer to use dedicated symbol for that purpose. For example, use <code>points()</code> with <code>pch=17</code> (filled triangle) like in the example below:</p>
+
+<pre><code>dd &lt;- dotplot(m~i|p,data=res.EQ.long,subset=i %in% eq5d.items.names[1:5],
+              ylab=""Score"",ylim=c(0.5,3.5),  
+              scales=list(x=list(rot=45,at=1:5,
+                          labels=eq5d.items.names[1:5],cex=c(.8,.8))),
+              main=""EQ-5D"",
+              panel=function(x,y,subscripts,...){
+              panel.dotplot(x,y,...)
+              panel.lines(x=c(1,5),y=3,lwd=1.5, col=""gray50"")
+              panel.segments(x0=c(1,3,5),y0=rep(2.95,3),
+                             x1=c(1,3,5),y1=rep(3.05,5),
+                             lwd=1.5, col=""gray50"")
+              panel.text(x=c(1,3,5),y=3,c(0,50,100),cex=.6,pos=3)
+              panel.text(x=3,y=3.2,""Health State"",cex=.6,pos=3)
+              panel.points(x=(4*ref[packet.number()])/100+1,y=2.9,
+                           pch=17)
+              panel.points(x=1:5,y=res.EQ2[1:5,packet.number()],
+                           col=""red"",pch=19,cex=.6)
+              },
+              key=list(text=list(c(""Mean"",""Median"")),x=0.7,y=0.9,
+                       lines=list(col=c(""blue"",""red""),type=""p"",
+                       pch=19,cex=.8)))
+print(dd)
+</code></pre>
+
+<p><img src=""http://i.stack.imgur.com/ikc4z.png"" alt=""alt text""></p>
+
+<p>The complete list of symbols can be obtained with <code>show.pch()</code> from the <a href=""http://cran.r-project.org/web/packages/Hmisc/index.html"" rel=""nofollow"">Hmisc</a> package.</p>
+",930.0,13/11/2010,,,,0.00×10^+00,,,zero,zero.zero.zero,4491.0,zero,zero,
+58056,2,,MMXIII-V-III,zero,,"<p>I will take a poke at this even though I can only provide a mathematical model, as I am a bit of a math nerd, but not a statistician.</p>
+
+<p>Kalman Filters can handle state estimation with multiple-inputs and missing information.</p>
+
+<p>If I had to show this to engineers, they would require me to make variability plots of measures between measuring-technicians to show there is no operator-to-operator variability.  They would treat two measurements as paired.  Stats folks are good at this.  If the operator-to-operator variability was negligible then I could formulate my data with each as a single line.</p>
+
+<ul>
+<li>[... measurement_1 ... result]</li>
+<li>[... measurement_2 ... result]</li>
+</ul>
+
+<p>if only one technician made the measurement there would be only one line of data</p>
+
+<p>otherwise, I would want to have an indication of operator within the data</p>
+
+<ul>
+<li>[... operatorname measurement ... result]</li>
+</ul>
+
+<p>If you can characterize the difference each operator has on the same measurement, then you can account for it in your model.  If you don't supply an indicator of operator, when it is a significant source of variability ... that could be a problem.</p>
+
+<p>The data model informs the mathematic model.  I think GLM's have had good results in these areas.  <a href=""http://www.uta.edu/faculty/sawasthi/Statistics/stglm.html"" rel=""nofollow"">http://www.uta.edu/faculty/sawasthi/Statistics/stglm.html</a></p>
+",22452.0,03/05/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,58050.0,zero,zero,
+79975,2,,MMXIII-XII-XVIII,one,,"<p>GRG is a good and robust constrained optimization algorithm. However GRG gives only local solution it may be worthwhile to use an evolutionary solver and obtain the initial estimates and then use the solution obtained using evolutional algorithm as a starting point for GRG to obtain robust optimal solution. You can do this using excel solver.</p>
+
+<p><code>R</code> has it own library for mle estimation. It also has  a function called optim for unconstrained optimization and does not have GRG. You can further check out the optimization cran task view <code>[website][1]</code> for  <code>R</code> which has both constrained and unconstrained optimization routines in <code>R</code></p>
+
+<p>If you post the problem, may be I could provide some additional insights.</p>
+",29137.0,18/12/2013,,,,1.00×10^+00,,,zero,zero.zero.zero,79924.0,zero,zero,
+15349,1,,MMXI-IX-IX,ten,6573.0,"<p>I am an R noob who is required to do various kinds of analysis on large data sets in R. So while looking around this site and elsewhere, it appeared to me that there are a lot of esoteric and less well known issues involved here - like which package to use when, what transformations to (not) apply on the data etc. </p>
+
+<p>I am just wondering if there is a book/tutorial/guide that demystifies all this and presents the information in a systematic way? I prefer doing this instead of looking around, and collating information from different sources online.</p>
+
+<p>Thanks in advance.</p>
+",6233.0,20/09/2011,"Handling large data sets in R -- tutorials, best practices, etc",<r><large-data>,1.0,4.00×10^+00,3.0,88.0,2011-09-09 08:17:19.0,zero.zero.zero,,zero,zero,
+4633,2,,MMX-XI-XVII,five,,"<p>As @onestop writes, the GM and GSD are natural parameters for a lognormal distribution.  However, they can be estimated from the arithmetic mean ($\\mu$) and (usual) SD ($\\sigma$) just by solving the <a href=""http://en.wikipedia.org/wiki/Log-normal_distribution"" rel=""nofollow"">formulas</a></p>
+
+<p>$$\\mu = \\exp(\\nu+ \\tau^2/2) \\text{ and}$$
+</p>
+
+<p>$$\\sigma^2 = \\left( \\exp(\\tau^2)-1\\right) \\exp(2 \\nu+ \\tau^2) = \\left( \\exp(\\tau^2)-1\\right)  \\mu^2$$
+</p>
+
+<p>for $\\nu$ (the logarithm of the GM) and $\\tau$ (the logarithm of the GSD).  Evidently</p>
+
+<p>$$\\tau^2 = \\log{\\frac{\\sigma^2 + \\mu^2}{\\mu^2}} \\text{ and}$$
+</p>
+
+<p>$$\\nu = \\frac{1}{2} \\log{\\frac{\\mu^4}{\\sigma^2 + \\mu^2}}.$$
+</p>
+
+<p>The distribution of the <em>logarithms</em> of the particle sizes is Normal with mean $\\nu$ and variance $\\tau^2$, reducing your problem to the elementary one of computing (or looking up) values of the cumulative normal distribution.</p>
+",919.0,17/11/2010,,,,0.00×10^+00,,,zero,zero.zero.zero,4610.0,zero,zero,
+108122,2,,MMXIV-VII-XVI,one,,"<p>If I understand correctly, you will use the 30 samples to estimate the in-control (IC) mean, which in this case is a actually proportion on the interval (0, 1). When you start monitor, will you monitor each individual's scores or the average score of all the students? If it's the average of all students, you may be able to get away with using standard control charts that assumes Normality if the subgroups are big enough.</p>
+
+<p>One place you might want to look is the 1998 Hawkins and Olwell text. In section 5.7 they describe weighted binomial CUSUM charts. These are charts designed to monitor the probability parameter of binomial distributed data and don't require the same number of trials (test questions in your example) at each observation.</p>
+
+<p>It's fairly likely that there are more sophisticated methods available and I wouldn't be surprised if this was still an open research area. You may also want to see what Google Scholar says when you look for control charts for binomial distributed data.</p>
+",37670.0,16/07/2014,,,,2.00×10^+00,,,zero,zero.zero.zero,108089.0,zero,zero,
+37549,4,,MMXII-IX-XIX,zero,,Hierarchical Bayesian models specify priors on parameters and hyperpriors on the parameters of the prior distributions,5739.0,19/09/2012,,,,0.00×10^+00,,5739.0,2012-09-19 05:33:05.0,zero.zero.zero,,zero,zero,
+78576,1,,MMXIII-XII-IV,zero,109.0,"<p>I have a bunch of time series (~2000) with monthly data stretching over one hundred years. My interest is not to do inference on them but simply to classify them as descending or not. There are two important features of my data: (1) a lot of data points are missing (~50%), and (2) there is a very strong seasonality to the data (~10x larger than the trend). </p>
+
+<p>My first thought was to simply do a OLS regression on each one and if the second coefficient is negative I would classify the series as descending. But then I started thinking: Should I somehow remove the seasonality before the OLS or account for it in the OLS via dummy variables for months, or can I just trust in OLS to do a decent job anyway?</p>
+",9728.0,08/03/2014,Does it make sense to classify time series with OLS?,<time-series><classification>,3.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+5641,2,,MMX-XII-XX,three,,"<p>Here's the solution I came up with: The trick is to add NAs to the end of the observation data. When seeing NA as a response variable the Kalman filter algorithm will simply predict the next value and not update the state vector. This is exactly what we want to make our forecast.</p>
+
+<pre><code>nAhead &lt;- 12
+mod &lt;- dlmModSeas(4)+dlmModReg(cbind(rnorm(100+nAhead),rnorm(100+nAhead)))
+fi &lt;- dlmFilter(c(rnorm(100),rep(NA,nAhead)),mod)
+</code></pre>
+
+<p>Is this correct?</p>
+",2451.0,20/12/2010,,,,1.00×10^+00,,,zero,zero.zero.zero,5090.0,zero,zero,
+84025,1,,MMXIV-I-XXXI,zero,45.0,"<p>I thought about it and I think ILS satisfies almost all OLS assumptions but I don't know if it satisfies homoskedasticity. </p>
+
+<p>Please drop hints if possible, thanks!</p>
+",38311.0,31/01/2014,Does Indirect Least Squares satisfy OLS assumptions?,<econometrics><least-squares>,0.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+62251,2,,MMXIII-VI-XXI,one,,"<p>The eigenvalues of the kernel matrix in Isomap tell you about the relative importance of the components.</p>
+
+<p>Applying the mapping to test data is called the out-of-sample problem. 
+Take a look at the following paper to see a solution for Isomap:</p>
+
+<p>Bengio, Yoshua, et al. ""Out-of-sample extensions for lle, isomap, mds, eigenmaps, and spectral clustering."" Advances in neural information processing systems 16 (2004): 177-184.</p>
+",27137.0,21/06/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,46470.0,zero,zero,
+67595,1,,MMXIII-VIII-XVI,six,186.0,"<p>I fitted an hyperbolic distribution to my data with the <code>hyperbFit(mydata,hessian=TRUE)</code> command (package HyperbolicDist). The hessian looks like:</p>
+
+<pre><code>&gt; hyperbfitmymodel$hessian
+            hyperbPi      lZeta     lDelta            mu
+hyperbPi   536.61654  -23.82800   25.62345   26153.16561
+lZeta      -23.82800  250.74196 -261.20570     -35.58481
+lDelta      25.62345 -261.20570  272.77771     182.75927
+mu       26153.16561  -35.58481  182.75927 2028904.75586
+</code></pre>
+
+<p>Now I want to calculate the variance-covariance matrix of the parameter estimates, according to <a href=""http://www.public.iastate.edu/~mervyn/stat580/Notes/s09mle.pdf"">this</a> page 2: </p>
+
+<blockquote>
+  <p>The asymptotic covariance matrix of $\\hat{\\theta}$ is given by the
+  inverse of the negative of the Hessian matrix evaluated at
+  $\\hat{\\theta}$.</p>
+</blockquote>
+
+<p>I therefore calculate:</p>
+
+<pre><code>solve(-hyperbfitalv$hessian)
+</code></pre>
+
+<p>which gives</p>
+
+<pre><code>         hyperbPi         lZeta        lDelta            mu
+hyperbPi -5.113433e-03 -0.0091511819 -0.0083271877  6.650321e-05
+lZeta    -9.151182e-03 -1.6617499980 -1.5905496996  2.320893e-04
+lDelta   -8.327188e-03 -1.5905496996 -1.5261031428  2.169113e-04
+mu        6.650321e-05  0.0002320893  0.0002169113 -1.365591e-06
+</code></pre>
+
+<p>This looks clearly wrong to me, because there are negative values for the variance, but a variance cannot be negative? The covariance yes, but not the variance?</p>
+
+<p>EDIT: The complete output of <code>hyperbFit(mydata,hessian=TRUE)</code>:</p>
+
+<pre><code>Data:     mydata
+Parameter estimates:
+       pi       zeta      delta         mu  
+ 0.090747   0.204827   0.002035  -0.002494  
+Likelihood:         756.911 
+Method:             Nelder-Mead 
+Convergence code:   0 
+Iterations:         365 
+</code></pre>
+
+<p>2nd EDIT: If I use <code>solve(hyperbfitalv$hessian)</code> I get</p>
+
+<pre><code>             hyperbPi         lZeta        lDelta            mu
+hyperbPi  5.113433e-03  0.0091511819  0.0083271877 -6.650321e-05
+lZeta     9.151182e-03  1.6617499980  1.5905496996 -2.320893e-04
+lDelta    8.327188e-03  1.5905496996  1.5261031428 -2.169113e-04
+mu       -6.650321e-05 -0.0002320893 -0.0002169113  1.365591e-06
+</code></pre>
+
+<p>3rd EDIT: The output of <code>summary(hyperbfitalv)</code>:</p>
+
+<pre><code>Data:      mydata
+Parameter estimates:
+       pi          zeta         delta         mu    
+    0.090747     0.204827     0.002035    -0.002494 
+  ( 0.071508)  ( 0.264040)  ( 0.002514)  ( 0.001169)
+Likelihood:         756.911 
+Method:             Nelder-Mead 
+Convergence code:   0 
+Iterations:         365 
+</code></pre>
+
+<p>4th EDIT: Ok, this is the hessian of  pi, log(zeta), log(delta), and mu but how can I get the hessian of  pi, zeta, delta and mu?</p>
+",25675.0,16/08/2013,Variance-covariance matrix of the parameter estimates wrongly calculated?,<estimation><maximum-likelihood><variance-covariance><matrix-inverse>,2.0,1.60×10^+01,,25675.0,2013-08-16 18:19:54.0,zero.zero.zero,,zero,zero,
+16727,1,1.67×10^+04,MMXI-X-VIII,three,2794.0,"<p>Consider the following distribution belonging to the exponential family.</p>
+
+<p>$p_{\\theta}(x) = \\theta e^{-\\theta x} $</p>
+
+<p>The MLE estimating the $\\theta$ parameter is</p>
+
+<p>$\\newcommand{\\thetaMLE}{\\hat{\\theta}_{\\mathrm{MLE}}}\\thetaMLE = 1/\\bar{X}$</p>
+
+<p>where $\\bar{X}$ is the sample mean.</p>
+
+<p>How do we find the bias of this estimator?</p>
+
+<p>$\\mathrm{bias}(\\thetaMLE) = E[\\thetaMLE] - \\theta = E[1/\\bar{X}] - \\theta$</p>
+
+<p>How do we find expectation of the reciprocal of the sample mean?</p>
+",6076.0,09/10/2011,Finding expectation of reciprocal of sample mean,<maximum-likelihood><expected-value><exponential>,1.0,5.00×10^+00,1.0,88.0,2011-10-09 09:05:34.0,zero.zero.zero,,zero,zero,
+59714,1,,MMXIII-V-XXII,two,396.0,"<p>I am analysing ordinal, non-normally distributed dependent measures using Spearman's rho. Specifically, we have an independent groups design, and I have found a significant relationship between the variables in one group but not the other (running separate Spearman's analyses for each group). </p>
+
+<p>I wish to test the difference in associations between the two groups, but am unable to find information concerning what procedure/test to use. I understand the Fisher r to z transformation may be used in the case of a Pearson's Product Moment Correlation, allowing differences in associations to be tested between-groups - is there a means of running a similar test of between-groups association with Spearman's rho?  </p>
+",25971.0,22/05/2013,Testing Spearman's rho between-groups,<hypothesis-testing><spearman-rho>,2.0,0.00×10^+00,,805.0,2013-05-22 22:28:48.0,zero.zero.zero,,zero,zero,
+90001,1,,MMXIV-III-XIV,zero,46.0,"<p>I need to solve the equation $0 = Z + a_1X^{\\lambda_1}+a_2X^{\\lambda_2} := f(X)$ for $X$, where $\\lambda_1$, $\\lambda_2 \\in \\mathbb{Q}^-$ and $Z, a_1, a_2 \\in \\mathbb{Q}$. Unfortunately I only have a lower bound for $X$ (say $X_{min}$).</p>
+
+<p>My current approach is to use </p>
+
+<pre><code>optimize(f(x)^2) 
+</code></pre>
+
+<p>over the interval $[X_{min}, 10]$ and iteratively increase the upper bound when the solution is near to it. Initially using a very wide interval will lead to some solutions not being found. </p>
+
+<p>I identified this operation as the bottleneck in the performance of a MCMC estimation I am doing:</p>
+
+<p>For one, the iterative approach costs a lot of time. However, I have not found a one-dimensional optimizer that does not take bounds. For example the ""optim"" function only points me to ""optimize"".</p>
+
+<p>I would also be very keen to get ideas, how I could perhaps use characteristics of the function to speed up the process. I am also open to use RCPP or something if that should help.</p>
+
+<p>Best, Matt</p>
+
+<p>PS: I know this forum is about statistics and therefore not the best place to put this. Perhaps somebody can point me to a more apropriate one?</p>
+
+<p><strong>Edit:</strong></p>
+
+<p>I switched to use uniroot now, which has some advantages over optimize:</p>
+
+<p>1) uniroot is faster than optimize (at least in the cases I tried)</p>
+
+<p>2) It doesn't seem to have problems with convergence when the interval is wide (however iterations increase quite a lot)</p>
+
+<p>3) I still use my iterative approach, but to find the correct interval I just check for changes in sign (the number of iterations/function calls seem to be lower than just using a wider interval, can that make sense?)</p>
+",39834.0,14/03/2014,Efficient Solving of one-dimensional Equation without bounds in R,<r><optimization>,0.0,7.00×10^+00,,39834.0,2014-03-14 15:35:49.0,zero.zero.zero,,zero,zero,
+46313,2,,MMXII-XII-XX,zero,,"<p>For a quick way to get at the standardized beta coefficients directly from any lm (or glm) model in R, try using <code>lm.beta(model)</code>.  In the example provided, this would be:</p>
+
+<pre><code>library(""MASS"")
+nb = glm.nb(responseCountVar ~ predictor1 + predictor2 + 
+  predictor3, data=myData, control=glm.control(maxit=125))
+summary(nb)
+
+library(QuantPsyc)
+lm.beta(nb)
+</code></pre>
+",17915.0,20/12/2012,,,,1.00×10^+00,,17915.0,2012-12-20 20:45:48.0,zero.zero.zero,46096.0,zero,zero,
+32182,2,,MMXII-VII-XII,three,,"<p>Maybe there is a better way, but the only way I know is to remove the observations with tumor size X from the dataset, then remove the unused level X from the variable definitions (with <code>droplevels()</code> for example) and then run <code>mice()</code></p>
+
+<p><strong>Update1:</strong>
+OK, there was a typo in my comment last night - I meant to change that line to <code>dfimp2=dfimp[dfimp$overall_tumor_grade!='X' | is.na(dfimp$overall_tumor_grade),]</code>  Sorry about that. Anyway, here's my approach to this problem, based on your simulated dataset:</p>
+
+<pre><code>set.seed(100)
+df=data.frame(age=rnorm(mean=45,sd=10,25), 
+overall_tumor_grade=factor(sample(c(1,2,3,'X'),25,replace=TRUE)), 
+tumor_size=runif(25)*10) 
+df[df$overall_tumor_grade=='X','tumor_size']=0 #Patients with Grade 'X' have tumorsz=0 
+df[sample(1:25,3),'age']=NA   ##Setting some observations to NA 
+df[sample(1:25,5),'overall_tumor_grade']=NA 
+df[sample(1:25,1),'tumor_size']=NA 
+
+# output the data
+df
+
+        age overall_tumor_grade tumor_size
+1        NA                   2         NA
+2  46.31531                   1  8.5665304
+3  44.21083                   1  7.7477889
+4  53.86785                   2  8.3402710
+5  46.16971                   3  0.9151028
+6  48.18630                   2  4.5952549
+7  39.18209                   1  5.9939816
+8  52.14533                   1  9.1972191
+9        NA                   3  9.8282408
+10       NA                &lt;NA&gt;  0.3780258
+11 45.89886                   2  5.7793740
+12 45.96274                   3  7.3331417
+13 42.98366                   X  0.0000000
+14 52.39840                &lt;NA&gt;  3.0073652
+15 46.23380                &lt;NA&gt;  7.3346670
+16 44.70683                &lt;NA&gt;  9.0695438
+17 41.11146                   2  2.0981677
+18 50.10856                   2  3.5813799
+19 35.86186                   1  4.4829914
+20 68.10297                   3  9.0642643
+21 40.61910                   2  3.8943930
+22 52.64061                &lt;NA&gt;  5.1745975
+23 47.61961                   3  1.2523909
+24 52.73405                   X  0.0000000
+25 36.85621                   3  7.7180549
+
+# rows 13 and 24 have tumor grade X
+
+# vector for which rows do not have tumor grade X
+vx &lt;- df$overall_tumor_grade!='X' | is.na(df$overall_tumor_grade) 
+# remove those with tumor grade X
+dfimp &lt;- df[vx,]
+
+# do the imputations
+dfimp$overall_tumor_grade &lt;- droplevels(dfimp$overall_tumor_grade)
+imp=mice(dfimp, printFlag=F) 
+
+# add back the rows we removed
+(new_df1 &lt;- rbind(complete(imp,1),df[!vx,]))
+
+1  40.61910                   2  3.8943930
+2  46.31531                   1  8.5665304
+3  44.21083                   1  7.7477889
+4  53.86785                   2  8.3402710
+5  46.16971                   3  0.9151028
+6  48.18630                   2  4.5952549
+7  39.18209                   1  5.9939816
+8  52.14533                   1  9.1972191
+9  45.89886                   3  9.8282408
+10 52.14533                   3  0.3780258
+11 45.89886                   2  5.7793740
+12 45.96274                   3  7.3331417
+14 52.39840                   2  3.0073652
+15 46.23380                   3  7.3346670
+16 44.70683                   2  9.0695438
+17 41.11146                   2  2.0981677
+18 50.10856                   2  3.5813799
+19 35.86186                   1  4.4829914
+20 68.10297                   3  9.0642643
+21 40.61910                   2  3.8943930
+22 52.64061                   3  5.1745975
+23 47.61961                   3  1.2523909
+25 36.85621                   3  7.7180549
+13 42.98366                   X  0.0000000
+24 52.73405                   X  0.0000000
+</code></pre>
+",7486.0,13/07/2012,,,,5.00×10^+00,,7486.0,2012-07-13 07:37:15.0,zero.zero.zero,32179.0,zero,zero,
+41395,2,,MMXII-X-XXIX,two,,"<p>So called 'Frequentist' statistical tests are typically equivalent to the in principle more complex Bayesian approach under certain assumptions. When these assumptions are applicable, then either approach will give the same result, so it is safe to use the easier to apply Frequentist test. The Bayesian approach is safer in general because is makes the assumptions explicit but if you know what you are doing the Frequentist test is often just as good as a Bayesian approach and typically easier to apply.</p>
+",10354.0,29/10/2012,,,,1.00×10^+00,,,zero,two thousand and twelve.ten.twenty-nine,41394.0,zero,zero,
+28256,2,,MMXII-V-XI,three,,"<p>Entropy is defined for probability distributions. When you do not have one, but only data, and plug in a naive estimator of the probability distribution, you get empirical entropy. This is easiest for discrete (multinomial) distributions, as shown in another answer, but can also be done for other distributions by binning, etc. </p>
+
+<p>A problem with empirical entropy is that it is biased for small samples. The naive estimate of the probability distribution shows extra variation due to sampling noise. Of course one can use a better estimator, e.g., a suitable prior for the multinomial parameters, but getting it really unbiased is not easy. </p>
+
+<p>The above applies to conditional distributions as well. In addition, everything is relative to binning (or kernelization), so you actually have a kind of differential entropy. </p>
+",11052.0,11/05/2012,,,,1.00×10^+00,,,zero,zero.zero.zero,28178.0,zero,zero,
+11745,1,1.18×10^+04,MMXI-VI-IX,three,298.0,"<p>When characterizing an information measure one desires to have the following 'Grouping' property (cf., Cover&amp;Thomas, Ch.2 exercise 46) </p>
+
+<p>$$H(p_1, p_2,\\dots, p_n)=H(p_1+p_2, p_3,\\dots, p_n)+(p_1+p_2)H(\\frac{p_1}{p_1+p_2},\\frac{p_2}{p_1+p_2})$$ </p>
+
+<p>(a.k.a. recursive). An analogous Grouping axiom is employed for Renyi entropy in <a href=""http://arxiv.org/abs/cond-mat/0207707"" rel=""nofollow"">Jizba, Arimitzu</a>.
+Can anybody give an intuitive meaning of it and why it is desired?</p>
+
+<p>Also in the axiomatic characterization to inference based on entropy measures one has a set of properties(or axioms)(cf.,<a href=""http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=01056144"" rel=""nofollow"">Shore and Johnson</a>). 
+Does the above Grouping property have any connection with any of the axioms of entropy based <strong>inference</strong>?</p>
+
+<p>In general, is there any connection between the axioms in the axiomatic characterization of entropy(information) measures and the axioms in the axiomatic characterization of inference based on entropy measures? I know some of the connections say the symmetry property of entropy is related to the invariance property of inference, additivity of entropy is related to system independence of inference etc.</p>
+",3485.0,10/06/2011,Property of entropy,<inference><entropy><information-theory>,1.0,0.00×10^+00,2.0,3485.0,2011-06-10 08:55:44.0,zero.zero.zero,,zero,zero,
+5417,2,,MMX-XII-XIII,fourteen,,"<p>This is a good question.</p>
+
+<p>Here are some common pitfalls:</p>
+
+<ol>
+<li><p>Using standard likelihood theory, we may derive a test to compare two nested
+hypotheses, $H_0$ and $H_1$, by computing the likelihood ratio test statistic. The null distribution of this test statistic is approximately chi-squared with degrees of freedom equal to difference in the dimensions of the two parameters spaces. Unfortunately, this test is only approximate and requires several assumptions. One crucial assumption is that the parameters under the null are not on the boundary of the parameter space. Since we are often interested in testing hypotheses about the random effects that take the form:
+$$H_0: \\sigma^2=0$$\\n<em>This a real concern.</em> The way to get around this problem is using REML. But still, the p-values will tend to be larger than they should be. This means that if you observe a significant effect using the χ2 approximation, you can be fairly confident that it is actually significant. Small, but not significant, p-values might spur one to use more accurate, but time-consuming, bootstrap methods.</p></li>
+<li><p>Comparing fixed effects: If you plan to use the likelihood ratio test to compare two nested models that differ only in their fixed effects, you cannot use the REML estimation method. The reason is that REML estimates the random effects by considering linear combinations of the data that remove the fixed effects. If these fixed effects are changed, the likelihoods of the two models will not be directly comparable.</p></li>
+<li><p>P-values: The p-values generated by the likelihood ratio test for fixed effects are approximate and unfortunately tend to be too small, thereby sometimes overstating the importance of some effects. We may use <em>nonparametric</em> bootstrap methods to find more accurate p-values for the likelihood ratio test.</p></li>
+<li><p>There are other concerns about p-values for the fixed effects test which are highlighted by Dr. Doug Bates [<a href=""https://stat.ethz.ch/pipermail/r-help/2006-May/094765.html"">here</a>].</p></li>
+</ol>
+
+<p>I am sure other members of the forum will have better answers. </p>
+
+<p>Source: Extending linear models with R -- Dr. Julain Faraway.</p>
+",1307.0,13/12/2010,,,,0.00×10^+00,,,zero,zero.zero.zero,5414.0,zero,zero,
+34134,1,,MMXII-VIII-XI,zero,1404.0,"<ol>
+<li>Came across an article on the web on ""evaluation of training effectiveness"". The author suggests that the ""t-value"" obtained from a ""Paired t-test"" conducted using pre-test and post test scores can be used to quantify the effectiveness of training. </li>
+<li>The t-value was termed as the ""Index of Learning"" and the author claimed the following:<br>
+a. An ""Index of learning"" (t-value) between 0 to 1.5 indicates no evidence of learning.<br>
+b. A t-value between 1.5 to 2.0 indicates some evidence of learning.<br>
+c. A t-value between 2 to 3 indicates strong evidence of learning.<br>
+d. A t-value above 3 indicates very strong strong evidence of learning.  </li>
+<li>In my limited understanding of the subject, the t-value, critical t-value and p-value of a t-test would depend on the significance level and degrees of freedom of the associated data. I have thus not understood the rationale behind the generalization made by the author (Para 2 (a) to 2 (c) above). I would be extremely grateful for any explanations. Thanks.</li>
+</ol>
+",13226.0,11/08/2012,Interpreting t-value as a measure of evidence,<t-test><basic-concepts><measurement>,2.0,0.00×10^+00,,7290.0,2012-08-11 14:32:59.0,zero.zero.zero,,zero,zero,
+35917,1,3.59×10^+04,MMXII-IX-VIII,eight,465.0,"<p>I have to deal with a text classification problem. A web crawler crawls webpages of a certain domain and for each webpage I want to find out whether it belongs to only one specific class or not. That is, if I call this class <em>Positive</em>, each crawled webpage belongs either to class <em>Positive</em> or to class <em>Non-Positive</em>.</p>
+
+<p>I already have a large training set of webpages for class <em>Positive</em>. But how to create a training set for class <em>Non-Positive</em> which is as representative as possible? I mean, I could basically use each and everything for that class. Can I just collect some arbitrary pages that definitely do not belong to class <em>Positive</em>? I'm sure the performance of a text classification algorithm (I prefer to make use of a Naive Bayes algorithm) highly depends on which webpages I choose for class <em>Non-Positive</em>.</p>
+
+<p>So what shall I do? Can somebody please give me an advice? Thank you very much!</p>
+",13933.0,07/03/2013,How to do one-class text classification?,<classification><text-mining><naive-bayes><binary-data>,5.0,0.00×10^+00,2.0,,zero,zero.zero.zero,,zero,zero,
+7619,2,,MMXI-II-XXV,two,,"<ol>
+<li>The first thing to do is see if the structure changes when you use an oblique rotation that allows the factors to correlated.</li>
+<li>If you truly want to validate your structure then use a confirmatory factor analysis (CFA, which is the measurement part of SEM) as you are already doing but with a <strong>different</strong> sample.</li>
+<li>If you just have one sample and you are interested in whether the factors correlate, look into building a second order CFA that posits a higher order factor explaining the common variance among 2 or more of the lower order factors.</li>
+</ol>
+",1916.0,25/02/2011,,,,1.00×10^+00,,,zero,zero.zero.zero,7605.0,zero,zero,
+54637,1,,MMXIII-III-XXVIII,one,160.0,"<p>Given a time series, I am trying to determine whether the underlying stochastic process is a martingale or not. Until now, I have deduced that since I know that the process is always bounded after a deterministic time, if I can prove that it is a Brownian motion, I will be done. Is there a standard test for this?</p>
+",,28/05/2013,Test for martingale,<stochastic-processes>,0.0,9.00×10^+00,,,zero,zero.zero.zero,,zero,Abhishek Chanda,
+93714,2,,MMXIV-IV-XIV,three,,"<p>Uniform distribution is not defined on unbounded domain. It has to be $[-\\infty&lt;a&lt;x&lt;b&lt;\\infty]$.</p>
+
+<p>That was your main issue. The second issue is that when you integrate with MC you don't have to use uniform distribution. Your case is a good example of when not to use it, in fact. Look up <a href=""http://en.wikipedia.org/wiki/Monte_Carlo_integration#Importance_sampling_algorithm"" rel=""nofollow"">importance sampling</a> subject in any Monte Carlo tutorial. Obviously, normal or exponential distributions would be good places to start for your integrals. </p>
+
+<p>In a nutshell, what you're doing is this: $\\hat{I}=\\sum_if(x_i)/p(x_i)$, where $p(x_i)$ is the  PDF of your sampling distribution. In the most basic case it would uniform distribution, i.e. $\\frac{1}{b-a}$. If you use normal distribution it'll be $\\frac{e^{-x_i^2/2}}{\\sqrt{2\\pi}}$.</p>
+
+<p>UPDATE:
+The MATLAB code would be like this: </p>
+
+<pre><code>x=randn(10000,1);
+mean(exp(-x.^2)./normpdf(x))
+
+ans =
+
+    1.7828
+</code></pre>
+",36041.0,15/04/2014,,,,5.00×10^+00,,36041.0,2014-04-15 02:18:51.0,zero.zero.zero,93707.0,zero,zero,
+69599,1,,MMXIII-IX-IX,two,74.0,"<p>I have a sampling distribution generated by computing the maximum across many samples. I'd now like to generate an estimate for what the true maximum parameter is within the population I sampled from. How can I do this? I thought about the bootstrap, but it didn't work well in estimating the maximum. Can anyone suggest a method to estimate the maximum from my sampling distribution?  </p>
+",13090.0,09/09/2013,Suitable method to estimate confidence intervals for an extreme order statistic,<confidence-interval><nonparametric><resampling>,1.0,2.00×10^+00,1.0,13090.0,2013-09-09 21:09:44.0,zero.zero.zero,,zero,zero,
+43822,2,,MMXII-XI-XVII,one,,"<p>You can look at the PLS' coefficients (the β of $\\hat Y = β (X - \\bar X)$, not the loadings), but take into account the meaning of the center $\\bar X$ of the model: the PLS models influence of deviations from this center. </p>
+
+<p>If you took the column averages of your data matrix: does this $\\bar X$ have any meaning? If not, you may want to build another PLS model where $\\bar X$ has an interpretible meaning</p>
+
+<ul>
+<li>e.g. the X average pattern for wild type </li>
+<li>all-zero (i.e. PLS wihtout centering X)</li>
+</ul>
+
+<p>You can then check whether this gain in interpretability costs too much performance.</p>
+
+<p>An alternative is probing the markers singly. First, predict the outcome for all-zero input. Then have in turn each marker being the only one set 1 and look how much the predicted yield changes.</p>
+
+<p>Side note: if your input were continuous, you'd also need to take into account the spread of inputs for each column. </p>
+",4598.0,17/11/2012,,,,2.00×10^+00,,,zero,zero.zero.zero,43802.0,zero,zero,
+15097,2,,MMXI-IX-II,minus one,,"<p>You can use generalized ARMA (GLARMA) models. See, for example, Kedem and Fokianos (2002), Regression Models for Time Series Analysis.</p>
+",6138.0,02/09/2011,,,,0.00×10^+00,,,zero,zero.zero.zero,15068.0,zero,zero,
+73900,2,,MMXIII-X-XXVII,zero,,"<p>Ok, though I'm not sure about what is the course, or what is your $s^2$ exactly, the course notes seem to use $v^2$ to denote sample variance.</p>
+
+<p>The <a href=""http://en.wikipedia.org/wiki/Variance"" rel=""nofollow"">proof</a> (see bit on sample variance) of the line is not hard, but I guess ""hard"" is relative. I remember, a lot of people struggling with this one in the undergrad. The key is not to forget, after writing out the second power of the term in brackets and taking the expected value operator inside the sum, you have to use
+$E[X^2] = V[X^2] + E[X]^2$ to substitute all the terms $E[y_i^2]$, the rest is re-arranging the sums.</p>
+",12436.0,27/10/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,73896.0,zero,zero,
+78286,1,,MMXIII-XII-II,zero,96.0,"<p>The dependent variable is a proportion as a measure of participation in an experiment (questions answered/questions asked).</p>
+
+<p>The independent variable is a 5 point likert scale that depicts the interest in the experiment.</p>
+
+<p>What sort of regression analysis is applicable here?</p>
+",35244.0,02/12/2013,"Dependent proportion, and independent 5-point likert scale, what regression to use?",<regression><likert><proportion>,0.0,2.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+29911,1,,MMXII-VI-VI,zero,100.0,"<p>I am considering the following problem.</p>
+
+<blockquote>
+  <p>Calculate the exact probability that an algorithm classifies seven
+  wines out of ten correctly when the true error is 0.23.</p>
+</blockquote>
+
+<p>Should I solve this with Bayes' rule?</p>
+",11804.0,13/06/2012,How to calculate the probability that an algorithm classifies seven wines out of ten correctly when the true error is 0.23?,<self-study><bayes>,2.0,0.00×10^+00,,183.0,2012-06-13 07:00:52.0,zero.zero.zero,,zero,zero,
+99695,1,,MMXIV-V-XXII,zero,14.0,"<p>I am discussing how growth of a business changes over a time period with a colleague. The issue is, that I want to extrapolate the impact of business investment beyond maintenance. </p>
+
+<p>The example is a hotel chain with n hotels in year one. In year two have $n + x - y$ hotels, where $x$ are new openings and $y$ are sold or closed hotels in the reference year. </p>
+
+<p>To compare the two years like for like I am tempted to just report on $n - y$, but this does not strike me as sensible as it will not consider effects such as new hotels making more revenue and cannibalizing some of the old hotels etc.</p>
+
+<p>Is there some common practice how these effects are usually mitigated? </p>
+",45999.0,22/05/2014,Reporting change when the baseline varies,<model-comparison><reporting>,0.0,0.00×10^+00,,26338.0,2014-05-22 13:17:59.0,zero.zero.zero,,zero,zero,
+30586,2,,MMXII-VI-XVI,zero,,"<p>I think you have to be careful when constructing an index as a proportion (Head length/total length) since you are assuming an isometric relationship between those variables, and in most case the biological relation between those variables are allometric but never isometric:</p>
+
+<p>if isometry exist then:
+HeadL=b*TotalL,  when dividing all terms in order to produce an index/ratio:
+HeadL/TotalL= b (in this case you have controled the influence of TotalL on the index)</p>
+
+<p>However if non isometry exists (or you have an Y-intercept different from 0)=</p>
+
+<p>HeadL= a + b*TotalL  then</p>
+
+<p>HeadL/TotalL= a/TotalL + b  (so in this simple case you still have the influence of TotalL in the index, so if they differ in the covariate (TotalL) they still have influence on the proportion - so it is not a solution, especially if there exist a power relation between those variables)</p>
+
+<p>There are many critiques regarding the uses of indexes/ratios in relationships that are not isometricals. I do not think that would be a proper solution for your problem. 
+Another option could be testing a heterogeneous ANCOVA model.</p>
+",11843.0,16/06/2012,,,,0.00×10^+00,,11843.0,2012-06-16 17:48:20.0,zero.zero.zero,21591.0,zero,zero,
+65982,2,,MMXIII-VII-XXX,one,,"<p>Various thoughts: </p>
+
+<ol>
+<li><p>You say that problem is mostly when the slope is zero. But whenever the regression is flat, the problem is the same as that of flagging univariate outliers for the response variable. </p></li>
+<li><p>More generally, a sensible criterion may depend on the particular kind of robust regression you use, which you have now named as least trimmed squares.  (There are many flavours: few seem to sustain any popularity for more than a few years except for the oldest, L1 or more generally quantile regression.) </p></li>
+<li><p>Why not just use the values of the residuals and plot them? Converting to residual/scale of residuals isn't always needed, even when you are using different response variables. </p></li>
+<li><p>Much depends on quite why and how much you want or need to automate. If you are doing this hundreds, thousands… of times, then understood. If only a few times, you can waste more time worrying how best to do it than just looking at some plots. It's the transition between those situations that's tricky.</p></li>
+</ol>
+",22047.0,30/07/2013,,,,1.10×10^+01,,6029.0,2013-07-30 09:50:37.0,zero.zero.zero,65979.0,zero,zero,
+54910,2,,MMXIII-IV-I,two,,"<p>Step 1: Estimate the size of the effect you have gotten in your current data (e.g., r, Cohen's D)</p>
+
+<p>Step 2: Get G*Power</p>
+
+<p>Step 3: Using G*Power, calculate the required sample size given the size of the effect you have, the level of alpha (.05 usually), and the amount of power you want (.80 is common).</p>
+
+<p>If you outline the specific type of analysis you did and want to do, I can guide you a bit further. </p>
+",3262.0,01/04/2013,,,,4.00×10^+00,,,zero,zero.zero.zero,54908.0,zero,zero,
+24345,1,,MMXII-III-VIII,one,231.0,"<p>I am performing multiple t-tests to compare conditions of data. I have had to resort to permutation based t-tests (based on difference of means) due to high variance between samples.</p>
+
+<p>My question is if I am using permutation based t-tests is FWE correction still required? </p>
+
+<p>My understanding is that because is it non-parametric the probability of a false negative is not contingent on the number of tests applied to the same set of data. So FWE correction should not be required?</p>
+
+<hr>
+
+<p>I will expand on my specific issue. </p>
+
+<p>I am comparing scan-path data for subjects looking at two different types of faces (inverted and upright). I need to compare a number of measures for different face areas (eyes, nose , mouth, ears and 'other') between the areas. For this I have set up a t-test for each area, for each measure, and then correct for multiple comparisons. For example, I am testing the number of fixations, and fixation duration for each face area. I am constrained these tests in order to be able to compare to previous work. I have not been able to rely on any omnibus test thus far because of the non normality of my data greatly reduced the power of any omnibus test I have tried.</p>
+",9702.0,08/03/2012,To what degree is FWE correction required for multiple permutation based t-tests,<multiple-comparisons><permutation>,2.0,0.00×10^+00,,9702.0,2012-03-08 23:14:21.0,zero.zero.zero,,zero,zero,
+114822,2,,MMXIV-IX-IX,one,,"<p>I think he's just not showing the 4- and 5-way interactions, for brevity and assuming people won't be too concerned about them</p>
+",52554.0,09/09/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,114810.0,zero,zero,
+47430,2,,MMXIII-I-X,one,,"<p>It depends on the options you supply for the alternative hypothesis: ""less than"", ""not equal"", or ""greater than"" $\\mu_0$.  If you're doing a one-sided test, Minitab assumes you're interested in a one-sided confidence interval. And it makes sense to assume that if you're interested only in testing whether the population mean's <em>higher</em> than a certain value, you'd also be interested in saying that values of the mean <em>lower</em> than a certain bound are implausible.</p>
+",17230.0,10/01/2013,,,,0.00×10^+00,,17230.0,2013-01-10 15:22:15.0,zero.zero.zero,47429.0,zero,zero,
+80126,2,,MMXIII-XII-XIX,zero,,"<p>I elaborate on @stachyra answer, trying to explain how the Lorenz
+curve emerges.</p>
+
+<p>We can regard the wealth of an individual chosen at random in the
+population as a r.v. $X$ having density $f(x)$ over $(x_{\\text{min}},
+\\,\\infty)$ and survival $S(x):= \\Pr\\{X&gt;x\\}$.  Assume that $n$
+independent individuals $X_i$ are chosen at random.  Their total
+wealth $S := \\sum_{i=1}^n X_i$ has expectation 
+$n\\,\\mathbb{E}[X]$. If $u \\geq x_{\\text{min}}$ is fixed, the
+total wealth for those with wealth exceeding $u$, i.e. such that $X_i &gt; u$
+is $S_u := \\sum_{i=1}^n X_i 1_{\\{X_i &gt;u\\}}$ with expectation 
+$n\\,\\mathbb{E}[X 1_{\\{X &gt;u\\}}]$. The ratio of sums $S_u/S$
+writes as well as a ratio of means, and by the strong law of large
+numbers it tends almost surely for large $n$ to the ratio of
+expectations:
+$$
+\\frac{S_u}{S} \\underset{\\text{a.s.}}{\\to} 
+              \\frac{ \\mathbb{E}\\left[X 1_{\\{X &gt;u\\}}\\right] }{\\mathbb{E}\\left[X\\right]}       =
+   \\frac{\\int_{u}^\\infty  x f(x)\\,\\text{d}x}{\\int_{x_{\\text{min}}}^\\infty  x f(x)\\,\\text{d}x }.
+$$
+This result is valid as soon as $X$ has a finite expectation, i.e.
+$\\mathbb{E}\\left[X\\right] &lt; \\infty$.  By choosing $u$ as the quantile
+of probability $p$, we get at the right hand side $1-L(p)$ where
+$L(p)$ is the value of the Lorenz curve, which is unitless. Provided that $n$ is
+large enough, $L(p)$ (e.g. $L(0.8)$) thus gives the percent of the total wealth 
+owned by the fraction $p$ (e.g. $80\\%$) of individuals with lowest wealth. </p>
+
+<p>Now consider the Pareto distribution with shape $\\alpha$ and scale
+$x_{\\text{min}}$; it has survival $S(x) = (x_{\\text{min}}/x)^\\alpha$
+with $\\alpha&gt;0$.  It has an interesting stability property: for any $u
+\\geq x_{\\text{min}}$ the conditional distribution $X \\, \\vert \\{X &gt;u\\} $
+is Pareto with shape $\\alpha$ and scale $u$. So the same
+`""concentration"" of the total wealth applies to the sub-population of
+individuals with wealth $&gt;u$.  The expectation is finite for $\\alpha &gt;
+1$ and the Lorenz curve is then given by $L(p) = 1 -
+(1-p)^{1-1/\\alpha}$.  Only one shape parameter leads to the
+80-20 rule. It is obtained with by solving $L(0.8) = 0.2$ in $\\alpha$,
+leading to $\\alpha \\approx 1.16$.</p>
+",10479.0,19/12/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,79784.0,zero,zero,
+45243,1,,MMXII-XII-VI,one,6358.0,"<p>I have 30 attribute variables with response on a 1 to 5 scale (e.g., extremely important, very important, important, not that important, etc.). I ran factor analysis in SPSS and extracted 6 factors and saved the values using the regression approach. Now I want to understand them. I can make sense of the 6 factors themselves, but not the individual scores.</p>
+
+<ul>
+<li>What is the intuition behind the factor saved scores for each respondent?</li>
+<li>What is the best way to display them visually? </li>
+</ul>
+",17454.0,27/05/2014,How to interpret factor scores saved using the regression method in SPSS?,<spss><factor-analysis><ordinal><dimensionality-reduction><scores>,1.0,1.00×10^+00,1.0,22047.0,2014-05-27 16:41:28.0,zero.zero.zero,,zero,zero,
+83593,1,,MMXIV-I-XXVIII,zero,42.0,"<p>I have 1000 computers and 2 have failed with a specific code bug. They all are exposed to the bug, because they all have the same code running. Just using those numbers, is the probability of the failure event 2/1000 ? </p>
+",38092.0,28/01/2014,Simple Probability of an event,<probability>,1.0,2.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+80322,1,,MMXIII-XII-XXI,zero,73.0,"<p><strong>Set Up</strong></p>
+
+<p>I'm hoping to create an ""index of familiarity"" between traders on a barter market.</p>
+
+<p>I have data from a peer-to-peer barter market (i.e. people come in with their wares, and can trade with other individuals). The dataset records how many times each trader traded with each of all other traders who on the market (i.e. a symmetric n-by-n matrix of trade frequency counts). Here's a sample dataset (.<a href=""https://sites.google.com/site/curtiskephart/data/TradersCountMatrixExample.csv"" rel=""nofollow"">CVS</a> &amp; .<a href=""https://sites.google.com/site/curtiskephart/data/TradersCountMatrixExample.RData"" rel=""nofollow"">RData</a>). I also have access to a similar symmetric n-by-n matrix with <em>VALUES</em> of items exchanged (which I suspect will be more telling). </p>
+
+<p><strong>Middlemen</strong>: I also need to be careful about 'middlemen'. These traders frequently serve as middlemen (duh), but who are not really 'familiar' with their counter-parties. I have a list of who these traders are (in my sample dataset, trader 5 is the only middlemen), and so hope to control for this. At least I hope their existence doesn't throw off index values for other traders. I suspect I should exclude middlemen from my matrix.</p>
+
+<p><strong>Example Clusters</strong>: If you look at my example dataset (see CSV or RData links above), it should be clear that traders t1, t2, t3, and t4 form a familiarity cluster (I'll call Cluster 1) and so they should all have values that suggest they are close to one-another, and distant from the t6, t7 and t8. Also, traders t6, t7, and t8 cluster into Cluster 2. </p>
+
+<p><strong>Also:</strong> As an added layer of nuance I hope to capture, note that t2 only trades with the middleman and with one counterparty in her cluster (Cluster 1). Thus I'd like to familiarity index calculated to suggest t2 is far ""more familiar"" with t1, t3 and t4 (folk in Cluster 1) than with t6, t7 and t8 (traders in Cluster 2). </p>
+
+<p>The output I am aiming for is an n-by-n symmetric matrix of familiarity index values between each traders on the market. </p>
+
+<p>I have no experience with graph theory or existing tools, but am happy to do what it takes to learn. I have this weird feeling that my question is perhaps a slight tweak on a well understood problem - one with lots of tools available to me. Thus I'm hoping there's a method you can recommend with an existing implementation.</p>
+
+<p><strong>My Background</strong>: I mostly program in R (I'd prefer to work with cran packages), but can work with Python and Java if that's going to be preferable.</p>
+
+<p>Thanks for any advice you might have!</p>
+
+<p><strong>My Best Stab at a Familiarity Function</strong> (in R code)</p>
+
+<pre><code>FamiliarityIndex &lt;- function(data){
+  # Takes input dataset of symmetric n-by-n matrix of trade frequency counts
+  # return a 'familiarity index'
+  # How to interpret: how familair Trader COLUMN is with this Trader number ROW
+  #    e.g., if col 4 row 1 is large, that's how familiar trader 4 is with trader 1 
+  #            (it might differ for col 1 row 4!)
+
+  #rescale counts
+  newData = data
+  for (i in 1:nrow(data)){
+    colSum = sum(data[,i], na.rm=T)
+    newData[,i] = data[,i] / colSum
+  }
+
+  # 
+  data &lt;- newData
+  for (col in 1:ncol(data)){
+    for (row in 1:ncol(data)){
+      if (is.na(newData[row,col])){} else {
+        newData[row,col] = newData[row,col] + 
+                           sum(data[row,1:(ncol(data))] * data[,col], na.rm=T)
+
+      }
+
+    }
+  }
+
+  return(newData)
+
+}
+</code></pre>
+",36501.0,23/02/2014,"Graph Theory - Creating an Index of Familiarity, Given Trade Frequency Counts",<clustering><graph-theory>,1.0,0.00×10^+00,,36501.0,2013-12-21 23:59:18.0,zero.zero.zero,,zero,zero,
+112877,1,,MMXIV-VIII-XXII,zero,13.0,"<p>I need to create a MLP for 3 classes. I don't know to to do the structure. I thought that having one hidden layer (don't know how many nodes) and and output layer with 2 nodes would be enough, like using dummies variables. The activation function could be sigmoidal, so I would have 00, 01, 10, and 00. But I would need to put for example that 01 and 10 belongs to the same class, or I would have 4 classes.
+Do you know what it's the best way to structure this? And what are the consequences of doing it the way I did it?</p>
+
+<p>Thanks!</p>
+",46741.0,22/08/2014,Multilayer perceptron 3 classes,<neural-networks>,0.0,2.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+86808,1,,MMXIV-II-XVII,seven,180.0,"<p>Having come across <a href=""http://stats.stackexchange.com/questions/59177/how-to-calculate-confidence-intervals-of-1-sqrtx-transformed-data-after-run"">this discussion</a> I'm raising the question on the back-transformed confidence intervals conventions.</p>
+
+<p>According to <a href=""http://www.amstat.org/publications/jse/v13n1/olsson.html"" rel=""nofollow"">this article</a> the nominal coverage back-transformed CI for the mean of a log-normal random variable is:</p>
+
+<p>$\\ UCL(X)= \\exp\\left(Y+\\frac{\\text{var}(Y)}{2}+z\\sqrt{\\frac{\\text{var}(Y)}{n}+\\frac{\\text{var}(Y)^2}{2(n-1)}}\\right)$
+$\\ LCL(X)= \\exp\\left(Y+\\frac{\\text{var}(Y)}{2}-z\\sqrt{\\frac{\\text{var}(Y)}{n}+\\frac{\\text{var}(Y)^2}{2(n-1)}}\\right)$</p>
+
+<p>/and not the naive $\\exp((Y)+z\\sqrt{\\text{var}(Y)})$/</p>
+
+<p>Now, what are such CIs for the following transformations:</p>
+
+<ol>
+<li>$\\sqrt{x}$ and $x^{1/3}$</li>
+<li>$\\text{arcsin}(\\sqrt{x})$</li>
+<li>$\\log(\\frac{x}{1-x})$</li>
+<li>$1/x$</li>
+</ol>
+
+<p>How about the tolerance interval for the random variable itself (I mean a single sample value randomly drawn from the population)? Is there the same issue with the back-transformed intervals, or will they have the nominal coverage?</p>
+",36545.0,29/07/2014,Back-transformed confidence intervals,<confidence-interval><data-transformation><back-transformation>,1.0,3.00×10^+00,,88.0,2014-05-19 12:33:24.0,zero.zero.zero,,zero,zero,
+33127,1,,MMXII-VII-XXVI,minus one,71.0,"<p>I have a dataset {x_i} which form 3-10 clusters. Is there any analytical function of {x_i} that I may use to estimate the number of clusters in the dataset?</p>
+
+<p>The fact that there might be 3-10 clusters is actually the domain knowledge I have for my problem.</p>
+",12888.0,27/07/2012,Is there an analytical function that approximates number of clusters?,<clustering>,2.0,3.00×10^+00,,-1.0,2012-07-27 08:19:09.0,zero.zero.zero,,zero,zero,
+81868,2,,MMXIV-I-X,four,,"<p>The Mood’s median test is a nonparametric test that is used to test the equality of medians from two or more populations. See <a href=""https://stat.ethz.ch/pipermail/r-help/2010-April/234387.html"" rel=""nofollow"">here for the R part</a> of your question. See also a related question <a href=""http://stats.stackexchange.com/questions/58598/test-to-identify-change-in-median-in-a-time-series"">here</a>. Also from <a href=""http://www.utsc.utoronto.ca/~butler/d29/nonpar.pdf"" rel=""nofollow"">here</a>:</p>
+
+<pre><code>Mood's median test is the easiest one to do by hand: work out the overall median (of 
+all the data), and count how many values are above and below the median in each group.
+If the groups are all about the same, the observations should be about 50-50 above and
+below the overall median in each group. Here the overall median is 22.5; all the Japan
+figures are below this, and all the Italy figures are above. The counts of below-median
+and above-median for each country form a two-way table, which is then analyzed using a
+chi-squared test. Mood's median test is a lot like the sign test generalized to two or
+more groups.
+</code></pre>
+
+<p><em><strong>Edit:</em></strong>
+For three groups, you may consider this simple generalisation of the R code I linked to:</p>
+
+<pre><code>median.test2 &lt;- function(x, y,z){
+  a &lt;- c(x, y,z)
+  g &lt;- rep(1:3, c(length(x), length(y),length(z)))
+  m &lt;- median(a)
+  fisher.test(a &lt; m, g)$p.value
+}
+</code></pre>
+",273.0,11/01/2014,,,,2.00×10^+00,,273.0,2014-01-11 04:07:11.0,zero.zero.zero,81864.0,zero,zero,
+3566,2,,MMX-X-XIII,seventeen,,"<p>Both indices are measures of strength of association (i.e. whether any predictor is associated with the outcome, as for an LR test), and can be used to quantify predictive ability or model performance. A single predictor may have a significant effect on the outcome but it might not necessarily be so useful for <em>predicting individual response</em>, hence the need to assess model performance as a whole (wrt. the null model). The Nagelkerke $R^2$ is useful because it has a maximum value of 1.0, as Srikant said. This is just a normalized version of the $R^2$ computed from the likelihood ratio, $R^2_{\\text{LR}}=1-\\exp(-\\text{LR}/n)$, which has connection with the Wald statistic for overall association, as originally proposed by Cox and Snell.
+Other indices of predictive ability are Brier score, the C index (concordance probability or ROC area), or Somers' D, the latter two providing a better measure of predictive discrimination.</p>
+
+<p>The only assumptions made in logistic regression are that of <em>linearity</em> and <em>additivity</em> (+ independence). Although many global goodness-of-fit tests (like the Hosmer &amp; Lemeshow $\\chi^2$ test, but see my <a href=""http://stats.stackexchange.com/questions/3559/logistic-regression-which-pseudo-r-squared-measure-is-the-one-to-report-cox-s/3574#3574"">comment</a> to @onestop) have been proposed, they generally lack power. For assessing model fit, it is better to rely on visual criteria (stratified estimates, nonparametric smoothing) that help to spot local or global departure between predicted and observed outcomes (e.g. non-linearity or interaction), and this is largely detailed in Harrell's <a href=""http://biostat.mc.vanderbilt.edu/twiki/bin/view/Main/RmS"">RMS handout</a>. On a related subject (calibration tests), Steyerberg (<a href=""http://www.clinicalpredictionmodels.org/""><em>Clinical Prediction Models</em></a>, 2009) points to the same approach for assessing the agreement between observed outcomes and predicted probabilities:</p>
+
+<blockquote>
+  <p>Calibration is related to
+  goodness-of-fit, which relates to the
+  ability of a model to fit a given set
+  of data. Typically, there is no single
+  goodness-of-fit test that has good
+  power against all kinds of lack of fit
+  of a prediction model. Examples of
+  lack of fit are missed
+  non-linearities, interactions, or an
+  inappropriate link function between
+  the linear predictor and the outcome.
+  Goodness-of-fit can be tested with a
+  $\\chi^2$ statistic. (p. 274)</p>
+</blockquote>
+
+<p>He also suggests to rely on the absolute difference between smoothed observed outcomes and predicted probabilities either visually, or with the so-called Harrell's E statistic.</p>
+
+<p>More details can be found in Harrell's book, <em>Regression Modeling Strategies</em> (pp. 203-205, 230-244, 247-249). For a more recent discussion, see also</p>
+
+<p>Steyerberg, EW, Vickers, AJ, Cook, NR, Gerds, T, Gonen, M, Obuchowski, N, Pencina, MJ, and Kattan, MW (2010). <a href=""http://www.epibiostat.ucsf.edu/courses/RoadmapK12/SIGS/Steyerberg_Epidemiol_2010.pdf"">Assessing the Performance of Prediction Models, A Framework for Traditional and Novel Measures</a>. <em>Epidemiology</em>, <em>21(1)</em>, 128-138.</p>
+",930.0,14/10/2010,,,,3.00×10^+00,,930.0,2010-10-14 18:14:21.0,zero.zero.zero,3559.0,zero,zero,
+19009,1,,MMXI-XI-XXVII,six,129.0,"<p>In <a href=""http://www.cancerbiostats.onc.jhmi.edu/Piantadosi_clinicaltrials/"">Clinical trials - a methodologic perspective</a>, Steven Piantadosi writes (ch.13, p. 334):</p>
+
+<blockquote>
+  <p>In Chapter 2, I noted the objections to randomization by Abel and Koch (1997) and Urbach (1993), and indicated the worth of studying their concerns and likely errors. They reject randomization as a </p>
+  
+  <ol>
+  <li>means to validate certain statistical tests, </li>
+  <li>basis for causal inference, </li>
+  <li>facilitation of masking, and </li>
+  <li>method to balance comparisons groups.</li>
+  </ol>
+</blockquote>
+
+<p>According to me, (1)-(4) are benefits of randomization. So, why do <a href=""http://www.ncbi.nlm.nih.gov/pubmed/9213570"">Abel, Koch</a>, and <a href=""http://www.ncbi.nlm.nih.gov/pubmed/8248655"">Urbach</a> reject randomization on the basis of those arguments?</p>
+",7064.0,27/11/2011,Objections to randomization,<clinical-trials><randomization>,0.0,3.00×10^+00,,2981.0,2011-11-27 18:08:34.0,zero.zero.zero,,zero,zero,
+56343,2,,MMXIII-IV-XVII,zero,,"<p>One image becomes another, different image by a transformation.  There are a large number of transformations possible.  They are in fact infinite given they are real valued.  There are a large number of general forms.  </p>
+
+<p>You could add a constant.  That would displace the intensities.
+You could translate in x and y.
+You could rotate.  Although it is a 2d image you can treat the intensities as heights and thus treat the image as a surface in 3-space.  You can then rotate it on any of the 3 axes.
+These are ""rigid"" transforms.  You could bend or warp the image in any number of ways.</p>
+
+<p>For some convenient and intuitive transforms I like to use 3d homogenous affine transforms. In the homogenous transform there is an additional dimension whose coordinates are unity.  This allows translations to work easier.</p>
+
+<p>I have a presentation on the topic of bottom-up exploration of transformations.  If there was a way to make it accessible on the internet, I would like to do that.  </p>
+
+<p>Bottom line: 3d homogenous affine transforms might do very well.  You can treat it like a least squares problem with pseudo-inverse solution.</p>
+",22452.0,17/04/2013,,,,3.00×10^+00,,,zero,zero.zero.zero,56324.0,zero,zero,
+112155,2,,MMXIV-VIII-XVI,one,,"<p>No, linear transformations of the response are never necessary. They may, however, be helpful to aid in interpretation of your model. For example, if your response is given in meters but is typically very small, it may be helpful to rescale to i.e. millimeters. Note also that centering and/or scaling the inputs can be useful for the same reason. For instance, you can roughly interpret a coefficient as the effect on the response per unit change in the predictor <em>when all other predictors are set to 0</em>. But 0 often won't be a valid or interesting value for those variables. Centering the inputs lets you interpret the coefficient as the effect per unit change when the other predictors assume their average values.</p>
+
+<p>Other transformations (i.e. log or square root) may be helpful if the response is not linear in the predictors on the original scale. If this is the case, you can read about generalized linear models to see if they're suitable for you.</p>
+",10464.0,16/08/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,111467.0,zero,zero,
+96667,2,,MMXIV-V-VI,zero,,"<p>It seems your resulting variable <em>is</em> a non-negative integer, which is the support of the Poisson distribution. So your question doesn't really match the title of the post (I'm confused). </p>
+
+<p>As far as theoretical justification, mostly what you'd have to do is show that the events (which have integer counts) follow a <a href=""http://en.wikipedia.org/wiki/Poisson_process"" rel=""nofollow"">Poisson Process</a>, which has a few simple properties.</p>
+",37851.0,06/05/2014,,,,2.00×10^+00,,,zero,zero.zero.zero,96664.0,zero,zero,
+79748,2,,MMXIII-XII-XV,two,,"<p>In complement to JEquihua's great answer, I would like to add 2 points.</p>
+
+<p>Case 3 is a nice example of a case where it would be useful to have a clustering algorithm that doesn't give only the cluster assignment but also some way to assess the degree of certitude that a point belongs to a cluster (e.g. membership degree in fuzzy clustering), which would subsequently allows us to spot noisy/ambiguous points.</p>
+
+<p><a href=""http://rads.stackoverflow.com/amzn/click/0471735787"" rel=""nofollow"">Kaufman, Leonard, and Peter J. Rousseeuw. ""Finding groups in data: An introduction to cluster analysis."" (2005)</a>, Chapter 4 explains this issue into more details. Excerpt:</p>
+
+<blockquote>
+  <p>In a partition, each object of the data set is assigned to one and
+  only one cluster. Therefore, partitioning methods (such as the
+  standard k-means algorithm) are sometimes said to produce a hard
+  clustering, because they make a clear-cut decision for each object. On
+  the other hand, a fuzzy clustering method allows for some ambiguity in
+  the data, which often occurs.</p>
+</blockquote>
+
+<p>Another way to spot noisy/ambiguous points is to use some indices such as the <a href=""http://en.wikipedia.org/wiki/Silhouette_%28clustering%29"" rel=""nofollow"">silhouette</a>, which provides a metric to assess how well each point lies within its cluster.</p>
+
+<p>Regarding case 2, to rephrase slightly what JEquihua said, k-means would work not just because of the closeness of the points of each three groups, but also because groups have the same size. So it is somehow a lucky situation.</p>
+",12359.0,15/12/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,79741.0,zero,zero,
+111200,1,,MMXIV-VIII-VIII,zero,9.0,"<p>I am currently using a stochastic method for prediction that only reports my parameter of interest $\\widehat{T}$ and does not report confidence intervals, though I would like them. I understand that nonparametric bootstrapping involves</p>
+
+<ol>
+<li>Resampling</li>
+<li>Running a new estimate on the resampled data.</li>
+</ol>
+
+<p>However, intuitively I am also interested in the variance of this stochastic method if the data itself does not change. Would it be appropriate to rerun estimates on the same data (<em>without</em> resampling) and considering that my bootstrapped estimate CI for $\\hat{t}$? If not, what is the significance of the method's variance without resampled data? I know for sure that I want to report it somehow, but I don't know what to call it.</p>
+",52568.0,08/08/2014,Confidence intervals and bootstrapping stochastic processes,<confidence-interval><bootstrap><stochastic-processes>,0.0,0.00×10^+00,,,zero,zero.zero.zero,,zero,zero,
+112901,2,,MMXIV-VIII-XXII,zero,,"<p>I would first suggest that you think about what you really need. If your intent is to address failure rates, than construct a sample estimate of the observed Weibull based failure rates over time. A regression of the observed natural log of the failure rates (also called hazard rates) should be linear versus the log of time, with the slope equaling the shape parameter minus one. For a two parameter Weibull distribution, the implied scale parameter can be determined by dividing the shape parameter by exp(regression intercept) and taking the result to the power (1/shape parameter). Source, per Wikipedia on the Weibull distribution, to quote: ""Linear regression can also be used to numerically assess goodness of fit and estimate the parameters of the Weibull distribution. The gradient informs one directly about the shape parameter k and the scale parameter lambda can also be inferred"".</p>
+
+<p>I would argue there are a couple of advantages with this regression approach in addition to numerical simplicity over the MLE and being able to visualize the appropriateness of failure hazard rate model. One comment above notes a possible issue in auto correlated errors, which can be readily addressed in a regression setting. There is also a more subtle difference relating to experimental design with a possible significant increase in efficiency of parameter estimates. While the log regression is linear, the plot of the failure rate law itself for the Weibull can be highly nonlinear in time in the early phase for a shape parameter different from one (see, for example, the graph of the hazard rate for various shape parameters at  <a href=""http://www.weibull.com/hotwire/issue14/relbasics14.htm"" rel=""nofollow"">http://www.weibull.com/hotwire/issue14/relbasics14.htm</a> ). This suggests to me, based on experience, the need for more observations in this early phase to gain a more accurate estimate of the scale parameter (as derived from the estimate of the regression intercept). Such a censored sampling scheme in reducing tail observations could also reduce the possible introduction of other unwanted noise distributions (for example, a Weibull model of web browsing time until exiting the website could have noise introduced from the likes of a phone call, door bell,..,causing an inflated estimate of the actual browsing time).</p>
+
+<p>Conveniently, regression theory provides the basis for confidence intervals for the parameters and even prediction intervals for future failures. One can also compare slope estimates for related regression regimes.</p>
+
+<p>For those sticking with MLE, here is reference showing a derivation via MLE on the hazard rate (see <a href=""http://www.weibull.com/hotwire/issue131/relbasics131.htm"" rel=""nofollow"">http://www.weibull.com/hotwire/issue131/relbasics131.htm</a> ). Note, in general, one can also compute MLE in the case of censored data.</p>
+
+<p>[Edit] Nonparametric techniques are sensitive to violation of the independence assumption. Also, as hazard rates plots can confirm the validity of the well known versatile Weibull distribution as an appropriate failure distribution in this case, the argument for the use of nonparametric models is suspect, in my opinion.</p>
+",54013.0,22/08/2014,,,,0.00×10^+00,,54013.0,2014-08-22 18:19:30.0,zero.zero.zero,74458.0,zero,zero,
+100566,1,,MMXIV-V-XXX,two,34.0,"<p>Unscented transform can approximate expectations well via deterministic sampling.
+if $f(x) = N(\\mu,\\Sigma)$ and $x\\in \\mathbb{R}^d$ then 
+$\\int f(x) h(x) \\approx \\frac{1}{2d}\\sum_{i=1}^{2d} h(x_k)$ where $x_k$ are the so called sigma points that are chosen as
+$ x_k = \\mu \\pm (\\sqrt{d\\Sigma})_k$ where $(\\sqrt{\\Sigma})_k$ is the kth column of the square root. </p>
+
+<p>So here is my question. Is there a similar deterministic sampling equivalent for discrete distributions? That is, can I approximate the expectation of a function over a discrete distribution via deterministic sampling as in unscented transform.
+$ \\sum h(x)f(x) \\approx \\frac{1}{n} \\sum h(x_k)$ where $x_k \\sim f(x)$ and x is say over a discrete space. For the simplest case assume that x is defined on $\\left\\{0,1\\right\\}^d$.</p>
+
+<p>The main reason I want to do is approximately is the huge combinatorial space. I don't want to sum over $2^d$ possible combinations just to compute a mean. So practically my question can be restated as, is there a efficient way to compute the mean of a multivariate discrete distribution?</p>
+
+<p>I know that I can do standard Monte Carlo averaging but that is not as efficient as deterministic sampling based approaches like the unscented transform.</p>
+
+<p>More clarification: For the Gaussian case, I know the mean and variance of the input distribution and I pick the sigma-points accordingly. With this approach expectation of functions up to cubic terms are exact. So my question is similar, assume I know something about my special multivariate distribution (it does not need to be a super-general discrete distribution, i.e. bernoulli? ). Which points should I sample to approximate the expectation nicely?</p>
+",46423.0,31/05/2014,deterministic sampling for multivariate discrete distributions,<probability><sampling><multivariate-analysis><discrete-data><approximation>,0.0,0.00×10^+00,1.0,46423.0,2014-05-31 06:54:55.0,zero.zero.zero,,zero,zero,
+63821,1,,MMXIII-VII-IX,three,61.0,"<p>Given a very-large data set, if our goal is to do probabilistic inference, what are the main advantages of learning a Bayesian network from data and then, use the Bayesian network to compute conditional probabilities? I see that we could also approximate these probabilities directly from the data set by counting. Further, if the data set is large enough, one could also try to use the CLT/WLLN to compute some confidence intervals. Why would it be better to construct a Bayesian network (hard optimization problem) and do inference (message passing algorithms)? Some kind of over-fitting argument?</p>
+
+<p>Thanks!</p>
+",27831.0,22/08/2014,why to do structure learning for Bayesian networks?,<bayesian><graphical-model><bayes-network>,1.0,1.00×10^+00,,44269.0,2014-08-22 18:16:22.0,zero.zero.zero,,zero,zero,
+68245,1,6.82×10^+04,MMXIII-VIII-XXIV,three,277.0,"<p>On page 261 of <a href=""http://books.google.nl/books/about/Applied_linear_regression_models.html?id=3_AlAQAAIAAJ&amp;redir_esc=y"" rel=""nofollow"">Kutner</a>, the author cautions readers about hidden extrapolations in linear regression. As shown in the figure, the allowed region for prediction is not a rectangle delimited by the ranges of $x_1$ and $x_2$, but a ellipse. Why is this the case and how is this ellipse generated?</p>
+
+<p><img src=""http://i.stack.imgur.com/LCZTP.png"" alt=""enter image description here""></p>
+",7787.0,24/08/2013,Hidden extrapolations in linear regression,<regression>,3.0,0.00×10^+00,1.0,,zero,zero.zero.zero,,zero,zero,
+24677,2,,MMXII-III-XV,five,,"<p>A two tailed test tests for a difference in either direction. Thus the P value would be the area under the t distribution to the right of t=1.92 PLUS the area under the distribution to the left of t=-1.92. That's twice as much area as the one-tailed test and so the P value is twice as large.</p>
+
+<p>If you use a one tailed test you gain power, but at the potential cost of having to ignore a difference that is in the opposite direction to that hypothesised before the data were obtained. If you got the data before you formalised and recorded the hypothesis you really should use a two tailed test. Similarly, if you would be interested in an effect in either direction you use a two tailed test. In fact, you may wish to use a two-tailed test as your default approach and only use a one-tailed test in the unusual case where an effect can only exist in one direction.</p>
+",1679.0,15/03/2012,,,,5.00×10^+00,,,zero,zero.zero.zero,24676.0,zero,zero,
+4768,1,4.77×10^+03,MMX-XI-XXI,sixteen,3227.0,"<p>I was asked this question during an interview for a trading position with a proprietary trading firm. I would very much like to know the answer to this question and the intuition behind it. Thank you!  </p>
+
+<p><strong>Amoeba Question: 
+A population of amoebas starts with 1. After 1 period that amoeba can divide into 1, 2, 3, or 0 (it can die) with equal probability. What is the probability that the entire population dies out eventually?</strong> </p>
+",2079.0,23/08/2012,Amoeba Interview Question,<probability>,3.0,5.00×10^+00,7.0,2079.0,2010-11-21 06:10:39.0,zero.zero.zero,,zero,zero,
+35301,2,,MMXII-VIII-XXIX,nine,,"<p>Doubly robust estimation is not actually particularly hard to implement in the language of your choice. All you are actually doing is controlling for variables in two ways, rather than one- the idea being that as long as one of the two models used for control is correct, you've successfully controlled for confounding.</p>
+
+<p>The easiest way to do it, in my mind, is to use Inverse-Probability-of-Treatment (IPTW) weights to weight the data set, then <em>also</em> include variables in a normal regression model. This is how the authors approach the problem in the paper linked above. There are other options as well, usually built off propensity scores used for either matching or as a covariate in the model.</p>
+
+<p>There are <em>lots</em> of introductions to IPTW in whatever statistical language you prefer. I'd provide code snippets, but all of mine are in SAS, and would likely read very much like the authors. </p>
+
+<p>Briefly, what you do is model the probability of <em>exposure</em> based on your covariates using something like logistic regression and estimate the predicted probability of exposure based on that model. This gives you a propensity score. The Inverse Probability of Treatment Weight is, as the name suggests, 1/Propensity Score. This sometimes produces extreme values, so some people stabilize the weight by substituting the marginal probability of exposure (obtained by a logistic regression model of the outcome and <em>no</em> covariates) for 1 in the equation above.</p>
+
+<p>Instead of treating each subject in your analysis as 1 subject, you now treat them as n copies of a subject, where n is their weight. If you run your regression model using those weights <em>and</em> including covariates, out comes a doubly robust estimate.</p>
+
+<p>A word of caution however: While doubly (or triply, etc.) robust estimation gives you <em>more</em> chances to specify the correct covariate model, it does not guarantee you will do so. And more importantly, cannot save you from unmeasured confounding.</p>
+",5836.0,29/08/2012,,,,3.00×10^+00,,5836.0,2012-08-29 03:09:02.0,zero.zero.zero,35299.0,zero,zero,
+78830,2,,MMXIII-XII-VII,twenty-eight,,"<p><em>Controlling</em> for something and <em>ignoring</em> something are not the same thing.  Let's consider a universe in which only 3 variables exist: $Y$, $X_1$, and $X_2$.  We want to build a regression model that predicts $Y$, and we are especially interested in its relationship with $X_1$.  There are two basic possibilities.  </p>
+
+<ol>
+<li>We could assess the relationship between $X_1$ and $Y$ while <em>controlling</em> for $X_2$:<br>
+$$
+ Y = \\beta_0 + \\beta_1X_1 + \\beta_2X_2
+ $$
+or,</li>
+<li><p>we could assess the relationship between $X_1$ and $Y$ while <em>ignoring</em> $X_2$:  </p>
+
+<p>$$
+ Y = \\beta_0 + \\beta_1X_1
+ $$</p></li>
+</ol>
+
+<p>Granted, these are very simple models, but they constitute different ways of looking at how the relationship between $X_1$ and $Y$ manifests.  Often, the estimated $\\hat\\beta_1$s might be similar in both models, but they can be quite different.  What is most important in determining how different they are is the relationship (or lack thereof) between $X_1$ and $X_2$.  Consider this figure:  </p>
+
+<p><img src=""http://i.stack.imgur.com/VywPq.png"" alt=""enter image description here""></p>
+
+<p>In this scenario, $X_1$ is correlated with $X_2$.  Since the plot is two-dimensional, it sort of ignores $X_2$ (perhaps ironically), so I have indicated the values of $X_2$ for each point with distinct symbols and colors (the pseudo-3D plot below provides another way to try to display the structure of the data).  If we fit a regression model that <em>ignored</em> $X_2$, we would get the solid black regression line.  If we fit a model that <em>controlled</em> for $X_2$, we would get a regression plane, which is again hard to plot, so I have plotted three slices through that plane where $X_2=1$, $X_2=2$, and $X_2=3$.  Thus, we have the lines that show the relationship between $X_1$ and $Y$ that hold when we <em>control</em> for $X_2$.  Of note, we see that <em>controlling for</em> $X_2$ does not yield a single line, but a set of lines.  </p>
+
+<p><img src=""http://i.stack.imgur.com/Uhss2.png"" alt=""enter image description here""></p>
+
+<p>Another way to think about the distinction between <em>ignoring</em> and <em>controlling</em> for another variable, is to consider the distinction between a <a href=""http://en.wikipedia.org/wiki/Marginal_distribution"">marginal distribution</a> and a <a href=""http://en.wikipedia.org/wiki/Conditional_distribution"">conditional distribution</a>.  Consider this figure:  </p>
+
+<p><img src=""http://i.stack.imgur.com/icmYN.png"" alt=""enter image description here""></p>
+
+<p><sub>(<em>This is taken from my answer here: <a href=""http://stats.stackexchange.com/questions/71260/what-is-the-intuition-behind-conditional-gaussian-distributions/71262#71262"">What is the intuition behind conditional Gaussian distributions?</a></em>)</sub></p>
+
+<p>If you look at the normal curve drawn to the left of the main figure, that is the <em>marginal</em> distribution of $Y$.  It is the distribution of $Y$ if we <em>ignore</em> its relationship with $X$.  Within the main figure, there are two normal curves representing <em>conditional</em> distributions of $Y$ when $X_1 = 25$ and $X_1 = 45$.  The conditional distributions <em>control</em> for the level of $X_1$, whereas the marginal distribution <em>ignores</em> it.  </p>
+",7290.0,07/12/2013,,,,1.00×10^+01,,7290.0,2013-12-07 16:50:11.0,zero.zero.zero,78828.0,zero,zero,
+91146,1,9.15×10^+04,MMXIV-III-XXIV,four,87.0,"<p>I have birds translocated from site A (original, capture site) to site B (new, release site) and I want to analyse homing behaviour. Translocation of individuals was performed continuously (several weeks), thus a <strong>bird released at the beginning of the experiment had theoretically highest chance to be recaptured at the original site comparing to a bird which was released before the end of the experiment.</strong> My data represents date of capture(=date of translocation and release) and date of recapture. Is there correct method how to estimate probability of recapture in a population (how to include such time effect)? Would it be possible to simulate homing somehow (how fast they come home)? Thank you for any guidance in advance!</p>
+",42456.0,27/03/2014,Estimation/simulation of homing with time effect,<r><time-series><capture-mark-recapture>,1.0,1.00×10^+00,3.0,,zero,zero.zero.zero,,zero,zero,
+67361,2,,MMXIII-VIII-XIV,zero,,"<p>Proc Similarity in SAS can cluster time series.</p>
+",29137.0,14/08/2013,,,,0.00×10^+00,,,zero,zero.zero.zero,66976.0,zero,zero,
+9752,1,9.75×10^+03,MMXI-IV-XIX,two,276.0,"<p>I have a large set of customer data.  For these customers, I have devised a <strong><em>customer loyalty score</em></strong> which is a measure of the loyalty of the customer.  I want to find the features that are strongly associated/correlated with this score.  Features could be <em>number of purchases</em> at various merchant types.</p>
+
+<p>One obvious answer would to be just to calculate the <strong><em>correlation</em></strong> for each feature with the customer loyalty score and see which have the highest correlations.  Is this preferred way of doing this or are there better techniques?</p>
+",4235.0,20/04/2011,Suggestions for identifying key features,<correlation><feature-selection>,4.0,0.00×10^+00,3.0,88.0,2011-04-20 12:50:21.0,zero.zero.zero,,zero,zero,
+18671,2,,MMXI-XI-XX,two,,"<p>It turns out that, as always, there are multiple, competing ways of figuring this out. The most common involves estimating the finding the change in $R^2$ when the independent variable is added to the model, as in a stepwise regression. In order to eliminate ordering effects, all possible orderings are tried and the resulting change in $R^2$ is averaged. This seems to have been invested multiple times - the best explanation I have come across is Kruskal (1987), ""<a href=""http://www.jstor.org/stable/10.2307/2684310"" rel=""nofollow"">Relative Importance by Averaging Over Orderings</a>"", <em>The American Statistician</em> 41(1):6-10. This method is elaborated on as <em><a href=""http://www.jstor.org/stable/2684366"" rel=""nofollow"">hierarchical partitioning</a></em> in Chevan and Sutherland (1991), <em>The American Statistician</em> 45(2):90-96.</p>
+
+<p>The R packages <a href=""http://cran.r-project.org/web/packages/hier.part/"" rel=""nofollow"">hier.part</a> implement this algorithm (and the <a href=""http://prof.beuth-hochschule.de/groemping/relaimpo/"" rel=""nofollow"">relaimpo</a> package includes many more). Indeed, I'd recommend anyone interested in this to check out the relaimpo package which can also estimate confidence intervals using bootstrapping, either assuming simple random sampling or using the <code>survey</code> package.</p>
+
+<p>Using the example given above with the hier.part package gives the following:</p>
+
+<pre><code>&gt; require(hier.part)
+&gt; p &lt;- hier.part(y, data.frame(x1, x2, x3, x4), family=""gaussian"")
+&gt; p$I.perc
+          I
+x1 10.96334
+x2 18.18595
+x3 12.67995
+x4 58.17075
+&gt; 
+</code></pre>
+
+<p><img src=""http://i.stack.imgur.com/E1IvJ.gif"" alt=""bargraph of relative importance of regressors, showing x4 to have 58%""></p>
+
+<p>I should probably add that this method isn't appropriate for time-series data given the for all the usual reasons that regression of time-series data should be undertaken with caution.</p>
+",179.0,20/11/2011,,,,0.00×10^+00,,,zero,zero.zero.zero,16930.0,zero,zero,
+11690,2,,MMXI-VI-VII,zero,,"<p>Mayby try some ""moving deletator"" - in window of p observations compute standard deviation and then delete obs for which absolute difference to previous observation is x times bigger then standard deviation in that window. But this method could don't work with densely packed outliers (one after another) which is showed on the second picture.</p>
+
+<p>ps. from what program are that pictures ?</p>
+",4908.0,07/06/2011,,,,1.00×10^+00,,,zero,zero.zero.zero,11531.0,zero,zero,
+32330,2,,MMXII-VII-XV,two,,"<p>As for your <em>non-response</em> case, you might use <strong>multiple imputation</strong> or, more easy but nevertheless good method, <strong>hot-deck imputation</strong>. The former is most universal but the latter needs the background variables (the ones by which matching between recipient missing observations and donor non-missing observations takes place) be categorical. Given that your data are mostly categorical, hot-deck method will suit. Both methods are applicable for MAR (missing-at-random) pattern for which listwise deletion or mean/median substitution aren't applicable.</p>
+
+<p>As for your <em>non-questioned</em> case, I believe no special imputation procedure is either helpful or needed. Logically, if a question was not asked because there is single and obvious response (<code>How many members form the work team? - One, me</code>) then you can add this response option as if it were in the questionnaire. But if possible response is ambiguous (<code>What is the criterion of selecting team members? - a) I work single because I'm confident in me; b) I work single because I'm shy to show my incopetence; etc</code>) there's no way out except to drop such questions altogether or to drop everybody not asked such questions.</p>
+",3277.0,15/07/2012,,,,4.00×10^+00,,,zero,zero.zero.zero,32317.0,zero,zero,
+660,1,6.77×10^+02,MMX-VII-XXVI,seven,510.0,"<p>I am collecting textual data surrounding press releases, blog posts, reviews, etc of certain companies' products and performance.</p>
+
+<p>Specifically, I am looking to see if there are correlations between certain <em>types</em> and/or <em>sources</em> of such ""textual"" content with market valuations of the companies' stock symbols.</p>
+
+<p>Such <em>apparent</em> correlations can be found by the human mind fairly quickly - but that is not scalable. How can I go about automating such analysis of disparate sources?</p>
+",292.0,04/10/2013,"Automating statistical correlation between ""texts"" and ""data""",<finance><correlation><text-mining>,2.0,3.00×10^+00,5.0,,zero,zero.zero.zero,,zero,zero,
+15834,2,,MMXI-IX-XXI,one,,"<p>For cluster algorithm evaluation you have to create small manual clusters and check how well they distributed among resulted clusters. Check this article <a href=""http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html"" rel=""nofollow"">http://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-clustering-1.html</a> </p>
+",1248.0,21/09/2011,,,,0.00×10^+00,,,zero,zero.zero.zero,15807.0,zero,zero,
+55986,2,,MMXIII-IV-XIII,three,,"<blockquote>
+  <p>kernel density estimation for each time series</p>
+</blockquote>
+
+<p>The term you're looking for is probably kernel smoothing; and perhaps kernel regression/local (polynomial) regression. There are other forms of smoothing; you might have spline smoothing for example, and (relatedly), smoothing filters (e.g. Whittaker-Henderson / Hodrick-Prescott type smoothing).</p>
+
+<p>The bandwidth of kernel smoothing will need to partly relate to the smallest features you want to pick up. Note that identification of peaks in smooth curves relates to derivates and optimal bandwidths for the derivative are different from the optimal bandwidth for the original function.</p>
+
+<p>However, because these are time series, the usual assumption of independence will be suspect; take care with that.</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Kernel_smoother"" rel=""nofollow"">http://en.wikipedia.org/wiki/Kernel_smoother</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Kernel_regression"" rel=""nofollow"">http://en.wikipedia.org/wiki/Kernel_regression</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Smoothing_spline"" rel=""nofollow"">http://en.wikipedia.org/wiki/Smoothing_spline</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Hodrick%E2%80%93Prescott_filter"" rel=""nofollow"">http://en.wikipedia.org/wiki/Hodrick%E2%80%93Prescott_filter</a></p>
+
+<p>Also somewhat related:</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Exponential_smoothing"" rel=""nofollow"">http://en.wikipedia.org/wiki/Exponential_smoothing</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Decomposition_of_time_series"" rel=""nofollow"">http://en.wikipedia.org/wiki/Decomposition_of_time_series</a></p>
+
+<p>--</p>
+
+<p>Edit: I meant to mention when I posted before that there are also ""peak finding"" methods based on fitting what are essentially mixtures of scaled gaussians (or other scaled peaked distributions like say the Cauchy).</p>
+
+<p>If you're contemplating a maximum of two peaks (unimodal vs bimodal), the elimination of the possibility of many peaks makes this a fairly easy one to consider implementing, and it should work fairly well.</p>
+
+<p>--</p>
+
+<p>Do you have the numbers that generated those plots? I may be able to illustrate a couple of these.</p>
+",805.0,13/04/2013,,,,2.00×10^+00,,805.0,2013-04-13 05:08:28.0,zero.zero.zero,55980.0,zero,zero,
+84172,2,,MMXIV-II-II,one,,"<p>There isn't anything domain-specific in Weka. If it implements an algorithm that you're interested in, then it's a very good place to start. However:</p>
+
+<ol>
+<li><p>Putting your data into excel seems…unusual. If you're adding this on to an existing workflow, it <em>might</em> be tolerable, but if you're building this from scratch, almost any other solution would be less painless. Weka supports a CSV-like format called <a href=""http://weka.wikispaces.com/ARFF+%28stable+version%29"" rel=""nofollow"">ARFF</a> if you want flat text files. It also can also be coaxed into talking to databases. </p></li>
+<li><p>It's not hard to find machine learning software that you can run over your data. The real trick is finding appropriate features that let that software distinguish between its classes. </p></li>
+<li><p>There has been a fair amount of work on this problem already. This paper is eight years old, but may be a good start (<a href=""http://jmlr.org/papers/volume7/kolter06a/kolter06a.pdf"" rel=""nofollow"">Kolter and Maloof, 2006</a>). Note that they use WEKA!</p></li>
+</ol>
+",7250.0,02/02/2014,,,,0.00×10^+00,,,zero,zero.zero.zero,84151.0,zero,zero,

@@ -1,0 +1,531 @@
+Id,TagName,Count,ExcerptPostId,WikiPostId
+four hundred and ninety-eight,latent-variable,9.00×10^+01,6.86×10^+04,"sixty-eight thousand, six hundred and twenty-six point zero"
+eight hundred and forty,index-decomposition,1.10×10^+01,,zero
+"one thousand, two hundred and fifty-nine",fiducial,5.00×10^+00,2.79×10^+04,"twenty-seven thousand, eight hundred and fifty-six point zero"
+six hundred and one,marginal,7.80×10^+01,6.88×10^+04,"sixty-eight thousand, eight hundred and twenty-three point zero"
+four hundred and fourteen,goodness-of-fit,2.89×10^+02,6.44×10^+04,"sixty-four thousand, three hundred and seventy-six point zero"
+"one thousand, six hundred and eighty-four",nnet,7.00×10^+00,8.07×10^+04,"eighty thousand, six hundred and seventy-two point zero"
+four hundred and twenty-three,kalman-filter,1.01×10^+02,6.22×10^+04,"sixty-two thousand, one hundred and sixty-three point zero"
+four hundred and sixty-two,likelihood-ratio,1.28×10^+02,6.86×10^+04,"sixty-eight thousand, six hundred and thirteen point zero"
+three hundred and eight,games,5.90×10^+01,6.14×10^+04,"sixty-one thousand, three hundred and eighty-seven point zero"
+eight hundred and fifty-seven,logrank,1.40×10^+01,,zero
+nine hundred and seventy-nine,lme,1.11×10^+02,6.50×10^+04,sixty-five thousand and nineteen point zero
+five hundred and fifty-nine,copula,6.00×10^+01,6.27×10^+04,"sixty-two thousand, six hundred and eighty-seven point zero"
+"one thousand, eight hundred and thirteen",pac,1.00×10^+00,,zero
+"one thousand, eight hundred and forty-nine",gmmboost,1.00×10^+00,1.12×10^+05,one hundred and twelve thousand and sixty-eight point zero
+two hundred and fifty,software,1.28×10^+02,6.35×10^+04,"sixty-three thousand, four hundred and seventy-three point zero"
+six hundred and seventy-three,optimal-stopping,1.00×10^+01,,zero
+two hundred and four,humor,4.00×10^+00,,zero
+"one thousand, one hundred and sixteen",minimum-variance,2.00×10^+00,,zero
+"one thousand, eight hundred and fifty-four",pca-regression,1.00×10^+00,,zero
+"one thousand, six hundred and ninety-seven",martingale,5.00×10^+00,,zero
+nine hundred and twelve,metric,5.30×10^+01,6.71×10^+04,"sixty-seven thousand, one hundred and seventeen point zero"
+one thousand and four,minitab,3.10×10^+01,8.07×10^+04,"eighty thousand, seven hundred and eight point zero"
+"one thousand, six hundred and forty",singular,5.00×10^+00,7.45×10^+04,"seventy-four thousand, four hundred and fifty-four point zero"
+"one thousand, three hundred and seven",representative,1.10×10^+01,,zero
+"one thousand, three hundred and forty-seven",adjustment,1.80×10^+01,,zero
+sixty-seven,statistical-bias,7.00×10^+00,,zero
+"one thousand, five hundred and forty",variance-decomposition,4.00×10^+00,,zero
+one thousand and ninety-six,residual-analysis,2.80×10^+01,,zero
+"one thousand, seven hundred and eighty-eight",novelty-detection,1.00×10^+00,,zero
+one hundred and twenty-eight,fitting,1.89×10^+02,,zero
+fifteen,measurement,9.70×10^+01,6.63×10^+04,"sixty-six thousand, three hundred and eighteen point zero"
+"one thousand, three hundred and forty-five",traminer,3.80×10^+01,3.52×10^+04,"thirty-five thousand, two hundred and forty-three point zero"
+"one thousand, four hundred and twelve",quotation,4.00×10^+00,,zero
+nine hundred and fifteen,repeatability,1.00×10^+01,,zero
+six hundred and ninety-seven,split-plot,3.20×10^+01,,zero
+three hundred and twenty-eight,odds-ratio,1.01×10^+02,2.83×10^+04,"twenty-eight thousand, three hundred and four point zero"
+seven hundred and twelve,interactive-visualization,1.60×10^+01,,zero
+"one thousand, two hundred and fifty-seven",change-scores,1.90×10^+01,9.20×10^+04,ninety-two thousand and thirty-six point zero
+"one thousand, three hundred and twenty-one",case-cohort,9.00×10^+00,6.53×10^+04,"sixty-five thousand, three hundred and seventeen point zero"
+"one thousand, two hundred and twenty-five",incidence-rate-ratio,1.50×10^+01,,zero
+"one thousand, two hundred and fifty-eight",kernel-trick,4.50×10^+01,,zero
+five hundred and twenty-five,big-list,3.60×10^+01,9.21×10^+03,"nine thousand, two hundred and nine point zero"
+three hundred and forty-six,type-ii-errors,1.80×10^+01,6.56×10^+04,"sixty-five thousand, five hundred and seventy point zero"
+three,elicitation,6.00×10^+00,,zero
+"one thousand, one hundred and fifty-five",ecology,2.80×10^+01,,zero
+two hundred and seventy-eight,mutual-information,8.10×10^+01,,zero
+three hundred and ninety,cross-correlation,8.00×10^+01,,zero
+eleven,sample,2.19×10^+02,2.83×10^+04,"twenty-eight thousand, two hundred and seventy-five point zero"
+"one thousand, four hundred and fifty-four",gaussian-mixture,9.20×10^+01,6.90×10^+04,sixty-nine thousand and six point zero
+four hundred and seven,ordered-variables,3.00×10^+01,,zero
+"one thousand, one hundred and seventy-eight",conditioning,1.80×10^+01,,zero
+one hundred and nineteen,kernel,2.19×10^+02,6.60×10^+04,"sixty-five thousand, nine hundred and fifty-four point zero"
+eighty-nine,definition,5.50×10^+01,,zero
+"one thousand, seven hundred and ninety-five",record-linkage,2.00×10^+00,,zero
+three hundred and seventy-nine,experiment-design,4.12×10^+02,5.07×10^+04,"fifty thousand, seven hundred and ten point zero"
+"one thousand, seven hundred and sixty-eight",probabilistic-programming,3.00×10^+00,,zero
+one thousand and thirty-one,2sls,1.60×10^+01,2.19×10^+04,"twenty-one thousand, eight hundred and seventy-eight point zero"
+"one thousand, six hundred and seven",bernoulli-process,3.00×10^+00,,zero
+four hundred and twelve,journals,9.00×10^+00,,zero
+"one thousand, three hundred and twenty-seven",rlm,5.00×10^+00,6.53×10^+04,"sixty-five thousand, three hundred and nineteen point zero"
+one hundred and eighty-two,unbalanced-classes,1.04×10^+02,8.73×10^+04,"eighty-seven thousand, two hundred and fifty-eight point zero"
+eight hundred and thirteen,likert,2.25×10^+02,3.06×10^+04,"thirty thousand, six hundred and seventeen point zero"
+eight hundred and eighty-six,multivariate-regression,7.60×10^+01,5.03×10^+04,"fifty thousand, two hundred and ninety-six point zero"
+thirty-nine,p-value,4.87×10^+02,2.83×10^+04,"twenty-eight thousand, three hundred and thirty-five point zero"
+seven hundred and twenty,levenes-test,2.20×10^+01,2.83×10^+04,"twenty-eight thousand, two hundred and seventy-seven point zero"
+"one thousand, five hundred and thirty-four",double-blind,1.00×10^+00,6.03×10^+04,"sixty thousand, two hundred and eighty-six point zero"
+"one thousand, three hundred and thirteen",pitch-game,2.00×10^+00,,zero
+seven hundred and thirty-three,spatio-temporal,3.10×10^+01,7.40×10^+04,seventy-four thousand and thirty point zero
+"one thousand, three hundred and four",hyperparameter,2.80×10^+01,,zero
+one thousand and eighty-four,gis,1.00×10^+01,6.90×10^+04,"sixty-eight thousand, nine hundred and ninety point zero"
+"one thousand, eight hundred and sixty-two",interquartile,1.00×10^+00,,zero
+one thousand and ninety-five,generalized-least-squares,2.40×10^+01,6.78×10^+04,"sixty-seven thousand, eight hundred and twelve point zero"
+"one thousand, six hundred and forty-five",counterbalancing,6.00×10^+00,,zero
+three hundred and forty-nine,splines,8.10×10^+01,6.52×10^+04,"sixty-five thousand, one hundred and fifty-four point zero"
+"one thousand, eight hundred and six",astronomy,2.00×10^+00,,zero
+one thousand and ninety-seven,linear-algebra,6.70×10^+01,6.88×10^+04,"sixty-eight thousand, seven hundred and seventy-nine point zero"
+"one thousand, two hundred and sixty-two",dyadic-data,7.00×10^+00,2.71×10^+04,"twenty-seven thousand, one hundred and forty-eight point zero"
+six hundred and twenty,recommender-system,1.06×10^+02,6.65×10^+04,"sixty-six thousand, five hundred and four point zero"
+one thousand and thirty-seven,media,8.00×10^+00,1.64×10^+04,"sixteen thousand, four hundred and nineteen point zero"
+five hundred and eight,eda,6.00×10^+01,1.41×10^+04,"fourteen thousand, one hundred and fourteen point zero"
+"one thousand, two hundred and seventy",non-nested,8.00×10^+00,,zero
+"one thousand, one hundred and ninety-eight",similarities,1.04×10^+02,,zero
+one hundred and nine,pca,7.74×10^+02,8.58×10^+03,"eight thousand, five hundred and seventy-eight point zero"
+one thousand and ten,quasi-monte-carlo,1.20×10^+01,,zero
+four hundred and ninety-one,business-intelligence,1.60×10^+01,,zero
+one hundred and fifty,csv-file,6.00×10^+00,6.61×10^+04,sixty-six thousand and sixty-five point zero
+"one thousand, five hundred and sixty-one",starting-values,5.00×10^+00,6.34×10^+04,"sixty-three thousand, four hundred and twenty point zero"
+six hundred and thirty-four,wilcoxon,1.21×10^+02,6.34×10^+04,"sixty-three thousand, four hundred and five point zero"
+four hundred and twenty-seven,missing-data,3.42×10^+02,6.42×10^+04,"sixty-four thousand, two hundred and twenty point zero"
+"one thousand, one hundred and ninety",umvue,1.40×10^+01,,zero
+"one thousand, four hundred and twenty-nine",dependence,1.70×10^+01,,zero
+"one thousand, three hundred and twenty-three",filter,3.60×10^+01,,zero
+"one thousand, three hundred and sixty-one",local-statistics,3.00×10^+00,,zero
+four hundred and ninety-three,discriminant-analysis,1.18×10^+02,3.20×10^+04,"thirty-one thousand, nine hundred and eighty-six point zero"
+"one thousand, six hundred and fourteen",heterogeneity,6.00×10^+00,,zero
+nine hundred and seventy-three,curves,1.90×10^+01,,zero
+twenty-eight,cdf,1.27×10^+02,4.09×10^+04,"forty thousand, nine hundred and eleven point zero"
+two hundred and fifty-seven,binary-data,1.84×10^+02,3.28×10^+04,"thirty-two thousand, eight hundred and three point zero"
+four hundred and nine,meta-analysis,1.99×10^+02,6.51×10^+04,"sixty-five thousand, one hundred and thirty-six point zero"
+"one thousand, four hundred and seventy-one",compositional-data,1.10×10^+01,,zero
+"one thousand, eight hundred and forty-three",scalability,1.00×10^+00,,zero
+four hundred and seventy-three,non-independent,9.70×10^+01,9.23×10^+04,"ninety-two thousand, three hundred and eighteen point zero"
+four hundred and three,normalization,2.44×10^+02,1.43×10^+04,"fourteen thousand, two hundred and eighty-one point zero"
+five hundred and eighteen,dice,4.10×10^+01,6.33×10^+04,"sixty-three thousand, two hundred and ninety-eight point zero"
+six hundred and seventy-two,shrinkage,2.90×10^+01,,zero
+one thousand and forty-eight,gam,8.20×10^+01,4.38×10^+04,"forty-three thousand, eight hundred point zero"
+"one thousand, one hundred and thirty-seven",forecast,3.10×10^+01,,zero
+"one thousand, one hundred and thirty-four",canonical-correlation,2.70×10^+01,7.25×10^+04,"seventy-two thousand, five hundred and thirty-seven point zero"
+two hundred and twenty,equivalence,4.10×10^+01,5.03×10^+04,"fifty thousand, two hundred and ninety-one point zero"
+"one thousand, five hundred and ninety-three",fisher-transform,6.00×10^+00,6.50×10^+04,"sixty-four thousand, nine hundred and ninety-four point zero"
+fifty,logit,1.69×10^+02,2.82×10^+04,"twenty-eight thousand, one hundred and ninety-three point zero"
+fifty-four,data-visualization,9.82×10^+02,2.05×10^+04,"twenty thousand, four hundred and eighty-three point zero"
+six hundred and forty-one,dlm,2.40×10^+01,8.08×10^+04,"eighty thousand, seven hundred and seventy-nine point zero"
+five hundred and fifty,genetics,1.05×10^+02,6.47×10^+04,"sixty-four thousand, six hundred and sixty-four point zero"
+seven hundred and fifty-four,fourier-transform,3.60×10^+01,,zero
+seven hundred and two,students-t,2.20×10^+01,6.71×10^+04,sixty-seven thousand and seventy-nine point zero
+two hundred and eighty-three,chi-squared,6.02×10^+02,2.05×10^+04,"twenty thousand, four hundred and ninety-three point zero"
+three hundred and four,careers,2.20×10^+01,1.13×10^+05,"one hundred and thirteen thousand, four hundred and sixty-nine point zero"
+"one thousand, seven hundred and thirty-six",percentage,1.90×10^+01,,zero
+four hundred and seventy-six,precision-recall,8.90×10^+01,,zero
+"one thousand, eight hundred and twenty",hausman,2.70×10^+01,1.08×10^+05,"one hundred and seven thousand, eight hundred point zero"
+two hundred and thirteen,mathematical-statistics,9.11×10^+02,3.33×10^+04,"thirty-three thousand, two hundred and fifty point zero"
+six hundred and forty-eight,mgcv,2.50×10^+01,6.53×10^+04,"sixty-five thousand, three hundred and twenty-five point zero"
+three hundred and ten,moments,1.02×10^+02,5.16×10^+04,"fifty-one thousand, six hundred and thirty point zero"
+"one thousand, seven hundred and thirty-eight",jeffreys-prior,3.00×10^+00,,zero
+two hundred and thirty-four,sphericity,1.90×10^+01,7.66×10^+04,"seventy-six thousand, six hundred and thirty-one point zero"
+"one thousand, two hundred and fifty-four",confidence-distribution,6.00×10^+00,,zero
+two hundred and forty-three,svm,6.67×10^+02,1.08×10^+04,"ten thousand, seven hundred and sixty-four point zero"
+two hundred and sixteen,sas,3.31×10^+02,1.98×10^+04,"nineteen thousand, eight hundred and fifteen point zero"
+seven hundred and sixty-nine,lmer,2.67×10^+02,2.83×10^+04,"twenty-eight thousand, two hundred and ninety-six point zero"
+fifty-two,transportation,3.00×10^+00,,zero
+five hundred and sixty-seven,updating,7.00×10^+00,,zero
+two hundred and thirty-one,econometrics,4.63×10^+02,7.38×10^+03,"seven thousand, three hundred and eighty point zero"
+five hundred and fifty-three,matplotlib,1.20×10^+01,8.08×10^+04,"eighty thousand, seven hundred and seventy-five point zero"
+"one thousand, three hundred and seventy-two",discussion,4.00×10^+00,,zero
+"one thousand, two hundred and twenty-one",geomarketing,2.00×10^+00,,zero
+"one thousand, three hundred and eighty-six",coda,4.00×10^+00,5.29×10^+04,"fifty-two thousand, eight hundred and eighty point zero"
+"one thousand, four hundred and twenty-four",crossover-study,7.00×10^+00,4.48×10^+04,"forty-four thousand, eight hundred and nine point zero"
+two hundred and eighty-four,multicollinearity,2.10×10^+02,6.18×10^+04,"sixty-one thousand, eight hundred and thirty-two point zero"
+four hundred and forty-eight,discontinuity,1.50×10^+01,8.04×10^+04,"eighty thousand, three hundred and ninety-three point zero"
+four hundred and eighty-one,survey,3.57×10^+02,2.84×10^+04,"twenty-eight thousand, four hundred and ten point zero"
+one thousand and sixty-eight,suppressor,6.00×10^+00,,zero
+eight hundred and sixty-two,fuzzy-set,8.00×10^+00,,zero
+"one thousand, three hundred and forty-three",gllamm,7.00×10^+00,3.76×10^+04,"thirty-seven thousand, five hundred and fifty point zero"
+"one thousand, one hundred and thirty",demography,1.40×10^+01,5.61×10^+04,"fifty-six thousand, one hundred and one point zero"
+eight hundred and eleven,information,1.80×10^+01,,zero
+nine hundred and forty-three,binary,1.07×10^+02,6.34×10^+04,"sixty-three thousand, four hundred and twelve point zero"
+three hundred and fifty-nine,standard-error,3.50×10^+02,2.87×10^+04,"twenty-eight thousand, six hundred and sixty-six point zero"
+two hundred and seventy-six,credible-interval,2.60×10^+01,,zero
+"one thousand, six hundred",musical-data-analysis,4.00×10^+00,,zero
+six,distributions,1.88×10^+03,8.05×10^+03,eight thousand and forty-five point zero
+"one thousand, six hundred and thirty-four",combinatorics,3.40×10^+01,6.97×10^+04,"sixty-nine thousand, six hundred and seventy-nine point zero"
+"one thousand, six hundred and eighty-one",stacking,5.00×10^+00,,zero
+nine hundred and forty-one,knowledge-discovery,5.00×10^+00,,zero
+"one thousand, two hundred and thirty-three",point-estimation,3.20×10^+01,8.04×10^+04,"eighty thousand, three hundred and sixty-seven point zero"
+"one thousand, three hundred and seventy-four",hierarchical-bayesian,1.03×10^+02,3.75×10^+04,"thirty-seven thousand, five hundred and forty-eight point zero"
+two hundred and forty-nine,randomness,5.90×10^+01,,zero
+"one thousand, two hundred and twenty-four",scikit-learn,1.04×10^+02,2.44×10^+04,"twenty-four thousand, four hundred and thirty-five point zero"
+"one thousand, eight hundred and twenty-five",latent-semantic-indexing,1.00×10^+00,,zero
+"one thousand, seven hundred and twenty-four",ordered-logit,2.00×10^+01,8.65×10^+04,"eighty-six thousand, five hundred and six point zero"
+three hundred and seventy-eight,matlab,5.81×10^+02,1.78×10^+04,"seventeen thousand, seven hundred and sixty-four point zero"
+nine hundred and seventeen,blocking,2.00×10^+01,,zero
+"one thousand, seven hundred and forty-four",message-passing,1.00×10^+00,,zero
+two hundred and fifty-one,image-processing,9.80×10^+01,4.31×10^+04,forty-three thousand and sixty-seven point zero
+nine hundred and sixty-nine,random-matrix,1.70×10^+01,,zero
+"one thousand, five hundred and seventy-seven",coverage-probability,7.00×10^+00,,zero
+six hundred and sixty-seven,error-propagation,6.00×10^+01,6.86×10^+04,"sixty-eight thousand, five hundred and sixty-nine point zero"
+"one thousand, two hundred and eleven",sparse,6.00×10^+01,6.77×10^+04,"sixty-seven thousand, six hundred and ninety-three point zero"
+six hundred and forty,regularization,1.31×10^+02,9.96×10^+04,"ninety-nine thousand, five hundred and ninety-seven point zero"
+"one thousand, seven hundred and three",vecm,1.80×10^+01,,zero
+nine hundred and fifty-six,conditional-expectation,1.05×10^+02,7.69×10^+04,"seventy-six thousand, nine hundred and forty point zero"
+eight hundred and two,measurement-error,1.21×10^+02,6.51×10^+04,"sixty-five thousand, one hundred and forty-four point zero"
+"one thousand, six hundred and seventy-six",car.normal,1.00×10^+00,8.08×10^+04,"eighty thousand, seven hundred and sixty-five point zero"
+three hundred and twenty,wavelet,3.20×10^+01,,zero
+"one thousand, three hundred and eighty-eight",capture-mark-recapture,9.00×10^+00,4.98×10^+04,"forty-nine thousand, eight hundred and forty-two point zero"
+one thousand and fifteen,neweywest,1.00×10^+01,,zero
+"one thousand, eight hundred and eighteen",collecting-data,1.00×10^+00,,zero
+three hundred and eighty,genetic-algorithms,5.30×10^+01,,zero
+"one thousand, one hundred and fifty-eight",association-rules,3.50×10^+01,,zero
+ten,dataset,5.14×10^+02,2.05×10^+04,"twenty thousand, four hundred and eighty-nine point zero"
+"one thousand, eight hundred and four",apriori,2.00×10^+00,,zero
+two hundred and ten,text-mining,2.52×10^+02,2.83×10^+04,"twenty-eight thousand, three hundred and thirty-three point zero"
+three hundred and eighty-three,survival,5.20×10^+02,3.33×10^+04,"thirty-three thousand, two hundred and fifty-two point zero"
+six hundred and nineteen,reinforcement-learning,2.60×10^+01,9.09×10^+04,"ninety thousand, nine hundred and forty-five point zero"
+"one thousand, five hundred and seventy",planned-comparisons-test,6.00×10^+00,,zero
+two hundred and ninety-four,roc,1.75×10^+02,4.13×10^+04,"forty-one thousand, three hundred and eight point zero"
+four hundred and eleven,sweave,9.00×10^+00,8.07×10^+04,"eighty thousand, six hundred and eighty-seven point zero"
+three hundred and sixty-four,engineering-statistics,3.00×10^+00,,zero
+seventy-six,volatility-forecasting,2.10×10^+01,,zero
+nine hundred and ninety-three,rejection-sampling,2.00×10^+01,9.02×10^+04,"ninety thousand, two hundred and twenty-two point zero"
+"one thousand, seven hundred and forty-five",variational-bayes,5.00×10^+00,,zero
+"one thousand, one hundred and sixty-seven",oversampling,1.30×10^+01,,zero
+nine hundred and twenty-four,bivariate,6.70×10^+01,,zero
+"one thousand, five hundred and sixty-five",pivot-table,3.00×10^+00,6.29×10^+04,"sixty-two thousand, nine hundred and thirty-three point zero"
+"one thousand, six hundred and forty-nine",inferential-statistics,1.80×10^+01,,zero
+one thousand and seventy-one,references,4.54×10^+02,3.62×10^+04,"thirty-six thousand, one hundred and eighty-nine point zero"
+"one thousand, four hundred and eighty-two",cluster-sample,2.70×10^+01,5.16×10^+04,"fifty-one thousand, six hundred and one point zero"
+three hundred and twenty-three,lasso,2.25×10^+02,2.89×10^+04,"twenty-eight thousand, eight hundred and ninety-nine point zero"
+five hundred and thirty-seven,empirical,4.40×10^+01,,zero
+one thousand and sixty-nine,partial,1.30×10^+01,,zero
+three hundred and thirteen,link-function,3.20×10^+01,3.76×10^+04,"thirty-seven thousand, six hundred and two point zero"
+sixteen,scales,1.57×10^+02,,zero
+four hundred and forty-nine,monte-carlo,2.47×10^+02,1.53×10^+04,"fifteen thousand, three hundred and forty-four point zero"
+"one thousand, five hundred and forty-nine",puzzle,3.00×10^+00,6.16×10^+04,"sixty-one thousand, five hundred and eighty-five point zero"
+"one thousand, four hundred and three",bagging,2.10×10^+01,,zero
+"one thousand, three hundred and eighty-two",consulting,2.00×10^+00,3.85×10^+04,"thirty-eight thousand, four hundred and seventy-two point zero"
+"one thousand, one hundred and thirty-three",academia,8.00×10^+00,,zero
+"one thousand, five hundred and sixty",joint-distribution,1.09×10^+02,6.23×10^+04,"sixty-two thousand, three hundred and forty-two point zero"
+three hundred and forty-two,kullback-leibler,7.20×10^+01,,zero
+one hundred and eighty-eight,probability,2.08×10^+03,2.03×10^+04,"twenty thousand, two hundred and fifty-five point zero"
+five hundred and forty,propensity-scores,4.20×10^+01,1.53×10^+04,"fifteen thousand, three hundred and thirty-one point zero"
+one thousand and forty-seven,expectation-maximization,1.01×10^+02,1.79×10^+04,"seventeen thousand, nine hundred and eight point zero"
+"one thousand, four hundred and thirty-six",risk-difference,2.00×10^+00,4.67×10^+04,"forty-six thousand, seven hundred and twenty-six point zero"
+"one thousand, five hundred and seventy-two",coefficient,3.70×10^+01,,zero
+eight hundred and forty-four,correlated-predictors,9.00×10^+00,,zero
+five hundred and twenty-nine,normal-distribution,1.16×10^+03,2.05×10^+04,"twenty thousand, four hundred and eighty-five point zero"
+three hundred,combination,4.90×10^+01,,zero
+"one thousand, eight hundred and sixty-nine",zero-inflated,1.00×10^+00,,zero
+two hundred and nineteen,cross-validation,6.14×10^+02,2.83×10^+04,"twenty-eight thousand, three hundred and twenty-four point zero"
+six hundred and five,numerics,2.20×10^+01,9.43×10^+04,"ninety-four thousand, two hundred and eighty-six point zero"
+"one thousand, four hundred and forty-nine",cv.glm,4.00×10^+00,6.53×10^+04,"sixty-five thousand, three hundred and eight point zero"
+five hundred and eighty-nine,random-generation,1.90×10^+02,6.14×10^+04,"sixty-one thousand, three hundred and eighty-five point zero"
+three hundred and seventy-three,networks,7.00×10^+01,,zero
+"one thousand, five hundred and thirty-seven",benchmark,6.00×10^+00,,zero
+"one thousand, two hundred and ninety-nine",eigenvalues,6.10×10^+01,8.17×10^+04,"eighty-one thousand, six hundred and ninety-seven point zero"
+"one thousand, four hundred and thirty-five",pymc,5.40×10^+01,4.66×10^+04,"forty-six thousand, six hundred and thirty-six point zero"
+"one thousand, eight hundred and forty-five",lilliefors,1.00×10^+00,,zero
+two hundred and one,uncertainty,7.20×10^+01,6.86×10^+04,"sixty-eight thousand, five hundred and seventy-five point zero"
+"one thousand, three hundred and thirty-six",fuzzy,2.30×10^+01,,zero
+"one thousand, eight hundred and twenty-nine",cochran-q,3.00×10^+00,1.09×10^+05,"one hundred and nine thousand, three hundred and sixty-six point zero"
+"one thousand, seven hundred and fifty-eight",semi-supervised,7.00×10^+00,,zero
+six hundred and thirty-one,simulation,3.29×10^+02,3.04×10^+04,"thirty thousand, four hundred and thirty-seven point zero"
+"one thousand, four hundred and eighty",growth-mixture-model,1.00×10^+01,5.16×10^+04,"fifty-one thousand, five hundred and forty-nine point zero"
+one thousand and seventy-five,inverse-gamma,1.60×10^+01,6.29×10^+04,"sixty-two thousand, nine hundred and twelve point zero"
+"one thousand, six hundred and sixty-eight",missing,2.00×10^+00,,zero
+"one thousand, one hundred and eight",ensemble,5.20×10^+01,,zero
+nine hundred and seventy-eight,caret,8.70×10^+01,4.57×10^+04,"forty-five thousand, seven hundred and twenty-seven point zero"
+thirty-eight,hypothesis-testing,2.00×10^+03,3.02×10^+03,three thousand and eighteen point zero
+three hundred and ninety-six,partitioning,4.60×10^+01,,zero
+one hundred and forty-four,finance,1.24×10^+02,6.46×10^+04,"sixty-four thousand, six hundred and forty-five point zero"
+seven hundred and seventy-nine,t-distribution,6.60×10^+01,6.31×10^+04,sixty-three thousand and eighty-nine point zero
+eight hundred and twenty-five,gee,1.07×10^+02,2.82×10^+04,"twenty-eight thousand, two hundred and forty point zero"
+one hundred and eleven,regression,5.41×10^+03,8.17×10^+03,"eight thousand, one hundred and seventy-one point zero"
+"one thousand, six hundred and seventy-nine",ratio,2.90×10^+01,,zero
+one hundred and eighteen,kde,3.70×10^+01,2.15×10^+04,"twenty-one thousand, four hundred and ninety-seven point zero"
+four hundred and forty-six,loess,2.70×10^+01,6.31×10^+04,sixty-three thousand and eighty-six point zero
+five hundred and ninety-five,em-algorithm,2.40×10^+01,6.22×10^+04,"sixty-two thousand, two hundred and thirty-two point zero"
+seven hundred and forty-nine,units,1.30×10^+01,,zero
+nine hundred and thirty-four,nonparametric-bayes,3.80×10^+01,6.54×10^+04,"sixty-five thousand, three hundred and fifty-one point zero"
+"one thousand, five hundred and fifty-two",specificity,1.10×10^+01,6.30×10^+04,"sixty-two thousand, nine hundred and seventy-seven point zero"
+seven hundred and forty-two,multiple-regression,8.75×10^+02,1.03×10^+04,"ten thousand, two hundred and seventy-two point zero"
+"one thousand, four hundred and thirty-one",determinant,6.00×10^+00,,zero
+four hundred and ninety-four,frailty,1.80×10^+01,,zero
+four hundred and fifty-five,approximation,1.11×10^+02,,zero
+four hundred and sixty,gpu,4.00×10^+00,,zero
+seven hundred and eighty-six,non-response,1.70×10^+01,,zero
+one hundred and thirty-two,discrete-data,1.52×10^+02,2.90×10^+04,"twenty-eight thousand, nine hundred and seventy-six point zero"
+five hundred and forty-one,large-data,1.54×10^+02,5.59×10^+04,"fifty-five thousand, nine hundred and two point zero"
+nine hundred and ninety-four,posterior,1.41×10^+02,6.90×10^+04,"sixty-eight thousand, nine hundred and seventy point zero"
+"one thousand, two hundred and ninety-seven",two-step-estimation,1.00×10^+01,2.98×10^+04,"twenty-nine thousand, eight hundred and twenty-nine point zero"
+"one thousand, five hundred and eighty-two",error-message,2.70×10^+01,6.44×10^+04,"sixty-four thousand, three hundred and sixty-six point zero"
+"one thousand, one hundred and fifty-nine",statistical-learning,3.80×10^+01,,zero
+seven hundred and thirty-eight,gamma-distribution,1.53×10^+02,2.91×10^+04,"twenty-nine thousand, one hundred and forty-seven point zero"
+seven hundred and eight,residuals,2.82×10^+02,3.83×10^+04,"thirty-eight thousand, three hundred and forty-one point zero"
+eight hundred and four,bias,1.70×10^+02,4.07×10^+04,"forty thousand, six hundred and eighty-two point zero"
+five hundred and fifty-eight,inter-rater,8.40×10^+01,4.05×10^+04,"forty thousand, five hundred and twenty-two point zero"
+one hundred and thirty,interval,5.00×10^+01,,zero
+three hundred and fifty-four,intraclass-correlation,7.50×10^+01,6.78×10^+04,"sixty-seven thousand, eight hundred and twenty-one point zero"
+one thousand and seventy-seven,pearson,1.22×10^+02,6.57×10^+04,"sixty-five thousand, seven hundred and three point zero"
+"one thousand, eight hundred and twenty-six",nonparametric-density,2.00×10^+00,,zero
+"one thousand, five hundred and sixty-nine",subset,2.10×10^+01,,zero
+nine hundred and thirty,identifiability,2.70×10^+01,,zero
+eight hundred and sixty-one,maximum-entropy,3.80×10^+01,,zero
+nine hundred and fifty-eight,untagged,1.80×10^+01,4.68×10^+04,"forty-six thousand, seven hundred and eighty-six point zero"
+"one thousand, two hundred and thirty-nine",communication,2.80×10^+01,2.59×10^+04,"twenty-five thousand, eight hundred and fifty-two point zero"
+eight hundred and ninety-two,observational-study,3.40×10^+01,,zero
+four hundred and twenty-eight,topologies,4.00×10^+00,,zero
+four hundred and eighty-eight,latent-class,2.70×10^+01,,zero
+"one thousand, four hundred and thirty-eight",discriminant,1.90×10^+01,,zero
+"one thousand, six hundred and fifteen",variance-test,2.00×10^+00,,zero
+one hundred and thirty-one,generalized-linear-model,7.56×10^+02,1.84×10^+04,"eighteen thousand, four hundred and one point zero"
+two hundred and thirty-three,post-hoc,1.50×10^+02,3.89×10^+04,"thirty-eight thousand, eight hundred and seventy-seven point zero"
+"one thousand, four hundred and eighty-six",cost-maximization,1.10×10^+01,,zero
+five hundred and thirty-eight,excel,1.81×10^+02,1.57×10^+04,"fifteen thousand, six hundred and fifty-three point zero"
+six hundred and eight,sql,1.50×10^+01,8.07×10^+04,"eighty thousand, seven hundred and four point zero"
+four hundred and ninety-two,information-theory,1.11×10^+02,3.37×10^+04,"thirty-three thousand, seven hundred and twenty-eight point zero"
+nine hundred and sixty-eight,calc,3.00×10^+00,1.36×10^+04,"thirteen thousand, six hundred and forty-one point zero"
+three hundred and sixty-nine,plyr,2.00×10^+00,8.07×10^+04,"eighty thousand, six hundred and seventy-eight point zero"
+seven hundred and seventy-one,chow-test,1.70×10^+01,6.91×10^+04,"sixty-nine thousand, one hundred and seven point zero"
+thirty,time-series,2.74×10^+03,3.02×10^+03,three thousand and sixteen point zero
+five hundred and seventy-five,distance-functions,1.53×10^+02,6.86×10^+04,"sixty-eight thousand, six hundred and twenty point zero"
+seven hundred and ninety-one,composite,3.70×10^+01,,zero
+"one thousand, seven hundred and eighty-seven",inverse-gaussian-distrib,3.00×10^+00,9.91×10^+04,"ninety-nine thousand, one hundred and forty-one point zero"
+eight hundred and seventy-seven,education,3.70×10^+01,,zero
+one hundred and thirteen,mcmc,3.17×10^+02,2.83×10^+04,"twenty-eight thousand, three hundred and thirty-one point zero"
+"one thousand, seven hundred and fifty-four",vowpal-wabbit,5.00×10^+00,,zero
+eight hundred and nine,kruskal-wallis,7.40×10^+01,6.24×10^+04,"sixty-two thousand, four hundred and five point zero"
+one hundred and twenty-six,categorical-data,8.38×10^+02,2.82×10^+04,"twenty-eight thousand, two hundred and nine point zero"
+six hundred and forty-two,ggplot2,7.80×10^+01,8.36×10^+03,"eight thousand, three hundred and sixty-one point zero"
+one thousand and thirty-three,group-differences,1.67×10^+02,6.93×10^+04,"sixty-nine thousand, two hundred and eighty-four point zero"
+two hundred and seventy,real-time,1.60×10^+01,,zero
+eight hundred and one,functional-data-analysis,2.10×10^+01,8.42×10^+04,"eighty-four thousand, two hundred and twenty-two point zero"
+eight hundred and seven,mixture,1.43×10^+02,8.84×10^+03,"eight thousand, eight hundred and forty-one point zero"
+three hundred and ninety-nine,psychology,4.20×10^+01,6.57×10^+04,"sixty-five thousand, seven hundred and forty-one point zero"
+"one thousand, one hundred and fifty-four",mgf,2.30×10^+01,4.13×10^+04,"forty-one thousand, three hundred and twelve point zero"
+"one thousand, four hundred and fifty-eight",programming,2.20×10^+01,,zero
+five hundred and sixty-nine,unsupervised-learning,1.05×10^+02,5.88×10^+04,"fifty-eight thousand, eight hundred and twenty-two point zero"
+"one thousand, two hundred and sixty-four",geometry,1.80×10^+01,,zero
+seventy-four,forecasting,6.08×10^+02,3.19×10^+03,"three thousand, one hundred and eighty-nine point zero"
+three hundred and forty-seven,terminology,2.24×10^+02,6.56×10^+04,"sixty-five thousand, six hundred and twenty-one point zero"
+two hundred and seven,robust,1.60×10^+02,7.97×10^+04,"seventy-nine thousand, seven hundred and twenty point zero"
+five hundred and thirty-two,mode,2.80×10^+01,6.91×10^+04,sixty-nine thousand and fifty-one point zero
+"one thousand, four hundred and twenty-one",arch,1.50×10^+01,,zero
+eight hundred and fifty-one,profile-likelihood,1.60×10^+01,,zero
+three hundred and sixty-one,negative-binomial,1.57×10^+02,2.83×10^+04,"twenty-eight thousand, two hundred and sixty-five point zero"
+three hundred and sixty-eight,latex,1.10×10^+01,8.07×10^+04,"eighty thousand, six hundred and eighty-nine point zero"
+"one thousand, six hundred and twenty-seven",augmented-dickey-fuller,1.60×10^+01,,zero
+three hundred and three,bioinformatics,7.30×10^+01,6.21×10^+04,sixty-two thousand and seventy-seven point zero
+"one thousand, three hundred and thirty-eight",mixed-effect,1.50×10^+02,6.52×10^+04,"sixty-five thousand, one hundred and seventy-one point zero"
+"one thousand, one hundred and twenty-nine",life-expectancy,6.00×10^+00,,zero
+"one thousand, six hundred and twenty-eight",nlme,4.20×10^+01,6.92×10^+04,"sixty-nine thousand, one hundred and ninety-eight point zero"
+"one thousand, two hundred and thirty-one",multiple-imputation,1.08×10^+02,4.90×10^+04,forty-nine thousand and thirty-four point zero
+seven hundred and eighty-one,confounding,5.50×10^+01,4.73×10^+04,"forty-seven thousand, three hundred and sixteen point zero"
+"one thousand, one hundred and sixty-one",segmentation,2.50×10^+01,,zero
+one hundred and fifty-nine,estimation,8.85×10^+02,2.05×10^+04,"twenty thousand, four hundred and eighty-seven point zero"
+"one thousand, five hundred and seventy-nine",overfitting,5.90×10^+01,8.14×10^+04,"eighty-one thousand, three hundred and sixty-two point zero"
+eighty-two,blog,3.00×10^+00,,zero
+nine hundred and eighty,validity,3.70×10^+01,4.16×10^+04,"forty-one thousand, six hundred and thirty point zero"
+four hundred and fifty-nine,rule-of-thumb,2.10×10^+01,,zero
+eight hundred,structural-change,2.70×10^+01,,zero
+"one thousand, five hundred and fifty-four",underdispersion,6.00×10^+00,6.77×10^+04,"sixty-seven thousand, six hundred and ninety-seven point zero"
+eight hundred and seventy-five,probit,1.11×10^+02,3.76×10^+04,"thirty-seven thousand, five hundred and ninety-nine point zero"
+four hundred and twenty-two,particle-filter,2.40×10^+01,,zero
+two hundred and eighteen,feature-selection,4.52×10^+02,3.35×10^+04,"thirty-three thousand, four hundred and eighty-five point zero"
+"one thousand, seven hundred and eighty-three",high-dimensional,1.50×10^+01,1.05×10^+05,"one hundred and four thousand, eight hundred and twenty-five point zero"
+"one thousand, six hundred and four",chi-distribution,1.00×10^+00,6.71×10^+04,"sixty-seven thousand, one hundred and nine point zero"
+seven hundred and seventeen,ranking,1.58×10^+02,6.22×10^+04,"sixty-two thousand, one hundred and fifty-nine point zero"
+seventeen,interpolation,7.50×10^+01,6.44×10^+04,"sixty-four thousand, three hundred and eighty-six point zero"
+"one thousand, three hundred and twenty-nine",automatic-algorithms,4.00×10^+00,,zero
+nine hundred and sixty-four,kappa,3.70×10^+01,6.11×10^+04,"sixty-one thousand, one hundred and twelve point zero"
+one hundred and thirty-eight,minimum,3.20×10^+01,8.04×10^+04,"eighty thousand, four hundred and thirty point zero"
+one hundred and sixty-nine,method-of-moments,3.60×10^+01,6.27×10^+04,"sixty-two thousand, six hundred and ninety-seven point zero"
+"one thousand, eight hundred and forty-eight",comorbidity,1.00×10^+00,,zero
+five hundred and thirty-three,beta,4.00×10^+01,4.08×10^+04,"forty thousand, eight hundred and thirty-three point zero"
+"one thousand, eight hundred and fifty-two",contrast,1.00×10^+00,,zero
+three hundred and forty-eight,smoothing,1.10×10^+02,,zero
+"one thousand, one hundred and seventy-one",data-cleaning,2.60×10^+01,4.73×10^+04,"forty-seven thousand, three hundred and twenty point zero"
+"one thousand, one hundred and eighty-seven",winbugs,5.80×10^+01,4.79×10^+04,"forty-seven thousand, nine hundred and thirty-five point zero"
+seven hundred and eighty-eight,pivot,7.00×10^+00,6.29×10^+04,"sixty-two thousand, nine hundred and thirty-five point zero"
+eight hundred and forty-three,queueing,2.90×10^+01,,zero
+one hundred and ten,scores,5.30×10^+01,,zero
+two hundred and seventy-two,uniform,1.31×10^+02,2.83×10^+04,"twenty-eight thousand, two hundred and seventy-two point zero"
+"one thousand, seven hundred and thirty-nine",cochran-armitage-test,2.00×10^+00,,zero
+"one thousand, three hundred and eighty",deming-regression,6.00×10^+00,,zero
+three hundred and ninety-seven,asymptotics,9.20×10^+01,6.93×10^+04,"sixty-nine thousand, three hundred point zero"
+"one thousand, six hundred and ten",competing-risks,4.00×10^+00,,zero
+"one thousand, eight hundred and fifty-eight",stochastic-approximation,2.00×10^+00,,zero
+one thousand and eleven,macroeconomics,1.30×10^+01,7.92×10^+04,"seventy-nine thousand, two hundred and twelve point zero"
+seven hundred and seventy,state-space-models,4.00×10^+01,,zero
+"one thousand, three hundred and seventy-five",stan,1.70×10^+01,5.48×10^+04,"fifty-four thousand, eight hundred and thirty-seven point zero"
+one hundred and twenty,count-data,1.71×10^+02,3.85×10^+04,"thirty-eight thousand, five hundred and eighteen point zero"
+"one thousand, two hundred and thirty-four",offset,2.30×10^+01,7.19×10^+04,"seventy-one thousand, eight hundred and seventy-five point zero"
+three hundred and eighty-seven,gui,3.00×10^+00,6.58×10^+04,"sixty-five thousand, eight hundred and twenty-two point zero"
+"one thousand, four hundred and eighty-nine",effects,1.80×10^+01,,zero
+eight hundred and thirty-five,finite-population,3.30×10^+01,,zero
+six hundred and twenty-three,lognormal,1.35×10^+02,6.22×10^+04,"sixty-two thousand, one hundred and sixty-five point zero"
+eighty-five,multiple-comparisons,4.57×10^+02,9.29×10^+03,"nine thousand, two hundred and eighty-five point zero"
+seventy-eight,summary-statistics,1.97×10^+02,2.69×10^+04,"twenty-six thousand, nine hundred and thirty-five point zero"
+"one thousand, six hundred and eighty-nine",signed-rank-test,3.00×10^+00,,zero
+"one thousand, six hundred and sixty-four",structure-learning,2.00×10^+00,,zero
+four hundred and eighty-nine,independence,2.15×10^+02,6.22×10^+04,"sixty-two thousand, one hundred and sixty-eight point zero"
+seven hundred and forty-one,moderator,9.00×10^+00,,zero
+"one thousand, two hundred and eighty-seven",na,5.00×10^+00,,zero
+"one thousand, eight hundred and thirty-nine",information-geometry,4.00×10^+00,1.11×10^+05,"one hundred and eleven thousand, one hundred and sixty-four point zero"
+seven hundred and fifty-two,density-function,3.40×10^+01,,zero
+one hundred and thirty-five,statistical-significance,1.36×10^+03,2.03×10^+04,"twenty thousand, two hundred and fifty-nine point zero"
+"one thousand, four hundred and twenty-eight",fat-tails,1.60×10^+01,4.55×10^+04,"forty-five thousand, four hundred and ninety-four point zero"
+"one thousand, six hundred and one",rmr,2.00×10^+00,8.12×10^+04,"eighty-one thousand, two hundred and thirty-one point zero"
+one hundred and ninety-seven,monitoring,3.00×10^+00,,zero
+"one thousand, four hundred and sixty-six",duan-smearing,1.00×10^+00,4.99×10^+04,"forty-nine thousand, eight hundred and seventy-eight point zero"
+"one thousand, four hundred and seventy-seven",imputation,4.00×10^+00,,zero
+"one thousand, two hundred and seventy-eight",dirichlet-process,3.10×10^+01,,zero
+one thousand and sixteen,convergence,1.51×10^+02,6.93×10^+04,"sixty-nine thousand, two hundred and eighty point zero"
+"one thousand, three hundred and nineteen",mplus,1.50×10^+01,8.07×10^+04,"eighty thousand, six hundred and ninety-two point zero"
+four hundred and ninety-nine,matrix,2.08×10^+02,6.56×10^+04,"sixty-five thousand, five hundred and eighty-seven point zero"
+eight hundred and sixty-nine,covariance,3.28×10^+02,2.89×10^+04,"twenty-eight thousand, nine hundred and twenty-eight point zero"
+seven hundred and eighty-three,binning,3.60×10^+01,6.34×10^+04,"sixty-three thousand, four hundred and forty-four point zero"
+two hundred and forty,e-m,5.00×10^+00,1.86×10^+04,"eighteen thousand, five hundred and sixty point zero"
+two hundred and six,bootstrap,4.48×10^+02,2.82×10^+04,"twenty-eight thousand, two hundred and nineteen point zero"
+"one thousand, eight hundred and twelve",cramers-v,6.00×10^+00,,zero
+five hundred and ninety-four,gls,3.90×10^+01,6.53×10^+04,"sixty-five thousand, three hundred and thirty-six point zero"
+"one thousand, eight hundred and sixty-eight",standard,1.00×10^+00,,zero
+nine hundred and fourteen,rjags,3.10×10^+01,6.53×10^+04,"sixty-five thousand, three hundred and thirty-three point zero"
+"one thousand, two hundred and forty",ruby,6.00×10^+00,6.60×10^+04,sixty-six thousand and nineteen point zero
+"one thousand, five hundred and two",mice,2.00×10^+01,5.57×10^+04,"fifty-five thousand, six hundred and ninety-six point zero"
+"one thousand, two hundred and sixty-seven",spatial-interaction-model,5.00×10^+00,,zero
+"one thousand, two hundred and fifty-three",tolerance-interval,1.10×10^+01,,zero
+"one thousand, six hundred and sixty-five",bayesian-score,3.00×10^+00,,zero
+"one thousand, eight hundred and sixty-seven",generilzed-linear-model,1.00×10^+00,,zero
+"one thousand, four hundred and seventy-three",sandwich,7.00×10^+00,8.65×10^+04,"eighty-six thousand, five hundred and thirteen point zero"
+"one thousand, six hundred and two",rhadoop,2.00×10^+00,8.07×10^+04,"eighty thousand, six hundred and sixty-six point zero"
+"one thousand, two hundred and ninety-five",rare-events,2.90×10^+01,1.03×10^+05,"one hundred and three thousand, two hundred and eighty-nine point zero"
+"one thousand, one hundred and sixty-six",frequency,8.80×10^+01,8.05×10^+04,"eighty thousand, four hundred and seventy-four point zero"
+three hundred and ninety-eight,psychometrics,1.50×10^+02,2.60×10^+03,"two thousand, six hundred point zero"
+one thousand and eighty-seven,quasi-binomial,6.00×10^+00,,zero
+"one thousand, three hundred and ninety-six",blue,3.00×10^+00,4.07×10^+04,"forty thousand, six hundred and eighty-nine point zero"
+nine hundred and forty-five,autoregressive,1.28×10^+02,6.51×10^+04,"sixty-five thousand, one hundred and forty-two point zero"
+seven hundred and seventy-two,change-point,6.80×10^+01,,zero
+one hundred and seventy-three,homogeneity,1.70×10^+01,,zero
+"one thousand, six hundred and fifty-four",sample-mean,2.20×10^+01,7.44×10^+04,"seventy-four thousand, four hundred and twenty-seven point zero"
+"one thousand, six hundred and fifty-one",control,1.30×10^+01,,zero
+six hundred and twenty-two,stepwise-regression,7.40×10^+01,6.52×10^+04,"sixty-five thousand, one hundred and sixty-six point zero"
+three hundred and forty,python,3.86×10^+02,8.58×10^+03,"eight thousand, five hundred and seventy-six point zero"
+twenty-seven,pdf,3.10×10^+02,4.05×10^+04,"forty thousand, five hundred and twenty-five point zero"
+"one thousand, seven hundred and ninety",taguchi,1.00×10^+00,,zero
+"one thousand, eight hundred and fifteen",data-acquisition,1.00×10^+00,,zero
+"one thousand, two hundred and twenty-seven",kaplan-meier,4.20×10^+01,,zero
+five hundred and sixty-five,unbiased-estimator,1.19×10^+02,2.83×10^+04,"twenty-eight thousand, two hundred and sixty-seven point zero"
+"one thousand, five hundred and sixty-seven",underdetermined,1.00×10^+01,6.33×10^+04,"sixty-three thousand, two hundred and sixty-four point zero"
+four hundred and forty-three,cart,2.53×10^+02,3.13×10^+04,"thirty-one thousand, two hundred and eighty-seven point zero"
+eighty-eight,theory,7.10×10^+01,,zero
+"one thousand, eight hundred and fifty-three",cochran-mantel-haenszel,4.00×10^+00,,zero
+one thousand and sixty-one,synthetic-data,1.30×10^+01,,zero
+two hundred and seventeen,pc-sas,3.00×10^+00,,zero
+"one thousand, eight hundred and fifty-nine",ecdf,3.00×10^+00,1.14×10^+05,one hundred and fourteen thousand and fifty-seven point zero
+five hundred and thirty-one,instrumental-variables,8.10×10^+01,6.87×10^+04,"sixty-eight thousand, seven hundred and eleven point zero"
+"one thousand, one hundred",elections,5.00×10^+00,,zero
+one thousand and seventeen,lags,4.00×10^+01,,zero
+"one thousand, five hundred and fifty-one",population-ecology,4.00×10^+00,,zero
+four,normality,1.91×10^+02,6.78×10^+04,"sixty-seven thousand, eight hundred and fourteen point zero"
+"one thousand, one hundred and thirty-six",performance,6.20×10^+01,,zero
+"one thousand, two hundred and twelve",paradox,1.30×10^+01,2.38×10^+04,"twenty-three thousand, eight hundred and forty-seven point zero"
+"one thousand, seven hundred and eight",clara,1.00×10^+00,8.58×10^+04,"eighty-five thousand, eight hundred and thirty-one point zero"
+"one thousand, one hundred and six",summations,1.70×10^+01,,zero
+one thousand and ninety-eight,parameterization,5.70×10^+01,,zero
+"one thousand, six hundred and nineteen",sufficient-statistics,2.40×10^+01,7.92×10^+04,"seventy-nine thousand, one hundred and ninety-seven point zero"
+seven hundred and thirty-five,gnuplot,7.00×10^+00,8.08×10^+04,"eighty thousand, seven hundred and seventy-seven point zero"
+"one thousand, seven hundred and one",intercept,2.70×10^+01,,zero
+"one thousand, three hundred and two",poisson-process,6.00×10^+01,,zero
+nine hundred and seventy-two,ward,6.00×10^+00,,zero
+two hundred and ninety-nine,permutation,1.25×10^+02,6.14×10^+04,"sixty-one thousand, three hundred and eighty-two point zero"
+"one thousand, five hundred and eighty-one",polr,4.00×10^+00,8.07×10^+04,"eighty thousand, six hundred and eighty point zero"
+three hundred and twelve,variability,2.50×10^+01,,zero
+"one thousand, six hundred and nine",down-sample,2.00×10^+00,,zero
+"one thousand, five hundred and three",qsar,1.00×10^+00,5.60×10^+04,fifty-six thousand and twenty-seven point zero
+"one thousand, six hundred and forty-eight",hierarchical,6.30×10^+01,,zero
+eighty-seven,methodology,8.30×10^+01,9.07×10^+04,"ninety thousand, six hundred and seventy-two point zero"
+"one thousand, seven hundred and sixty-four",extremal-dependence,3.00×10^+00,,zero
+"one thousand, seven hundred and eighteen",xorshift,2.00×10^+00,8.58×10^+04,"eighty-five thousand, eight hundred and twenty-two point zero"
+"one thousand, seven hundred and twenty",plm,8.00×10^+00,,zero
+two hundred and twenty-nine,sem,1.85×10^+02,1.63×10^+04,"sixteen thousand, two hundred and ninety-six point zero"
+three hundred and ninety-three,conferences,5.00×10^+00,,zero
+"one thousand, six hundred and ninety-six",cumulants,2.00×10^+00,,zero
+"one thousand, one hundred and eighty",method-comparison,3.60×10^+01,,zero
+two hundred and forty-one,intuition,7.10×10^+01,,zero
+three hundred and seven,stata,4.60×10^+02,4.04×10^+03,four thousand and thirty-six point zero
+"one thousand, five hundred and ninety-six",optimal,4.00×10^+00,,zero
+seven hundred and twenty-five,odds,1.80×10^+01,6.53×10^+04,"sixty-five thousand, three hundred and twenty-seven point zero"
+"one thousand, seven hundred and eighty-five",forestry,1.00×10^+00,,zero
+"one thousand, four hundred and eighty-three",self-study,1.78×10^+03,5.20×10^+04,"fifty-one thousand, nine hundred and fifty-one point zero"
+three hundred and twenty-five,ridge-regression,1.13×10^+02,7.95×10^+04,"seventy-nine thousand, four hundred and seventy-two point zero"
+"one thousand, seven hundred and ninety-one",multiple-membership,1.00×10^+00,1.00×10^+05,"one hundred thousand, two hundred and sixteen point zero"
+five hundred and one,quantiles,1.44×10^+02,3.83×10^+04,"thirty-eight thousand, three hundred and forty-three point zero"
+seventy-seven,ordinal,3.04×10^+02,3.83×10^+04,"thirty-eight thousand, three hundred and thirty-four point zero"
+one hundred and twenty-five,contingency-tables,1.26×10^+02,6.22×10^+04,"sixty-two thousand, one hundred and seventy-two point zero"
+two hundred and eighty-nine,pareto-distribution,4.10×10^+01,7.94×10^+04,"seventy-nine thousand, four hundred and thirty-nine point zero"
+eight hundred and sixty-five,cox-model,2.08×10^+02,4.04×10^+04,"forty thousand, four hundred and thirty-nine point zero"
+four hundred and fifty-four,central-limit-theorem,1.23×10^+02,6.51×10^+04,"sixty-five thousand, one hundred and forty-six point zero"
+six hundred and twenty-eight,fixed-effects-model,1.60×10^+02,3.27×10^+04,"thirty-two thousand, seven hundred and ten point zero"
+one thousand and ninety-four,hac,4.00×10^+00,,zero
+"one thousand, seven hundred and sixty-six",choice,6.00×10^+00,,zero
+nine hundred and five,f-distribution,2.10×10^+01,7.94×10^+04,"seventy-nine thousand, four hundred and thirty-seven point zero"
+"one thousand, seven hundred and ninety-eight",heavy-tailed,7.00×10^+00,,zero
+five hundred and eighty,dataframe,2.90×10^+01,6.33×10^+04,"sixty-three thousand, three hundred and nine point zero"
+five hundred and seventy-one,yates-correction,5.00×10^+00,,zero
+five hundred and ten,contrasts,9.10×10^+01,,zero
+four hundred and one,proportion,2.45×10^+02,6.34×10^+04,"sixty-three thousand, four hundred and three point zero"
+three hundred and seventy-seven,variance-covariance,1.20×10^+02,6.34×10^+04,"sixty-three thousand, four hundred and nine point zero"
+four hundred and eighty,microarray,3.50×10^+01,,zero
+seven hundred and ninety-six,churn,1.10×10^+01,,zero
+one hundred and twenty-seven,data-mining,6.68×10^+02,1.94×10^+04,"nineteen thousand, four hundred and twenty-three point zero"
+two hundred and fifteen,aic,2.05×10^+02,2.19×10^+04,"twenty-one thousand, eight hundred and fifty-eight point zero"
+"one thousand, one hundred and eleven",variogram,3.10×10^+01,,zero
+"one thousand, five hundred and eighty",lifetable,3.00×10^+00,,zero
+forty-one,r,7.24×10^+03,2.33×10^+03,"two thousand, two hundred and fifty-four point zero"
+twenty-six,frequentist,7.50×10^+01,8.72×10^+04,"eighty-seven thousand, one hundred and fifty-five point zero"
+"one thousand, seven hundred and forty",test-for-trend,4.00×10^+00,,zero
+one hundred and twenty-nine,t-test,6.81×10^+02,2.69×10^+04,"twenty-six thousand, nine hundred and thirty-seven point zero"
+"one thousand, eight hundred and fifty-six",visual-summary,1.00×10^+00,,zero
+"one thousand, seven hundred and thirteen",wlln,4.00×10^+00,8.26×10^+04,"eighty-two thousand, six hundred and eighteen point zero"
+two hundred and eighty-eight,predictive-models,5.90×10^+02,2.82×10^+04,"twenty-eight thousand, two hundred and fifteen point zero"
+eight hundred and twenty-three,decision-theory,6.40×10^+01,,zero
+"one thousand, six hundred and twenty-six",nlmer,2.00×10^+00,6.91×10^+04,sixty-nine thousand and seventy-eight point zero
+five hundred and ninety-seven,gibbs,9.10×10^+01,6.26×10^+04,"sixty-two thousand, six hundred and nineteen point zero"
+two hundred and sixty-two,search-theory,8.00×10^+00,,zero
+nine hundred and sixty,zero-inflation,9.00×10^+01,4.15×10^+04,"forty-one thousand, four hundred and fifty-eight point zero"
+seven hundred and sixty-four,errors-in-variables,1.40×10^+01,7.95×10^+04,"seventy-nine thousand, four hundred and fifty-two point zero"
+"one thousand, eight hundred and two",relabelling,1.00×10^+00,,zero
+"one thousand, eight hundred and forty-four",run-length,1.00×10^+00,,zero
+five hundred and twenty-three,correspondence-analysis,3.00×10^+01,9.93×10^+04,"ninety-nine thousand, two hundred and ninety point zero"
+one hundred and seventy-nine,entropy,1.35×10^+02,6.88×10^+04,"sixty-eight thousand, eight hundred and twenty point zero"
+one hundred and thirty-six,protovis,2.00×10^+00,8.08×10^+04,"eighty thousand, seven hundred and sixty-eight point zero"
+two hundred and ninety-one,control-chart,2.30×10^+01,,zero
+five hundred and seventeen,cross-section,4.00×10^+01,6.88×10^+04,"sixty-eight thousand, seven hundred and forty-nine point zero"
+"one thousand, two hundred and seventy-seven",data-association,8.00×10^+00,,zero
+"one thousand, one hundred and one",coefficient-of-variation,2.90×10^+01,,zero
+twenty-three,census,2.30×10^+01,6.34×10^+04,"sixty-three thousand, four hundred and forty-nine point zero"
+five hundred and thirty-nine,fractal,8.00×10^+00,,zero
+"one thousand, one hundred and seventy-four",internet,6.00×10^+00,6.60×10^+04,sixty-six thousand and twelve point zero
+"one thousand, eight hundred and thirty-seven",canonical,1.00×10^+00,,zero
+one hundred and ninety-eight,best-practices,5.30×10^+01,,zero
+"one thousand, two hundred and thirty-two",risk,3.40×10^+01,,zero
+two hundred and eighty-one,multidimensional-scaling,7.60×10^+01,3.88×10^+04,"thirty-eight thousand, eight hundred and twenty-two point zero"
+"one thousand, seven hundred and ninety-seven",breusch-pagan,4.00×10^+00,,zero
+five hundred and eighty-five,c++,2.10×10^+01,6.29×10^+04,"sixty-two thousand, eight hundred and eighty-four point zero"
+"one thousand, seven hundred and twenty-three",semiparametric,5.00×10^+00,8.65×10^+04,"eighty-six thousand, five hundred and forty-eight point zero"
+six hundred and seventy-five,resampling,9.10×10^+01,6.58×10^+04,"sixty-five thousand, eight hundred and fifteen point zero"
+"one thousand, eight hundred and sixty-five",roxygen2,1.00×10^+00,,zero
+six hundred and fifty-six,descriptive-statistics,1.38×10^+02,6.23×10^+04,"sixty-two thousand, three hundred and twenty-one point zero"
+seven hundred and fifty-five,rotation,2.20×10^+01,,zero
+"one thousand, one hundred and twenty-six",package,2.30×10^+01,,zero
+six hundred and thirty-six,interaction,5.14×10^+02,3.35×10^+04,"thirty-three thousand, four hundred and eighty-three point zero"
+"one thousand, four hundred and seventy-nine",spectral-analysis,2.40×10^+01,,zero
+"one thousand, three hundred and twenty-two",social-network,3.80×10^+01,3.89×10^+04,"thirty-eight thousand, eight hundred and fifty-seven point zero"
+"one thousand, five hundred and eighty-five",lme4,1.03×10^+02,6.53×10^+04,"sixty-five thousand, three hundred and two point zero"
+five hundred and five,nonlinear-regression,2.61×10^+02,8.95×10^+03,"eight thousand, nine hundred and forty-five point zero"
+one thousand and forty-four,out-of-sample,3.50×10^+01,,zero
+three hundred and thirty-two,funnel-plot,1.20×10^+01,,zero
+"one thousand, seven hundred and seven",point-mass-at-zero,4.00×10^+00,,zero
+five hundred and seventy-nine,javascript,7.00×10^+00,8.08×10^+04,"eighty thousand, seven hundred and seventy-three point zero"

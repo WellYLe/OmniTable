@@ -1,0 +1,95 @@
+id,flavorText,language,multiverseid,name,text,type,uuid,index
+66870,ドミナリアは風が吹くたびに侵食されていく。,Japanese,227947.0,塩撃破,白でないパーマネント１つを対象とし、それを破壊する。,ソーサリー,c9e0a817-f7fa-55d1-ba34-0a3224823b47,
+48,洞窟内光华满溢；万道白芒激射而出，终尔融聚为一。,Chinese Simplified,147665.0,永生信标,将目标牌手的总生命加倍。 将永生信标洗入其拥有者的牌库。,瞬间,56f4935b-f6c5-59b9-88bf-9bcce20247ce,47.0
+59,« Les masques de Mercadia sont tombés. Notre jour est enfin arrivé. »,French,149945.0,"Cho-Manno, révolutionnaire","Prévenez toutes les blessures qui devraient être infligées à Cho-Manno, révolutionnaire.",Créature légendaire : humain et rebelle,81daea6a-2735-5a46-a2da-b65a2ad5738f,58.0
+122959,Os despojos de guerra não são medidos apenas em ouro e prata.,Portuguese (Brazil),199075.0,Vínculo com a Vida,"Encantar criatura
+A criatura encantada tem vínculo com a vida. (O dano causado pela criatura também faz com que seu controlador ganhe uma quantidade equivalente de pontos de vida.)",Encantamento — Aura,f0c05ac0-4522-5f58-acfc-b81d7753b749,
+95048,"O que os Golgari não conseguem por meio de sua paciente expansão pelo submundo, eles tomam em ousadas expedições à superfície.",Portuguese (Brazil),454693.0,Salteadores Golgari,"Ímpeto
+Necronutrimento — Salteadores Golgari entra no campo de batalha com um marcador +1/+1 para cada card de criatura em seu cemitério.",Criatura — Elfo Guerreiro,39f82ac4-e3c2-5713-8b6c-061259d7f650,
+88726,타르커에서 용은 거대한 폭풍에서 태어난다. 이 폭풍은 우진의 존재에 묶여있다.,Korean,393125.0,무시무시한 각성,"당신의 무덤에 있는 생물 카드를 목표로 정한다. 그 카드를 전장으로 되돌린다. 그 생물이 용이라면, 그 생물에 +1/+1 카운터 두 개를 올려놓는다.",집중마법,2de3a528-ff43-5617-96f6-726e92299569,
+61,もはやメルカディアの仮面が真実を覆い隠すことはできぬ。 ついに我らの時代がやってきたのだ。,Japanese,148066.0,革命家チョー＝マノ,革命家チョー＝マノに与えられるすべてのダメージを軽減し、０にする。,伝説のクリーチャー — 人間・レベル,81daea6a-2735-5a46-a2da-b65a2ad5738f,60.0
+50,"""Los llamábamos 'relámpagos blindados'."" —Gerrard del Vientoligero",Spanish,150327.0,Caballero benalita,"Destello. (Puedes jugar este hechizo en cualquier momento en que pudieras jugar un instantáneo.)
+Daña primero. (Esta criatura hace daño de combate antes que las criaturas sin la habilidad de dañar primero.)",Criatura — Caballero humano,62365fbb-af07-5c2a-976d-e3092bdfc317,49.0
+208888,Un ultimo ciuffo di paradiso in un mondo decaduto.,Italian,133328.0,Piuma del Paradiso,"Mentre la Piuma del Paradiso entra in gioco, scegli un colore.
+Ogniqualvolta un giocatore gioca una magia del colore scelto, puoi guadagnare 1 punto vita.
+{T}: Aggiungi un mana del colore scelto alla tua riserva di mana.",Artefatto,5ae08f1b-0360-5c61-84e2-8d9a27564a3e,
+58,"""Las máscaras de Mercadia no pueden seguir ocultando la verdad. Al fin ha llegado nuestro día.""",Spanish,150328.0,"Cho-Manno, revolucionario","Prevén todo el daño que fuera a ser hecho a Cho-Manno, revolucionario.",Criatura legendaria — Rebelde humano,81daea6a-2735-5a46-a2da-b65a2ad5738f,57.0
+199473,Mogis può attizzare una piccola fiamma di risentimento trasformandola in un incendio di follia.,Italian,477416.0,Presagio di Tradimento,Prendi il controllo di una creatura bersaglio fino alla fine del turno. STAPpa quella creatura. Ha rapidità fino alla fine del turno. Profetizza 1.,Stregoneria,937db07f-6d46-5c77-aee8-f81070c2d843,
+47,"Свет наполняет пещеру. Тысяча лучей, вспыхивая, сливается в один.",Russian,149177.0,Маяк Бессмертия,Удвойте количество жизни целевого игрока. Втасуйте Маяк Бессмертия в библиотеку его владельца.,Мгновенное заклинание,56f4935b-f6c5-59b9-88bf-9bcce20247ce,46.0
+121435,Entre los boggarts hay una única ley: todos los nuevos tesoros y experiencias deben ser compartidos. Aquellos que atesoran sus dones cometen el único pecado realmente imperdonable.,Spanish,156632.0,Boggart exiliado,"Cuando el Boggart exiliado vaya a un cementerio desde el juego, descarta una carta.",Criatura — Bribón trasgo,db70e6d9-f309-57bf-87e0-cbab571be038,
+105975,"""이 땅이 우리 것이 아니라는 건 그리 어렵지 않게 알아차릴 수 있지.""
+—둥지 관리인, 가비",Korean,481321.0,진화하는 야생지,"{T}, 진화하는 야생지를 희생한다: 당신의 서고에서 기본 대지 카드 한 장을 찾아, 탭된 채로 전장에 놓은 후, 당신의 서고를 섞는다.",대지,c818af25-ca69-596a-8902-1483205fd27d,
+49,"„Wir nannten sie ‚Gepanzerte Blitze'"" —Gerrard von der Wetterlicht",German,148433.0,Benalischer Ritter,"Aufblitzen (Du kannst diesen Zauberspruch zu jedem Zeitpunkt spielen, zu dem du einen Spontanzauber spielen könntest.)
+Erstschlag (Diese Kreatur fügt Kampfschaden vor Kreaturen ohne Erstschlag zu.)","Kreatur — Mensch, Ritter",62365fbb-af07-5c2a-976d-e3092bdfc317,48.0
+171335,当这生物的肌腱抽动时，哈娜发现其它个体的肌肉颤动出现了混乱却一致的规律。 她不知道这代表的意义为何，但立即警告西赛让船保持安全距离。,Chinese Simplified,141469.0,肌腱裂片妖,所有裂片妖得+1/+1。,生物～裂片妖,fc4efdf9-68e0-5e5d-af7d-6522aec8a570,
+42,La cueva está inundada de luz. Miles de rayos brillan de ella y se funden en uno.,Spanish,150326.0,Faro de inmortalidad,Duplica el total de vidas del jugador objetivo. Baraja el Faro de inmortalidad en la biblioteca de su propietario.,Instantáneo,56f4935b-f6c5-59b9-88bf-9bcce20247ce,41.0
+55,"""Мы звали их ""молнии в доспехах"""". — Джерард с Везерлайта",Russian,149178.0,Беналийский Рыцарь,"Миг (Вы можете разыграть это заклинание при любой возможности разыгрывать мгновенные заклинания.)
+Первый удар (Это существо наносит боевые повреждения раньше существ без Первого удара.)",Существо — Человек Рыцарь,62365fbb-af07-5c2a-976d-e3092bdfc317,54.0
+200961,,Portuguese (Brazil),375611.0,Provação de Heliode,"Encantar criatura
+Toda vez que a criatura encantada atacar, coloque um marcador +1/+1 nela. Depois, se ela tiver três ou mais marcadores +1/+1, sacrifique Provação de Heliode.
+Quando você sacrifica Provação de Heliode, você ganha 10 pontos de vida.",Encantamento — Aura,c2e6cc8f-f751-57e0-a7cf-c5da6b1c22a0,
+122239,De medroso a poderoso.,Portuguese (Brazil),156931.0,Proporções Épicas,"Lampejo
+Encantar criatura
+A criatura encantada recebe +5/+5 e tem atropelar.",Encantamento — Aura,25abbac9-2e6e-5e2e-9c0f-c16655283610,
+69296,,French,369214.0,"Ruric Thar, l'insoumis","Vigilance, portée
+Ruric Thar, l'insoumis attaque à chaque tour si possible.
+À chaque fois qu'un joueur lance un sort non-créature, Ruric Thar inflige 6 blessures à ce joueur.",Créature légendaire : ogre et guerrier,4e92b500-0869-5cbc-b699-fc193feb9c22,
+76931,"""Meu soberano dragão é imortal. A maioria dos dragões não é."" — Kadri, guerreiro de Dromoka",Portuguese (Brazil),396678.0,Vitória Duradoura,Destrua a criatura atacante ou bloqueadora alvo. Revigorar 1. (Escolha uma criatura com a menor resistência entre as que você controla e coloque um marcador +1/+1 nela.),Mágica Instantânea,b7fefa73-d5bf-5fb1-88b3-e08e570f1381,
+119859,"Nelle perverse profondità del Gran Colosseo, la sua anima splende come una torcia nella notte più buia.",Italian,167327.0,Cavaliere Bianco,"Attacco improvviso, protezione dal nero",Creatura — Cavaliere,227ea980-8fd8-5266-adc8-41415ebeeef5,
+85053,霊感は空っぽの思考にひらめく。,Japanese,181011.0,怠惰な思考,{2}：あなたの手札にカードがない場合、カードを１枚引く。,エンチャント,1584e48f-e820-5cc3-b976-75fdb4570f7c,
+44,La caverna è inondata di luce. Migliaia di raggi balenano nel buio e si fondono in un unico sprazzo.,Italian,148814.0,Faro dell'Immortalità,Raddoppia i punti vita di un giocatore bersaglio. Rimescola il Faro dell'Immortalità nel grimorio del suo proprietario.,Istantaneo,56f4935b-f6c5-59b9-88bf-9bcce20247ce,43.0
+51388,Elle s'harmonise avec l'essence de son maître.,French,471664.0,Sphère du commandant,"{T} : Ajoutez un mana de n'importe quelle couleur de l'identité couleur de votre commandant.
+Sacrifiez la Sphère du commandant : Piochez une carte.",Artefact,43caaa0b-b483-5650-a02a-42194bb08bbc,
+41276,"Die Schlackenarbeiter verschwendeten keine Zeit, ihren eigenen Flammenpuls zu erschaffen, um das Gebiet von den Unkompleatierten zu säubern.",German,390418.0,Peitschlodern,Das Peitschlodern fügt jeder Nichtartefaktkreatur 2 Schadenspunkte zu.,Hexerei,60cc34ab-6ab2-50af-8dce-33c01a181a32,
+56,「我们称之为『武装的闪电』。」 ～晴空号的杰拉尔德,Chinese Simplified,147667.0,宾纳里亚骑士,"闪现（你可以于你能够使用瞬间的时机下使用此咒语。）
+先攻（此生物会比不具先攻异能的生物提前造成战斗伤害。）",生物～人类／骑士,62365fbb-af07-5c2a-976d-e3092bdfc317,55.0
+135881,Ein Symbol des Ehrgeizes in Zeiten der Skrupellosigkeit.,German,384249.0,Stab des Todesmagus,"Immer wenn du einen schwarzen Zauberspruch wirkst oder ein Sumpf unter deiner Kontrolle ins Spiel kommt, erhältst du 1 Lebenspunkt dazu.",Artefakt,a2b01e8d-2406-560e-8719-b066b0724486,
+52,"""Li chiamavamo 'fulmini corazzati'."" —Gerrard della Cavalcavento",Italian,148816.0,Cavaliere di Benalia,"Lampo (Puoi giocare questa magia in ogni momento in cui potresti giocare un istantaneo.)
+Attacco improvviso (Questa creatura infligge danno da combattimento prima delle creature senza attacco improvviso.)",Creatura — Cavaliere Umano,62365fbb-af07-5c2a-976d-e3092bdfc317,51.0
+55035,"« Les nezumi devinrent aussi doués dans les arts du samouraï que les humains et les kitsune. Mais aucun seigneur ne voulait d'eux. Ils finirent par vendre leur épée au meilleur prix. »
+—L'histoire de Kamigawa",French,85668.0,Ronin nezumi,"Bushido 1 (Quand cette créature bloque ou devient bloquée, elle gagne +1/+1 jusqu'à la fin du tour.)",Créature : rat et samouraï,50b1de8e-ddfa-57e9-a6a8-52d164e55f0b,
+222083,"« Il indique clairement l'azimut éthérique... »
+—Jace Beleren",French,436006.0,Compas thaumaturgique // Tours d'Orazca,"{3}, {T} : Cherchez dans votre bibliothèque une carte de terrain de base, révélez-la, mettez-la dans votre main et mélangez ensuite votre bibliothèque.
+Au début de votre étape de fin, si vous contrôlez au moins sept terrains, transformez le Compas thaumat",Artefact,4a0f0d48-4079-5ce7-94cb-507eacc11cac,
+77588,"""Si insinua nelle più piccole fenditure della montagna, riemergendo libero e integro. Non esistono luoghi fuori dalla sua portata. Cosa potrebbe ostacolare l'aria stessa?"" —Chanyi, monaco Ojutai",Italian,396056.0,Elementale dell'Ascendenza,Volare,Creatura — Elementale,957c93f1-b13f-5319-a5c6-0fda7db0ad50,
+163663,,Japanese,408808.0,さまよう噴気孔,"さまよう噴気孔はタップ状態で戦場に出る。
+{T}：あなたのマナ・プールに{U}か{R}を加える。
+{2}{U}{R}：ターン終了時まで、さまよう噴気孔は「{0}：ターン終了時まで、このクリーチャーのパワーとタフネスを入れ替える。」を持つ青であり赤である１/４のエレメンタル・クリーチャーになる。これは土地でもある。",土地,8342b862-3a09-5c07-8697-3b4e235566e0,
+20990,"""이 디자인의 약점은 반복적이고 강력한 타격에 버티지 못하는 것이다.""",Korean,424971.0,해체,"마법물체나 부여마법을 목표로 정한다. 그 목표를 파괴한다.
+봉기 — 당신이 조종한 지속물이 이 턴에 전장을 떠났다면, 당신은 생명 3점을 얻는다.",순간마법,89dc417b-c18b-5490-9448-e80426fb1827,
+146858,"Memnarch entwickelte einige Myr so, dass sie den Gleichmachern folgten und abgefallene Teile wieder anmontierten. Mirran-Partisanen konnten diesen Instinkt gut ausnutzen.",German,240643.0,Schweißender Myr,"Einprägen — {T}: Schicke eine Artefaktkarte deiner Wahl aus einem Friedhof ins Exil.
+Der Schweißende Myr hat alle aktivierten Fähigkeiten von allen Karten, die durch ihn ins Exil geschickt wurden.",Artefaktkreatur — Myr,9684e32f-0a83-5aeb-af19-cc217cf3157a,
+114684,領事府の技師たちが安全な霊気収集手段を開発したが、改革派は常に注意深いというわけではない。,Japanese,419195.0,上天の貿易風,あなたがコントロールするパーマネント１つと、あなたがコントロールしていないパーマネント１つを対象とし、それらをオーナーの手札に戻す。,インスタント,3f20f026-afad-5796-bfe8-d8ba042d6f5e,
+46,A caverna se inunda de luz. Milhares de raios reluzem e se combinam em um.,Portuguese (Brazil),149560.0,Guia da Imortalidade,Duplique o total de pontos de vida do jogador alvo. Embaralhe Guia da Imortalidade no grimório de seu dono.,Mágica Instantânea,56f4935b-f6c5-59b9-88bf-9bcce20247ce,45.0
+43862,,German,406013.0,Orzhov-Basilika,"Die Orzhov-Basilika kommt getappt ins Spiel.Wenn die Orzhov-Basilika ins Spiel kommt, bringe ein Land, das du kontrollierst, auf die Hand seines Besitzers zurück.{T}: Erhöhe deinen Manavorrat um {W}{B}.",Land,c69955c0-07b1-5f7c-b4ee-31be6950a3ff,
+177889,"« Vous êtes peut-être innocent, mais ce sont mes mains qui sont pleines. » —Szadek",French,112132.0,Ombre de doute,"({U/B} peut être payé au choix avec {U} ou {B}.)
+Les joueurs ne peuvent pas chercher dans leur bibliothèque ce tour-ci.
+Piochez une carte.",Éphémère,81752769-5fae-5f84-8ef3-b0a54ae4a07b,
+142585,,Japanese,486637.0,抵抗の妙技,あなたがコントロールしているクリーチャー１体を対象とし、それの上に＋１/＋１カウンターを１個置く。色１色を選ぶ。ターン終了時まで、それはプロテクション（その選んだ色）を得る。（それは選ばれた色のものによっては、ブロックされず、対象にならず、ダメージを受けず、エンチャントされず、装備されない。）,インスタント,56a98be7-1df5-5b21-8c00-996fbabd40b7,
+102150,,Portuguese (Brazil),,Shyft,,,662d53a0-8a76-538e-9033-3179df8c99ff,
+151598,,German,,Kristallader,"{T}: Erhöhe Deinen Manavorrat um ein farbloses Mana.
+{T}, opfere die Kristallader: Erhöhe Deinen Manavorrat um zwei farblose Mana.",Land,22695aad-3a70-5369-b9ab-7cae6065e737,
+57812,Un soberano justo es una bendición para su reino.,Spanish,498258.0,Corte de la gracia,"Cuando la Corte de la gracia entre al campo de batalla, te conviertes en el monarca.
+Al comienzo de tu mantenimiento, crea una ficha de criatura Espíritu blanca 1/1 con la habilidad de volar. Si eres el monarca, en vez de eso, crea una ficha de criatura Á",Encantamiento,09a62abf-030f-5190-b06c-b03e0498e354,
+41,Die Höhle füllt sich mit Licht. Tausend Strahlen leuchten hinein und verschmelzen miteinander.,German,148431.0,Leitstern der Unsterblichkeit,Verdopple die Lebenspunkte eines Spielers deiner Wahl. Mische den Leitstern der Unsterblichkeit in die Bibliothek seines Besitzers.,Spontanzauber,56f4935b-f6c5-59b9-88bf-9bcce20247ce,40.0
+60,"""Le maschere di Mercadia non possono più nascondere la verità. Il nostro giorno è infine arrivato.""",Italian,148832.0,"Cho-Manno, Rivoluzionario","Previeni tutto il danno che verrebbe inflitto a Cho-Manno, Rivoluzionario.",Creatura Leggendaria — Ribelle Umano,81daea6a-2735-5a46-a2da-b65a2ad5738f,59.0
+63947,"„Der Vogel hatte die Form eines Mannes, war jedoch jeglicher Einzelheiten beraubt. Warum findet man in den Texten nichts darüber?"" —Belator von Esper",German,193107.0,Avior-Pionier,"Fliegend
+Domäne Die Widerstandskraft des Avior-Pioniers ist gleich der Anzahl an Standardlandtypen unter den Ländern, die du kontrollierst.","Kreatur — Vogel, Soldat",11b45ee3-86f5-592a-a427-21b2934d8d7a,
+45,洞穴は光に満ちている。 幾千もの光が注ぎだし、そして一つにと溶け合うのだ。,Japanese,148048.0,不死の標,プレイヤー１人を対象とし、そのプレイヤーのライフの総量を２倍にする。 不死の標をオーナーのライブラリーに加えて切り直す。,インスタント,56f4935b-f6c5-59b9-88bf-9bcce20247ce,44.0
+43627,「巧匠打造武器时必定会将心血甚至灵魂灌注其中～这一点非瑞克西亚人永远没法做到。」～梅梨莱,Chinese Simplified,405632.0,象族战锤,佩带此武具的生物得+3/+0且具有践踏与系命异能。佩带{3},神器～武具,303e30f7-97e4-52c2-b7e5-6bc3d2da2d39,
+51,« Nous les appelions 'les foudres de guerre'. » —Gerrard de l'Aquilon,French,149944.0,Chevalier bénalian,"Flash (Vous pouvez jouer ce sort à tout moment où vous pourriez jouer un éphémère.)
+Initiative (Cette créature inflige des blessures de combat avant les créatures sans l'initiative.)",Créature : humain et chevalier,62365fbb-af07-5c2a-976d-e3092bdfc317,50.0
+7340,,French,,Élémental de feu,,,03c06c2f-77af-59d1-86b5-0bf492f9a4e5,
+200917,« Les meilleures leçons ne sont pas celles que j'enseigne. Ce sont celles que les élèves tirent de leur propre expérience. »,French,374595.0,Doyen du clan Lagonna,"Quand le Doyen du clan Lagonna arrive sur le champ de bataille, si vous contrôlez un enchantement, vous gagnez 3 points de vie.",Créature : centaure et conseiller,f5c5872a-1a4c-57f6-afac-c9582e8a6ff5,
+54199,在战时，净化仪式依旧有效；但现在是由神来决定要清理什么，而不再是由狐人决定。,Chinese Simplified,85205.0,净空,消灭所有结界。,法术～古咒,cbc25f97-1c2c-59e1-9067-9a2b8b6b9980,
+222071,,German,435706.0,Magisches Fernrohr,"Sowie das Magische Fernrohr ins Spiel kommt, schaue dir die Karten auf der Hand eines Gegners an und bestimme dann einen beliebigen Kartennamen.
+Aktivierte Fähigkeiten von Quellen mit dem bestimmten Namen können nicht aktiviert werden, außer es sind Manaf",Artefakt,3438d2d9-4e87-573a-bc3f-28e703fe47ee,
+97394,,Portuguese (Brazil),367636.0,Tirano Dragão Avérneo,"Voar, atropelarToda vez que Tirano Dragão Avérneo causar dano de combate a um jogador, ganhe o controle de todos os artefatos que aquele jogador controla.No início de sua manutenção, se você controlar vinte ou mais artefatos, você vencerá o jogo.",Criatura — Dragão,7d88b6d9-c6f0-5326-ad91-dc643c4485d4,
+54,"""Nós os chamávamos de 'relâmpago de armadura'."" — Gerrard do Bons Ventos",Portuguese (Brazil),149561.0,Cavaleiro de Benália,"Lampejo (Você poderá jogar esta mágica a qualquer momento em que puder jogar uma mágica instantânea.)
+Iniciativa (Esta criatura causa dano de combate antes de criaturas sem a habilidade de iniciativa.)",Criatura — Humano Cavaleiro,62365fbb-af07-5c2a-976d-e3092bdfc317,53.0
+53,「鎧を着た稲妻」って呼ばれてるよ。 ――ウェザーライト号のジェラード,Japanese,148050.0,ベナリアの騎士,"瞬速 （あなたはこの呪文を、あなたがインスタントをプレイできるときならいつでもプレイしてよい。）
+先制攻撃 （このクリーチャーは先制攻撃を持たないクリーチャーよりも先に戦闘ダメージを与える。）",クリーチャー — 人間・騎士,62365fbb-af07-5c2a-976d-e3092bdfc317,52.0
+19965,彼女の根は、彼女と森の願望とをつないでいる。,Japanese,99511.0,ヤヴィマヤの女魔術師,ヤヴィマヤの女魔術師は、場に出ているエンチャント１つにつき+1/+1の修整を受ける。,クリーチャー — 人間・ドルイド,e12636fa-34eb-581e-a26f-2461227acbd1,
+57,"„Merkadias Masken können die Wahrheit nicht länger verbergen. Unsere Stunde ist endlich gekommen.""",German,148449.0,Cho-Manno,"Verhindere allen Schaden, der Cho-Manno zugefügt würde.","Legendäre Kreatur — Mensch, Rebell",81daea6a-2735-5a46-a2da-b65a2ad5738f,56.0
+43,La caverne est baignée de lumière. Mille rayons convergent pour n'en plus former qu'un.,French,149943.0,Flambeau de l'Immortalité,Doublez le total de points de vie du joueur ciblé. Mélangez le Flambeau de l'Immortalité dans la bibliothèque de son propriétaire.,Éphémère,56f4935b-f6c5-59b9-88bf-9bcce20247ce,42.0
+4595,,French,,Convulsion cérébrale,,,66a85f82-ac1f-520f-b052-6a1360b2423c,

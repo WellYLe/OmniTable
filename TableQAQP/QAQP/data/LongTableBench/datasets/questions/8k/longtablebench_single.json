@@ -1,0 +1,4207 @@
+[
+  {
+    "question_id": "Single-0",
+    "db_id": "student_club",
+    "question": "majored in music refers to major_name = 'Interior Design'; 'Community Theater' is the event name;. There exists a student majoring in interior design who has attended the Community Theater event. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "attendance",
+      "event",
+      "major"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-1",
+    "db_id": "california_schools",
+    "question": "What is the cds of the object with an AvgScrWrite of 525.0 and a sname of Casa Grande High?",
+    "answer": [
+      "49708624930012"
+    ],
+    "highlighted_table": [
+      "satscores"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-2",
+    "db_id": "european_football_2",
+    "question": "There exists an attacking work rate for the football player Franco Zennaro. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-3",
+    "db_id": "works_cycles",
+    "question": "What is the ProductDescriptionID of the object with a description of \"تصميم عريض الوصلات\" and a rowguid of 888CD8E1-0C64-4BD4-91E5-49A0F2470FE5?",
+    "answer": [
+      "2006"
+    ],
+    "highlighted_table": [
+      "ProductDescription"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-4",
+    "db_id": "european_football_2",
+    "question": "preferred_foot = 'left';. List the IDs of players whose preferred foot is left.",
+    "answer": [
+      "2608"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-4_INI",
+    "db_id": "european_football_2",
+    "question": "preferred_foot = 'left';. List the IDs of players whose preferred foot is left.",
+    "answer": [
+      "2608"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-5",
+    "db_id": "codebase_community",
+    "question": "What is the Id of the object with a UserId of 3041 and a Name of Editor?",
+    "answer": [
+      "5314"
+    ],
+    "highlighted_table": [
+      "badges"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-6",
+    "db_id": "thrombosis_prediction",
+    "question": "What are the IDs of patients whose anti-Cardiolipin antibody (IgM) concentration is greater than or equal to 26.15?",
+    "answer": [
+      3258820.0,
+      1945620.0,
+      3380560.0
+    ],
+    "highlighted_table": [
+      "Examination"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-7",
+    "db_id": "debit_card_specializing",
+    "question": "What is the Gas Station ID of the gas station with a Chain ID of 13 in the country CZE?",
+    "answer": [
+      "3057",
+      "1113",
+      "399",
+      "588"
+    ],
+    "highlighted_table": [
+      "gasstations"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-8",
+    "db_id": "craftbeer",
+    "question": "Introducing the Tampa Pale Ale, a distinguished American Pale Ale (APA) crafted with care and precision. This beer, identified by its unique ID number 1096, hails from brewery number 467. While the exact Alcohol by Volume (ABV) and International Bitterness Units (IBU) are not specified, the Tampa Pale Ale promises a balanced and refreshing experience characteristic of its style. Perfect for those who appreciate the nuanced flavors of an APA, this brew is a testament to the artistry and dedication of its creators. Enjoy the Tampa Pale Ale, where tradition meets innovation in every sip. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 1096,
+      "brewery_id": 467,
+      "abv": NaN,
+      "ibu": NaN,
+      "name": "Tampa Pale Ale",
+      "style": "American Pale Ale (APA)",
+      "ounces": 12.0
+    },
+    "highlighted_table": [
+      "beers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-8_INI",
+    "db_id": "craftbeer",
+    "question": "Introducing the Tampa Pale Ale, a distinguished American Pale Ale (APA) crafted with care and precision. This beer, identified by its unique ID number 1096, hails from brewery number 467. While the exact Alcohol by Volume (ABV) and International Bitterness Units (IBU) are not specified, the Tampa Pale Ale promises a balanced and refreshing experience characteristic of its style. Perfect for those who appreciate the nuanced flavors of an APA, this brew is a testament to the artistry and dedication of its creators. Enjoy the Tampa Pale Ale, where tradition meets innovation in every sip. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 1096,
+      "brewery_id": 467,
+      "abv": NaN,
+      "ibu": NaN,
+      "name": "Tampa Pale Ale",
+      "style": "American Pale Ale (APA)",
+      "ounces": 12.0
+    },
+    "highlighted_table": [
+      "beers"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-9",
+    "db_id": "legislator",
+    "question": "What is the bioguide_id of the legislator with a govtrack_id of 403495?",
+    "answer": [
+      "D000379"
+    ],
+    "highlighted_table": [
+      "historical"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-10",
+    "db_id": "formula_1",
+    "question": "What are the driverStandingsId of racers whose position is greater than or equal to 59?",
+    "answer": [
+      50223,
+      50148,
+      49478,
+      45379
+    ],
+    "highlighted_table": [
+      "driverStandings"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-11",
+    "db_id": "student_club",
+    "question": "There exists a zip code type for Christof Nielson. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-12",
+    "db_id": "food_inspection_2",
+    "question": "What is the license number of the facility with the dba name \"AVESHAM DEVELOPMENT, LLC\" located in CHICAGO?",
+    "answer": [
+      "1355153"
+    ],
+    "highlighted_table": [
+      "establishment"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-12_INI",
+    "db_id": "food_inspection_2",
+    "question": "What is the license number of the facility with the dba name \"AVESHAM DEVELOPMENT, LLC\" located in CHICAGO?",
+    "answer": [
+      "1355153"
+    ],
+    "highlighted_table": [
+      "establishment"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-13",
+    "db_id": "music_tracker",
+    "question": "In the vast digital library, a researcher is looking for specific entries. What are the indices of records where the id is greater than 73825?",
+    "answer": [
+      159098,
+      161079,
+      157526,
+      159987,
+      158544
+    ],
+    "highlighted_table": [
+      "tags"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-14",
+    "db_id": "thrombosis_prediction",
+    "question": "Patient ID 4471732 recently underwent a comprehensive blood test, and the results have been documented for further analysis. The patient's ALT glutamic pyruvic transaminase (GPT) level is 10.0, which is well within the normal range of less than 60. The lactate dehydrogenase (LDH) level is 301.0, also within the normal range of less than 500. Total protein (TP) is measured at 8.0, which falls within the normal range of 6.0 to 8.5.\n\nThe uric acid (UA) level is 4.7, which is below the normal threshold for both males and females. Urea nitrogen (UN) is 12.0, comfortably within the normal range of less than 30. The total cholesterol (T-CHO) level is 173.0, which is within the acceptable range of less than 250. Triglycerides (TG) are measured at 125.0, also within the normal range of less than 200.\n\nThe patient's white blood cell (WBC) count is 4.1, which is within the normal range of 3.5 to 9.0. The red blood cell (RBC) count is 3.7, which is within the normal range of 3.5 to 6.0. Hematocrit (HCT) is 29.8, which is just within the lower limit of the normal range of 29 to 52.\n\nThe C-reactive protein (CRP) level is 2.1, which is slightly elevated as the normal range is less than 1.0. Complement 3 (C3) is measured at 97.0, which is above the normal threshold of 35.\n\nSeveral tests returned NaN (not a number) values, including anti-SM (SM), anti-ribonuclear protein (RNP), anti-SSB (SSB), anti-centromere (CENTROMEA), blood glucose (GLU), proteinuria (U-PRO), and Ig M (IGM). These results indicate that the tests were either not performed or the data was not available at the time of reporting.\n\nOverall, the patient's blood test results show that most values are within normal ranges, with the exception of a slightly elevated CRP level. Further investigation may be required to understand the cause of the elevated CRP and to address any potential underlying conditions. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "ID": 4471732,
+      "Date": "1990-12-03",
+      "GOT": 13.0,
+      "GPT": 10.0,
+      "LDH": 301.0,
+      "ALP": 279.0,
+      "TP": 8.0,
+      "ALB": 3.7,
+      "UA": 4.7,
+      "UN": 12.0,
+      "CRE": 0.6,
+      "T-BIL": 0.4,
+      "T-CHO": 173.0,
+      "TG": 125.0,
+      "CPK": 20.0,
+      "GLU": NaN,
+      "WBC": 4.1,
+      "RBC": 3.7,
+      "HGB": 10.0,
+      "HCT": 29.8,
+      "PLT": 367.0,
+      "PT": NaN,
+      "APTT": NaN,
+      "FG": NaN,
+      "PIC": NaN,
+      "TAT": NaN,
+      "TAT2": NaN,
+      "U-PRO": "-",
+      "IGG": NaN,
+      "IGA": NaN,
+      "IGM": NaN,
+      "CRP": "2.1",
+      "RA": "-",
+      "RF": "<20.5",
+      "C3": 97.0,
+      "C4": 27.0,
+      "RNP": NaN,
+      "SM": NaN,
+      "SC170": NaN,
+      "SSA": NaN,
+      "SSB": NaN,
+      "CENTROMEA": NaN,
+      "DNA": NaN,
+      "DNA-II": NaN
+    },
+    "highlighted_table": [
+      "Laboratory"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-15",
+    "db_id": "app_store",
+    "question": "Introducing \"Union League,\" a captivating role-playing game designed for the whole family. With over 10,000 installs, this app has quickly gained popularity among users of all ages. Rated 4.0 stars, Union League offers an engaging and immersive experience without costing a dime, as it is completely free to download and play. The game, which falls under the FAMILY category, boasts a compact size of just 38MB, making it easy to install and enjoy on a variety of devices. Dive into the world of Union League and embark on an epic adventure that promises fun and excitement for everyone. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "playstore"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-16",
+    "db_id": "wta_1_1_DB_schema_synonym",
+    "question": "Find the highest rank of losers in all matches.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-17",
+    "db_id": "cookbook",
+    "question": "In the bustling kitchen of a renowned restaurant, the head chef needs to quickly identify the quantities of ingredients with an ingredient ID greater than 3776.94. What are the quantity IDs of these ingredients?",
+    "answer": [
+      953,
+      3031,
+      4891
+    ],
+    "highlighted_table": [
+      "Quantity"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-17_INI",
+    "db_id": "cookbook",
+    "question": "In the bustling kitchen of a renowned restaurant, the head chef needs to quickly identify the quantities of ingredients with an ingredient ID greater than 3776.94. What are the quantity IDs of these ingredients?",
+    "answer": [
+      953,
+      3031,
+      4891
+    ],
+    "highlighted_table": [
+      "Quantity"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-18",
+    "db_id": "european_football_2",
+    "question": "In the midst of an intense football match, the coach needs to identify the players who can hold their ground against the opposing team's heavyweights. What are the IDs of players whose weight is at least 195 pounds?",
+    "answer": [
+      2756,
+      4953,
+      7997,
+      4032
+    ],
+    "highlighted_table": [
+      "Player"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-19",
+    "db_id": "world",
+    "question": "In a bustling metropolis where the population exceeds 1,527,974, what are the unique IDs of these cities?",
+    "answer": [
+      765,
+      1897,
+      766
+    ],
+    "highlighted_table": [
+      "City"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-19_INI",
+    "db_id": "world",
+    "question": "In a bustling metropolis where the population exceeds 1,527,974, what are the unique IDs of these cities?",
+    "answer": [
+      765,
+      1897,
+      766
+    ],
+    "highlighted_table": [
+      "City"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-20",
+    "db_id": "thrombosis_prediction",
+    "question": "On August 8, 1996, a patient with the identification number 5494730 underwent a medical examination. The examination revealed an anti-Cardiolipin antibody (IgG) concentration of 1.1 and an anti-nucleus antibody (ANA) concentration of 16.0. The ANA pattern observed was classified as 'S'. The patient showed no signs of thrombosis, as indicated by a thrombosis degree of 0. However, the results for the measures of coagulation, including KCT, RVVT, and LAC, were not available. Additionally, no specific symptoms or diagnosis were recorded for this patient. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "ID": 5494730.0,
+      "Examination Date": "1996-08-08",
+      "aCL IgG": 1.1,
+      "aCL IgM": 0.0,
+      "ANA": 16.0,
+      "ANA Pattern": "S",
+      "aCL IgA": 0,
+      "Diagnosis": NaN,
+      "KCT": NaN,
+      "RVVT": NaN,
+      "LAC": NaN,
+      "Symptoms": NaN,
+      "Thrombosis": 0
+    },
+    "highlighted_table": [
+      "Examination"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-21",
+    "db_id": "software_company",
+    "question": "What are the IDs of customers whose GEOID is greater than 79?",
+    "answer": [
+      288821,
+      319269,
+      133514,
+      137092
+    ],
+    "highlighted_table": [
+      "Customers"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-22",
+    "db_id": "formula_1",
+    "question": "There exists a circuit used for the 2009 Spanish Grand Prix. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-23",
+    "db_id": "thrombosis_prediction",
+    "question": "Patient ID 5372860 underwent a series of diagnostic tests to evaluate their coagulation status and potential autoimmune conditions. The results indicated a negative KCT (Kaolin Clotting Time) and a negative RVVT (Russell Viper Venom Time), suggesting no abnormalities in the coagulation pathways tested. Additionally, the ANA (Antinuclear Antibody) pattern was not observed, and no other symptoms were recorded. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "Examination"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-23_INI",
+    "db_id": "thrombosis_prediction",
+    "question": "Patient ID 5372860 underwent a series of diagnostic tests to evaluate their coagulation status and potential autoimmune conditions. The results indicated a negative KCT (Kaolin Clotting Time) and a negative RVVT (Russell Viper Venom Time), suggesting no abnormalities in the coagulation pathways tested. Additionally, the ANA (Antinuclear Antibody) pattern was not observed, and no other symptoms were recorded. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "Examination"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-24",
+    "db_id": "european_football_2",
+    "question": "Aaron Mooy refers to player_name = 'Aaron Mooy'; on 2016/2/4 refers to date = '2016-02-04 00:00:00'. There exists an overall rating for Aaron Mooy on 2016/2/4. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-25",
+    "db_id": "talkingdata",
+    "question": "What is the event_id of the object with a timestamp of 2016-05-06 12:17:47.0?",
+    "answer": [
+      "3174550"
+    ],
+    "highlighted_table": [
+      "events"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-26",
+    "db_id": "card_games",
+    "question": "old school format refers to format = 'oldschool'; restricted or banned refers to status = 'banned' or 'restricted'. There exists a card with a uuid in which the old school format is restricted or banned. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "legalities"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-26_INI",
+    "db_id": "card_games",
+    "question": "old school format refers to format = 'oldschool'; restricted or banned refers to status = 'banned' or 'restricted'. There exists a card with a uuid in which the old school format is restricted or banned. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "legalities"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-27",
+    "db_id": "retails",
+    "question": "What are the unique IDs of parts whose retail price is greater than $2057.28?",
+    "answer": [
+      179991,
+      184985
+    ],
+    "highlighted_table": [
+      "part"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-28",
+    "db_id": "music_tracker",
+    "question": "What are the IDs of releases that have been downloaded 8,362 times or more?",
+    "answer": [
+      3753,
+      52110,
+      5994
+    ],
+    "highlighted_table": [
+      "torrents"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-29",
+    "db_id": "wta_1_NLQ_keyword_synonym",
+    "question": "Which are the top rankings of all players on the losing side?",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-30",
+    "db_id": "formula_1",
+    "question": "What is the raceId of the object from the year 1980 and round 4?",
+    "answer": [
+      "501"
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-31",
+    "db_id": "cookbook",
+    "question": "What is the ingredient ID of the condiment in the category \"condiments/sauces\" with the name \"country-style Dijon mustard\"?",
+    "answer": [
+      "896"
+    ],
+    "highlighted_table": [
+      "Ingredient"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-32",
+    "db_id": "social_media",
+    "question": "What is the LocationID of the object in the state of Missouri?",
+    "answer": [
+      "5353",
+      "5424"
+    ],
+    "highlighted_table": [
+      "location"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-33",
+    "db_id": "authors",
+    "question": "What are the Ids of the papers published in conferences with a ConferenceId of 2054 or higher?",
+    "answer": [
+      860448,
+      2240510,
+      434853,
+      1327139,
+      61062
+    ],
+    "highlighted_table": [
+      "Paper"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-34",
+    "db_id": "wta_1_3_DB_schema_synonym",
+    "question": "What is the best rank of losers across all matches?",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-35",
+    "db_id": "books",
+    "question": "What is the book_id of the book titled \"A Year Down Yonder (A Long Way from Chicago #2)\"?",
+    "answer": [
+      "1460"
+    ],
+    "highlighted_table": [
+      "book"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-35_INI",
+    "db_id": "books",
+    "question": "What is the book_id of the book titled \"A Year Down Yonder (A Long Way from Chicago #2)\"?",
+    "answer": [
+      "1460"
+    ],
+    "highlighted_table": [
+      "book"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-36",
+    "db_id": "financial",
+    "question": "What is the account_id of the object with a district_id of 56 and a frequency of POPLATEK MESICNE?",
+    "answer": [
+      "4260",
+      "1667"
+    ],
+    "highlighted_table": [
+      "account"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-37",
+    "db_id": "card_games",
+    "question": "What is the unique id identifying the ruling dated 2018-10-05 with the description \"When calculating a spell’s total cost, include...\"?",
+    "answer": [
+      "35873"
+    ],
+    "highlighted_table": [
+      "rulings"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-38",
+    "db_id": "works_cycles",
+    "question": "What are the CurrencyRateIDs for records where the EndOfDayRate is greater than or equal to 636.92?",
+    "answer": [
+      7221,
+      7276,
+      6253
+    ],
+    "highlighted_table": [
+      "CurrencyRate"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-38_INI",
+    "db_id": "works_cycles",
+    "question": "What are the CurrencyRateIDs for records where the EndOfDayRate is greater than or equal to 636.92?",
+    "answer": [
+      7221,
+      7276,
+      6253
+    ],
+    "highlighted_table": [
+      "CurrencyRate"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-39",
+    "db_id": "video_games",
+    "question": "In the vast universe of gaming, each title brings its own unique adventure and excitement. Today, we spotlight a game that has captured the imaginations of many: \"Spore Galactic Adventures.\" With its unique identifier, 8912, this game stands out in the genre landscape, appealing to fans who enjoy similar titles. As part of genre 12, \"Spore Galactic Adventures\" promises an experience that resonates with players who have a penchant for creativity, exploration, and the boundless possibilities of the cosmos. Dive into this extraordinary game and embark on interstellar quests that will challenge your imagination and strategic thinking. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 8912,
+      "genre_id": 12,
+      "game_name": "Spore Galactic Adventures"
+    },
+    "highlighted_table": [
+      "game"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-40",
+    "db_id": "cookbook",
+    "question": "Introducing Recipe #735, a nutritional powerhouse designed to support your health and well-being. This recipe boasts a protein content of 5.62 grams, contributing to 22.17% of the total caloric intake, making it an excellent source of this essential macronutrient. With a low saturated fat content of just 0.16 grams, it ensures that you get only 10.58% of your calories from fat, promoting heart health and overall wellness.\n\nPacked with 2.56 grams of fiber, this recipe aids in digestion and helps maintain a healthy gut. The iron content stands at 2.90 milligrams, providing a vital mineral that supports oxygen transport in the blood and boosts energy levels.\n\nOne of the standout features of Recipe #735 is its impressive vitamin C content, delivering a whopping 204.48 milligrams. This high level of vitamin C helps protect cells, maintain healthy skin, blood vessels, bones, and cartilage, and aids in wound healing.\n\nIn summary, Recipe #735 is a well-rounded, nutrient-dense option that supports various aspects of health, from muscle maintenance and heart health to digestive support and immune function. Enjoy the benefits of this carefully crafted recipe and nourish your body with every bite. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "recipe_id": 735.0,
+      "protein": 5.62,
+      "carbo": 17.06,
+      "alcohol": 0.0,
+      "total_fat": 1.19,
+      "sat_fat": 0.16,
+      "cholestrl": 0.0,
+      "sodium": 73.27,
+      "iron": 2.9,
+      "vitamin_c": 204.48,
+      "vitamin_a": 15165.6,
+      "fiber": 2.56,
+      "pcnt_cal_carb": 67.25,
+      "pcnt_cal_fat": 10.58,
+      "pcnt_cal_prot": 22.17,
+      "calories": 101.46
+    },
+    "highlighted_table": [
+      "Nutrition"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-40_INI",
+    "db_id": "cookbook",
+    "question": "Introducing Recipe #735, a nutritional powerhouse designed to support your health and well-being. This recipe boasts a protein content of 5.62 grams, contributing to 22.17% of the total caloric intake, making it an excellent source of this essential macronutrient. With a low saturated fat content of just 0.16 grams, it ensures that you get only 10.58% of your calories from fat, promoting heart health and overall wellness.\n\nPacked with 2.56 grams of fiber, this recipe aids in digestion and helps maintain a healthy gut. The iron content stands at 2.90 milligrams, providing a vital mineral that supports oxygen transport in the blood and boosts energy levels.\n\nOne of the standout features of Recipe #735 is its impressive vitamin C content, delivering a whopping 204.48 milligrams. This high level of vitamin C helps protect cells, maintain healthy skin, blood vessels, bones, and cartilage, and aids in wound healing.\n\nIn summary, Recipe #735 is a well-rounded, nutrient-dense option that supports various aspects of health, from muscle maintenance and heart health to digestive support and immune function. Enjoy the benefits of this carefully crafted recipe and nourish your body with every bite. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "recipe_id": 735.0,
+      "protein": 5.62,
+      "carbo": 17.06,
+      "alcohol": 0.0,
+      "total_fat": 1.19,
+      "sat_fat": 0.16,
+      "cholestrl": 0.0,
+      "sodium": 73.27,
+      "iron": 2.9,
+      "vitamin_c": 204.48,
+      "vitamin_a": 15165.6,
+      "fiber": 2.56,
+      "pcnt_cal_carb": 67.25,
+      "pcnt_cal_fat": 10.58,
+      "pcnt_cal_prot": 22.17,
+      "calories": 101.46
+    },
+    "highlighted_table": [
+      "Nutrition"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-41",
+    "db_id": "works_cycles",
+    "question": "What is the BillOfMaterialsID of the object with a ComponentID of 320?",
+    "answer": [
+      "3219"
+    ],
+    "highlighted_table": [
+      "BillOfMaterials"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-42",
+    "db_id": "student_club",
+    "question": "hometown refers to city. There exists a hometown of Garrett Girke. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-42_INI",
+    "db_id": "student_club",
+    "question": "hometown refers to city. There exists a hometown of Garrett Girke. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-43",
+    "db_id": "cookbook",
+    "question": "What are the recipe IDs of dishes where the percentage of carbohydrates in the total nutrient composition is greater than 84.86?",
+    "answer": [
+      777,
+      279,
+      899
+    ],
+    "highlighted_table": [
+      "Nutrition"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-44",
+    "db_id": "european_football_2",
+    "question": "There exists a defensive work rate for the football player David Wilson. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-44_INI",
+    "db_id": "european_football_2",
+    "question": "There exists a defensive work rate for the football player David Wilson. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-45",
+    "db_id": "european_football_2",
+    "question": "\"FC Lorient\" refers to team_long_name = 'FC Lorient'; on 2010/2/22  refers to date = '2010-02-22. There exists a build Up play passing class for 'FC Lorient' on 2010/2/22. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "team_attributes",
+      "team"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-46",
+    "db_id": "beer_factory",
+    "question": "What is the RootBeerID of the bottle purchased on 2016-02-29?",
+    "answer": [
+      "103880"
+    ],
+    "highlighted_table": [
+      "rootbeer"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-46_INI",
+    "db_id": "beer_factory",
+    "question": "What is the RootBeerID of the bottle purchased on 2016-02-29?",
+    "answer": [
+      "103880"
+    ],
+    "highlighted_table": [
+      "rootbeer"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-47",
+    "db_id": "debit_card_specializing",
+    "question": "There exists a country where the card owner of No.667467 resides. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "transactions_1k",
+      "gasstations"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-47_INI",
+    "db_id": "debit_card_specializing",
+    "question": "There exists a country where the card owner of No.667467 resides. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "transactions_1k",
+      "gasstations"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-48",
+    "db_id": "student_club",
+    "question": "hometown state refers to state;. There exists a hometown state for 'Sacha Harrison.' Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-49",
+    "db_id": "codebase_community",
+    "question": "on 7/19/2010 7:39:08 PM refers to Date = '2010-07-19 19:39:08'. There exists a badge that users obtained on 7/19/2010 7:39:08 PM. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "badges"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-50",
+    "db_id": "books",
+    "question": "Press Release: \n\nWe are excited to announce the release of the highly anticipated novel, \"The Return of the Dancing Master,\" which hit the shelves on February 8, 2005. This captivating book, identified by ISBN13 9781400076956, spans 406 pages of thrilling narrative that promises to keep readers on the edge of their seats. With its unique identifier, book_id 8797, \"The Return of the Dancing Master\" is set to become a cherished addition to any literary collection. Don't miss out on this remarkable story that has already begun to enchant readers worldwide. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "book_id": 8797,
+      "title": "The Return of the Dancing Master",
+      "isbn13": 9781400076956,
+      "language_id": 23,
+      "num_pages": 406,
+      "publication_date": "2005-02-08",
+      "publisher_id": 2121
+    },
+    "highlighted_table": [
+      "book"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-51",
+    "db_id": "codebase_community",
+    "question": "Citizen Patrol' is the name of the badge;. Please find the ID of users who were awarded with 'Citizen Patrol' badge.",
+    "answer": [
+      "1"
+    ],
+    "highlighted_table": [
+      "badges"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-52",
+    "db_id": "european_football_2",
+    "question": "There exists a heading accuracy value for Ariel Borysiuk. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "player_attributes",
+      "player"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-53",
+    "db_id": "thrombosis_prediction",
+    "question": "There exist symptoms for the patient whose birthday was 1959/3/1 during the examination on 1993/9/27. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "examination",
+      "patient"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-54",
+    "db_id": "financial",
+    "question": "What is the order_id of the object with a bank_to of AB?",
+    "answer": [
+      "35245",
+      "32466",
+      "41749",
+      "33162",
+      "31493"
+    ],
+    "highlighted_table": [
+      "order"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-55",
+    "db_id": "codebase_community",
+    "question": "Citizen Patrol' is the name of the badge;. Please find the ID of users who were awarded with 'Citizen Patrol' badge.",
+    "answer": [
+      "1"
+    ],
+    "highlighted_table": [
+      "badges"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-56",
+    "db_id": "debit_card_specializing",
+    "question": "June of 2013 means Date contains '201306' in the yearmonth. date of the database. There exists a customer who spent 214582.17 in June of 2013, and the currency used needs to be determined. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "customers",
+      "yearmonth"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-57",
+    "db_id": "talkingdata",
+    "question": "What are the event IDs for devices with a device_id greater than 8805671920178364416?",
+    "answer": [
+      3051895,
+      1017363,
+      936241
+    ],
+    "highlighted_table": [
+      "events"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-58",
+    "db_id": "donor",
+    "question": "What is the projectid of the project titled \"Bring The Microscopic World Into Focus\" with the essay \"The unseen microscopic world around us is fasc...\"?",
+    "answer": [
+      "dc82ee998151e05c5e87d48dcfb41ade"
+    ],
+    "highlighted_table": [
+      "essays"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-59",
+    "db_id": "card_games",
+    "question": "In a realm where parallel dimensions collide, a secret society seeks to uncover the identities of beings from universes with a multiverseid of at least 479979.21. What are the unique id numbers of these beings?",
+    "answer": [
+      142585,
+      57812,
+      105975
+    ],
+    "highlighted_table": [
+      "foreign_data"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-60",
+    "db_id": "movie",
+    "question": "In a bustling city where time is of the essence, a film critic is on a quest to find the most epic movies. Identify the MovieID of films with a runtime of at least 155 minutes.",
+    "answer": [
+      527,
+      251
+    ],
+    "highlighted_table": [
+      "movie"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-61",
+    "db_id": "codebase_community",
+    "question": "detailed content of the comment refers to Text; created on 7/19/2010 7:16:14 PM refers to CreationDate = '2010-07-19 19:16:14.0'. There exists a detailed comment created on 7/19/2010 7:25:47 PM. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "comments"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-62",
+    "db_id": "toxicology",
+    "question": "element = 'cl' means Chlorine; element = 'c' means Carbon; element = 'h' means Hydrogen; element = 'o' means Oxygen, element = 's' means Sulfur; element = 'n' means Nitrogen, element = 'p' means Phosphorus, element = 'na' means Sodium, element = 'br' means Bromine, element = 'f' means Fluorine; element = 'i' means Iodine; element = 'sn' means Tin; element = 'pb' means Lead; element = 'te' means Tellurium; element = 'ca' means Calcium. There exist atoms' elements that form bond TR000_2_3. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "connected",
+      "atom"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-63",
+    "db_id": "debit_card_specializing",
+    "question": "There exists a country where the card owner of No.667467 resides. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "transactions_1k",
+      "gasstations"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-64",
+    "db_id": "formula_1",
+    "question": "In the bustling world of Formula 1 racing, a young journalist is tasked with uncovering the secrets of the sport's most successful teams. She needs to find the constructor standings IDs of teams whose constructor ID is greater than 191. Can you help her identify these constructor standings IDs?",
+    "answer": [
+      24125,
+      25168
+    ],
+    "highlighted_table": [
+      "constructorStandings"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-65",
+    "db_id": "student_club",
+    "question": "There exists a county where Sherri Ramsey grew up. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-66",
+    "db_id": "student_club",
+    "question": "There exists a county where Sherri Ramsey grew up. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-66_INI",
+    "db_id": "student_club",
+    "question": "There exists a county where Sherri Ramsey grew up. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "member",
+      "zip_code"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-67",
+    "db_id": "codebase_community",
+    "question": "detailed content of the comment refers to Text; created on 7/19/2010 7:16:14 PM refers to CreationDate = '2010-07-19 19:16:14.0'. There exists a detailed comment created on 7/19/2010 7:25:47 PM. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "comments"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-67_INI",
+    "db_id": "codebase_community",
+    "question": "detailed content of the comment refers to Text; created on 7/19/2010 7:16:14 PM refers to CreationDate = '2010-07-19 19:16:14.0'. There exists a detailed comment created on 7/19/2010 7:25:47 PM. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "comments"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-68",
+    "db_id": "wta_1_NLQ_others",
+    "question": "Find the highest rank of the losing team in all matches.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-68_INI",
+    "db_id": "wta_1_NLQ_others",
+    "question": "Find the highest rank of the losing team in all matches.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "DrSpider/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-69",
+    "db_id": "olympics",
+    "question": "What is the id of the person with a gender of M and a weight of 89kg?",
+    "answer": [
+      "110800",
+      "119955",
+      "26255"
+    ],
+    "highlighted_table": [
+      "person"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-70",
+    "db_id": "debit_card_specializing",
+    "question": "How many customers who paid in euro have a monthly consumption of over 1000?",
+    "answer": [
+      "0"
+    ],
+    "highlighted_table": [
+      "customers",
+      "yearmonth"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-70_INI",
+    "db_id": "debit_card_specializing",
+    "question": "How many customers who paid in euro have a monthly consumption of over 1000?",
+    "answer": [
+      "0"
+    ],
+    "highlighted_table": [
+      "customers",
+      "yearmonth"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-71",
+    "db_id": "toxicology",
+    "question": "first atom refers to atom_id; second atom refers to atom_id2; triple bond refers to bond_type = '#';. There exist atom IDs of the first and second atoms of triple bond type molecules. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "bond",
+      "connected"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-72",
+    "db_id": "card_games",
+    "question": "On October 4, 2004, a ruling was issued with the unique identifier 17934. This ruling, identified by the UUID 85feac1f-31e0-5d87-a3ad-6ffaddcb8e5f, states: \"Can target a card with no color words on it.\" Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 17934,
+      "date": "2004-10-04",
+      "text": "Can target a card with no color words on it.",
+      "uuid": "85feac1f-31e0-5d87-a3ad-6ffaddcb8e5f"
+    },
+    "highlighted_table": [
+      "rulings"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-73",
+    "db_id": "retails",
+    "question": "What is the part number of the object with a size of 9 and manufactured by Manufacturer#1?",
+    "answer": [
+      "1848"
+    ],
+    "highlighted_table": [
+      "part"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-73_INI",
+    "db_id": "retails",
+    "question": "What is the part number of the object with a size of 9 and manufactured by Manufacturer#1?",
+    "answer": [
+      "1848"
+    ],
+    "highlighted_table": [
+      "part"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-74",
+    "db_id": "food_inspection",
+    "question": "On March 6, 2014, a violation was recorded for business ID 36589. The violation, identified by type ID 103138, involved improper storage use or identification of toxic substances. This incident was categorized under the \"Low Risk\" category, indicating that it posed minimal safety and health hazards. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "business_id": 36589,
+      "date": "2014-03-06",
+      "violation_type_id": 103138,
+      "risk_category": "Low Risk",
+      "description": "Improper storage use or identification of toxic substances"
+    },
+    "highlighted_table": [
+      "violations"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-74_INI",
+    "db_id": "food_inspection",
+    "question": "On March 6, 2014, a violation was recorded for business ID 36589. The violation, identified by type ID 103138, involved improper storage use or identification of toxic substances. This incident was categorized under the \"Low Risk\" category, indicating that it posed minimal safety and health hazards. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "business_id": 36589,
+      "date": "2014-03-06",
+      "violation_type_id": 103138,
+      "risk_category": "Low Risk",
+      "description": "Improper storage use or identification of toxic substances"
+    },
+    "highlighted_table": [
+      "violations"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-75",
+    "db_id": "debit_card_specializing",
+    "question": "'2012/8/23 21:20:00' can refer to date = '2012-08-23' AND T1. time = '21:20:00' in the database. There exists a product id for the transaction that happened at 2012/8/23 21:20:00. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "transactions_1k",
+      "gasstations"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-76",
+    "db_id": "chicago_crime",
+    "question": "What are the report numbers of incidents where the beat is greater than or equal to 1893?",
+    "answer": [
+      11264851,
+      11399490,
+      11292262,
+      11309659,
+      11507350
+    ],
+    "highlighted_table": [
+      "Crime"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-77",
+    "db_id": "card_games",
+    "question": "In the mystical realm of the multiverse, a powerful spell known as \"抵抗の妙技\" (Art of Resistance) has been discovered. This spell, written in Japanese, is an \"インスタント\" (Instant) type card, identified by the unique multiverse ID 486637. The spell's text reads: \"あなたがコントロールしているクリーチャー１体を対象とし、それの上に＋１/＋１カウンターを１個置く。\" which translates to \"Target one creature you control and place a +1/+1 counter on it.\" This spell, with its unique identifier 56a98be7-1df5-5b21-8c00-996fbabd40b7, empowers creatures under the caster's control, enhancing their strength and resilience in the heat of battle. Though the card lacks additional flavor text, its straightforward and potent ability makes it a valuable asset in any duelist's arsenal. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 142585,
+      "flavorText": NaN,
+      "language": "Japanese",
+      "multiverseid": 486637.0,
+      "name": "抵抗の妙技",
+      "text": "あなたがコントロールしているクリーチャー１体を対象とし、それの上に＋１/＋１カウンターを１個置く。色１色を選ぶ。ターン終了時まで、それはプロテクション（その選んだ色）を得る。（それは選ばれた色のものによっては、ブロックされず、対象にならず、ダメージを受けず、エンチャントされず、装備されない。）",
+      "type": "インスタント",
+      "uuid": "56a98be7-1df5-5b21-8c00-996fbabd40b7"
+    },
+    "highlighted_table": [
+      "foreign_data"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-78",
+    "db_id": "financial",
+    "question": "In the bustling city market, a detective is on the lookout for suspicious transactions. Can you identify the transaction IDs of accounts with balances less than 7,084,840.2?",
+    "answer": [
+      1009468,
+      403251
+    ],
+    "highlighted_table": [
+      "trans"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-79",
+    "db_id": "talkingdata",
+    "question": "What is the device_id of the object with a timestamp of -6.538189e+18 and a latitude of 1.000000e+00?",
+    "answer": [
+      "nan",
+      "nan",
+      "nan"
+    ],
+    "highlighted_table": [
+      "events_relevant"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-80",
+    "db_id": "formula_1",
+    "question": "There exist exact dates on which a Formula_1 race took place on the Barcelona-Catalunya circuit. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-81",
+    "db_id": "retail_complains",
+    "question": "In the bustling city, a detective is on the hunt for clues. He needs to identify the client IDs of individuals residing in areas where the zipcode is less than 2141. Can you help him find the client IDs?",
+    "answer": [
+      "C00012943",
+      "C00004377",
+      "C00001224"
+    ],
+    "highlighted_table": [
+      "client"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-82",
+    "db_id": "codebase_community",
+    "question": "score less than 20 refers to Score < 20;. Please find the ID of posts with a score less than 20.",
+    "answer": [
+      "9"
+    ],
+    "highlighted_table": [
+      "posts"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-82_INI",
+    "db_id": "codebase_community",
+    "question": "score less than 20 refers to Score < 20;. Please find the ID of posts with a score less than 20.",
+    "answer": [
+      "9"
+    ],
+    "highlighted_table": [
+      "posts"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-83",
+    "db_id": "books",
+    "question": "In the bustling city, a courier is tasked with delivering packages to various addresses. What are the order IDs of the packages destined for addresses with an ID less than 6?",
+    "answer": [
+      11403,
+      11400
+    ],
+    "highlighted_table": [
+      "cust_order"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-84",
+    "db_id": "world_1",
+    "question": "What region does Angola belong to?",
+    "answer": [
+      "Central Africa"
+    ],
+    "highlighted_table": [
+      "country"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-84_INI",
+    "db_id": "world_1",
+    "question": "What region does Angola belong to?",
+    "answer": [
+      "Central Africa"
+    ],
+    "highlighted_table": [
+      "country"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-85",
+    "db_id": "world_development_indicators",
+    "question": "What is the CountryCode for the object with the LatestIndustrialData of 2011.0?",
+    "answer": [
+      "MAC",
+      "LTU",
+      "RUS"
+    ],
+    "highlighted_table": [
+      "Country"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-86",
+    "db_id": "movie_3",
+    "question": "What is the rental ID of the object with a rental date of 2005-07-28 05:52:23.0?",
+    "answer": [
+      "7748"
+    ],
+    "highlighted_table": [
+      "rental"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-87",
+    "db_id": "financial",
+    "question": "What is the disp_id of the object with a client_id of 50?",
+    "answer": [
+      "50"
+    ],
+    "highlighted_table": [
+      "disp"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-88",
+    "db_id": "flight_2",
+    "question": "There exists a flight with a flight number departing from Airport 'APG'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-89",
+    "db_id": "world_1",
+    "question": "Please find the number of countries that have governments that are republics.",
+    "answer": [
+      "21"
+    ],
+    "highlighted_table": [
+      "country"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-90",
+    "db_id": "sales",
+    "question": "What are the SalesIDs of transactions where the trading quantity is greater than or equal to 987?",
+    "answer": [
+      5975772,
+      4143266
+    ],
+    "highlighted_table": [
+      "Sales"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-91",
+    "db_id": "flight_2",
+    "question": "There exists a flight landing at APG. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-92",
+    "db_id": "music_tracker",
+    "question": "What is the id of the object with the release title \"daddy's little girl\" and a total of 44 downloads?",
+    "answer": [
+      "1443"
+    ],
+    "highlighted_table": [
+      "torrents"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-93",
+    "db_id": "flight_2",
+    "question": "There exists a flight leaving from APG. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-94",
+    "db_id": "world_1",
+    "question": "Please find the number of countries that have a republic as their form of government.",
+    "answer": [
+      "21"
+    ],
+    "highlighted_table": [
+      "country"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-95",
+    "db_id": "legislator",
+    "question": "What are the bioguide_ids of legislators whose icpsr_id is less than 2642.73?",
+    "answer": [
+      "C000240",
+      "D000269",
+      "D000379"
+    ],
+    "highlighted_table": [
+      "historical"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-95_INI",
+    "db_id": "legislator",
+    "question": "What are the bioguide_ids of legislators whose icpsr_id is less than 2642.73?",
+    "answer": [
+      "C000240",
+      "D000269",
+      "D000379"
+    ],
+    "highlighted_table": [
+      "historical"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-96",
+    "db_id": "card_games",
+    "question": "card \"Ancestor's Chosen\" refers to name = 'Ancestor`s Chosen'. There exists an unconverted mana cost for the card 'Ancestor's Chosen'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-96_INI",
+    "db_id": "card_games",
+    "question": "card \"Ancestor's Chosen\" refers to name = 'Ancestor`s Chosen'. There exists an unconverted mana cost for the card 'Ancestor's Chosen'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-97",
+    "db_id": "superstore",
+    "question": "What are the Row IDs of transactions where the profit is less than -$51.54?",
+    "answer": [
+      6216,
+      10114,
+      10018
+    ],
+    "highlighted_table": [
+      "east_superstore"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-98",
+    "db_id": "codebase_comments",
+    "question": "What are the Ids of solutions processed before the timestamp 636439019908212224?",
+    "answer": [
+      17274,
+      645,
+      13915,
+      15952,
+      16530
+    ],
+    "highlighted_table": [
+      "Solution"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-99",
+    "db_id": "superhero",
+    "question": "hero name refers to superhero_name; Charles Chandler is the full name of superhero;. There exists a hero name and race for Charles Chandler. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "race",
+      "superhero"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-100",
+    "db_id": "codebase_community",
+    "question": "\"Integration of Weka and/or RapidMiner into Informatica PowerCenter/Developer\" is the Title of post; views refers to ViewCount. There exists a post titled 'Integration of Weka and/or RapidMiner into Informatica PowerCenter/Developer' with a certain number of views. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-101",
+    "db_id": "thrombosis_prediction",
+    "question": "On July 15, 1991, a patient identified by the ID 4417978 underwent a series of laboratory tests to assess various health parameters. The results of these tests are as follows:\n\n- **AST Glutamic Oxaloacetic Transaminase (GOT)**: 23.0 U/L, within the normal range (N < 60).\n- **ALT Glutamic Pyruvic Transaminase (GPT)**: 14.0 U/L, within the normal range (N < 60).\n- **Lactate Dehydrogenase (LDH)**: 344.0 U/L, within the normal range (N < 500).\n- **Alkaline Phosphatase (ALP)**: 58.0 U/L, within the normal range (N < 300).\n- **Total Protein (TP)**: 6.7 g/dL, within the normal range (6.0 < N < 8.5).\n- **Uric Acid (UA)**: 3.6 mg/dL, below the normal range for males (N > 8.0) and females (N > 6.5).\n- **Urea Nitrogen (UN)**: 12.0 mg/dL, within the normal range (N < 30).\n- **Creatinine (CRE)**: 0.9 mg/dL, within the normal range (N < 1.5).\n- **Total Bilirubin (T-BIL)**: Not available.\n- **Total Cholesterol (T-CHO)**: 225.0 mg/dL, within the normal range (N < 250).\n- **Triglyceride (TG)**: 47.0 mg/dL, within the normal range (N < 200).\n- **Blood Glucose (GLU)**: Not available.\n- **White Blood Cell (WBC)**: 3.5 x10^3/µL, at the lower limit of the normal range (3.5 < N < 9.0).\n- **Red Blood Cell (RBC)**: 3.7 x10^6/µL, within the normal range (3.5 < N < 6.0).\n- **Hemoglobin (HGB)**: 11.4 g/dL, within the normal range (10 < N < 17).\n- **Hematocrit (HCT)**: 34.6%, within the normal range (29 < N < 52).\n- **Prothrombin Time (PT)**: Not available.\n- **Activated Partial Prothrombin Time (APTT)**: Not available.\n- **Fibrinogen (FG)**: 15.0 mg/dL, below the normal range (150 < N < 450).\n- **C-Reactive Protein (CRP)**: <0.3 mg/dL, within the normal range (N < 1.0).\n- **Complement 3 (C3)**: 53.0 mg/dL, above the normal range (N > 35).\n- **Complement 4 (C4)**: 15.0 mg/dL, within the normal range (N > 10).\n\nThe tests for anti-ribonuclear protein (RNP), anti-SM, anti-SSA, anti-SSB, anti-centromere (CENTROMEA), and anti-DNA antibodies were not available. Additionally, the tests for Ig A (IGA) and Ig M (IGM) were not conducted.\n\nOverall, the patient's laboratory results indicate that most parameters are within normal ranges, with a few exceptions such as uric acid and fibrinogen levels, which are below the normal range. Further clinical correlation and possibly additional testing may be required to fully understand the patient's health status. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "Laboratory"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-101_INI",
+    "db_id": "thrombosis_prediction",
+    "question": "On July 15, 1991, a patient identified by the ID 4417978 underwent a series of laboratory tests to assess various health parameters. The results of these tests are as follows:\n\n- **AST Glutamic Oxaloacetic Transaminase (GOT)**: 23.0 U/L, within the normal range (N < 60).\n- **ALT Glutamic Pyruvic Transaminase (GPT)**: 14.0 U/L, within the normal range (N < 60).\n- **Lactate Dehydrogenase (LDH)**: 344.0 U/L, within the normal range (N < 500).\n- **Alkaline Phosphatase (ALP)**: 58.0 U/L, within the normal range (N < 300).\n- **Total Protein (TP)**: 6.7 g/dL, within the normal range (6.0 < N < 8.5).\n- **Uric Acid (UA)**: 3.6 mg/dL, below the normal range for males (N > 8.0) and females (N > 6.5).\n- **Urea Nitrogen (UN)**: 12.0 mg/dL, within the normal range (N < 30).\n- **Creatinine (CRE)**: 0.9 mg/dL, within the normal range (N < 1.5).\n- **Total Bilirubin (T-BIL)**: Not available.\n- **Total Cholesterol (T-CHO)**: 225.0 mg/dL, within the normal range (N < 250).\n- **Triglyceride (TG)**: 47.0 mg/dL, within the normal range (N < 200).\n- **Blood Glucose (GLU)**: Not available.\n- **White Blood Cell (WBC)**: 3.5 x10^3/µL, at the lower limit of the normal range (3.5 < N < 9.0).\n- **Red Blood Cell (RBC)**: 3.7 x10^6/µL, within the normal range (3.5 < N < 6.0).\n- **Hemoglobin (HGB)**: 11.4 g/dL, within the normal range (10 < N < 17).\n- **Hematocrit (HCT)**: 34.6%, within the normal range (29 < N < 52).\n- **Prothrombin Time (PT)**: Not available.\n- **Activated Partial Prothrombin Time (APTT)**: Not available.\n- **Fibrinogen (FG)**: 15.0 mg/dL, below the normal range (150 < N < 450).\n- **C-Reactive Protein (CRP)**: <0.3 mg/dL, within the normal range (N < 1.0).\n- **Complement 3 (C3)**: 53.0 mg/dL, above the normal range (N > 35).\n- **Complement 4 (C4)**: 15.0 mg/dL, within the normal range (N > 10).\n\nThe tests for anti-ribonuclear protein (RNP), anti-SM, anti-SSA, anti-SSB, anti-centromere (CENTROMEA), and anti-DNA antibodies were not available. Additionally, the tests for Ig A (IGA) and Ig M (IGM) were not conducted.\n\nOverall, the patient's laboratory results indicate that most parameters are within normal ranges, with a few exceptions such as uric acid and fibrinogen levels, which are below the normal range. Further clinical correlation and possibly additional testing may be required to fully understand the patient's health status. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "Laboratory"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-102",
+    "db_id": "cookbook",
+    "question": "What is the recipe_id of the recipe with a vitamin A content of 10277.65?",
+    "answer": [
+      "598"
+    ],
+    "highlighted_table": [
+      "Nutrition"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-103",
+    "db_id": "cookbook",
+    "question": "What is the recipe_id of the recipe with a vitamin A content of 1991.08 and a carbohydrate percentage of 34.86?",
+    "answer": [
+      "1171"
+    ],
+    "highlighted_table": [
+      "Nutrition"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-104",
+    "db_id": "superhero",
+    "question": "superhero ID 38 refers to superhero. id = 38;. There exists a publisher name for the superhero ID 38. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "publisher",
+      "superhero"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-105",
+    "db_id": "food_inspection_2",
+    "question": "What are the inspection IDs of inspections that are follow-ups to inspections with IDs less than 411568.44?",
+    "answer": [
+      285246,
+      365368
+    ],
+    "highlighted_table": [
+      "inspection"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-106",
+    "db_id": "card_games",
+    "question": "release date is the date of card set being released; set \"Ola de frío\" refers to translation = 'Ola de frío'. There exists a release date for the set 'Ola de frío.' Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "sets",
+      "set_translations"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-107",
+    "db_id": "superhero",
+    "question": "weighed 169 kg refers to weight_kg = 169. There exists a superhero who weighed 169 kg and has a specific race. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "race",
+      "superhero"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-108",
+    "db_id": "public_review_platform",
+    "question": "What is the business_id of the business located in Scottsdale with a medium review count?",
+    "answer": [
+      "2555"
+    ],
+    "highlighted_table": [
+      "Business"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-109",
+    "db_id": "formula_1",
+    "question": "List the Id number of races held in 2009.",
+    "answer": [
+      "6",
+      "8",
+      "11"
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-110",
+    "db_id": "european_football_2",
+    "question": "What is the id of the player with a player_api_id of 410017 and the name Donervon Daniels?",
+    "answer": [
+      "2756"
+    ],
+    "highlighted_table": [
+      "Player"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-111",
+    "db_id": "formula_1",
+    "question": "In an exhilarating display of speed and precision, driver number 817 completed lap 29 of race 912 in an impressive 89,587 milliseconds. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "raceId": 912,
+      "driverId": 817,
+      "lap": 29,
+      "position": 11,
+      "time": "1:29.587",
+      "milliseconds": 89587
+    },
+    "highlighted_table": [
+      "lapTimes"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-112",
+    "db_id": "professional_basketball",
+    "question": "What is the id of the object with the first name Gene and a draft year of 1971?",
+    "answer": [
+      "624"
+    ],
+    "highlighted_table": [
+      "draft"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-113",
+    "db_id": "flight_2",
+    "question": "There exists a flight arriving at Airport 'APG'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-113_INI",
+    "db_id": "flight_2",
+    "question": "There exists a flight arriving at Airport 'APG'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-114",
+    "db_id": "superhero",
+    "question": "name of superheroes refers to refers to superhero_name; the power of death touch refers to power_name = 'Death Touch'. There exists a superhero with the power of death touch. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "hero_power",
+      "superpower",
+      "superhero"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-115",
+    "db_id": "books",
+    "question": "What is the history_id of the order with an order_id of 10441 and a status_id of 1?",
+    "answer": [
+      "6904"
+    ],
+    "highlighted_table": [
+      "order_history"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-116",
+    "db_id": "card_games",
+    "question": "What are the IDs of entities whose multiverseid is less than or equal to 107856.87?",
+    "answer": [
+      55035,
+      19965,
+      54199
+    ],
+    "highlighted_table": [
+      "foreign_data"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-117",
+    "db_id": "movies_4",
+    "question": "In the bustling city of Cineville, a secret society of film enthusiasts is on a quest to uncover the hidden gems of the box office. They seek the unique identifiers of movies that have generated a revenue greater than $504,318,732. What are the movie IDs of these blockbuster hits?",
+    "answer": [
+      82702,
+      671
+    ],
+    "highlighted_table": [
+      "movie"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-118",
+    "db_id": "movielens",
+    "question": "What is the movieid of the object with isEnglish set to true and a running time of 0?",
+    "answer": [
+      "1944457",
+      "2435692",
+      "1687191"
+    ],
+    "highlighted_table": [
+      "movies"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-119",
+    "db_id": "donor",
+    "question": "What is the projectid of the Document Camera for Interactive History Lessons?",
+    "answer": [
+      "e6b3104c2ca790567ad458d3b12086ba"
+    ],
+    "highlighted_table": [
+      "essays"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-120",
+    "db_id": "world_1",
+    "question": "There exists a continent that Anguilla is in. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "country"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-121",
+    "db_id": "formula_1",
+    "question": "In the thrilling race with raceId 585, the constructor with constructorId 25 showcased an impressive performance. Can you determine the constructorStandingsId for this constructor?",
+    "answer": [
+      "22757"
+    ],
+    "highlighted_table": [
+      "constructorStandings"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-122",
+    "db_id": "beer_factory",
+    "question": "What is the TransactionID for the object with a CreditCardNumber of 4716440350225921 and a CustomerID of 500828?",
+    "answer": [
+      "102481",
+      "105192"
+    ],
+    "highlighted_table": [
+      "transaction"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-123",
+    "db_id": "formula_1",
+    "question": "In the thrilling world of intergalactic racing, where only the bravest constructors compete, identify the constructorResultsId of those who participated in races with a raceId of 42 or less.",
+    "answer": [
+      3827,
+      60,
+      3950,
+      48,
+      57
+    ],
+    "highlighted_table": [
+      "constructorResults"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-123_INI",
+    "db_id": "formula_1",
+    "question": "In the thrilling world of intergalactic racing, where only the bravest constructors compete, identify the constructorResultsId of those who participated in races with a raceId of 42 or less.",
+    "answer": [
+      3827,
+      60,
+      3950,
+      48,
+      57
+    ],
+    "highlighted_table": [
+      "constructorResults"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-124",
+    "db_id": "works_cycles",
+    "question": "What are the BillOfMaterialsID numbers for components with a ComponentID less than 324?",
+    "answer": [
+      2000,
+      3219
+    ],
+    "highlighted_table": [
+      "BillOfMaterials"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-125",
+    "db_id": "retails",
+    "question": "What are the unique customer IDs of those whose account balance is less than or equal to $155.82?",
+    "answer": [
+      4473,
+      112602,
+      39673,
+      107024
+    ],
+    "highlighted_table": [
+      "customer"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-126",
+    "db_id": "card_games",
+    "question": "available outside of the United States refers to isForeignOnly = 1; has foil cards refers to isFoilOnly = 1; with Japanese writing on them refers to language = 'Japanese'. There exists a set that is not available outside of the United States and has foil cards with Japanese writing on them, and it has a specific set ID. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "sets",
+      "set_translations"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-127",
+    "db_id": "sales",
+    "question": "What are the SalesIDs of customers whose CustomerID is less than 262?",
+    "answer": [
+      5975772,
+      5628761
+    ],
+    "highlighted_table": [
+      "Sales"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-128",
+    "db_id": "formula_1",
+    "question": "What is the constructorStandingsId of the object with a raceId of 340?",
+    "answer": [
+      "24278",
+      "24268"
+    ],
+    "highlighted_table": [
+      "constructorStandings"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-129",
+    "db_id": "video_games",
+    "question": "What are the IDs of the records where the game publisher's ID is less than 105?",
+    "answer": [
+      5461,
+      12982,
+      9579
+    ],
+    "highlighted_table": [
+      "game_platform"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-130",
+    "db_id": "superhero",
+    "question": "blue-haired refers to colour. colour = 'blue' WHERE hair_colour_id = colour. id; male refers to gender = 'male';. There exists a blue-haired male superhero with a specific race. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "race",
+      "colour",
+      "superhero",
+      "gender"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-131",
+    "db_id": "movie_3",
+    "question": "In the bustling warehouse, a diligent worker is tasked with identifying the rental IDs of items with an inventory ID of 291 or less. What are the rental IDs of these items?",
+    "answer": [
+      9322,
+      2486,
+      2420,
+      3638
+    ],
+    "highlighted_table": [
+      "rental"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-132",
+    "db_id": "movies_4",
+    "question": "In a hidden vault of cinematic treasures, only the films with a vote average of 7.56 or higher are deemed worthy. What are the movie IDs of these exceptional films?",
+    "answer": [
+      82702,
+      453
+    ],
+    "highlighted_table": [
+      "movie"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-133",
+    "db_id": "superhero",
+    "question": "There exists an attribute value of the superhero named Aquababy. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "superhero",
+      "hero_attribute"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-134",
+    "db_id": "card_games",
+    "question": "There exists a set with a release date of 07/13/2007. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "sets",
+      "set_translations"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-134_INI",
+    "db_id": "card_games",
+    "question": "There exists a set with a release date of 07/13/2007. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "sets",
+      "set_translations"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-135",
+    "db_id": "software_company",
+    "question": "What are the EVENTIDs of events where the REFID is less than or equal to 2482?",
+    "answer": [
+      14230,
+      20429
+    ],
+    "highlighted_table": [
+      "Sales"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-136",
+    "db_id": "movie_3",
+    "question": "What is the inventory ID of the object with a film ID of 556?",
+    "answer": [
+      "2532",
+      "2535"
+    ],
+    "highlighted_table": [
+      "inventory"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-137",
+    "db_id": "beer_factory",
+    "question": "In the bustling marketplace, a savvy shopper is on the hunt for the best deals. What are the TransactionIDs of the root beer purchases where the PurchasePrice is less than $2.9?",
+    "answer": [
+      101244,
+      102576
+    ],
+    "highlighted_table": [
+      "transaction"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-138",
+    "db_id": "codebase_community",
+    "question": "adults refer to users where Age BETWEEN 19 and 65;. Please list the display names of users who are adults.",
+    "answer": [
+      "Evan Kroske",
+      "TimS",
+      "Noah Spurrier",
+      "Gregory Crosswhite",
+      "Mark Eichenlaub",
+      "Gorka"
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-139",
+    "db_id": "superhero",
+    "question": "superpower refers to hero_power. There exists a superpower associated with hero ID 56. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "hero_power",
+      "superpower"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-139_INI",
+    "db_id": "superhero",
+    "question": "superpower refers to hero_power. There exists a superpower associated with hero ID 56. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "hero_power",
+      "superpower"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-140",
+    "db_id": "movie_3",
+    "question": "What is the film_id of the film with special features that include Trailers?",
+    "answer": [
+      "669",
+      "651",
+      "364",
+      "537"
+    ],
+    "highlighted_table": [
+      "film"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-141",
+    "db_id": "works_cycles",
+    "question": "What are the TransactionIDs of records where the ReferenceOrderID is less than 19666?",
+    "answer": [
+      212621,
+      127051,
+      154815,
+      141301,
+      210453
+    ],
+    "highlighted_table": [
+      "TransactionHistory"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-142",
+    "db_id": "flight_2",
+    "question": "There exists a flight landing at APG. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "flights"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "Spider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-143",
+    "db_id": "menu",
+    "question": "What is the id of the menu item with a price of 0.5 and an updated_at timestamp of 2013-02-26 20:36:10 UTC?",
+    "answer": [
+      "1235340"
+    ],
+    "highlighted_table": [
+      "MenuItem"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-144",
+    "db_id": "codebase_community",
+    "question": "adults refer to users where Age BETWEEN 19 and 65;. Please list the display names of users who are adults.",
+    "answer": [
+      "Evan Kroske",
+      "TimS",
+      "Noah Spurrier",
+      "Gregory Crosswhite",
+      "Mark Eichenlaub",
+      "Gorka"
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-145",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost greater than 5 and are available in both 'mtgo' and 'paper' formats?",
+    "answer": [
+      "Chandra, Flame's Fury"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-146",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and are available in both 'mtgo' and 'paper' formats, while being printed in sets that include 'C15' or 'SOK'?",
+    "answer": [
+      "Wall of Blossoms",
+      "Kuro's Taken"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-147",
+    "db_id": "financial",
+    "question": "Which districts from 'north Bohemia' have a population over 120,000 and a value of A10 greater than 9000?",
+    "answer": [
+      "Teplice",
+      "Usti nad Labem"
+    ],
+    "highlighted_table": [
+      "district"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-148",
+    "db_id": "california_schools",
+    "question": "List the names of schools that are charter schools and have a free meal count (K-12) greater than 40.",
+    "answer": [
+      "Pacific Community Charter",
+      "Nevada City Charter"
+    ],
+    "highlighted_table": [
+      "frpm"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-149",
+    "db_id": "toxicology",
+    "question": "Which molecule IDs contain atoms with the element 'br' or 'na'?",
+    "answer": [
+      "TR210",
+      "TR076",
+      "TR101"
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-150",
+    "db_id": "toxicology",
+    "question": "Which bond_id(s) have a bond_type of '=' and belong to molecule_ids that start with 'TR4'?",
+    "answer": [
+      "TR405_10_13",
+      "TR446_10_11",
+      "TR444_12_13",
+      "TR464_3_4"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-150_INI",
+    "db_id": "toxicology",
+    "question": "Which bond_id(s) have a bond_type of '=' and belong to molecule_ids that start with 'TR4'?",
+    "answer": [
+      "TR405_10_13",
+      "TR446_10_11",
+      "TR444_12_13",
+      "TR464_3_4"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-151",
+    "db_id": "toxicology",
+    "question": "List the bond_ids where the bond_type is '=' and the molecule_id starts with 'TR4'.",
+    "answer": [
+      "TR405_10_13",
+      "TR444_12_13",
+      "TR446_10_11",
+      "TR464_3_4",
+      "TR409_8_9"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-152",
+    "db_id": "california_schools",
+    "question": "Which schools located in counties with names starting with 'S' have a 'Charter' status of 1?",
+    "answer": [
+      "Woodland Star Charter"
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-153",
+    "db_id": "toxicology",
+    "question": "List the bond_id of bonds with bond_type '=' and whose molecule_id starts with 'TR4'.",
+    "answer": [
+      "TR405_10_13",
+      "TR444_12_13",
+      "TR446_10_11",
+      "TR464_3_4",
+      "TR409_8_9"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-153_INI",
+    "db_id": "toxicology",
+    "question": "List the bond_id of bonds with bond_type '=' and whose molecule_id starts with 'TR4'.",
+    "answer": [
+      "TR405_10_13",
+      "TR444_12_13",
+      "TR446_10_11",
+      "TR464_3_4",
+      "TR409_8_9"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-154",
+    "db_id": "california_schools",
+    "question": "Which active schools in Los Angeles County serve grades K-5 and have a website listed?",
+    "answer": [
+      "Juniper Elementary",
+      "Collegewood Elementary"
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-155",
+    "db_id": "toxicology",
+    "question": "Which bond_ids have the bond_type '=' and belong to molecules with molecule_id starting with 'TR4'?",
+    "answer": [
+      "TR405_10_13",
+      "TR444_12_13",
+      "TR446_10_11"
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-156",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and are associated with the color 'Black' or have the keyword 'Defender'?",
+    "answer": [
+      "Kuro's Taken",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-157",
+    "db_id": "card_games",
+    "question": "Which cards with a converted mana cost of 2 have the keyword 'Defender' and are available in both MTGO and paper formats?",
+    "answer": [
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-157_INI",
+    "db_id": "card_games",
+    "question": "Which cards with a converted mana cost of 2 have the keyword 'Defender' and are available in both MTGO and paper formats?",
+    "answer": [
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-158",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and belong to the set 'SOK' or 'PC2'?",
+    "answer": [
+      "Kuro's Taken",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-159",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost greater than 4 and are printed in the set 'M20' or 'PC2'?",
+    "answer": [
+      "Chandra, Flame's Fury",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-160",
+    "db_id": "card_games",
+    "question": "Which cards with a converted mana cost greater than 5 are mythic rarity and have the color identity 'R'?",
+    "answer": [
+      "Chandra, Flame's Fury"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-161",
+    "db_id": "card_games",
+    "question": "Which languages have translations for the set code 'DD1' and what are the corresponding translations?",
+    "answer": [
+      "Russian: Elves vs. Goblins",
+      "Chinese Traditional: Elves vs. Goblins"
+    ],
+    "highlighted_table": [
+      "set_translations"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-161_INI",
+    "db_id": "card_games",
+    "question": "Which languages have translations for the set code 'DD1' and what are the corresponding translations?",
+    "answer": [
+      "Russian: Elves vs. Goblins",
+      "Chinese Traditional: Elves vs. Goblins"
+    ],
+    "highlighted_table": [
+      "set_translations"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-162",
+    "db_id": "california_schools",
+    "question": "Which schools located in Los Angeles County are classified as Elementary Schools (Public) and have a traditional education type?",
+    "answer": [
+      "Sundown Elementary",
+      "Collegewood Elementary"
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-163",
+    "db_id": "card_games",
+    "question": "List the names of cards that have both 'mtgo' and 'paper' in their availability and have a converted mana cost of 2.",
+    "answer": [
+      "Kuro's Taken",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-164",
+    "db_id": "card_games",
+    "question": "Which cards with a converted mana cost greater than 5 are available on both MTGO and paper platforms?",
+    "answer": [
+      "Chandra, Flame's Fury"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-165",
+    "db_id": "card_games",
+    "question": "Which cards with a converted mana cost greater than 5 are associated with the 'Legendary' supertype and have a rarity of 'mythic'?",
+    "answer": [
+      "Chandra, Flame's Fury"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-166",
+    "db_id": "card_games",
+    "question": "Which cards with converted mana cost less than 3 have the keyword 'Defender' and are printed in more than 10 sets?",
+    "answer": [
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-167",
+    "db_id": "california_schools",
+    "question": "Which schools located in counties with names starting with the letter 'S' have a grade span including Kindergarten?",
+    "answer": [
+      "Lucas Elementary",
+      "Juniper Elementary",
+      "Woodland Star Charter"
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-168",
+    "db_id": "card_games",
+    "question": "Which cards have both 'R' and 'U' in their colorIdentity and are available in paper format?",
+    "answer": [
+      "Nerf War"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-169",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and belong to a set that includes cards with the type 'Creature'?",
+    "answer": [
+      "Kuro's Taken",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-170",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and belong to the color identity 'G' or 'B'?",
+    "answer": [
+      "Wall of Blossoms",
+      "Kuro's Taken"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-171",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost of 2 and are printed in the set 'SOK'?",
+    "answer": [
+      "Kuro's Taken"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-172",
+    "db_id": "card_games",
+    "question": "List the names of cards with a converted mana cost of 2 that are available in both MTGO and paper formats.",
+    "answer": [
+      "Kuro's Taken",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-173",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost less than 3 and are associated with the color 'R' or 'G'?",
+    "answer": [
+      "Kuro's Taken",
+      "Goblin Lore",
+      "Wall of Blossoms"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-174",
+    "db_id": "card_games",
+    "question": "Which cards have a converted mana cost greater than 5 and are available in 'paper' format, with 'mythic' rarity?",
+    "answer": [
+      "Nerf War",
+      "Chandra, Flame's Fury"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-175",
+    "db_id": "shakespeare",
+    "question": "What is the id of the fortification described in the paragraph with the text \"This fortification, gentlemen, shall we see't?\" and a chapter_id of 19250?",
+    "answer": [
+      "654962"
+    ],
+    "highlighted_table": [
+      "paragraphs"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-176",
+    "db_id": "video_games",
+    "question": "What is the id of the object with a game_publisher_id of 9732 and a platform_id of 17?",
+    "answer": [
+      "6226"
+    ],
+    "highlighted_table": [
+      "game_platform"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-177",
+    "db_id": "video_games",
+    "question": "In the vast and dynamic world of video games, each title carries a unique identifier that distinguishes it from the rest. One such game, with the id 1591, has captured the attention of many enthusiasts. This game, published by a company identified by the publisher id 464, has garnered a following due to the publisher's reputation for delivering high-quality and engaging content.\n\nThe publisher, known for its consistent track record, has a unique identifier of 3286. This identifier is not just a number; it represents the trust and admiration the gaming community has for the publisher. Fans of the publisher often find themselves drawn to other games released by the same company, knowing that the quality and enjoyment they experienced in one game will likely be present in another.\n\nAs the gaming industry continues to evolve, the relationship between game id 1591 and its publisher remains a testament to the importance of trust and consistency in building a loyal fanbase. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "id": 3286,
+      "game_id": 1591,
+      "publisher_id": 464
+    },
+    "highlighted_table": [
+      "game_publisher"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-178",
+    "db_id": "cookbook",
+    "question": "Introducing the Sicilian Deep Dish Pizza, a delightful creation brought to you by The Florida Tomato Committee. This recipe, identified uniquely by the recipe ID 711, promises a rich and flavorful experience. \n\nTo prepare this dish, you will need approximately 30 minutes of preparation time. The directions are straightforward: Preheat your oven to 350 degrees Fahrenheit. Use tomatoes generously to enhance the flavor profile of this deep dish pizza. \n\nAlthough the introduction and subtitle for this recipe are not provided, the detailed directions ensure that you can recreate this delicious pizza with ease. The recipe does not specify the yield unit, allowing you to adjust the quantity based on your needs. \n\nOnce the pizza is prepared and cooked, it requires no additional standing time, making it a quick and convenient option for any meal. Enjoy the authentic taste of Sicilian Deep Dish Pizza, a testament to the quality and expertise of The Florida Tomato Committee. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": {
+      "recipe_id": 711,
+      "title": "Sicilian Deep Dish Pizza",
+      "subtitle": NaN,
+      "servings": 6.0,
+      "yield_unit": NaN,
+      "prep_min": 30.0,
+      "cook_min": 35.0,
+      "stnd_min": 0.0,
+      "source": "The Florida Tomato Committee",
+      "intro": NaN,
+      "directions": "Preheat oven to 350 degrees F. Use tomatoes held at room temperature until fully ripe. Core tomatoes; cut in 1/2 inch thick slices; set aside. Grease a 15-x-10-x-1 inch jelly roll pan; set aside. In a medium bowl combine buttermilk baking mix with water until smooth; form into a ball. On a board sprinkled with additional baking mix knead dough until smooth, about 20 times. Evenly pat dough over bottom and sides of prepared pan; scatter bread crumbs evenly over dough. Sprinkle with 1 cup mozzarella, oregano, black pepper, garlic powder, sweet green pepper and salami. Arrange reserved tomato slices on top; sprinkle with remaining 1 cup mozzarella; cover tightly with foil. Bake until dough is fully baked about 25 minutes; uncover. Bake until cheese melts and tomato slices are tender, 5 to 10 minutes longer.\n\nNote: 3 tomatoes equals 1 1/2 pounds."
+    },
+    "highlighted_table": [
+      "Recipe"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-179",
+    "db_id": "talkingdata",
+    "question": "In a bustling city where technology reigns supreme, a secret society is interested in tracking the devices used by experienced individuals. What are the device IDs of users whose age is at least 44.71 years?",
+    "answer": [
+      -103884814478220103,
+      -8647958547458784271,
+      6941636866813003346,
+      -5948036752238710750,
+      -6853709245806733511
+    ],
+    "highlighted_table": [
+      "gender_age"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-180",
+    "db_id": "codebase_community",
+    "question": "What are the Ids of users whose Age is less than 30.78?",
+    "answer": [
+      16084,
+      5577,
+      2665
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-181",
+    "db_id": "shakespeare",
+    "question": "What are the ids of paragraphs with a ParagraphNum less than 153?",
+    "answer": [
+      637040
+    ],
+    "highlighted_table": [
+      "paragraphs"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-182",
+    "db_id": "codebase_community",
+    "question": "\"bayesian\" is the TagName; excerpt from refers to ExcerptPostId. There exists a post from which the tag 'bayesian' is excerpted, and the body of the post is provided. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "tags"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-183",
+    "db_id": "codebase_community",
+    "question": "one comment refers to CommentCount = '1'. There exists only one comment text of the post with parent id 107829. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "comments"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-184",
+    "db_id": "codebase_community",
+    "question": "user no. 23853 refers to UserId = '23853'; at 9:08:18 on 2013/7/12 refers to CreationDate = '2013-07-12 09:08:18.0'; not well-finished refers to ClosedDate IS NULL and vice versa. There exists a post that User No.23853 commented on at 9:08:18 on 2013/7/12 that was well-finished. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "comments"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-185",
+    "db_id": "codebase_community",
+    "question": "vote no. 381800 refers to Id = '6347'. There exists a user who made the vote No.6347 and has a display name. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "votes",
+      "users"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-185_INI",
+    "db_id": "codebase_community",
+    "question": "vote no. 381800 refers to Id = '6347'. There exists a user who made the vote No.6347 and has a display name. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "votes",
+      "users"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-186",
+    "db_id": "codebase_community",
+    "question": "\"Why square the difference instead of taking the absolute value in standard deviation?\" is the Title of post;. There exist comments left by users who edited the post titled 'Why square the difference instead of taking the absolute value in standard deviation?' Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posthistory",
+      "posts"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-187",
+    "db_id": "codebase_community",
+    "question": "name of users refers to DisplayName; the Organizer Badges refer to badges where Name = 'Organizer';. There exists a user who obtained the Organizer Badge. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "users",
+      "badges"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-187_INI",
+    "db_id": "codebase_community",
+    "question": "name of users refers to DisplayName; the Organizer Badges refer to badges where Name = 'Organizer';. There exists a user who obtained the Organizer Badge. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "users",
+      "badges"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-188",
+    "db_id": "codebase_community",
+    "question": "Title = 'What are principal component scores?';. There exist related posts with titles and link type IDs for the post 'What are principal component scores?'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "postlinks"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-189",
+    "db_id": "codebase_community",
+    "question": "There exists a score and a link type ID for post ID 395. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "postlinks"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-190",
+    "db_id": "codebase_community",
+    "question": "There exists a badge that the user whose display name is 'Pierre' obtained. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "users",
+      "badges"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-191",
+    "db_id": "codebase_community",
+    "question": "There exists a post with the title 'What is the best introductory Bayesian statistics textbook?' that has post history counts and a last edit date. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posthistory",
+      "posts"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-192",
+    "db_id": "codebase_community",
+    "question": "There exists a related post title of 'How to tell if something happened in a data set which monitors a value over time'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "postlinks"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-192_INI",
+    "db_id": "codebase_community",
+    "question": "There exists a related post title of 'How to tell if something happened in a data set which monitors a value over time'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "posts",
+      "postlinks"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-193",
+    "db_id": "student_club",
+    "question": "zip codes that have post office boxes refers to type = 'PO Box'. There exist zip codes that have post office boxes in the country of San Juan Municipio whose state is Puerto Rico. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "zip_code"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-194",
+    "db_id": "codebase_community",
+    "question": "\"http://stackoverflow. com\" is the WebsiteUrl; user refers to DisplayName. There exists a user with the website URL listed at 'http://stackoverflow. com'. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-195",
+    "db_id": "card_games",
+    "question": "available in paper refers to availability = 'paper'; available in mtgo refers to availability = 'mtgo; frameVersion = 2003;borderColor = 'black'\n. What is the mana cost of cards with a normal layout, a 2003 frame version, with a black border color, and available in paper and mtgo?",
+    "answer": [
+      "{1}{B}",
+      "{1}{G}"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-195_INI",
+    "db_id": "card_games",
+    "question": "available in paper refers to availability = 'paper'; available in mtgo refers to availability = 'mtgo; frameVersion = 2003;borderColor = 'black'\n. What is the mana cost of cards with a normal layout, a 2003 frame version, with a black border color, and available in paper and mtgo?",
+    "answer": [
+      "{1}{B}",
+      "{1}{G}"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_INI"
+  },
+  {
+    "question_id": "Single-196",
+    "db_id": "codebase_community",
+    "question": "score of 17 refers to Score = 17; contents of comments refers to Text. There exist comments with a score of 17. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "comments"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-197",
+    "db_id": "student_club",
+    "question": "zip codes that have post office boxes refers to type = 'PO Box'. There exist zip codes that have post office boxes in the country of San Juan Municipio whose state is Puerto Rico. Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict; if it exists, output 'Supported'; otherwise, output 'Unsupported'",
+    "answer": [
+      "Unsupported"
+    ],
+    "highlighted_table": [
+      "zip_code"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-198",
+    "db_id": "toxicology",
+    "question": "TR004 is the molecule id; element = 'cl' means Chlorine; element = 'c' means Carbon; element = 'h' means Hydrogen; element = 'o' means Oxygen, element = 's' means Sulfur; element = 'n' means Nitrogen, element = 'p' means Phosphorus, element = 'na' means Sodium, element = 'br' means Bromine, element = 'f' means Fluorine; element = 'i' means Iodine; element = 'sn' means Tin; element = 'pb' means Lead; element = 'te' means Tellurium; element = 'ca' means Calcium. List the elements of the toxicology of the molecule \"TR004\".",
+    "answer": [
+      "h"
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-199",
+    "db_id": "student_club",
+    "question": "What is the phone number of Carlo Jacobs?",
+    "answer": [
+      "928-555-2577"
+    ],
+    "highlighted_table": [
+      "member"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-200",
+    "db_id": "card_games",
+    "question": "List the edhrecRank for cards with frame version 2015.",
+    "answer": [
+      "NaN",
+      "NaN",
+      "8599.0"
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-201",
+    "db_id": "wta_1_NLQ_others",
+    "question": "For each match, give me the highest loser rank.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-202",
+    "db_id": "wta_1_NLQ_others",
+    "question": "What is the highest loser rank among all matches?",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-203",
+    "db_id": "wta_1_NLQ_others",
+    "question": "In all the matches played, find the highest loser rank.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-204",
+    "db_id": "wta_1_NLQ_others",
+    "question": "Find the maximum loser ranks from the given sets.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-205",
+    "db_id": "wta_1_1_DB_schema_synonym",
+    "question": "What is the best rank of losers across all matches?",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-206",
+    "db_id": "wta_1_3_DB_schema_synonym",
+    "question": "Find the highest rank of losers in all matches.",
+    "answer": [
+      "None"
+    ],
+    "highlighted_table": [
+      "matches"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "DrSpider/all_database_csv_single"
+  },
+  {
+    "question_id": "Single-207",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "What are the ids of paragraphs in the document titled 'Welcome to NY'?",
+    "answer": [
+      "16615",
+      "608931827"
+    ],
+    "highlighted_table": [
+      "paragraphs",
+      "documents"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-208",
+    "db_id": "tvshow",
+    "question": "What is the TV Channel that shows the cartoon 'The Rise of the Blue Beetle!'?",
+    "answer": [
+      "Sky Radio"
+    ],
+    "highlighted_table": [
+      "tv_channel",
+      "cartoon"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-209",
+    "db_id": "tvshow",
+    "question": "What is the series name of the TV Channel that shows the cartoon 'The Rise of the Blue Beetle'?",
+    "answer": [
+      "Sky Radio"
+    ],
+    "highlighted_table": [
+      "tv_channel",
+      "cartoon"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-210",
+    "db_id": "tvshow",
+    "question": "List the title of all Cartoons showed on TV Channel with series name 'Sky Radio'.",
+    "answer": [
+      "Return of the Fearsome Fangs!",
+      "The Rise of the Blue Beetle!"
+    ],
+    "highlighted_table": [
+      "tv_channel",
+      "cartoon"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-211",
+    "db_id": "tvshow",
+    "question": "What is the title of all the cartoons that are on the TV Channel with the series name 'Sky Radio'?",
+    "answer": [
+      "Return of the Fearsome Fangs!",
+      "The Rise of the Blue Beetle!"
+    ],
+    "highlighted_table": [
+      "tv_channel",
+      "cartoon"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-211_INI",
+    "db_id": "tvshow",
+    "question": "What is the title of all the cartoons that are on the TV Channel with the series name 'Sky Radio'?",
+    "answer": [
+      "Return of the Fearsome Fangs!",
+      "The Rise of the Blue Beetle!"
+    ],
+    "highlighted_table": [
+      "tv_channel",
+      "cartoon"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-212",
+    "db_id": "tvshow",
+    "question": "What is the TV Channel of TV series with Episode 'A Love of a Lifetime'?",
+    "answer": [
+      "Sky Radio"
+    ],
+    "highlighted_table": [
+      "tv_series",
+      "tv_channel"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-212_INI",
+    "db_id": "tvshow",
+    "question": "What is the TV Channel of TV series with Episode 'A Love of a Lifetime'?",
+    "answer": [
+      "Sky Radio"
+    ],
+    "highlighted_table": [
+      "tv_series",
+      "tv_channel"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-213",
+    "db_id": "tvshow",
+    "question": "What is the name of the series that has the episode 'A Love of a Lifetime'?",
+    "answer": [
+      "Sky Radio"
+    ],
+    "highlighted_table": [
+      "tv_series",
+      "tv_channel"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-214",
+    "db_id": "tvshow",
+    "question": "List the Episode of TV series showed on TV Channel with series name 'Sky Radio'.",
+    "answer": [
+      "A Love of a Lifetime",
+      "Keepers"
+    ],
+    "highlighted_table": [
+      "tv_series",
+      "tv_channel"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-215",
+    "db_id": "real_estate_properties",
+    "question": "What is the feature type name of AirCon?",
+    "answer": [
+      "Amenity, eg Pool."
+    ],
+    "highlighted_table": [
+      "ref_feature_types",
+      "other_available_features"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-216",
+    "db_id": "tvshow",
+    "question": "What is the episode for the TV series named 'Sky Radio'?",
+    "answer": [
+      "A Love of a Lifetime",
+      "Keepers"
+    ],
+    "highlighted_table": [
+      "tv_series",
+      "tv_channel"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-217",
+    "db_id": "voter_1",
+    "question": "What are the create dates of the votes that were for the contestant named 'Tabatha Gehling'?",
+    "answer": [
+      "2018-03-09 19:03:21"
+    ],
+    "highlighted_table": [
+      "votes",
+      "contestants"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-217_INI",
+    "db_id": "voter_1",
+    "question": "What are the create dates of the votes that were for the contestant named 'Tabatha Gehling'?",
+    "answer": [
+      "2018-03-09 19:03:21"
+    ],
+    "highlighted_table": [
+      "votes",
+      "contestants"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-218",
+    "db_id": "dog_kennels",
+    "question": "What is the date of each treatment?",
+    "answer": [
+      "2018-03-16 10:27:36",
+      "2018-03-11 04:23:15",
+      "2018-03-08 05:26:23",
+      "2018-03-23 13:52:10"
+    ],
+    "highlighted_table": [
+      "treatments",
+      "professionals"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-218_INI",
+    "db_id": "dog_kennels",
+    "question": "What is the date of each treatment?",
+    "answer": [
+      "2018-03-16 10:27:36",
+      "2018-03-11 04:23:15",
+      "2018-03-08 05:26:23",
+      "2018-03-23 13:52:10"
+    ],
+    "highlighted_table": [
+      "treatments",
+      "professionals"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-219",
+    "db_id": "dog_kennels",
+    "question": "List each owner's first name.",
+    "answer": [
+      "Orlando",
+      "Rachelle",
+      "Rachelle",
+      "Kade",
+      "Johann",
+      "Rolando"
+    ],
+    "highlighted_table": [
+      "dogs",
+      "owners"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-219_INI",
+    "db_id": "dog_kennels",
+    "question": "List each owner's first name.",
+    "answer": [
+      "Orlando",
+      "Rachelle",
+      "Rachelle",
+      "Kade",
+      "Johann",
+      "Rolando"
+    ],
+    "highlighted_table": [
+      "dogs",
+      "owners"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "Spider/all_database_csv_multi_INI"
+  },
+  {
+    "question_id": "Single-220",
+    "db_id": "dog_kennels",
+    "question": "List the cost of each treatment.",
+    "answer": [
+      "428",
+      "313",
+      "429",
+      "668"
+    ],
+    "highlighted_table": [
+      "treatment_types",
+      "treatments"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-221",
+    "db_id": "pets_1",
+    "question": "What is the last name of the student who has a cat that is 3 years old?",
+    "answer": [
+      "Smith"
+    ],
+    "highlighted_table": [
+      "pets",
+      "student",
+      "has_pet"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-222",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "Show the document names using templates with template type code BK.",
+    "answer": [
+      "How to read a book",
+      "Palm reading",
+      "About Korea",
+      "Data base",
+      "Robbin CV"
+    ],
+    "highlighted_table": [
+      "documents",
+      "templates"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-223",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "What are the names of documents that use templates with the code BK?",
+    "answer": [
+      "How to read a book",
+      "Palm reading",
+      "About Korea",
+      "Data base",
+      "Robbin CV"
+    ],
+    "highlighted_table": [
+      "documents",
+      "templates"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-224",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "What are the template ids with template type description 'Presentation'?",
+    "answer": [
+      "6",
+      "7",
+      "10"
+    ],
+    "highlighted_table": [
+      "ref_template_types",
+      "templates"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-225",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "Return the template ids with the description 'Presentation'.",
+    "answer": [
+      "6",
+      "7",
+      "10"
+    ],
+    "highlighted_table": [
+      "ref_template_types",
+      "templates"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  },
+  {
+    "question_id": "Single-226",
+    "db_id": "cre_Doc_Template_Mgt",
+    "question": "Show all paragraph ids for the document with name 'Welcome to NY'.",
+    "answer": [
+      "16615",
+      "608931827"
+    ],
+    "highlighted_table": [
+      "paragraphs",
+      "documents"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "Spider/all_database_csv_multi"
+  }
+]

@@ -1,0 +1,47 @@
+point_id,Description,category,code,fine,point_level
+1.00×10^+00,"Source sound condition, no spoilage, foods properly labeled, shellfish tags in place",Food Protection,7-38-005 (B) (B-2),five hundred,Critical
+2.00×10^+00,Facilities to maintain proper temperature,Food Protection,7-38-005 (B) (B-2),five hundred,Critical
+3.00×10^+00,"Potentially hazardous food meets temperature requirement during storage, preparation display and service",Food Protection,7-38-005 (A),five hundred,Critical
+4.00×10^+00,"Source of cross contamination controlled i.e. cutting boards, food handlers, utensils, etc",Food Protection,7-38-005 (A),five hundred,Critical
+5.00×10^+00,"Personnel with infections restricted: no open sores, wounds, etc",Food Protection,7-38-010 (A) (B),five hundred,Critical
+6.00×10^+00,"Hands washed and cleaned, good hygienic practices; bare hand contact with ready to eat food minimized",Food Protection,7-38-010 (A) (B),five hundred,Critical
+7.00×10^+00,Wash and rinse water: clean and proper temperature,Food Equipment and Utensil Sanitation,7-38-030,five hundred,Critical
+8.00×10^+00,"Sanitizing rinse for equipment and utensils: clean, proper temperature, concentration, exposure time",Food Equipment and Utensil Sanitation,7-38-031,five hundred,Critical
+9.00×10^+00,"Water source: safe, hot & cold under city pressure",Wash and Waste Water Disposal,7-38-030,five hundred,Critical
+1.00×10^+01,"Sewage and waste water disposal, no back siphonage, cross connection and/or back flow",Wash and Waste Water Disposal,7-38-031,five hundred,Critical
+1.10×10^+01,"Adequate number, convenient, accessible, designed, and maintained",Toilet and Hand Washing Facilities for Staff,7-38-030,five hundred,Critical
+1.20×10^+01,"Hand washing facilities: with soap and sanitary hand drying devices, convenient and accessible to food prep area",Toilet and Hand Washing Facilities for Staff,7-38-031,five hundred,Critical
+1.30×10^+01,"No evidence of rodent or insect infestation, no birds, turtles or other animals",Compliance Insect and Rodent Control,7-38-020,five hundred,Critical
+1.40×10^+01,Previous serious violation corrected,Compliance,7-42-090,five hundred,Critical
+1.50×10^+01,Unwrapped and potentially hazardous food not re-served,Food Protection,7-38-005 (A),two hundred and fifty,Serious 
+1.60×10^+01,"Food protected during storage, preparation, display, service and transportation",Food Protection,7-38-005 (A),two hundred and fifty,Serious 
+1.70×10^+01,Potentially hazardous food properly thawed,Food Protection,7-38-005 (A),two hundred and fifty,Serious 
+1.80×10^+01,"No evidence of rodent or insect outer openings protected/rodent proofed, a written log shall be maintained available to the inspectors",Insect and Rodent Control,Garbage 7-38-020,two hundred and fifty,Serious 
+1.90×10^+01,"Outside garbage waste grease and storage area; clean, rodent proof, all containers covered",Insect and Rodent Control,Garbage 7-38-021,two hundred and fifty,Serious 
+2.00×10^+01,"Inside containers or receptacles: adequate number, properly covered and insect/rodent proof",Insect and Rodent Control,Garbage 7-38-022,two hundred and fifty,Serious 
+2.10×10^+01,* Certified Food Manager on site when potentially hazardous foods are prepared and served,Personnel,7-38-012,two hundred and fifty,Serious 
+2.20×10^+01,"Dish machines: provided with accurate thermometers, chemical test kits and suitable gauge cock ",Food Equipment and Utensil,7-38-030,two hundred and fifty,Serious 
+2.30×10^+01,"Dishes and utensils flushed, scraped, soaked ",Food Equipment and Utensil,7-38-031,two hundred and fifty,Serious 
+2.40×10^+01,"Dish washing facilities: properly designed, constructed, maintained, installed, located and operated ",Food Equipment and Utensil,"7-38-030, 005 (A)",two hundred and fifty,Serious 
+2.50×10^+01,"Toxic items properly stored, labeled and used ",Toxic Items,"7-38-005 (A), 7-38-030",two hundred and fifty,Serious 
+2.60×10^+01,"Adequate number, convenient, accessible, properly designed and installed ",Toilet / Hand Washing Facilities For Customers,7-38-030,two hundred and fifty,Serious 
+2.70×10^+01,"Toilet rooms enclosed clean, provided with hand cleanser, sanitary hand drying devices and proper waste receptacles ",Toilet / Hand Washing Facilities For Customers,7-38-031,two hundred and fifty,Serious 
+2.80×10^+01,Inspection report summary displayed and visible to all customers ,Display of Inspection Report Summary,7-42-010 (B),two hundred and fifty,Serious 
+2.90×10^+01,Previous minor violation(s) Corrected,Compliance,7-42-090 ,two hundred and fifty,Serious 
+3.00×10^+01,"Food in original container, properly labeled: customer advisory posted as needed ",Food Protection,7-38-005 (A),one hundred,Minor   
+3.10×10^+01,Clean multi-use utensils and single service articles properly stored: no reuse of single service articles ,Food Protection,7-38-005 (A),one hundred,Minor   
+3.20×10^+01,"Food and non-food contact surfaces properly designed, constructed and maintained ",Food Protection,7-38-005 (A),one hundred,Minor   
+3.30×10^+01,"Food and non-food contact equipment utensils clean, free of abrasive detergents ",Food Protection,7-38-005 (A),one hundred,Minor   
+3.40×10^+01,"Floors: constructed per code, cleaned, good repair, covering installed, dust-less cleaning methods used ",Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+3.50×10^+01,"Walls, ceilings, attached equipment constructed per code: good repair, surfaces clean and dust-less cleaning methods ",Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+3.60×10^+01,"Lighting: required minimum foot-candles of light provided, fixtures shielded  ",Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+3.70×10^+01,Toilet room doors self closing: dressing rooms with lockers provided: complete separation from living/sleeping quarters ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+3.80×10^+01,Ventilation: rooms and equipment vented as required: plumbing: installed and maintained ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+3.90×10^+01,Linen: clean and soiled properly stored ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.00×10^+01,Refrigeration and metal stem thermometers provided and conspicuous ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.10×10^+01,"Premises maintained free of litter, unnecessary articles, cleaning equipment properly stored ",Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.20×10^+01,Appropriate method of handling of food (ice) hair restraints and clean apparel worn ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.30×10^+01,"Food (ice) dispensing utensils, wash cloths properly stored ",Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.40×10^+01,Only authorized personnel in the food-prep area ,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+4.50×10^+01,Food handler requrirements met,Food Maintenance,"7-38-030, 015, 010 (A), 005 (A)",one hundred,Minor   
+7.00×10^+01,No Smoking Regulations ,No Smoking Regulations,7-32-010 Through 090,one hundred,Minor   

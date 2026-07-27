@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["user_followers_count"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "exact_query", "explanation": "This is a top-K question requiring the exact maximum values. With only 491 rows, the entire dataset can be scanned quickly without sampling. No AQP needed."}

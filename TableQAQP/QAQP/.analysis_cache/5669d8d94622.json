@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["A2", "A5"], "aggregation_column": null, "filter_columns": ["A5"], "filter_hint": "A5 < 30", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 2 rows, so a full scan is trivial and most accurate. No sampling or AQP needed. Simply filter rows where A5 < 30 and return the district names."}

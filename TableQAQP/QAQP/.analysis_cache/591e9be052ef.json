@@ -1,1 +1,0 @@
-{"question_type": "max", "relevant_columns": ["Precio"], "aggregation_column": "Precio", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple MAX aggregation with no filters. The exact maximum can be found directly via SQL without sampling. A full scan or indexed query is appropriate."}

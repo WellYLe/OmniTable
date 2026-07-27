@@ -1,0 +1,26 @@
+id,baseSetSize,block,booster,code,isFoilOnly,isForeignOnly,isNonFoilOnly,isOnlineOnly,isPartialPreview,keyruneCode,mcmId,mcmIdExtras,mcmName,mtgoCode,name,parentCode,releaseDate,tcgplayerGroupId,totalSetSize,type
+538,153,,,WC02,0,0,0,0,0,DEFAULT,,,,,World Championship Decks 2002,,2002-08-14,,153,memorabilia
+138,5,Judge Gift Cards,,G08,1,0,0,0,0,DCI,,,,,Judge Gift Cards 2008,,2008-01-01,62.0,5,promo
+366,1,,,PLNY,1,0,0,0,0,PMEI,,,,,2018 Lunar New Year,,2018-02-16,,1,promo
+370,5,,,PM11,0,0,0,0,0,M11,,,,,Magic 2011 Promos,M11,2010-07-15,,5,promo
+146,133,,,GK2,0,0,0,0,0,RNA,,,,,RNA Guild Kit,,2019-02-15,2388.0,133,box
+186,62,,,JVC,0,0,0,0,0,DD2,,,,,Duel Decks Anthology: Jace vs. Chandra,,2014-12-05,,62,duel_deck
+439,2,,,PSUM,1,0,0,0,0,10E,,,,,Summer of Magic,,2007-07-21,,2,promo
+356,0,,,PKHC,1,0,1,0,0,KHC,,,,,Kaldheim Commander Promos,KHC,2021-02-05,,0,promo
+336,5,,,PGRU,0,0,1,0,0,PGRU,,,,,Guru,,1999-07-12,56.0,5,promo
+409,6,Magic Player Rewards,,PR2,0,0,1,0,0,DCI,,,,,Magic Player Rewards 2002,,2002-01-01,,6,promo
+332,8,,,PG08,1,0,0,0,0,DCI,,,,,Gateway 2008,,2008-01-01,,8,promo
+395,6,Scars of Mirrodin,,PNPH,0,0,0,0,0,NPH,,,,,New Phyrexia Promos,NPH,2011-05-12,,6,promo
+551,285,,"{'arena': {'boosters': [{'contents': {'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'name': 'Zendikar Rising Arena Booster', 'sheets': {'common': {'balanceColors': True, 'cards': {'01d1ef65-cbcd-5b28-85c8-0edeca7e",ZNR,0,0,0,0,0,ZNR,3404.0,3474.0,Zendikar Rising,ZNR,Zendikar Rising,,2020-09-25,2648.0,392,expansion
+3,332,,"{'default': {'boosters': [{'contents': {'common': 8, 'dedicatedFoil2xm': 2, 'rareMythic': 2, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'balanceColors': True, 'cards': {'01df4e32-7fe4-5b8d-9460-0f08fa29153e': 1, '032c60",2XM,0,0,0,0,0,2XM,3204.0,3209.0,Double Masters,2XM,Double Masters,,2020-08-07,2655.0,384,masters
+514,26,Khans of Tarkir,,UGIN,0,0,1,0,0,FRF,,,,,Ugin's Fate,FRF,2015-01-17,1507.0,26,promo
+389,5,,,PMPS09,0,1,0,0,0,PMPS,,,,,Magic Premiere Shop 2009,,2009-01-01,,5,promo
+539,142,,,WC03,0,0,0,0,0,DEFAULT,,,,,World Championship Decks 2003,,2003-08-06,,142,memorabilia
+236,45,,,OARC,0,0,1,0,0,ARC,,,,,Archenemy Schemes,ARC,2010-06-18,,45,archenemy
+312,118,,,PDOM,0,0,0,0,0,DOM,,,,,Dominaria Promos,DOM,2018-04-27,,118,promo
+31,254,,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 28985}, {'contents': {'basic': 1, 'common': 9, 'foil': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 11935}, {'contents': {'basic': 1, 'common': 1",BBD,0,0,0,0,0,BBD,2111.0,,Battlebond,,Battlebond,,2018-06-08,2245.0,256,draft_innovation
+530,16,,,V17,1,0,0,0,0,V17,1819.0,,From the Vault: Transform,V17,From the Vault: Transform,,2017-11-24,2078.0,16,from_the_vault
+384,2,Lorwyn,,PMOR,1,0,0,0,0,MOR,,,,,Morningtide Promos,MOR,2008-02-01,,2,promo
+447,1,Tempest,,PTMP,0,0,1,0,0,TMP,,,,,Tempest Promos,TMP,1997-10-14,,1,promo
+110,12,Friday Night Magic,,F06,1,0,0,0,0,DCI,,,,,Friday Night Magic 2006,,2006-01-01,,12,promo
+10,354,Core Set,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rare': 1, 'uncommon': 3}, 'weight': 8556273}, {'contents': {'basic': 1, 'common': 9, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 950697}, {'contents': {'basic': 1, 'common': 10, ",7ED,0,0,0,0,0,7ED,37.0,,Seventh Edition,7E,Seventh Edition,,2001-04-11,2.0,354,core

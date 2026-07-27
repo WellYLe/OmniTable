@@ -1,0 +1,43 @@
+Code,Name,Continent,Region,SurfaceArea,IndepYear,Population,LifeExpectancy,GNP,GNPOld,LocalName,GovernmentForm,HeadOfState,Capital,Code2
+LBN,Lebanon,Asia,Middle East,10400.0,1941.0,3.28×10^+06,71.3,1.71×10^+04,1.51×10^+04,Lubnan,Republic,Émile Lahoud,"two thousand, four hundred and thirty-eight point zero",LB
+COG,Congo,Africa,Central Africa,342000.0,1960.0,2.94×10^+06,47.4,2.11×10^+03,2.29×10^+03,Congo,Republic,Denis Sassou-Nguesso,"two thousand, two hundred and ninety-six point zero",CG
+SGP,Singapore,Asia,Southeast Asia,618.0,1965.0,3.57×10^+06,80.1,8.65×10^+04,9.63×10^+04,Singapore/Singapura/Xinjiapo/Singapur,Republic,Sellapan Rama Nathan,"three thousand, two hundred and eight point zero",SG
+URY,Uruguay,South America,South America,175016.0,1828.0,3.34×10^+06,75.2,2.08×10^+04,2.00×10^+04,Uruguay,Republic,Jorge Batlle Ibáñez,"three thousand, four hundred and ninety-two point zero",UY
+BEL,Belgium,Europe,Western Europe,30518.0,1830.0,1.02×10^+07,77.8,2.50×10^+05,2.44×10^+05,België/Belgique,"Constitutional Monarchy, Federation",Albert II,one hundred and seventy-nine point zero,BE
+COK,Cook Islands,Oceania,Polynesia,236.0,,2.00×10^+04,71.1,1.00×10^+02,,The Cook Islands,Nonmetropolitan Territory of New Zealand,Elisabeth II,five hundred and eighty-three point zero,CK
+KIR,Kiribati,Oceania,Micronesia,726.0,1979.0,8.30×10^+04,59.8,4.07×10^+01,,Kiribati,Republic,Teburoro Tito,"two thousand, two hundred and fifty-six point zero",KI
+MNP,Northern Mariana Islands,Oceania,Micronesia,464.0,,7.80×10^+04,75.5,0.00×10^+00,,Northern Mariana Islands,Commonwealth of the US,George W. Bush,"two thousand, nine hundred and thirteen point zero",MP
+BRB,Barbados,North America,Caribbean,430.0,1966.0,2.70×10^+05,73.0,2.22×10^+03,2.19×10^+03,Barbados,Constitutional Monarchy,Elisabeth II,one hundred and seventy-four point zero,BB
+TTO,Trinidad and Tobago,North America,Caribbean,5130.0,1962.0,1.30×10^+06,68.0,6.23×10^+03,5.87×10^+03,Trinidad and Tobago,Republic,Arthur N. R. Robinson,"three thousand, three hundred and thirty-six point zero",TT
+KNA,Saint Kitts and Nevis,North America,Caribbean,261.0,1983.0,3.80×10^+04,70.7,2.99×10^+02,,Saint Kitts and Nevis,Constitutional Monarchy,Elisabeth II,three thousand and sixty-four point zero,KN
+UKR,Ukraine,Europe,Eastern Europe,603700.0,1991.0,5.05×10^+07,66.0,4.22×10^+04,4.97×10^+04,Ukrajina,Republic,Leonid Kutšma,"three thousand, four hundred and twenty-six point zero",UA
+YEM,Yemen,Asia,Middle East,527968.0,1918.0,1.81×10^+07,59.8,6.04×10^+03,5.73×10^+03,Al-Yaman,Republic,Ali Abdallah Salih,"one thousand, seven hundred and eighty point zero",YE
+BIH,Bosnia and Herzegovina,Europe,Southern Europe,51197.0,1992.0,3.97×10^+06,71.5,2.84×10^+03,,Bosna i Hercegovina,Federal Republic,Ante Jelavic,two hundred and one point zero,BA
+VAT,Holy See (Vatican City State),Europe,Southern Europe,0.4,1929.0,1.00×10^+03,,9.00×10^+00,,Santa Sede/Città del Vaticano,Independent Church State,Johannes Paavali II,"three thousand, five hundred and thirty-eight point zero",VA
+ISL,Iceland,Europe,Nordic Countries,103000.0,1944.0,2.79×10^+05,79.4,8.26×10^+03,7.47×10^+03,Ísland,Republic,Ólafur Ragnar Grímsson,"one thousand, four hundred and forty-nine point zero",IS
+BEN,Benin,Africa,Western Africa,112622.0,1960.0,6.10×10^+06,50.2,2.36×10^+03,2.14×10^+03,Bénin,Republic,Mathieu Kérékou,one hundred and eighty-seven point zero,BJ
+IRL,Ireland,Europe,British Islands,70273.0,1921.0,3.78×10^+06,76.8,7.59×10^+04,7.31×10^+04,Ireland/Éire,Republic,Mary McAleese,"one thousand, four hundred and forty-seven point zero",IE
+ESH,Western Sahara,Africa,Northern Africa,266000.0,,2.93×10^+05,49.8,6.00×10^+01,,As-Sahrawiya,Occupied by Marocco,Mohammed Abdel Aziz,"two thousand, four hundred and fifty-three point zero",EH
+EST,Estonia,Europe,Baltic Countries,45227.0,1991.0,1.44×10^+06,69.5,5.33×10^+03,3.37×10^+03,Eesti,Republic,Lennart Meri,"three thousand, seven hundred and ninety-one point zero",EE
+MHL,Marshall Islands,Oceania,Micronesia,181.0,1990.0,6.40×10^+04,65.5,9.70×10^+01,,Marshall Islands/Majol,Republic,Kessai Note,"two thousand, five hundred and seven point zero",MH
+LKA,Sri Lanka,Asia,Southern and Central Asia,65610.0,1948.0,1.88×10^+07,71.8,1.57×10^+04,1.51×10^+04,Sri Lanka/Ilankai,Republic,Chandrika Kumaratunga,"three thousand, two hundred and seventeen point zero",LK
+BTN,Bhutan,Asia,Southern and Central Asia,47000.0,1910.0,2.12×10^+06,52.4,3.72×10^+02,3.83×10^+02,Druk-Yul,Monarchy,Jigme Singye Wangchuk,one hundred and ninety-two point zero,BT
+LVA,Latvia,Europe,Baltic Countries,64589.0,1991.0,2.42×10^+06,68.4,6.40×10^+03,5.64×10^+03,Latvija,Republic,Vaira Vike-Freiberga,"two thousand, four hundred and thirty-four point zero",LV
+AZE,Azerbaijan,Asia,Middle East,86600.0,1991.0,7.73×10^+06,62.9,4.13×10^+03,4.10×10^+03,Azärbaycan,Federal Republic,Heydär Äliyev,one hundred and forty-four point zero,AZ
+GIB,Gibraltar,Europe,Southern Europe,6.0,,2.50×10^+04,79.0,2.58×10^+02,,Gibraltar,Dependent Territory of the UK,Elisabeth II,nine hundred and fifteen point zero,GI
+RUS,Russian Federation,Europe,Eastern Europe,17075400.0,1991.0,1.47×10^+08,67.2,2.77×10^+05,4.43×10^+05,Rossija,Federal Republic,Vladimir Putin,"three thousand, five hundred and eighty point zero",RU
+ABW,Aruba,North America,Caribbean,193.0,,1.03×10^+05,78.4,8.28×10^+02,7.93×10^+02,Aruba,Nonmetropolitan Territory of The Netherlands,Beatrix,one hundred and twenty-nine point zero,AW
+PAN,Panama,North America,Central America,75517.0,1903.0,2.86×10^+06,75.5,9.13×10^+03,8.70×10^+03,Panamá,Republic,Mireya Elisa Moscoso Rodríguez,"two thousand, eight hundred and eighty-two point zero",PA
+SDN,Sudan,Africa,Northern Africa,2505813.0,1956.0,2.95×10^+07,56.6,1.02×10^+04,,As-Sudan,Islamic Republic,Omar Hassan Ahmad al-Bashir,"three thousand, two hundred and twenty-five point zero",SD
+STP,Sao Tome and Principe,Africa,Central Africa,964.0,1975.0,1.47×10^+05,65.3,6.00×10^+00,,São Tomé e Príncipe,Republic,Miguel Trovoada,"three thousand, one hundred and seventy-two point zero",ST
+BMU,Bermuda,North America,North America,53.0,,6.50×10^+04,76.9,2.33×10^+03,2.19×10^+03,Bermuda,Dependent Territory of the UK,Elisabeth II,one hundred and ninety-one point zero,BM
+GRD,Grenada,North America,Caribbean,344.0,1974.0,9.40×10^+04,64.5,3.18×10^+02,,Grenada,Constitutional Monarchy,Elisabeth II,nine hundred and sixteen point zero,GD
+LBR,Liberia,Africa,Western Africa,111369.0,1847.0,3.15×10^+06,51.0,2.01×10^+03,,Liberia,Republic,Charles Taylor,"two thousand, four hundred and forty point zero",LR
+AGO,Angola,Africa,Central Africa,1246700.0,1975.0,1.29×10^+07,38.3,6.65×10^+03,7.98×10^+03,Angola,Republic,José Eduardo dos Santos,fifty-six point zero,AO
+IOT,British Indian Ocean Territory,Africa,Eastern Africa,78.0,,0.00×10^+00,,0.00×10^+00,,British Indian Ocean Territory,Dependent Territory of the UK,Elisabeth II,zero,IO
+BRN,Brunei,Asia,Southeast Asia,5765.0,1984.0,3.28×10^+05,73.6,1.17×10^+04,1.25×10^+04,Brunei Darussalam,Monarchy (Sultanate),Haji Hassan al-Bolkiah,five hundred and thirty-eight point zero,BN
+CUB,Cuba,North America,Caribbean,110861.0,1902.0,1.12×10^+07,76.2,1.78×10^+04,1.89×10^+04,Cuba,Socialistic Republic,Fidel Castro Ruz,"two thousand, four hundred and thirteen point zero",CU
+ZAF,South Africa,Africa,Southern Africa,1221037.0,1910.0,4.04×10^+07,51.1,1.17×10^+05,1.29×10^+05,South Africa,Republic,Thabo Mbeki,seven hundred and sixteen point zero,ZA
+CZE,Czech Republic,Europe,Eastern Europe,78866.0,1993.0,1.03×10^+07,74.5,5.50×10^+04,5.20×10^+04,¸esko,Republic,Václav Havel,"three thousand, three hundred and thirty-nine point zero",CZ
+BRA,Brazil,South America,South America,8547403.0,1822.0,1.70×10^+08,62.9,7.77×10^+05,8.04×10^+05,Brasil,Federal Republic,Fernando Henrique Cardoso,two hundred and eleven point zero,BR
+ESP,Spain,Europe,Southern Europe,505992.0,1492.0,3.94×10^+07,78.8,5.53×10^+05,5.32×10^+05,España,Constitutional Monarchy,Juan Carlos I,six hundred and fifty-three point zero,ES

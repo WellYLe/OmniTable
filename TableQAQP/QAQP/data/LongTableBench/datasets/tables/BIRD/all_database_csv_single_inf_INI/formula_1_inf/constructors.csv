@@ -1,0 +1,209 @@
+constructorId,constructorRef,name,nationality,url
+one,mclaren,McLaren,British,http://en.wikipedia.org/wiki/McLaren
+two,bmw_sauber,BMW Sauber,German,http://en.wikipedia.org/wiki/BMW_Sauber
+three,williams,Williams,British,http://en.wikipedia.org/wiki/Williams_Grand_Prix_Engineering
+four,renault,Renault,French,http://en.wikipedia.org/wiki/Renault_F1
+five,toro_rosso,Toro Rosso,Italian,http://en.wikipedia.org/wiki/Scuderia_Toro_Rosso
+six,ferrari,Ferrari,Italian,http://en.wikipedia.org/wiki/Scuderia_Ferrari
+seven,toyota,Toyota,Japanese,http://en.wikipedia.org/wiki/Toyota_Racing
+eight,super_aguri,Super Aguri,Japanese,http://en.wikipedia.org/wiki/Super_Aguri_F1
+nine,red_bull,Red Bull,Austrian,http://en.wikipedia.org/wiki/Red_Bull_Racing
+ten,force_india,Force India,Indian,http://en.wikipedia.org/wiki/Force_India
+eleven,honda,Honda,Japanese,http://en.wikipedia.org/wiki/Honda_Racing_F1
+twelve,spyker,Spyker,Dutch,http://en.wikipedia.org/wiki/Spyker_F1
+thirteen,mf1,MF1,Russian,http://en.wikipedia.org/wiki/Midland_F1_Racing
+fourteen,spyker_mf1,Spyker MF1,Dutch,http://en.wikipedia.org/wiki/Midland_F1_Racing
+fifteen,sauber,Sauber,Swiss,http://en.wikipedia.org/wiki/Sauber
+sixteen,bar,BAR,British,http://en.wikipedia.org/wiki/British_American_Racing
+seventeen,jordan,Jordan,Irish,http://en.wikipedia.org/wiki/Jordan_Grand_Prix
+eighteen,minardi,Minardi,Italian,http://en.wikipedia.org/wiki/Minardi
+nineteen,jaguar,Jaguar,British,http://en.wikipedia.org/wiki/Jaguar_Racing
+twenty,prost,Prost,French,http://en.wikipedia.org/wiki/Prost_Grand_Prix
+twenty-one,arrows,Arrows,British,http://en.wikipedia.org/wiki/Arrows_Grand_Prix_International
+twenty-two,benetton,Benetton,Italian,http://en.wikipedia.org/wiki/Benetton_Formula
+twenty-three,brawn,Brawn,British,http://en.wikipedia.org/wiki/Brawn_GP
+twenty-four,stewart,Stewart,British,http://en.wikipedia.org/wiki/Stewart_Grand_Prix
+twenty-five,tyrrell,Tyrrell,British,http://en.wikipedia.org/wiki/Tyrrell_Racing
+twenty-six,lola,Lola,British,http://en.wikipedia.org/wiki/MasterCard_Lola
+twenty-seven,ligier,Ligier,French,http://en.wikipedia.org/wiki/Ligier
+twenty-eight,forti,Forti,Italian,http://en.wikipedia.org/wiki/Forti
+twenty-nine,footwork,Footwork,British,http://en.wikipedia.org/wiki/Footwork_Arrows
+thirty,pacific,Pacific,British,http://en.wikipedia.org/wiki/Pacific_Racing
+thirty-one,simtek,Simtek,British,http://en.wikipedia.org/wiki/Simtek
+thirty-two,team_lotus,Team Lotus,British,http://en.wikipedia.org/wiki/Team_Lotus
+thirty-three,larrousse,Larrousse,French,http://en.wikipedia.org/wiki/Larrousse
+thirty-four,brabham,Brabham,British,http://en.wikipedia.org/wiki/Brabham
+thirty-five,dallara,Dallara,Italian,http://en.wikipedia.org/wiki/Dallara
+thirty-six,fondmetal,Fondmetal,Italian,http://en.wikipedia.org/wiki/Fondmetal
+thirty-seven,march,March,British,http://en.wikipedia.org/wiki/March_Engineering
+thirty-eight,moda,Andrea Moda,Italian,http://en.wikipedia.org/wiki/Andrea_Moda_Formula
+thirty-nine,ags,AGS,French,http://en.wikipedia.org/wiki/Automobiles_Gonfaronnaises_Sportives
+forty,lambo,Lambo,Italian,http://en.wikipedia.org/wiki/Modena_(racing_team)
+forty-one,leyton,Leyton House,British,http://en.wikipedia.org/wiki/Leyton_House
+forty-two,coloni,Coloni,Italian,http://en.wikipedia.org/wiki/Enzo_Coloni_Racing_Car_Systems
+forty-four,eurobrun,Euro Brun,Italian,http://en.wikipedia.org/wiki/Euro_Brun
+forty-five,osella,Osella,Italian,http://en.wikipedia.org/wiki/Osella
+forty-six,onyx,Onyx,British,http://en.wikipedia.org/wiki/Onyx_(racing_team)
+forty-seven,life,Life,Italian,http://en.wikipedia.org/wiki/Life_(Racing_Team)
+forty-eight,rial,Rial,German,http://en.wikipedia.org/wiki/Rial_%28racing_team%29
+forty-nine,zakspeed,Zakspeed,German,http://en.wikipedia.org/wiki/Zakspeed
+fifty,ram,RAM,British,http://en.wikipedia.org/wiki/RAM_Racing
+fifty-one,alfa,Alfa Romeo,Italian,http://en.wikipedia.org/wiki/Alfa_Romeo_(Formula_One)
+fifty-two,spirit,Spirit,British,http://en.wikipedia.org/wiki/Spirit_(racing_team)
+fifty-three,toleman,Toleman,British,http://en.wikipedia.org/wiki/Toleman
+fifty-four,ats,ATS,Italian,http://en.wikipedia.org/wiki/ATS_(wheels)
+fifty-five,theodore,Theodore,Hong Kong,http://en.wikipedia.org/wiki/Theodore_Racing
+fifty-six,fittipaldi,Fittipaldi,Brazilian,http://en.wikipedia.org/wiki/Fittipaldi_%28constructor%29
+fifty-seven,ensign,Ensign,British,http://en.wikipedia.org/wiki/Ensign_%28racing_team%29
+fifty-eight,shadow,Shadow,British,http://en.wikipedia.org/wiki/Shadow_Racing_Cars
+fifty-nine,wolf,Wolf,Canadian,http://en.wikipedia.org/wiki/Walter_Wolf_Racing
+sixty,merzario,Merzario,Italian,http://en.wikipedia.org/wiki/Merzario
+sixty-one,kauhsen,Kauhsen,German,http://en.wikipedia.org/wiki/Kauhsen
+sixty-two,rebaque,Rebaque,Mexican,http://en.wikipedia.org/wiki/Rebaque
+sixty-three,surtees,Surtees,British,http://en.wikipedia.org/wiki/Surtees
+sixty-four,hesketh,Hesketh,British,http://en.wikipedia.org/wiki/Hesketh_Racing
+sixty-five,martini,Martini,French,http://en.wikipedia.org/wiki/Martini_(cars)
+sixty-six,brm,BRM,British,http://en.wikipedia.org/wiki/BRM
+sixty-seven,penske,Penske,American,http://en.wikipedia.org/wiki/Penske_Racing
+sixty-eight,lec,LEC,British,http://en.wikipedia.org/wiki/LEC_(Formula_One)
+sixty-nine,mcguire,McGuire,Australian,http://en.wikipedia.org/wiki/McGuire_(Formula_One)
+seventy,boro,Boro,Dutch,http://en.wikipedia.org/wiki/Boro_(Formula_One)
+seventy-one,apollon,Apollon,Swiss,http://en.wikipedia.org/wiki/Apollon_(Formula_One)
+seventy-two,kojima,Kojima,Japanese,http://en.wikipedia.org/wiki/Kojima_Engineering
+seventy-three,parnelli,Parnelli,American,http://en.wikipedia.org/wiki/Parnelli
+seventy-four,maki,Maki,Japanese,http://en.wikipedia.org/wiki/Maki_(cars)
+seventy-five,hill,Embassy Hill,British,http://en.wikipedia.org/wiki/Hill_(constructor)
+seventy-six,lyncar,Lyncar,British,http://en.wikipedia.org/wiki/Lyncar
+seventy-seven,trojan,Trojan,British,http://en.wikipedia.org/wiki/Trojan_(Racing_team)
+seventy-eight,amon,Amon,New Zealand,http://en.wikipedia.org/wiki/Amon_(Formula_One_team)
+seventy-nine,token,Token,British,http://en.wikipedia.org/wiki/Token_(Racing_team)
+eighty,iso_marlboro,Iso Marlboro,British,http://en.wikipedia.org/wiki/Iso_Marlboro
+eighty-one,tecno,Tecno,Italian,http://en.wikipedia.org/wiki/Tecno
+eighty-two,matra,Matra,French,http://en.wikipedia.org/wiki/Matra
+eighty-three,politoys,Politoys,British,http://en.wikipedia.org/wiki/Frank_Williams_Racing_Cars
+eighty-four,connew,Connew,British,http://en.wikipedia.org/wiki/Connew
+eighty-five,bellasi,Bellasi,Swiss,http://en.wikipedia.org/wiki/Bellasi
+eighty-six,tomaso,De Tomaso,Italian,http://en.wikipedia.org/wiki/De_Tomaso
+eighty-seven,cooper,Cooper,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+eighty-eight,eagle,Eagle,American,http://en.wikipedia.org/wiki/Anglo_American_Racers
+eighty-nine,lds,LDS,South African,http://en.wikipedia.org/wiki/LDS_(automobile)
+ninety,protos,Protos,British,http://en.wikipedia.org/wiki/Protos_(constructor)
+ninety-one,shannon,Shannon,British,http://en.wikipedia.org/wiki/Shannon_(Formula_One)
+ninety-two,scirocco,Scirocco,British,http://en.wikipedia.org/wiki/Scirocco-Powell
+ninety-three,re,RE,Rhodesian,http://en.wikipedia.org/wiki/RE_%28automobile%29
+ninety-four,brp,BRP,British,http://en.wikipedia.org/wiki/British_Racing_Partnership
+ninety-five,porsche,Porsche,German,http://en.wikipedia.org/wiki/Porsche_in_Formula_One
+ninety-six,derrington,Derrington,British,http://en.wikipedia.org/wiki/Derrington-Francis
+ninety-seven,gilby,Gilby,British,http://en.wikipedia.org/wiki/Gilby
+ninety-eight,stebro,Stebro,Canadian,http://en.wikipedia.org/wiki/Stebro
+ninety-nine,emeryson,Emeryson,British,http://en.wikipedia.org/wiki/Emeryson
+one hundred,enb,ENB,Belgium,http://en.wikipedia.org/wiki/Ecurie_Nationale_Belge
+one hundred and one,jbw,JBW,British,http://en.wikipedia.org/wiki/JBW
+one hundred and two,ferguson,Ferguson,British,http://en.wikipedia.org/wiki/Ferguson_Research_Ltd.
+one hundred and three,mbm,MBM,Swiss,http://en.wikipedia.org/wiki/Monteverdi_Basel_Motors
+one hundred and four,behra-porsche,Behra-Porsche,Italian,http://en.wikipedia.org/wiki/Behra-Porsche
+one hundred and five,maserati,Maserati,Italian,http://en.wikipedia.org/wiki/Maserati
+one hundred and six,scarab,Scarab,American,http://en.wikipedia.org/wiki/Scarab_(constructor)
+one hundred and seven,watson,Watson,American,http://en.wikipedia.org/wiki/A.J._Watson
+one hundred and eight,epperly,Epperly,American,http://en.wikipedia.org/wiki/Epperly
+one hundred and nine,phillips,Phillips,American,http://en.wikipedia.org/wiki/Phillips_(constructor)
+one hundred and ten,lesovsky,Lesovsky,American,http://en.wikipedia.org/wiki/Lesovsky
+one hundred and eleven,trevis,Trevis,American,http://en.wikipedia.org/wiki/Trevis
+one hundred and twelve,meskowski,Meskowski,American,http://en.wikipedia.org/wiki/Meskowski
+one hundred and thirteen,kurtis_kraft,Kurtis Kraft,American,http://en.wikipedia.org/wiki/Kurtis_Kraft
+one hundred and fourteen,kuzma,Kuzma,American,http://en.wikipedia.org/wiki/Kuzma_(constructor)
+one hundred and fifteen,vhristensen,Christensen,American,http://en.wikipedia.org/wiki/Christensen_(constructor)
+one hundred and sixteen,ewing,Ewing,American,http://en.wikipedia.org/wiki/Ewing_(constructor)
+one hundred and seventeen,aston_martin,Aston Martin,British,http://en.wikipedia.org/wiki/Aston_Martin
+one hundred and eighteen,vanwall,Vanwall,British,http://en.wikipedia.org/wiki/Vanwall
+one hundred and nineteen,moore,Moore,American,http://en.wikipedia.org/wiki/Moore_(constructor)
+one hundred and twenty,dunn,Dunn,American,http://en.wikipedia.org/wiki/Dunn_Engineering
+one hundred and twenty-one,elder,Elder,American,http://en.wikipedia.org/wiki/Elder_(constructor)
+one hundred and twenty-two,sutton,Sutton,American,http://en.wikipedia.org/wiki/Sutton_(constructor)
+one hundred and twenty-three,fry,Fry,British,http://en.wikipedia.org/wiki/Fry_(racing_team)
+one hundred and twenty-four,tec-mec,Tec-Mec,Italian,http://en.wikipedia.org/wiki/Tec-Mec
+one hundred and twenty-five,connaught,Connaught,British,http://en.wikipedia.org/wiki/Connaught_Engineering
+one hundred and twenty-six,alta,Alta,British,http://en.wikipedia.org/wiki/Alta_auto_racing_team
+one hundred and twenty-seven,osca,OSCA,Italian,http://en.wikipedia.org/wiki/Officine_Specializate_Costruzione_Automobili
+one hundred and twenty-eight,gordini,Gordini,French,http://en.wikipedia.org/wiki/Gordini
+one hundred and twenty-nine,stevens,Stevens,American,http://en.wikipedia.org/wiki/Stevens_(constructor)
+one hundred and thirty,bugatti,Bugatti,French,http://en.wikipedia.org/wiki/Bugatti
+one hundred and thirty-one,mercedes,Mercedes,German,http://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One
+one hundred and thirty-two,lancia,Lancia,Italian,http://en.wikipedia.org/wiki/Lancia_in_Formula_One
+one hundred and thirty-three,hwm,HWM,British,http://en.wikipedia.org/wiki/Hersham_and_Walton_Motors
+one hundred and thirty-four,schroeder,Schroeder,American,http://en.wikipedia.org/wiki/Schroeder_(constructor)
+one hundred and thirty-five,pawl,Pawl,American,http://en.wikipedia.org/wiki/Pawl_(constructor)
+one hundred and thirty-six,pankratz,Pankratz,American,http://en.wikipedia.org/wiki/Pankratz
+one hundred and thirty-seven,arzani-volpini,Arzani-Volpini,Italian,http://en.wikipedia.org/wiki/Arzani-Volpini
+one hundred and thirty-eight,nichels,Nichels,American,http://en.wikipedia.org/wiki/Nichels
+one hundred and thirty-nine,bromme,Bromme,American,http://en.wikipedia.org/wiki/Bromme
+one hundred and forty,klenk,Klenk,German,http://en.wikipedia.org/wiki/Klenk
+one hundred and forty-one,simca,Simca,French,http://en.wikipedia.org/wiki/Simca
+one hundred and forty-two,turner,Turner,American,http://en.wikipedia.org/wiki/Turner_(constructor)
+one hundred and forty-three,del_roy,Del Roy,American,http://en.wikipedia.org/wiki/Del_Roy
+one hundred and forty-four,veritas,Veritas,German,http://en.wikipedia.org/wiki/Veritas_(constructor)
+one hundred and forty-five,bmw,BMW,German,http://en.wikipedia.org/wiki/BMW
+one hundred and forty-six,emw,EMW,East German,http://en.wikipedia.org/wiki/Eisenacher_Motorenwerk
+one hundred and forty-seven,afm,AFM,German,http://en.wikipedia.org/wiki/Alex_von_Falkenhausen_Motorenbau
+one hundred and forty-eight,frazer_nash,Frazer Nash,British,http://en.wikipedia.org/wiki/Frazer_Nash
+one hundred and forty-nine,sherman,Sherman,American,http://en.wikipedia.org/wiki/Sherman_(constructor)
+one hundred and fifty,deidt,Deidt,American,http://en.wikipedia.org/wiki/Deidt
+one hundred and fifty-one,era,ERA,British,http://en.wikipedia.org/wiki/English_Racing_Automobiles
+one hundred and fifty-two,butterworth,Aston Butterworth,British,http://en.wikipedia.org/wiki/Aston_Butterworth
+one hundred and fifty-three,cisitalia,Cisitalia,Italian,http://en.wikipedia.org/wiki/Cisitalia
+one hundred and fifty-four,lago,Talbot-Lago,French,http://en.wikipedia.org/wiki/Talbot-Lago
+one hundred and fifty-five,hall,Hall,American,http://en.wikipedia.org/wiki/Hall_(constructor)
+one hundred and fifty-six,marchese,Marchese,American,http://en.wikipedia.org/wiki/Marchese_(constructor)
+one hundred and fifty-seven,langley,Langley,American,http://en.wikipedia.org/wiki/Langley_(constructor)
+one hundred and fifty-eight,rae,Rae,American,http://en.wikipedia.org/wiki/Rae_(motorsport)
+one hundred and fifty-nine,olson,Olson,American,http://en.wikipedia.org/wiki/Olson_(constructor)
+one hundred and sixty,wetteroth,Wetteroth,American,http://en.wikipedia.org/wiki/Wetteroth
+one hundred and sixty-one,adams,Adams,American,http://en.wikipedia.org/wiki/Adams_(constructor)
+one hundred and sixty-two,snowberger,Snowberger,American,http://en.wikipedia.org/wiki/Snowberger
+one hundred and sixty-three,milano,Milano,Italian,http://en.wikipedia.org/wiki/Scuderia_Milano
+one hundred and sixty-four,hrt,HRT,Spanish,http://en.wikipedia.org/wiki/Hispania_Racing
+one hundred and sixty-six,virgin,Virgin,British,http://en.wikipedia.org/wiki/Virgin_Racing
+one hundred and sixty-seven,cooper-maserati,Cooper-Maserati,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and sixty-eight,cooper-osca,Cooper-OSCA,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and sixty-nine,cooper-borgward,Cooper-Borgward,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and seventy,cooper-climax,Cooper-Climax,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and seventy-one,cooper-castellotti,Cooper-Castellotti,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and seventy-two,lotus-climax,Lotus-Climax,British,http://en.wikipedia.org/wiki/Team_Lotus
+one hundred and seventy-three,lotus-maserati,Lotus-Maserati,British,http://en.wikipedia.org/wiki/Team_Lotus
+one hundred and seventy-four,de_tomaso-osca,De Tomaso-Osca,Italian,http://en.wikipedia.org/wiki/De_Tomaso
+one hundred and seventy-five,de_tomaso-alfa_romeo,De Tomaso-Alfa Romeo,Italian,http://en.wikipedia.org/wiki/De_Tomaso
+one hundred and seventy-six,lotus-brm,Lotus-BRM,British,http://en.wikipedia.org/wiki/Team_Lotus
+one hundred and seventy-seven,lotus-borgward,Lotus-Borgward,British,http://en.wikipedia.org/wiki/Team_Lotus
+one hundred and seventy-eight,cooper-alfa_romeo,Cooper-Alfa Romeo,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and seventy-nine,de_tomaso-ferrari,De Tomaso-Ferrari,Italian,http://en.wikipedia.org/wiki/De_Tomaso
+one hundred and eighty,lotus-ford,Lotus-Ford,British,http://en.wikipedia.org/wiki/Team_Lotus
+one hundred and eighty-one,brabham-brm,Brabham-BRM,British,http://en.wikipedia.org/wiki/Brabham
+one hundred and eighty-two,brabham-ford,Brabham-Ford,British,http://en.wikipedia.org/wiki/Brabham
+one hundred and eighty-three,brabham-climax,Brabham-Climax,British,http://en.wikipedia.org/wiki/Brabham
+one hundred and eighty-four,lds-climax,LDS-Climax,South African,http://en.wikipedia.org/wiki/LDS_(automobile)
+one hundred and eighty-five,lds-alfa_romeo,LDS-Alfa Romeo,South African,http://en.wikipedia.org/wiki/LDS_(automobile)
+one hundred and eighty-six,cooper-ford,Cooper-Ford,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and eighty-seven,mclaren-ford,McLaren-Ford,British,http://en.wikipedia.org/wiki/Team_McLaren
+one hundred and eighty-eight,mclaren-seren,McLaren-Serenissima,British,http://en.wikipedia.org/wiki/Team_McLaren
+one hundred and eighty-nine,eagle-climax,Eagle-Climax,American,http://en.wikipedia.org/wiki/Anglo_American_Racers
+one hundred and ninety,eagle-weslake,Eagle-Weslake,American,http://en.wikipedia.org/wiki/Anglo_American_Racers
+one hundred and ninety-one,brabham-repco,Brabham-Repco,British,http://en.wikipedia.org/wiki/Brabham
+one hundred and ninety-two,cooper-ferrari,Cooper-Ferrari,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and ninety-three,cooper-ats,Cooper-ATS,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and ninety-four,mclaren-brm,McLaren-BRM,British,http://en.wikipedia.org/wiki/McLaren_(racing)
+one hundred and ninety-five,cooper-brm,Cooper-BRM,British,http://en.wikipedia.org/wiki/Cooper_Car_Company
+one hundred and ninety-six,matra-ford,Matra-Ford,French,http://en.wikipedia.org/wiki/Matra
+one hundred and ninety-seven,brm-ford,BRM-Ford,British,http://en.wikipedia.org/wiki/BRM
+one hundred and ninety-eight,mclaren-alfa_romeo,McLaren-Alfa Romeo,British,http://en.wikipedia.org/wiki/McLaren_(racing)
+one hundred and ninety-nine,march-alfa_romeo,March-Alfa Romeo,British,http://en.wikipedia.org/wiki/March_Engineering
+two hundred,march-ford,March-Ford,British,http://en.wikipedia.org/wiki/March_Engineering
+two hundred and one,lotus-pw,Lotus-Pratt &amp; Whitney,British,http://en.wikipedia.org/wiki/Team_Lotus
+two hundred and two,shadow-ford,Shadow-Ford,British,http://en.wikipedia.org/wiki/Shadow_Racing_Cars
+two hundred and three,shadow-matra,Shadow-Matra,British,http://en.wikipedia.org/wiki/Shadow_Racing_Cars
+two hundred and four,brabham-alfa_romeo,Brabham-Alfa Romeo,British,http://en.wikipedia.org/wiki/Brabham
+two hundred and five,lotus_racing,Lotus,Malaysian,http://en.wikipedia.org/wiki/Lotus_Racing
+two hundred and six,marussia,Marussia,Russian,http://en.wikipedia.org/wiki/Marussia_F1
+two hundred and seven,caterham,Caterham,Malaysian,http://en.wikipedia.org/wiki/Caterham_F1
+two hundred and eight,lotus_f1,Lotus F1,British,http://en.wikipedia.org/wiki/Lotus_F1
+two hundred and nine,manor,Manor Marussia,British,http://en.wikipedia.org/wiki/Manor_Motorsport
+two hundred and ten,haas,Haas F1 Team,American,http://en.wikipedia.org/wiki/Haas_F1_Team

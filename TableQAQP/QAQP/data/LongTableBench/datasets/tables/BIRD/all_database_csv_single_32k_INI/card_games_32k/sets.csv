@@ -1,0 +1,111 @@
+id,baseSetSize,block,booster,code,isFoilOnly,isForeignOnly,isNonFoilOnly,isOnlineOnly,isPartialPreview,keyruneCode,mcmId,mcmIdExtras,mcmName,mtgoCode,name,parentCode,releaseDate,tcgplayerGroupId,totalSetSize,type
+308,3.00×10^+01,zero,zero,PD3,one,0.00×10^+00,0,0,N,PD3,1337.0,zero,Premium Deck Series: Graveborn,PD3,Premium Deck Series: Graveborn,zero,2011-11-18,90.0,3.00×10^+01,premium_deck
+123,3.07×10^+02,Core Set,zero,FBB,zero,1.00×10^+00,1,0,N,3ED,,zero,,zero,Foreign Black Border,zero,1994-04-01,1689.0,3.07×10^+02,core
+258,7.00×10^+00,Magic Player Rewards,zero,P03,zero,0.00×10^+00,1,0,N,DCI,,zero,,zero,Magic Player Rewards 2003,zero,2003-01-01,,7.00×10^+00,promo
+290,1.20×10^+01,zero,zero,PAST,zero,0.00×10^+00,1,1,N,PAST,,zero,,zero,Astral Cards,zero,1997-04-01,,1.20×10^+01,box
+426,5.00×10^+00,zero,zero,PS19,one,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,San Diego Comic-Con 2019,zero,2019-07-18,,5.00×10^+00,promo
+27,8.50×10^+01,zero,zero,ATH,zero,0.00×10^+00,1,0,N,ATH,75.0,zero,Anthologies,zero,Anthologies,zero,1998-11-01,1275.0,8.50×10^+01,box
+279,1.40×10^+01,Arena League,zero,PAL04,zero,0.00×10^+00,0,0,N,PARL,,zero,,zero,Arena League 2004,zero,2004-01-01,,1.40×10^+01,promo
+36,9.00×10^+01,zero,zero,BTD,zero,0.00×10^+00,0,0,N,BTD,,zero,,zero,Beatdown Box Set,zero,2000-10-01,16.0,9.00×10^+01,box
+6,3.78×10^+02,Core Set,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'balanceColors': True, 'cards': {'01cc31a8-e1da-5dde-bec1-b656a32cc866': 1, '05bc686b-4f13-50a8-9357-d973bec32e",4ED,zero,0.00×10^+00,1,0,N,4ED,10.0,zero,Fourth Edition,zero,Fourth Edition,zero,1995-04-01,46.0,3.79×10^+02,core
+121,1.20×10^+01,Friday Night Magic,zero,F17,one,0.00×10^+00,0,0,N,PMEI,,zero,,zero,Friday Night Magic 2017,zero,2017-01-01,,1.20×10^+01,promo
+60,6.00×10^+00,Khans of Tarkir,zero,CP2,one,0.00×10^+00,0,0,N,PMEI,,zero,,zero,Fate Reforged Clash Pack,FRF,2015-01-23,,6.00×10^+00,starter
+76,8.80×10^+01,zero,zero,DDM,zero,0.00×10^+00,0,0,N,DDM,1477.0,zero,Duel Decks: Jace vs. Vraska,DDM,Duel Decks: Jace vs. Vraska,zero,2014-03-14,1166.0,8.80×10^+01,duel_deck
+145,1.27×10^+02,zero,zero,GK1,zero,0.00×10^+00,0,0,N,GRN,,zero,,zero,GRN Guild Kit,zero,2018-11-02,2334.0,1.27×10^+02,box
+37,3.56×10^+02,Commander,zero,C13,zero,0.00×10^+00,1,0,N,C13,1464.0,zero,Commander 2013,C13,Commander 2013,zero,2013-11-01,1164.0,3.56×10^+02,commander
+116,1.30×10^+01,Friday Night Magic,zero,F12,zero,0.00×10^+00,0,0,N,PMEI,,zero,,zero,Friday Night Magic 2012,zero,2012-01-01,,1.30×10^+01,promo
+348,1.36×10^+02,zero,zero,PIKO,zero,0.00×10^+00,0,0,N,IKO,,zero,,zero,Ikoria: Lair of Behemoths Promos,IKO,2020-04-24,,1.36×10^+02,promo
+362,2.00×10^+00,zero,zero,PLGM,zero,0.00×10^+00,1,0,N,DEFAULT,,zero,,zero,DCI Legend Membership,zero,1995-01-01,,2.00×10^+00,promo
+377,1.42×10^+02,zero,zero,PM21,zero,0.00×10^+00,0,0,N,M21,,zero,,zero,Core Set 2021 Promos,M21,2020-07-03,,1.42×10^+02,promo
+173,9.00×10^+00,Judge Gift Cards,zero,J13,zero,0.00×10^+00,0,0,N,PMEI,,zero,,zero,Judge Gift Cards 2013,zero,2013-01-01,62.0,9.00×10^+00,promo
+311,5.00×10^+00,Innistrad,zero,PDKA,zero,0.00×10^+00,0,0,N,DKA,,zero,,zero,Dark Ascension Promos,DKA,2012-01-28,,5.00×10^+00,promo
+186,6.20×10^+01,zero,zero,JVC,zero,0.00×10^+00,0,0,N,DD2,,zero,,zero,Duel Decks Anthology: Jace vs. Chandra,zero,2014-12-05,,6.20×10^+01,duel_deck
+369,5.00×10^+00,zero,zero,PM10,one,0.00×10^+00,0,0,N,M10,,zero,,zero,Magic 2010 Promos,M10,2009-07-16,,5.00×10^+00,promo
+411,1.00×10^+00,zero,zero,PRED,zero,1.00×10^+00,1,0,N,DEFAULT,,zero,,zero,Redemption Program,zero,1996-10-01,,1.00×10^+00,promo
+266,1.00×10^+00,zero,zero,P10E,one,0.00×10^+00,0,0,N,10E,,zero,,zero,Tenth Edition Promos,10E,2007-07-13,,1.00×10^+00,promo
+219,2.40×10^+01,zero,zero,MED,one,0.00×10^+00,0,0,N,MED,,zero,,MS4,Mythic Edition,zero,2018-10-05,2326.0,2.40×10^+01,masterpiece
+417,1.00×10^+01,Return to Ravnica,zero,PRTR,zero,0.00×10^+00,0,0,N,RTR,,zero,,zero,Return to Ravnica Promos,RTR,2012-10-05,,1.00×10^+01,promo
+110,1.20×10^+01,Friday Night Magic,zero,F06,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Friday Night Magic 2006,zero,2006-01-01,,1.20×10^+01,promo
+320,5.10×10^+01,Khans of Tarkir,zero,PDTK,zero,0.00×10^+00,0,0,N,DTK,,zero,,zero,Dragons of Tarkir Promos,DTK,2015-03-28,,5.10×10^+01,promo
+435,5.00×10^+00,Battle for Zendikar,zero,PSS1,zero,0.00×10^+00,1,0,N,BFZ,,zero,,zero,BFZ Standard Series,BFZ,2015-10-02,,5.00×10^+00,promo
+318,1.00×10^+00,zero,zero,PDRC,zero,0.00×10^+00,1,0,N,PDRC,,zero,,zero,Dragon Con,zero,1994-07-15,,1.00×10^+00,promo
+509,2.69×10^+02,zero,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 31}, {'contents': {'basic': 1, 'common': 9, 'foil': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 9}], 'boostersTotalWeight': 40, 'sheets': {'basi",TPR,zero,0.00×10^+00,0,1,N,TPR,,zero,,TPR,Tempest Remastered,zero,2015-05-06,,2.69×10^+02,masters
+176,8.00×10^+00,Judge Gift Cards,zero,J16,one,0.00×10^+00,0,0,N,PMEI,,zero,,zero,Judge Gift Cards 2016,zero,2016-01-01,62.0,8.00×10^+00,promo
+429,5.00×10^+00,zero,zero,PSDC,one,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,San Diego Comic-Con 2013,zero,2013-07-18,,5.00×10^+00,promo
+71,8.00×10^+01,zero,zero,DDH,zero,0.00×10^+00,0,0,N,DDH,1288.0,zero,Duel Decks: Ajani vs. Nicol Bolas,DDH,Duel Decks: Ajani vs. Nicol Bolas,zero,2011-09-02,30.0,8.00×10^+01,duel_deck
+267,5.00×10^+00,Magic Player Rewards,zero,P11,zero,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,Magic Player Rewards 2011,zero,2011-01-01,,5.00×10^+00,promo
+384,2.00×10^+00,Lorwyn,zero,PMOR,one,0.00×10^+00,0,0,N,MOR,,zero,,zero,Morningtide Promos,MOR,2008-02-01,,2.00×10^+00,promo
+306,1.44×10^+02,Masques,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 854667}, {'contents': {'common': 10, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 105633}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, 'uncom",PCY,zero,0.00×10^+00,0,0,N,PCY,33.0,zero,Prophecy,PR,Prophecy,zero,2000-06-05,94.0,1.44×10^+02,expansion
+86,1.80×10^+02,Ravnica,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 272757}, {'contents': {'common': 10, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 50853}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, 'uncomm",DIS,zero,0.00×10^+00,0,0,N,DIS,53.0,zero,Dissension,DIS,Dissension,zero,2006-05-05,28.0,1.80×10^+02,expansion
+288,5.00×10^+00,zero,zero,PARC,zero,0.00×10^+00,1,0,N,DCI,,zero,,zero,Promotional Schemes,zero,2010-06-18,,5.00×10^+00,archenemy
+474,3.06×10^+02,Ravnica,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 272757}, {'contents': {'common': 10, 'foilCommonOrBasic': 1, 'rare': 1, 'uncommon': 3}, 'weight': 50853}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, ",RAV,zero,0.00×10^+00,0,0,N,RAV,55.0,zero,Ravnica: City of Guilds,RAV,Ravnica: City of Guilds,zero,2005-10-07,95.0,3.06×10^+02,expansion
+448,1.00×10^+00,Odyssey,zero,PTOR,zero,0.00×10^+00,0,0,N,TOR,,zero,,zero,Torment Promos,TOR,2002-02-04,,3.00×10^+00,promo
+223,2.49×10^+02,zero,"{'default': {'boosters': [{'contents': {'common': 10, 'dedicatedFoil': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'balanceColors': True, 'cards': {'0310277c-b6f1-5634-b43b-532497d41b1d': 1, '07198d73",MM2,zero,0.00×10^+00,0,0,N,MM2,1641.0,zero,Modern Masters 2015,MM2,Modern Masters 2015,zero,2015-05-22,1503.0,2.49×10^+02,masters
+87,1.58×10^+02,Innistrad,"{'default': {'boosters': [{'contents': {'dfc': 1, 'sfcCommon': 10, 'sfcRareMythic': 1, 'sfcUncommon': 3}, 'weight': 31}, {'contents': {'dfc': 1, 'foil': 1, 'sfcCommon': 9, 'sfcRareMythic': 1, 'sfcUncommon': 3}, 'weight': 9}], 'boostersTotalWeight': 40, 's",DKA,zero,0.00×10^+00,0,0,N,DKA,1345.0,zero,Dark Ascension,DKA,Dark Ascension,zero,2012-02-03,125.0,1.58×10^+02,expansion
+134,6.00×10^+00,Judge Gift Cards,zero,G04,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Judge Gift Cards 2004,zero,2004-01-01,62.0,6.00×10^+00,promo
+395,6.00×10^+00,Scars of Mirrodin,zero,PNPH,zero,0.00×10^+00,0,0,N,NPH,,zero,,zero,New Phyrexia Promos,NPH,2011-05-12,,6.00×10^+00,promo
+487,1.50×10^+01,zero,zero,SLU,zero,0.00×10^+00,0,0,N,PMEI,3068.0,zero,Secret Lair: Ultimate Edition,zero,Secret Lair: Ultimate Edition,SLD,2020-05-29,2632.0,1.50×10^+01,box
+111,1.20×10^+01,Friday Night Magic,zero,F07,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Friday Night Magic 2007,zero,2007-01-01,,1.20×10^+01,promo
+77,8.20×10^+01,zero,zero,DDN,zero,0.00×10^+00,0,0,N,DDN,1496.0,zero,Duel Decks: Speed vs. Cunning,zero,Duel Decks: Speed vs. Cunning,zero,2014-09-05,1477.0,8.20×10^+01,duel_deck
+433,2.00×10^+00,Kamigawa,zero,PSOK,one,0.00×10^+00,0,0,N,SOK,,zero,,zero,Saviors of Kamigawa Promos,SOK,2005-06-03,,2.00×10^+00,promo
+547,2.79×10^+02,Ixalan,"{'arena': {'boosters': [{'contents': {'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'name': 'Ixalan Arena Booster', 'sheets': {'common': {'balanceColors': True, 'cards': {'01bdcc3a-29e3-5972-af02-726fee266cfd': 1,",XLN,zero,0.00×10^+00,0,0,N,XLN,1812.0,zero,Ixalan,XLN,Ixalan,zero,2017-09-29,2043.0,2.89×10^+02,expansion
+182,3.00×10^+00,Judge Gift Cards,zero,JGP,one,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,Judge Gift Cards 1998,zero,1998-01-01,62.0,3.00×10^+00,promo
+198,2.95×10^+02,Core Set,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'cards': {'04a1cf0c-7c18-59ed-80fa-b58d3230c3dd': 1, '0581bf53-8935-5476-b230-08e75da69aca': 1, '06f4a6aa-babf-",LEA,zero,0.00×10^+00,1,0,N,LEA,,zero,,zero,Limited Edition Alpha,zero,1993-08-05,7.0,2.95×10^+02,core
+125,4.60×10^+01,zero,zero,FJMP,zero,0.00×10^+00,0,0,N,JMP,,zero,,zero,Jumpstart Front Cards,JMP,2020-06-18,,4.60×10^+01,memorabilia
+26,7.80×10^+01,zero,"{'default': {'boosters': [{'contents': {'common': 6, 'uncommon': 2}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'cards': {'0924b359-5336-5655-8f5c-40ff1ec9d0c1': 3, '14f305bb-b59e-524d-ad10-c189334727bc': 1, '184eabef-2042-5e2d-a2b3-96",ARN,zero,0.00×10^+00,1,0,N,ARN,4.0,zero,Arabian Nights,zero,Arabian Nights,zero,1993-12-17,11.0,9.20×10^+01,expansion
+114,1.20×10^+01,Friday Night Magic,zero,F10,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Friday Night Magic 2010,zero,2010-01-01,,1.20×10^+01,promo
+245,1.00×10^+01,Commander,zero,OCM1,one,0.00×10^+00,0,0,N,CM1,,zero,,zero,Commander's Arsenal Oversized,CM1,2012-11-02,,1.00×10^+01,memorabilia
+491,8.00×10^+00,zero,zero,SS1,zero,0.00×10^+00,0,0,N,SS1,2103.0,zero,Signature Spellbook: Jace,zero,Signature Spellbook: Jace,zero,2018-06-15,2220.0,8.00×10^+00,spellbook
+528,1.50×10^+01,zero,zero,V15,one,0.00×10^+00,0,0,N,V15,1661.0,zero,From the Vault: Angels,V15,From the Vault: Angels,zero,2015-08-21,1577.0,1.50×10^+01,from_the_vault
+189,2.64×10^+02,Kaladesh,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 31}, {'contents': {'basic': 1, 'common': 9, 'foilOrMasterpiece1In144': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 9}], 'boostersTotalWeight': 4",KLD,zero,0.00×10^+00,0,0,N,KLD,1717.0,zero,Kaladesh,KLD,Kaladesh,zero,2016-09-30,1791.0,2.78×10^+02,expansion
+224,2.49×10^+02,zero,"{'default': {'boosters': [{'contents': {'common': 10, 'dedicatedFoil': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'balanceColors': True, 'cards': {'054e8720-bff1-5987-a882-d86ac7e01be3': 1, '0d68355d",MM3,zero,0.00×10^+00,0,0,N,MM3,1727.0,zero,Modern Masters 2017,MM3,Modern Masters 2017,zero,2017-03-17,1879.0,2.49×10^+02,masters
+501,1.50×10^+01,Theros,zero,TFTH,zero,0.00×10^+00,1,0,N,THS,,zero,,zero,Face the Hydra,THS,2013-10-19,,1.50×10^+01,token
+303,1.00×10^+00,zero,zero,PCNS,one,0.00×10^+00,0,0,N,CNS,,zero,,zero,Conspiracy Promos,CNS,2014-06-06,,1.00×10^+00,promo
+315,3.00×10^+00,zero,zero,PDP13,zero,0.00×10^+00,1,0,N,M13,,zero,,zero,Duels of the Planeswalkers 2013 Promos,zero,2012-01-01,,3.00×10^+00,promo
+325,2.00×10^+00,Shadowmoor,zero,PEVE,one,0.00×10^+00,0,0,N,EVE,,zero,,zero,Eventide Promos,EVE,2008-07-25,,2.00×10^+00,promo
+195,1.00×10^+00,zero,zero,L15,zero,0.00×10^+00,1,0,N,DEFAULT,,zero,,zero,League Tokens 2015,zero,2015-01-01,,1.00×10^+00,token
+322,1.36×10^+02,zero,zero,PELD,zero,0.00×10^+00,0,0,N,ELD,,zero,,zero,Throne of Eldraine Promos,ELD,2019-10-04,,1.36×10^+02,promo
+98,2.69×10^+02,zero,"{'arena': {'boosters': [{'contents': {'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'name': 'Throne of Eldraine Arena Booster', 'sheets': {'common': {'balanceColors': True, 'cards': {'01c6d9ad-8e56-55dc-87a4-53a63",ELD,zero,0.00×10^+00,0,0,N,ELD,2582.0,"two thousand, five hundred and eighty-seven point zero",Throne of Eldraine,ELD,Throne of Eldraine,zero,2019-10-04,2494.0,3.97×10^+02,expansion
+524,1.50×10^+01,zero,zero,V11,one,0.00×10^+00,0,0,N,V11,1286.0,zero,From the Vault: Legends,V11,From the Vault: Legends,zero,2011-08-26,49.0,1.50×10^+01,from_the_vault
+138,5.00×10^+00,Judge Gift Cards,zero,G08,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Judge Gift Cards 2008,zero,2008-01-01,62.0,5.00×10^+00,promo
+430,1.00×10^+01,zero,zero,PSDG,zero,0.00×10^+00,1,1,N,PSDG,,zero,,zero,Sega Dreamcast Cards,zero,2001-06-28,,1.00×10^+01,box
+187,1.19×10^+02,zero,zero,KHC,zero,0.00×10^+00,0,0,N,KHC,,zero,,zero,Kaldheim Commander,KHM,2021-02-05,2766.0,1.19×10^+02,commander
+450,1.00×10^+00,Urza,zero,PUDS,one,0.00×10^+00,0,0,N,UDS,,zero,,zero,Urza's Destiny Promos,UDS,1999-06-07,,1.00×10^+00,promo
+321,1.00×10^+00,zero,zero,PDTP,one,0.00×10^+00,0,0,N,PXBOX,,zero,,zero,Duels of the Planeswalkers 2009 Promos,zero,2009-01-01,,1.00×10^+00,promo
+141,9.00×10^+00,Judge Gift Cards,zero,G11,zero,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,Judge Gift Cards 2011,zero,2011-01-01,62.0,9.00×10^+00,promo
+463,1.00×10^+01,zero,zero,PWP10,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Wizards Play Network 2010,zero,2010-01-01,,1.00×10^+01,promo
+354,8.00×10^+00,zero,zero,PJSE,one,0.00×10^+00,0,0,N,DCI,,zero,,zero,Junior Series Europe,zero,2005-01-01,,8.00×10^+00,promo
+453,1.00×10^+00,zero,zero,PUNH,one,0.00×10^+00,0,0,N,UNH,,zero,,zero,Unhinged Promos,UNH,2004-11-19,,1.00×10^+00,promo
+356,0.00×10^+00,zero,zero,PKHC,one,0.00×10^+00,1,0,N,KHC,,zero,,zero,Kaldheim Commander Promos,KHC,2021-02-05,,0.00×10^+00,promo
+403,2.00×10^+00,Time Spiral,zero,PPLC,one,0.00×10^+00,0,0,N,PLC,,zero,,zero,Planar Chaos Promos,PLC,2007-02-02,,2.00×10^+00,promo
+334,2.00×10^+01,zero,zero,PGPX,one,0.00×10^+00,0,0,N,DEFAULT,1595.0,zero,Grand Prix Promos,zero,Grand Prix Promos,zero,2007-02-24,54.0,2.00×10^+01,promo
+47,3.02×10^+02,zero,zero,CEI,zero,0.00×10^+00,1,0,N,CEI,,zero,,zero,Intl. Collectors’ Edition,zero,1993-12-10,1527.0,3.02×10^+02,memorabilia
+383,8.50×10^+01,zero,zero,PMOA,zero,0.00×10^+00,0,1,N,MTGO,,zero,,PMOA,Magic Online Avatars,zero,2003-01-01,,8.50×10^+01,vanguard
+272,2.00×10^+00,Core Set,zero,P9ED,one,0.00×10^+00,0,0,N,9ED,,zero,,zero,Ninth Edition Promos,9ED,2005-07-29,,2.00×10^+00,promo
+422,5.00×10^+00,zero,zero,PS15,one,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,San Diego Comic-Con 2015,zero,2015-07-09,,5.00×10^+00,promo
+238,5.00×10^+00,Commander,zero,OC14,one,0.00×10^+00,0,0,N,C14,,zero,,zero,Commander 2014 Oversized,C14,2014-11-07,,5.00×10^+00,memorabilia
+458,1.75×10^+02,zero,zero,PWAR,zero,0.00×10^+00,0,0,N,WAR,,zero,,zero,War of the Spark Promos,WAR,2019-05-04,,1.75×10^+02,promo
+447,1.00×10^+00,Tempest,zero,PTMP,zero,0.00×10^+00,1,0,N,TMP,,zero,,zero,Tempest Promos,TMP,1997-10-14,,1.00×10^+00,promo
+415,8.00×10^+01,Guilds of Ravnica,zero,PRNA,zero,0.00×10^+00,0,0,N,RNA,,zero,,zero,Ravnica Allegiance Promos,RNA,2019-01-25,,8.00×10^+01,promo
+374,1.30×10^+01,zero,zero,PM15,zero,0.00×10^+00,0,0,N,M15,,zero,,zero,Magic 2015 Promos,M15,2014-07-17,,1.30×10^+01,promo
+74,8.00×10^+01,zero,zero,DDK,zero,0.00×10^+00,0,0,N,DDK,1430.0,zero,Duel Decks: Sorin vs. Tibalt,DDK,Duel Decks: Sorin vs. Tibalt,zero,2013-03-15,601.0,8.00×10^+01,duel_deck
+126,1.21×10^+02,zero,zero,FMB1,one,0.00×10^+00,0,0,N,PLANESWALKER,,zero,,zero,Mystery Booster Retail Edition Foils,MB1,2020-03-08,2571.0,1.21×10^+02,masters
+147,6.40×10^+01,zero,zero,GN2,zero,0.00×10^+00,0,0,N,GN2,2804.0,zero,Game Night 2019,zero,Game Night 2019,zero,2019-11-15,2359.0,6.40×10^+01,box
+375,9.40×10^+01,zero,zero,PM19,zero,0.00×10^+00,0,0,N,M19,,zero,,zero,Core Set 2019 Promos,M19,2018-07-13,,9.40×10^+01,promo
+530,1.60×10^+01,zero,zero,V17,one,0.00×10^+00,0,0,N,V17,1819.0,zero,From the Vault: Transform,V17,From the Vault: Transform,zero,2017-11-24,2078.0,1.60×10^+01,from_the_vault
+350,5.00×10^+00,Innistrad,zero,PISD,zero,0.00×10^+00,0,0,N,ISD,,zero,,zero,Innistrad Promos,ISD,2011-09-24,,5.00×10^+00,promo
+150,2.59×10^+02,Guilds of Ravnica,"{'arena': {'boosters': [{'contents': {'common': 10, 'land': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'name': 'Guilds of Ravnica Arena Booster', 'sheets': {'common': {'balanceColors': True, 'cards': {'00afc5b6-4169-5049-",GRN,zero,0.00×10^+00,0,0,N,GRN,2348.0,"two thousand, three hundred and seventy-one point zero",Guilds of Ravnica,GRN,Guilds of Ravnica,zero,2018-10-05,2290.0,2.73×10^+02,expansion
+84,7.60×10^+01,zero,zero,DDU,zero,0.00×10^+00,0,0,N,DDU,2068.0,zero,Duel Decks: Elves vs. Inventors,DDU,Duel Decks: Elves vs. Inventors,zero,2018-04-06,2207.0,7.60×10^+01,duel_deck
+183,4.95×10^+02,zero,zero,JMP,zero,0.00×10^+00,0,0,N,JMP,3053.0,zero,Jumpstart,zero,Jumpstart,zero,2020-07-17,2654.0,4.96×10^+02,draft_innovation
+313,2.00×10^+00,zero,zero,PDP10,one,0.00×10^+00,0,0,N,PMTG2,,zero,,zero,Duels of the Planeswalkers 2010 Promos,zero,2010-01-01,,2.00×10^+00,promo
+20,5.40×10^+01,zero,zero,AMH1,zero,0.00×10^+00,1,0,N,MH1,,zero,,zero,Modern Horizons Art Series,MH1,2019-06-05,,5.40×10^+01,memorabilia
+442,3.00×10^+00,zero,zero,PTG,one,0.00×10^+00,0,0,N,PTG,2699.0,zero,Ponies: The Galloping,zero,Ponies: The Galloping,zero,2019-10-22,2552.0,3.00×10^+00,funny
+516,1.43×10^+02,Urza,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 854667}, {'contents': {'common': 10, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 105633}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, 'uncom",ULG,zero,0.00×10^+00,0,0,N,ULG,27.0,zero,Urza's Legacy,UL,Urza's Legacy,zero,1999-02-15,117.0,1.43×10^+02,expansion
+95,6.20×10^+01,zero,zero,DVD,zero,0.00×10^+00,0,0,N,DDC,,zero,,zero,Duel Decks Anthology: Divine vs. Demonic,zero,2014-12-05,,6.20×10^+01,duel_deck
+541,1.31×10^+02,zero,zero,WC97,zero,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,World Championship Decks 1997,zero,1997-08-13,2198.0,1.31×10^+02,memorabilia
+153,6.30×10^+01,zero,zero,GVL,zero,0.00×10^+00,0,0,N,DDD,,zero,,zero,Duel Decks Anthology: Garruk vs. Liliana,zero,2014-12-05,,6.30×10^+01,duel_deck
+508,1.43×10^+02,Odyssey,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 272757}, {'contents': {'common': 10, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 50853}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, 'uncomm",TOR,zero,0.00×10^+00,0,0,N,TOR,39.0,zero,Torment,TOR,Torment,zero,2002-02-04,112.0,1.43×10^+02,expansion
+78,6.70×10^+01,zero,zero,DDO,zero,0.00×10^+00,0,0,N,DDO,1593.0,zero,Duel Decks: Elspeth vs. Kiora,zero,Duel Decks: Elspeth vs. Kiora,zero,2015-02-27,1511.0,6.70×10^+01,duel_deck
+539,1.42×10^+02,zero,zero,WC03,zero,0.00×10^+00,0,0,N,DEFAULT,,zero,,zero,World Championship Decks 2003,zero,2003-08-06,,1.42×10^+02,memorabilia
+400,5.30×10^+01,zero,zero,PORI,zero,0.00×10^+00,0,0,N,ORI,,zero,,zero,Magic Origins Promos,ORI,2015-07-17,,5.30×10^+01,promo
+149,1.65×10^+02,Ravnica,"{'default': {'boosters': [{'contents': {'common': 11, 'rare': 1, 'uncommon': 3}, 'weight': 272757}, {'contents': {'common': 10, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 50853}, {'contents': {'common': 11, 'foilUncommon': 1, 'rare': 1, 'uncomm",GPT,zero,0.00×10^+00,0,0,N,GPT,54.0,zero,Guildpact,GPT,Guildpact,zero,2006-02-03,55.0,1.65×10^+02,expansion

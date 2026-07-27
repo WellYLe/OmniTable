@@ -4,7 +4,6 @@ Avoids importing from src.tools.utils (which requires dataprep).
 Provides lightweight replacements for utility functions used by the executor.
 """
 import os
-import sys
 import copy
 import time
 import json
@@ -13,15 +12,7 @@ import logging
 
 from openai import OpenAI
 
-# ---------------------------------------------------------------------------
-# Ensure AutoPrep root is on sys.path so global_values can be imported
-# ---------------------------------------------------------------------------
-_current_dir = os.path.dirname(os.path.abspath(__file__))
-_autoprep_path = os.path.abspath(os.path.join(_current_dir, '../../AutoPrep'))
-if _autoprep_path not in sys.path:
-    sys.path.insert(0, _autoprep_path)
-
-from global_values import (
+from ..global_values import (
     KEY_FILE, LLM_NAME, OPENAI_BASE_URL,
     LLM_HYPER_PARAMS, MAX_OUTPUT_LIMIT, MAX_ERR_RAISE_CNT,
     SELF_CORRECTION, debug, cut_log,
@@ -180,20 +171,20 @@ class GPTPOOL:
         for k in self._usage:
             self._usage[k] = 0
 
-    # -- key management (identical to original) -------------------------
+    # -- key management -------------------------------------------------
     def _resolve_key_file(self):
+        if not self.key_file:
+            raise FileNotFoundError(
+                'No API key configured. Set OPENAI_API_KEY in the environment, '
+                'or point QAQP_KEY_FILE to a credential file outside this repository.'
+            )
         candidates = []
         if os.path.isabs(self.key_file):
             candidates.append(self.key_file)
         else:
             candidates.append(os.path.join(os.getcwd(), self.key_file))
-            src_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-            autoprep_root = os.path.abspath(os.path.join(src_root, '..', 'AutoPrep'))
-            tableqaqp_root = os.path.abspath(os.path.join(src_root, '..'))
-            candidates.append(os.path.join(autoprep_root, self.key_file))
-            candidates.append(os.path.join(tableqaqp_root, self.key_file))
-            candidates.append(os.path.join(tableqaqp_root, 'AutoPrep', self.key_file))
-            candidates.append(os.path.join(tableqaqp_root, 'QAQP', self.key_file))
+            package_root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+            candidates.append(os.path.join(package_root, self.key_file))
         for p in candidates:
             if os.path.exists(p):
                 return p
@@ -202,6 +193,11 @@ class GPTPOOL:
         )
 
     def get_key(self):
+        environment_key = os.getenv("OPENAI_API_KEY")
+        if environment_key:
+            self.cur_key = environment_key
+            return environment_key
+
         key_path = self._resolve_key_file()
         with open(key_path, 'r', encoding='utf-8') as f:
             keys = [x.strip() for x in f.readlines()]
@@ -388,7 +384,7 @@ def df_to_cotable_old(df, cut_line=22, row_flag='row'):
     """
     if df is None or len(df) == 0:
         return 'col : (empty table)'
-    from global_values import DEFAULT_ROW_CUT
+    from ..global_values import DEFAULT_ROW_CUT
     if cut_line is None:
         cut_line = DEFAULT_ROW_CUT
     ret = ""

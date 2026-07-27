@@ -1,0 +1,21 @@
+Id,PostId,Score,Text,CreationDate,UserId,UserDisplayName
+nineteen,VIII,zero,"@Jason Punyon in particular gets a humorless downvote for removing my ""verboten"" tag! ;-)",07.19.2010,6.00×10^+00,
+three,IX,zero,"Again- why?  How would I convince my boss to use this over, say, Excel.",07.19.2010,1.30×10^+01,
+fifteen,III,two,"Maybe the focus shouldn't be on ""valuable"" but rather ""pros"" and ""cons"" of each project?",07.19.2010,2.40×10^+01,
+fourteen,XLVI,six,this is an incredibly unclear response. Please try to write in English.,07.19.2010,7.40×10^+01,
+twenty-one,LXXVII,one,I like the first example you give. That will certainly get the students talking ;),07.19.2010,8.00×10^+00,
+eighteen,XXXVI,ten,http://xkcd.com/552/,07.19.2010,6.80×10^+01,
+seven,XVIII,one,also the US census data http://www.census.gov/main/www/access.html,07.19.2010,3.60×10^+01,
+twenty-two,LVI,one,I like the analogy. I would find it very useful if there were a defined question (based on a dataset) in which an answer was derived using frequentist reasoning and an answer was derived using Bayesian - preferably with R script to handle both reasonings. Am I asking too much?,07.19.2010,1.04×10^+02,
+two,V,zero,"Yes, R is nice- but WHY is it 'valuable'.",07.19.2010,1.30×10^+01,
+ten,XXIII,four,I am not sure I understand the difficulty. If the functional form is known just take the derivative otherwise take differences. Am I missing something here?,07.19.2010,,user28
+nine,XVI,zero,Andrew Gelman has a nice R library that links Bugs to R.,07.19.2010,7.80×10^+01,
+four,V,eleven,"It's mature, well supported, and a standard within certain scientific communities (popular in our AI department, for example)",07.19.2010,3.70×10^+01,
+five,III,one,"Define ""valuable""...",07.19.2010,5.00×10^+00,
+thirteen,XX,two,What levels of kurtosis and skewdness are acceptable to meet the assumption of normality?,07.19.2010,2.40×10^+01,
+twenty-three,LVII,three,-1 for wikipedia cut and paste,07.19.2010,7.40×10^+01,
+sixteen,VIII,two,Probably better asked on meta.  People feel like they have to downvote it because it is an off-topic question.  But then the downvotes make it look like staticians have no sense of humor :(,07.19.2010,1.30×10^+01,
+eleven,XLIII,five,"There are many R GUI's available for Windows, so I'm not following your point.",07.19.2010,5.00×10^+00,
+six,XIV,nine,"why ask the question here?  All are community-wiki, why not just fix the canonical answer?",07.19.2010,2.30×10^+01,
+twenty,LIV,three,"I am not sure if characterizing one or the other as the 'wrong' formula is the way to understand the issue. It is just that the second one is 'better' in in the sense that it is an unbiased estimator of the true standard deviation. So, if you care about unbiased estimates then the second one is 'better'/'correct'.",07.19.2010,,user28
+twelve,XXXVIII,zero,"That's just an example - it might have a median that is much smaller, on the order of 200 (it depends on how I partition the data). That would preclude using a normal distribution, right?",07.19.2010,5.40×10^+01,

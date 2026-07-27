@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["class_type"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-k frequency count question. With only 101 rows total, the entire table can be scanned quickly and accurately. No sampling or AQP is needed."}

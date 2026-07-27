@@ -3,7 +3,6 @@ QAQPExecutor: ReAct loop with expanded operator set.
 Executes reasoning plan step-by-step using NL2SQL, NL2Code, AQP, and other operators.
 Matches AutoTQA's Engineer + Executor pattern with AQP extensions.
 """
-import sys
 import os
 import json
 import re
@@ -15,13 +14,8 @@ import pandas as pd
 import numpy as np
 from concurrent.futures import ThreadPoolExecutor, TimeoutError as FuturesTimeoutError
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-if autoprep_path not in sys.path:
-    sys.path.insert(0, autoprep_path)
-
 from .base_agent import Agent, cal_tokens, df_to_cotable_old, parse_any_string
-from global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTPUT_LIMIT, MAX_ERR_RAISE_CNT, cut_log
+from ..global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTPUT_LIMIT, MAX_ERR_RAISE_CNT, cut_log
 
 from .aqp_ops import AQPOperators
 from .fsm_router import FSMRouter, FSMState

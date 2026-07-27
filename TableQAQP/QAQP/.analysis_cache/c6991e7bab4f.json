@@ -1,1 +1,0 @@
-{"question_type": "distinct_count", "relevant_columns": ["Branch"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a distinct count of a categorical column with only 3 categories. The dataset has only 1000 rows, so a full scan is trivial and exact. No sampling or AQP needed."}

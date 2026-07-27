@@ -1,0 +1,167 @@
+id,sport_id,event_name
+165,55,Swimming Women's 100 metres Backstroke
+512,48,"Shooting Men's Small-Bore Rifle, 50 and 100 yards, Team"
+266,24,Figure Skating Women's Singles
+308,12,Biathlon Women's 15 kilometres
+333,47,Sailing Mixed 6 metres
+335,14,Boxing Women's Flyweight
+132,53,Softball Women's Softball
+301,15,"Canoeing Women's Kayak Fours, 500 metres"
+583,17,Croquet Mixed Doubles
+631,20,Cycling Women's Omnium
+109,14,Boxing Men's Welterweight
+248,20,Cycling Men's Sprint
+101,6,Athletics Women's Marathon
+222,12,Biathlon Men's 4 x 7.5 kilometres Relay
+26,28,Gymnastics Men's Horizontal Bar
+685,47,Sailing Mixed 20+ Ton
+307,33,Judo Men's Middleweight
+703,6,Athletics Men's All-Around Championship
+276,21,Diving Men's Springboard
+245,18,Cross Country Skiing Women's 5 kilometres
+409,6,Athletics Men's Stone Throw
+469,14,Boxing Women's Lightweight
+1,9,Basketball Men's Basketball
+125,65,Weightlifting Men's Heavyweight
+486,26,Freestyle Skiing Women's Moguls
+189,66,"Wrestling Men's Flyweight, Freestyle"
+211,28,Gymnastics Women's Horse Vault
+159,63,Volleyball Women's Volleyball
+302,31,Ice Hockey Women's Ice Hockey
+425,47,Sailing Men's One Person Heavyweight Dinghy
+514,48,"Shooting Men's Small-Bore Rifle, Moving Target, 25 yards"
+199,39,Nordic Combined Men's Team
+427,5,"Art Competitions Mixed Painting, Paintings"
+77,65,Weightlifting Men's Middleweight
+293,55,Swimming Women's 100 metres Freestyle
+282,33,Judo Men's Open Class
+67,6,Athletics Men's 4 x 100 metres Relay
+620,52,Snowboarding Women's Giant Slalom
+498,49,"Short Track Speed Skating Men's 1,000 metres"
+667,20,Cycling Men's 333 metres Time Trial
+430,5,"Art Competitions Mixed Sculpturing, Statues"
+55,25,Football Women's Football
+315,27,Golf Men's Individual
+91,59,Tennis Men's Doubles
+501,59,Tennis Mixed Doubles
+210,28,Gymnastics Women's Floor Exercise
+410,6,"Athletics Men's Javelin Throw, Freestyle"
+180,23,"Fencing Women's epee, Individual"
+447,58,Taekwondo Women's Welterweight
+11,18,Cross Country Skiing Men's 30 kilometres
+237,46,Rugby Sevens Women's Rugby Sevens
+175,48,Shooting Men's Skeet
+542,6,Athletics Men's Pentathlon
+355,66,"Wrestling Women's Lightweight, Freestyle"
+524,55,Swimming Men's Underwater Swimming
+18,12,Biathlon Women's 7.5 kilometres Sprint
+193,6,Athletics Men's Discus Throw
+347,55,Swimming Women's 200 metres Freestyle
+285,39,Nordic Combined Men's Sprint
+281,18,Cross Country Skiing Women's 3 x 5 kilometres Relay
+323,55,Swimming Men's Plunge For Distance
+89,33,Judo Men's Lightweight
+463,21,Diving Women's Synchronized Platform
+424,6,Athletics Women's 80 metres Hurdles
+457,7,Badminton Women's Doubles
+185,7,Badminton Women's Singles
+623,47,Sailing Mixed 30 metres
+651,15,"Canoeing Men's Canadian Doubles, 10,000 metres"
+736,28,Gymnastics Men's Tumbling
+352,48,"Shooting Men's Running Target, Single Shot"
+46,44,Rowing Men's Lightweight Double Sculls
+750,22,Equestrianism Mixed Long Jump
+40,54,"Speed Skating Men's 1,500 metres"
+545,18,Cross Country Skiing Men's 30 km Skiathlon
+84,15,"Canoeing Men's Canadian Doubles, 1,000 metres"
+13,6,Athletics Women's 4 x 100 metres Relay
+93,66,"Wrestling Men's Featherweight, Freestyle"
+17,47,Sailing Women's Windsurfer
+209,28,Gymnastics Women's Team All-Around
+421,55,Swimming Women's 4 x 200 metres Freestyle Relay
+395,11,Beach Volleyball Women's Beach Volleyball
+568,47,Sailing Men's Two Person Keelboat
+596,57,Table Tennis Women's Team
+435,20,Cycling Men's Individual Time Trial
+483,4,"Archery Men's Target Archery, 33 metres, Team"
+16,7,Badminton Men's Singles
+30,5,"Art Competitions Mixed Sculpturing, Unknown Event"
+71,66,"Wrestling Men's Heavyweight, Freestyle"
+635,5,"Art Competitions Mixed Music, Instrumental And Chamber"
+73,6,"Athletics Men's 5,000 metres"
+540,14,Boxing Women's Middleweight
+321,55,Swimming Men's One Mile Freestyle
+39,54,Speed Skating Men's 500 metres
+295,22,"Equestrianism Men's Jumping, Team"
+191,65,Weightlifting Women's Light-Heavyweight
+654,28,"Gymnastics Men's Parallel Bars, Teams"
+332,44,Rowing Women's Double Sculls
+305,19,Curling Men's Curling
+572,13,Bobsleigh Women's Two
+479,44,"Rowing Men's Coxed Fours, Outriggers"
+66,48,Shooting Men's Trap
+704,38,Motorboating Mixed A-Class (Open)
+537,16,Cricket Men's Cricket
+481,5,"Art Competitions Mixed Architecture, Unknown Event"
+121,55,Swimming Men's 50 metres Freestyle
+474,15,"Canoeing Women's Kayak Singles, 500 metres"
+322,55,Swimming Men's 4 x 50 Yard Freestyle Relay
+688,65,"Weightlifting Men's Unlimited, One Hand"
+394,18,Cross Country Skiing Women's 15 km Skiathlon
+137,56,Synchronized Swimming Women's Duet
+378,44,Rowing Men's Single Sculls
+257,12,Biathlon Mixed 2 x 6 kilometres and 2 x 7.5 kilometres Relay
+560,20,Cycling Women's Individual Time Trial
+79,33,Judo Men's Half-Middleweight
+299,6,Athletics Women's High Jump
+458,54,"Speed Skating Women's 3,000 metres"
+261,4,Archery Men's Team
+434,49,"Short Track Speed Skating Men's 5,000 metres Relay"
+586,48,"Shooting Men's Free Pistol, 50 yards"
+749,48,"Shooting Men's Muzzle-Loading Pistol, 25 metres"
+480,47,Sailing Mixed Two Person Dinghy
+350,47,Sailing Men's Windsurfer
+591,4,Archery Men's Double York Round
+58,23,"Fencing Men's epee, Team"
+166,55,Swimming Women's 200 metres Backstroke
+756,4,"Archery Men's Target Archery, 28 metres, Individual"
+515,48,"Shooting Men's Military Pistol, Team"
+444,65,Weightlifting Men's Bantamweight
+214,21,Diving Women's Springboard
+111,44,Rowing Men's Double Sculls
+138,56,Synchronized Swimming Women's Team
+110,44,Rowing Men's Quadruple Sculls
+471,15,"Canoeing Men's Kayak Doubles, 200 metres"
+637,5,"Art Competitions Mixed Literature, Dramatic Works"
+334,14,Boxing Men's Light-Heavyweight
+714,48,"Shooting Men's Trap, Single Shot, 16 metres"
+360,21,Diving Women's Plain High
+140,6,Athletics Men's Marathon
+589,55,Swimming Men's 10 kilometres Open Water
+519,23,"Fencing Men's epee, Masters, Individual"
+279,57,Table Tennis Men's Singles
+577,5,"Art Competitions Mixed Painting, Graphic Arts"
+610,20,Cycling Men's 25 kilometres
+523,55,"Swimming Men's 4,000 metres Freestyle"
+449,50,Skeleton Men's Skeleton
+670,48,"Shooting Men's Military Rifle, Kneeling Or Standing, 300 metres"
+536,52,Snowboarding Men's Parallel Slalom
+757,1,Aeronautics Mixed Aeronautics
+381,20,Cycling Men's Points Race
+391,61,Triathlon Men's Olympic Distance
+25,28,Gymnastics Men's Parallel Bars
+508,15,Canoeing Men's Kayak Relay 4 x 500 metres
+275,6,Athletics Women's 400 metres Hurdles
+170,6,Athletics Men's 200 metres
+174,57,Table Tennis Women's Doubles
+74,20,"Cycling Men's Road Race, Individual"
+724,38,Motorboating Mixed C-Class
+186,59,Tennis Men's Singles
+752,48,"Shooting Men's Free Pistol, 30 metres"
+343,47,Sailing Mixed Two Person Keelboat
+356,14,Boxing Men's Light-Middleweight
+273,28,Gymnastics Women's Team Portable Apparatus
+70,6,Athletics Women's Javelin Throw
+300,51,"Ski Jumping Men's Normal Hill, Individual"
+306,5,Art Competitions Mixed Literature
+725,17,"Croquet Mixed Singles, Two Balls"

@@ -1,0 +1,69 @@
+employee_id,first_name,last_name,address,city,state,zip,phone,title,salary,supervisor
+"one hundred and twelve thousand, two hundred and two",Bob,Benson,7011 S Campbell Ave,Chicago,IL,60629,(773) 891-8653,Sanitarian,81900,182205
+"two hundred and forty-nine thousand, nine hundred and eighteen",Bernita,Underwood,1027 W Vermont Ave,Chicago,IL,60827,(708) 926-9294,Sanitarian,71800,186742
+"one hundred and thirty-one thousand, five hundred and five",Mark,Atkins,1000 N Lake Shore Plz,Chicago,IL,60611,(773) 907-7655,Sanitarian,75900,179582
+"one hundred and three thousand, seven hundred and five",Anastasia,Hansen,6023 S Elizabeth St,Chicago,IL,60636,(773) 424-8729,Sanitarian,79300,177316
+"one hundred and eighty-two thousand, two hundred and five",Melanie,Ingram,PO Box 546,Park Forest,IL,60466,(773) 472-8722,Supervisor,92400,201781
+"two hundred and forty-three thousand, four hundred and forty-four",Grayln,Rogers,6918 S Rockwell St,Chicago,IL,60629,(773) 424-0844,Sanitarian,72000,177316
+"one hundred and seventy-five thousand, seven hundred and seven",Shauntae,Guerrero,1029 N Hamlin Ave # 3,Chicago,IL,60651,(773) 424-9777,Sanitarian,70800,186742
+"one hundred and thirty-eight thousand, four hundred and fifty",Randall,Curtis,11812 S Justine St,Chicago,IL,60643,(773) 235-7702,Sanitarian,82700,192462
+"two hundred and eighty-three thousand, one hundred and ninety-three",Graegar,Bowers,3230 N Sheffield Ave,Chicago,IL,60657,(773) 472-0424,Sanitarian,70900,179582
+two hundred and fifty-one thousand and fifty-nine,Jeffrey,Head,417 S Jefferson St Apt 404,Chicago,IL,60607,(708) 926-9285,Sanitarian,75500,179582
+"one hundred and eighty-two thousand, one hundred and thirty-eight",Carolyn,Odom,8141 S Essex Ave,Chicago,IL,60617,(773) 768-6780,Sanitarian,66000,192462
+"one hundred and ninety-six thousand, six hundred and sixty-two",Valeria,Mcgowan,4033 N Kenneth Ave,Chicago,IL,60641,(773) 745-7003,Sanitarian,84800,186742
+"two hundred and fifteen thousand, one hundred and sixteen",Lori,Fitzgerald,1117 S Karlov Ave,Chicago,IL,60624,(773) 253-7036,Sanitarian,78800,182205
+"one hundred and fifty-eight thousand, nine hundred and five",Eric,Henson,7305 S Morgan St,Chicago,IL,60621,(773) 862-4881,Sanitarian,81300,186498
+"one hundred and thirty thousand, four hundred and sixty-seven",Jessica,Anthony,7211 S Hermitage Ave,Chicago,IL,60636,(630) 859-2291,Sanitarian,71500,186498
+"one hundred and sixty-six thousand, four hundred and seven",Tawana,Huffman,506 E 88th Pl,Chicago,IL,60619,(773) 638-2715,Sanitarian,83200,186498
+"one hundred and fifteen thousand, seven hundred and ninety",Craig,Kerr,300 N State St Apt 4801,Chicago,IL,60654,(219) 473-9718,Sanitarian,72900,179582
+"one hundred and seventy-nine thousand, five hundred and eighty-two",Kathryn,Hopper,858 W Diversey Pkwy,Chicago,IL,60614,(773) 472-6244,Supervisor,85800,201781
+"two hundred and twenty-nine thousand, nine hundred and thirty-four",Aaron,Ray,7443 S Chappel Ave Apt S2,Chicago,IL,60649,(773) 855-7454,Sanitarian,80600,186498
+"two hundred and fifty-seven thousand, four hundred and forty-five",Marvin,Tyson,3416 W Beach Ave,Chicago,IL,60651,(773) 235-7016,Sanitarian,78600,192462
+"one hundred and eighty-six thousand, seven hundred and forty-two",Darlisha,Jacobs,7347 S Damen Ave,Chicago,IL,60636,(773) 221-9206,Supervisor,85100,201781
+"one hundred and ninety-two thousand, three hundred and ninety-one",Willie,Downs,8200 S East End Ave,Chicago,IL,60617,(708) 338-7346,Sanitarian,71100,177316
+"one hundred and fifty-three thousand, two hundred and twenty-five",David,Hodges,3108 W 63rd St,Chicago,IL,60629,(773) 789-2283,Sanitarian,68400,177316
+"two hundred and one thousand, six hundred and eighty-nine",Jalen,Stokes,1549 E 93rd St,Chicago,IL,60619,(773) 468-1285,Sanitarian,81900,182205
+"two hundred and one thousand, seven hundred and eighty-one",Bobby,Adkins,1250 W Dexter Ln,Hoffman Estates,IL,60169,(219) 473-1345,Division Manager,135200,204603
+"one hundred and seventy-seven thousand, two hundred and ninety-nine",Lavetta,Carlson,8131 S Kingston Ave Apt 3,Chicago,IL,60617,(773) 293-8204,Sanitarian,78100,186498
+"one hundred and eighteen thousand, one hundred and fifty",Rosemary,Kennedy,3239 W Hirsch St Apt 1,Chicago,IL,60651,(630) 859-3286,Sanitarian,64700,186742
+"two hundred and thirty-four thousand, seven hundred and twenty",Rosemary,Pittman,5728 W Grace St,Chicago,IL,60634,(312) 385-2976,Sanitarian,73500,179582
+"two hundred and five thousand, three hundred and nine",Angeline,Sargent,4133 S Prairie Ave Apt 3n,Chicago,IL,60653,(708) 338-2784,Sanitarian,75800,182205
+"one hundred and seventy-seven thousand, three hundred and sixteen",Gregory,Cardenas,8957 S Justine St,Chicago,IL,60620,(773) 745-6752,Supervisor,93100,201781
+"two hundred and twenty-three thousand, six hundred and three",Maryalice,Holder,3228 N Oriole Ave,Chicago,IL,60634,(773) 625-2879,Sanitarian,80100,186498
+"two hundred and eighteen thousand, seven hundred and forty",Jeffery,George,5746 S Marshfield Ave,Chicago,IL,60636,(773) 434-8977,Sanitarian,72800,182205
+"one hundred and fifty-nine thousand, nine hundred and eighty-eight",Robert,Lane,7642 S Rhodes Ave,Chicago,IL,60619,(773) 253-8766,Sanitarian,83200,192462
+"two hundred and forty-five thousand, two hundred and thirty-nine",Melisa,Leblanc,7735 S East End Ave Apt 1,Chicago,IL,60649,(773) 855-9501,Sanitarian,81500,192462
+"one hundred and seventy-two thousand, two hundred and seventy-six",Christopher,Riddle,6558 S Campbell Ave Apt 2,Chicago,IL,60629,(773) 293-1713,Sanitarian,75600,182205
+"two hundred and ninety-nine thousand, two hundred and thirty-nine",Stephanie,Goodwin,756 E 131st St,Chicago,IL,60827,(773) 293-9448,Sanitarian,81000,177316
+"one hundred and forty-one thousand, three hundred and nineteen",Ruth,Noble,2249 W Marquette Rd,Chicago,IL,60636,(773) 434-9505,Sanitarian,77400,179582
+"two hundred and twenty-five thousand, nine hundred and forty-seven",Margaret,Rodriquez,4255 N Oak Park Ave Apt 202,Chicago,IL,60634,(773) 434-1869,Sanitarian,69500,186498
+"one hundred and eleven thousand, five hundred and fifty-nine",Lisa,Tillman,5529 S Dorchester Ave,Chicago,IL,60637,(773) 424-5470,Sanitarian,84700,182205
+"one hundred and fifty-three thousand, four hundred and forty-three",Daryl,William,4218 S Calumet Ave,Chicago,IL,60653,(773) 855-9558,Sanitarian,80300,177316
+"one hundred and eighty-six thousand, six hundred and seventy-seven",Jessica,Doyle,4239 N Lincoln Ave Apt 2,Chicago,IL,60618,(773) 253-9446,Sanitarian,79200,179582
+"one hundred and twenty-three thousand, five hundred and thirty-eight",Sarah,Lindsey,4704 W Wrightwood Ave,Chicago,IL,60639,(773) 227-0204,Sanitarian,70600,179582
+"two hundred and ninety-six thousand, one hundred and eight",Walter,Melendez,1241 W 72nd Pl,Chicago,IL,60636,(773) 846-2358,Sanitarian,67800,186742
+"one hundred and seventeen thousand, seven hundred and forty-three",Standard,Murray,8633 S Yates Blvd,Chicago,IL,60617,(773) 891-5230,Sanitarian,83300,192462
+"one hundred and eighty-six thousand, four hundred and fifty-two",Ruffin,Branch,6360 S Minerva Ave,Chicago,IL,60637,(773) 363-1274,Sanitarian,66200,186498
+"two hundred and sixty-six thousand, six hundred and eighteen",Jeremaih,Mullen,6616 N Damen Ave,Chicago,IL,60645,(773) 363-7141,Sanitarian,74300,186498
+"two hundred and twenty-nine thousand, one hundred and fifty-eight",James,Joyce,3933 N Seeley Ave # 2,Chicago,IL,60618,(773) 665-1074,Sanitarian,72400,186498
+"two hundred and four thousand, five hundred and forty",Tyfenny,Ball,2919 W Warren Blvd,Chicago,IL,60612,(773) 846-9283,Sanitarian,62200,182205
+"two hundred and ninety-eight thousand, six hundred and seventy-six",Larry,Pollard,11505 S Church St,Chicago,IL,60643,(773) 468-2768,Sanitarian,71400,186498
+"one hundred and forty-three thousand, nine hundred and two",Robert,Morin,7337 S South Shore Dr Apt 320,Chicago,IL,60649,(219) 473-5482,Sanitarian,76000,186742
+one hundred and seventy-five thousand and ninety,Timothy,Kennedy,6521 N Oketo Ave,Chicago,IL,60631,(312) 787-9982,Sanitarian,79600,186498
+"one hundred and ninety-two thousand, four hundred and sixty-two",Vincent,Rosario,1216 W Belmont Ave,Chicago,IL,60657,(773) 638-2938,Supervisor,91100,201781
+"one hundred and seventy-three thousand, five hundred and fifty-eight",Marcus,Parker,11806 S Vincennes Ave,Chicago,IL,60643,(773) 227-6246,Sanitarian,68200,179582
+"two hundred and five thousand, three hundred and seventy-six",Charles,Mason,8314 S Mackinaw Ave Apt 1,Chicago,IL,60617,(312) 385-7215,Sanitarian,70800,177316
+"one hundred and seventy-one thousand, three hundred and thirty-six",Richard,Tyler,4726 N Campbell Ave Apt 1,Chicago,IL,60625,(773) 373-7888,Sanitarian,70300,186498
+"one hundred and ninety-six thousand, six hundred and sixty-eight",Anthony,David,7621 S Emerald Ave,Chicago,IL,60620,(219) 473-6022,Supervisor,66500,201781
+"two hundred and sixty-five thousand, two hundred and eighty-seven",Donald,Davis,2831 E 76th Pl,Chicago,IL,60649,(773) 363-2655,Sanitarian,81500,179582
+"two hundred and thirty-two thousand, one hundred and forty-two",Jacquelyn,Coleman,5605 N Glenwood Ave Apt 3,Chicago,IL,60660,(312) 385-9362,Sanitarian,67700,186742
+"one hundred and thirty-five thousand, seven hundred and ninety-two",Vicky,Coleman,1241 W Barry Ave,Chicago,IL,60657,(773) 434-8235,Sanitarian,64100,179582
+"one hundred and seventy-nine thousand, five hundred and fifty-four",Leah,Nelson,1435 W 105th Pl,Chicago,IL,60643,(773) 881-4251,Sanitarian,84100,186742
+"two hundred and eighty-six thousand, seven hundred and seventeen",Wendy,Sanders,70 W Burton Pl Apt 1902,Chicago,IL,60610,(312) 787-7384,Sanitarian,62400,177316
+two hundred and thirty-six thousand and twenty-eight,Darlicia,Kent,2640 W 13th St Apt 301,Chicago,IL,60608,(312) 640-1047,Sanitarian,78800,179582
+"two hundred and fifty-one thousand, six hundred and forty-three",Christina,Fischer,2228 S Kildare Ave Apt 1,Chicago,IL,60623,(773) 855-2454,Sanitarian,63100,186742
+"one hundred and eighty-six thousand, four hundred and ninety-eight",Donald,Mathews,5757 N Sheridan Rd,Chicago,IL,60660,(773) 907-3598,Supervisor,84600,201781
+"one hundred and seventy-six thousand, five hundred and seventy-eight",Kenndell,Jensen,7723 S Paxton Ave,Chicago,IL,60649,(773) 891-4417,Sanitarian,79000,179582
+"one hundred and four thousand, six hundred and thirty-three",Joshua,Rosa,5000 N Wolcott Ave,Chicago,IL,60640,(773) 293-6409,Sanitarian,82000,186742
+"two hundred and twenty-two thousand, nine hundred and forty-three",Loran,Burgess,3336 W Madison St,Chicago,IL,60624,(773) 826-0976,Sanitarian,70200,177316
+"one hundred and sixty-five thousand, one hundred and thirty",Philip,Powers,1916 N Albany Ave,Chicago,IL,60647,(773) 862-4911,Sanitarian,70800,186498

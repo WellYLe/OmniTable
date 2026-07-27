@@ -1,0 +1,403 @@
+ballotpedia_id,bioguide_id,bioguide_previous_id,birthday_bio,cspan_id,fec_id,first_name,gender_bio,google_entity_id_id,govtrack_id,house_history_alternate_id,house_history_id,icpsr_id,last_name,lis_id,maplight_id,middle_name,nickname_name,official_full_name,opensecrets_id,religion_bio,suffix_name,thomas_id,votesmart_id,wikidata_id,wikipedia_id
+,M001066,,1746-10-01,,,John,M,kg:/m/01h4lz,408032,,18661.0,6784.0,Muhlenberg,,,Peter Gabriel,,,,,,,,Q4382323,Peter Muhlenberg
+,R000553,,,,,John,M,kg:/m/0265r3z,409509,,20761.0,8153.0,Rutledge,,,,,,,,Jr.,,,Q1701634,"John Rutledge, Jr."
+,C000545,,1748-09-14,,,David,M,kg:/m/080bgg,402678,,11129.0,1865.0,Cobb,,,,,,,,,,,Q1174031,David Cobb (Massachusetts)
+,B000563,,,,,Timothy,M,kg:/m/02kl3p,401537,,9503.0,800.0,Bloodworth,,,,,,,,,,,Q433132,Timothy Bloodworth
+,B000488,,1739-09-03,,,Phanuel,M,kg:/m/0261t6m,401469,,9408.0,733.0,Bishop,,,,,,,,,,,Q2084938,Phanuel Bishop
+,H000299,,1748-09-07,,,Thomas,M,kg:/m/094h_g,405172,,14653.0,4156.0,Hartley,,,,,,,,,,,Q5791785,Thomas Hartley
+,V000053,,1738-08-27,,,Jeremiah,M,kg:/m/0506gg,411095,,20938.0,9629.0,Van Rensselaer,,,,,,,,,,,Q1687548,Jeremiah Van Rensselaer
+,B000739,,1729-11-04,,,William,M,kg:/m/01htjz,401699,,,951.0,Bradford,,,,,,,,,,,Q932530,William Bradford (Rhode Island)
+,L000367,,,,,Henry,M,kg:/m/026hq16,406859,,17051.0,5716.0,Livingston,,,Walter,,,,,,,,Q1282034,Henry W. Livingston
+,R000374,,1909-06-07,,,Peter,M,kg:/m/02gqtn,409344,,20545.0,8010.0,Rodino,,,Wallace,,,,,Jr.,973.0,,Q2078864,Peter W. Rodino
+,R000118,,1861-11-09,,,James,M,kg:/m/093_82,409098,,,7786.0,Reed,,,Alexander,,,,,,,,Q768994,James A. Reed
+,I000035,,1741-11-03,,,William,M,kg:/m/04vncx,405892,,15660.0,4820.0,Irvine,,,,,,,,,,,Q3568725,William Irvine (general)
+,S000624,,1728-04-12,,,William,M,kg:/m/03nqjd,410099,,21907.0,8693.0,Smith,,,,,,,,,,,Q978343,William Smith (Maryland)
+,M000259,,1755-08-19,,,Ebenezer,M,kg:/m/0dy172,407277,,17643.0,6089.0,Mattoon,,,,,,,,,,,Q1278664,Ebenezer Mattoon
+,S000561,,1851-06-12,,,James,M,kg:/m/0b35xd,410043,,,8641.0,Smith,,,,,,,,Jr.,,,Q6143301,James Smith Jr.
+,E000008,,1766-10-23,,,John,M,kg:/m/02vn_x3,403704,,12612.0,2814.0,Earle,,,Baylis,,,,,,,,Q1699201,John B. Earle
+,S000753,,,,,Thomas,M,kg:/m/08v3w_,410220,,22068.0,8811.0,Sprigg,,,,,,,,,,,Q1203664,Thomas Sprigg
+,C001026,,1742-05-13,,,Manasseh,M,kg:/m/078n3h,403133,,11733.0,2287.0,Cutler,,,,,,,,,,,Q1513958,Manasseh Cutler (representative)
+,T000107,,1753-11-27,,,Henry,M,kg:/m/03psr6,410689,,,9238.0,Tazewell,,,,,,,,,,,Q765041,Henry Tazewell
+,W000013,,1743-07-12,,,Jeremiah,M,kg:/m/04fv3k,411192,,23236.0,9706.0,Wadsworth,,,,,,,,,,,Q1687546,Jeremiah Wadsworth
+,N000084,,,,,John,M,kg:/m/09z86x,412171,,18938.0,6911.0,Nicholas,,,,,,,,,,,Q1701213,John Nicholas (congressman)
+,N000161,,1768-02-05,,,Abraham,M,kg:/m/0265r27,408242,,19034.0,6979.0,Nott,,,,,,,,,,,Q330433,Abraham Nott
+,F000297,,1735-08-08,,,Abiel,M,kg:/m/03_fmd,404246,,13346.0,3299.0,Foster,,,,,,,,,,,Q320910,Abiel Foster
+,R000093,,1759-07-02,,,Nathan,M,kg:/m/0261tm1,409073,,20198.0,7764.0,Read,,,,,,,,,,,Q1669682,Nathan Read
+,B000970,,1762-06-07,,,Phineas,M,kg:/m/02rjy1r,401922,,10032.0,1156.0,Bruce,,,,,,,,,,,Q2088353,Phineas Bruce
+,S000280,,1862-12-23,,,Ashton,M,kg:/m/09r7c2,409779,,21485.0,8395.0,Shallenberger,,,Cokayne,,,,,,,,Q365869,Ashton C. Shallenberger
+,B000282,,1749-12-10,,,John,M,kg:/m/033lbp,401276,,9141.0,554.0,Beatty,,,,,,,,,,,Q1413402,John Beatty (Continental Congress)
+,B000049,,1758-10-12,,,Theodorus,M,kg:/m/06zgzk,401054,,8836.0,351.0,Bailey,,,,,,,,,,,Q2418845,Theodorus Bailey (politician)
+,H000982,,,,,John,M,kg:/m/096rcx,412128,,15493.0,4753.0,Hunter,,,,,,,,,,,Q431881,John Hunter (South Carolina politician)
+,D000379,,1831-07-23,,,Robert,M,kg:/m/02rm2vz,403495,,12300.0,2626.0,Doan,,,Eachus,,,,,,,,Q7343760,Robert E. Doan
+,P000190,,1748-06-25,,,Joseph,M,kg:/m/027cwr8,408594,,19511.0,7308.0,Peirce,,,,,,,,,,,Q1246445,Joseph Peirce
+,S000340,,,,,Upton,M,kg:/m/08yry1,409837,,21559.0,8449.0,Sheredine,,,,,,,,,,,Q2119992,Upton Sheredine
+,S000041,,,,,Thomas,M,kg:/m/026svy9,409557,,21182.0,8203.0,Sandford,,,,,,,,,,,Q2427032,Thomas Sandford
+,B000787,,1760-12-02,,,John,M,kg:/m/0184mx,401744,,,994.0,Breckinridge,,,,,,,,,,,Q959976,John Breckinridge (U.S. Attorney General)
+,D000331,,,,,Joseph,M,kg:/m/09v1qs,403449,,12239.0,2581.0,Dickson,,,,,,,,,,,Q1706853,Joseph Dickson
+,H000161,,,,,John,M,kg:/m/0266j70,405043,,14483.0,4037.0,Hanna,,,Andre,,,,,,,,Q6217717,John A. Hanna
+,S000625,,1751-09-20,,,William,M,kg:/m/071l1k,410100,,21908.0,8695.0,Smith,,,,,,,,,,,Q2580575,William Smith (South Carolina representative)
+,K000158,,,,,Philip,M,kg:/m/05583l,406322,,16275.0,5224.0,Key,,,,,,,,,,,Q219450,Philip Key (U.S. politician)
+,A000272,,1741-05-05,,,John,M,kg:/m/08vgxp,400911,,8643.0,222.0,Archer,,,,,,,,,,,Q2119983,John Archer (Maryland)
+,S000693,,1758-03-25,,,Richard,M,kg:/m/02j2bh,410164,,21994.0,8756.0,Spaight,,,Dobbs,,,,,,,,Q878563,Richard Dobbs Spaight
+,W000114,,,,,George,M,kg:/m/01mrl8,412123,,23348.0,9796.0,Walton,,,,,,,,,,,Q878512,George Walton
+,H000508,,,,,John,M,kg:/m/01k42p,405370,,14915.0,4333.0,Henry,,,,,,,,,,,Q202950,John Henry (Maryland politician)
+,C000848,,,,,Jeremiah,M,kg:/m/0ddhgf,402964,,11517.0,2125.0,Crabb,,,,,,,,,,,Q868341,Jeremiah Crabb
+,M001039,,1739-01-18,,,James,M,kg:/m/0262rs8,408006,,18627.0,6760.0,Mott,,,,,,,,,,,Q1680861,James Mott (New Jersey)
+,H000148,,1754-06-13,,,George,M,kg:/m/07vjz4,405030,,14465.0,4026.0,Hancock,,,,,,,,,,,Q1507501,George Hancock (Virginia)
+,M000649,,1755-04-10,,,David,M,kg:/m/09v_c8,407635,,18137.0,6422.0,Meriwether,,,,,,,,,,,Q1175651,David Meriwether (Georgia)
+,O000101,,1761-11-06,,,Alexander,M,kg:/m/08t74n,408358,,19190.0,7084.0,Orr,,,Dalrymple,,,,,,,,Q2641948,Alexander D. Orr
+,C000591,,1756-11-03,,,Peleg,M,kg:/m/08vvd0,402720,,11191.0,1906.0,Coffin,,,,,,,,Jr.,,,Q2067932,Peleg Coffin Jr.
+,W000560,,1745-01-05,,,Francis,M,kg:/m/0265tn5,411716,,23877.0,10202.0,Willis,,,,,,,,,,,Q1361138,Francis Willis (Representative)
+,S000186,,,,,Thomas,M,kg:/m/05k3d8,409691,,21369.0,8312.0,Scott,,,,,,,,,,,Q6171054,Thomas Scott (politician)
+,B001186,,1744-07-11,,,Pierce,M,kg:/m/02q24s,402128,,10302.0,1346.0,Butler,,,,,,,,,,,Q2530426,Pierce Butler
+,W000051,,1764-06-22,,,Francis,M,kg:/m/07vs28,411230,,23277.0,9739.0,Walker,,,,,,,,,,,Q82431,Francis Walker (Virginia)
+,B000671,,1746-06-14,,,Shearjashub,M,kg:/m/08vt2f,401633,,9651.0,886.0,Bourne,,,,,,,,,,,Q1535213,Shearjashub Bourne
+,P000065,,1751-05-11,,,Josiah,M,kg:/m/09l1j7,408475,,19354.0,7199.0,Parker,,,,,,,,,,,Q1708657,Josiah Parker
+,L000316,,1749-05-15,,,Levi,M,kg:/m/02y3s7,406809,,16985.0,5668.0,Lincoln,,,,,,,,,,,Q720568,Levi Lincoln Sr.
+,N000055,,,,,Joseph,M,kg:/m/09w6bd,408143,,18904.0,6883.0,Neville,,,,,,,,,,,Q1707698,Joseph Neville
+,M000988,,1771-02-26,,,Thomas,M,kg:/m/02682tb,407956,,18565.0,6715.0,Morris,,,,,,,,,,,Q2426193,Thomas Morris (New York politician)
+,S000448,,1744-12-21,,,Thomas,M,kg:/m/079yl7,409941,,21696.0,8544.0,Sinnickson,,,,,,,,,,,Q2427322,Thomas Sinnickson (merchant)
+,E000147,,1745-04-29,,,Oliver,M,kg:/m/027xqz,403838,,12776.0,2936.0,Ellsworth,,,,,,,,,,,Q515858,Oliver Ellsworth
+,M000828,,1743-12-09,,,Stephen,M,kg:/m/057py6,407803,,18370.0,6574.0,Mitchell,,,Mix,,,,,,,,Q369829,Stephen Mix Mitchell
+,M000256,,1755-04-26,,,William,M,kg:/m/0dzwlm,407274,,17639.0,6087.0,Matthews,,,,,,,,,,,Q2120003,William Matthews (politician)
+,I000011,,1764-11-26,,,James,M,kg:/m/02619hd,405873,,15630.0,4800.0,Imlay,,,Henderson,,,,,,,,Q1680547,James Henderson Imlay
+,J000182,,1727-10-07,,,William,M,kg:/m/02pyzk,406077,,15927.0,4998.0,Johnson,,,Samuel,,,,,,,,Q182543,William Samuel Johnson
+,H000803,,1765-06-07,,,Hezekiah,M,kg:/m/0260x53,405652,,15276.0,4593.0,Hosmer,,,Lord,,,,,,,,Q868783,Hezekiah L. Hosmer
+,S000460,,1764-03-16,,,Samuel,M,kg:/m/0264jkd,409952,,21711.0,8555.0,Sitgreaves,,,,,,,,,,,Q7412643,Samuel Sitgreaves
+,C000185,,1737-09-19,,,Charles,M,kg:/m/01jtw2,402332,,10684.0,1536.0,Carroll,,,,of Carrollton,,,,,,,Q466009,Charles Carroll of Carrollton
+,M000873,,1736-08-03,,,William,M,kg:/m/094hf8,407845,,18428.0,6608.0,Montgomery,,,,,,,,,,,Q8015749,William Montgomery (Pennsylvania)
+,T000141,,1754-04-12,,,George,M,kg:/m/06dfhc,410723,,22804.0,9268.0,Thatcher,,,,,,,,,,,Q961579,George Thatcher
+,H000976,,1765-07-08,,,Samuel,M,kg:/m/02rl4ff,405820,,15485.0,4748.0,Hunt,,,,,,,,,,,Q1276208,Samuel Hunt (New Hampshire)
+,T000370,,,,,John,M,kg:/m/08063k,410939,,23087.0,9470.0,Trigg,,,Johns,,,,,,,,Q1683567,John Johns Trigg
+,L000482,,1766-01-22,,,Thomas,M,kg:/m/033dvv,406970,,17195.0,5814.0,Lowndes,,,,,,,,,,,Q2425864,Thomas Lowndes (congressman)
+,J000123,,,,,Charles,M,kg:/m/09v5w7,412057,,15848.0,4946.0,Johnson,,,,,,,,,,,Q1065087,Charles Johnson (North Carolina)
+,P000092,,1740-02-08,,,George,M,kg:/m/06gh02,408502,,19385.0,7224.0,Partridge,,,,,,,,,,,Q1508042,George Partridge
+,E000091,,1754-11-24,,,Joseph,M,kg:/m/07lc6v,403784,,12709.0,2883.0,Eggleston,,,,,,,,,,,Q1706901,Joseph Eggleston
+,B000477,,1768-11-22,,,John,M,kg:/m/0260xj3,401458,,9395.0,722.0,Bird,,,,,,,,,,,Q868289,John Bird (New York)
+,G000427,,1765-02-02,,,Ray,M,kg:/m/0d2q83,404775,,,3791.0,Greene,,,,,,,,,,,Q371165,Ray Greene (politician)
+,L000530,,1755-12-07,,,William,M,kg:/m/08xvth,407014,,17254.0,5852.0,Lyman,,,,,,,,,,,Q1510629,William Lyman (congressman)
+,B000226,,1745-04-02,,,Richard,M,kg:/m/02pz46,401222,,,507.0,Bassett,,,,,,,,,,,Q518823,Richard Bassett (politician)
+,B001081,,,,,Dempsey,M,kg:/m/04ft0_,402027,,10170.0,1255.0,Burges,,,,,,,,,,,Q972369,Dempsey Burges
+,D000583,,1758-10-29,,,Thomas,M,kg:/m/0g91v_,403686,,12550.0,2801.0,Dwight,,,,,,,,,,,Q1692947,Thomas Dwight (politician)
+,T000050,,,,,Absalom,M,kg:/m/04f9c4,410638,,22695.0,9187.0,Tatom,,,,,,,,,,,Q331709,Absalom Tatom
+,T000173,,1764-10-15,,,John,M,kg:/m/0glxmt,410754,,22840.0,9299.0,Thomas,,,Chew,,,,,,,,Q577114,John Chew Thomas
+,S000752,,,,,"Richard,",M,kg:/m/0b42mb,412180,,22067.0,8810.0,Sprigg,,,Jr.,,,,,,,,Q576826,"Richard Sprigg, Jr."
+,M000586,,,,,Archibald,M,kg:/m/09z4zs,412168,,18057.0,6370.0,McNeill,,,,,,,,,,,Q633356,Archibald McNeill
+,G000467,,,,,Thomas,M,kg:/m/027sn73,404812,,14154.0,3826.0,Griffin,,,,,,,,,,,Q2424334,Thomas Griffin (politician)
+,G000428,,1758-02-26,,,Thomas,M,kg:/m/04gqgf0,404776,,14108.0,,Greene,,,Marston,,,,,,,,Q2425959,"Thomas M. Green, Jr."
+,E000089,,1748-03-09,,,George,M,kg:/m/02663d4,403782,,12707.0,2881.0,Ege,,,,,,,,,,,Q5538924,George Ege
+,B000301,,1756-12-10,,,George,M,kg:/m/02rhgnk,401294,,9165.0,571.0,Bedinger,,,Michael,,,,,,,,Q1507809,George M. Bedinger
+,K000246,,1744-07-10,,,Aaron,M,kg:/m/08z7gq,406405,,16384.0,5303.0,Kitchell,,,,,,,,,,,Q302196,Aaron Kitchell
+,B000731,,1754-11-12,,,Jonathan,M,kg:/m/0f4tf9,401691,,9729.0,943.0,Brace,,,,,,,,,,,Q1703100,Jonathan Brace
+,E000154,,1752-08-23,,,Ebenezer,M,kg:/m/07bhg6,403845,,12783.0,2942.0,Elmer,,,,,,,,,,,Q1278633,Ebenezer Elmer
+,D000013,,1738-05-28,,,Tristram,M,kg:/m/03ynvb,403156,,,2307.0,Dalton,,,,,,,,,,,Q1365791,Tristram Dalton
+,B000474,,1752-03-08,,,William,M,kg:/m/033l_z,401455,,9392.0,719.0,Bingham,,,,,,,,,,,Q2113530,William Bingham
+,E000130,,1767-04-16,,,Caleb,M,kg:/m/027ctsz,403821,,12756.0,2919.0,Ellis,,,,,,,,,,,Q657500,Caleb Ellis
+,E000052,,1755-09-28,,,William,M,kg:/m/0f7n83,403747,,12663.0,2852.0,Edmond,,,,,,,,,,,Q1739380,William Edmond
+,F000074,,1771-01-22,,,James,M,kg:/m/0bjmgh,404032,,,3104.0,Fenner,,,,,,,,,,,Q880519,James Fenner
+,H000724,,1842-03-05,,,Elias,M,kg:/m/02rkfp6,405576,,15178.0,4523.0,Holliday,,,Selah,,,,,,,,Q1290881,Elias S. Holliday
+,P000357,,1750-10-23,,,Thomas,M,kg:/m/01v37g,408754,,19721.0,7458.0,Pinckney,,,,,,,,,,,Q881165,Thomas Pinckney
+,C000187,,1730-07-22,,,Daniel,M,kg:/m/02q22c,402334,,10687.0,1538.0,Carroll,,,,,,,,,,,Q674371,Daniel Carroll
+,G000434,,,,,Christopher,M,kg:/m/03nnxw,404782,,14114.0,3798.0,Greenup,,,,,,,,,,,Q359433,Christopher Greenup
+,T000273,,1742-08-21,,,Thomas,M,kg:/m/02pp9gj,410846,,22964.0,9385.0,Tillinghast,,,,,,,,,,,Q670919,Thomas Tillinghast
+,B000017,,1738-04-05,,,John,M,kg:/m/02pnldz,401022,,8794.0,325.0,Bacon,,,,,,,,,,,Q1244688,John Bacon (Massachusetts)
+,D000178,,1751-02-23,,,Henry,M,kg:/m/01jv0s,403340,,12053.0,2451.0,Dearborn,,,,,,,,,,,Q963349,Henry Dearborn
+,M000234,,1739-08-30,,,George,M,kg:/m/0357nx,407252,,17612.0,6071.0,Mathews,,,,,,,,,,,Q887630,George Mathews (Georgia)
+,L000246,,1729-07-04,,,George,M,kg:/m/06g6vm,406749,,16899.0,5611.0,Leonard,,,,,,,,,,,Q1507754,George Leonard (Congressman)
+,F000322,,,,,John,M,kg:/m/012bpp,404271,,13378.0,3324.0,Fowler,,,,,,,,,,,Q1700097,John Fowler (politician)
+,S000259,,1757-12-11,,,Samuel,M,kg:/m/074jb2,409760,,21457.0,8376.0,Sewall,,,,,,,,,,,Q1712522,Samuel Sewall (congressman)
+,S000105,,1896-09-18,,,Thomas,M,kg:/m/0dzvt1,409615,,21263.0,8250.0,Scanlon,,,Edward,,,,,,,,Q7789194,Thomas E. Scanlon
+,C000424,,,,,Christopher,M,kg:/m/07_6c9,402563,,10982.0,1756.0,Clark,,,Henderson,,,,,,,,Q74355,Christopher H. Clark
+,F000054,,1762-02-28,,,Paul,M,kg:/m/0czh91,404014,,13033.0,,Fearing,,,,,,,,,,,Q1278451,Paul Fearing
+,J000258,,,,,William,M,kg:/m/028vf7,406150,,16019.0,5066.0,Jones,,,,,,,,,,,Q926113,William Jones (statesman)
+,C000313,,1740-10-18,,,John,M,kg:/m/027lkyd,402455,,10847.0,1655.0,Chapman,,,,,,,,,,,Q2658986,John Chapman (congressman)
+,W000392,,,,,Samuel,M,kg:/m/05rqrq,411552,,,10043.0,White,,,,,,,,,,,Q443094,Samuel White (U.S. politician)
+,M000437,,,,,Duncan,M,kg:/m/04ftf1,412074,,17873.0,6241.0,McFarlan,,,,,,,,,,,Q1265433,Duncan McFarlan
+,F000301,,1757-12-07,,,Dwight,M,kg:/m/08w9bc,404250,,13352.0,3303.0,Foster,,,,,,,,,,,Q456298,Dwight Foster (1757–1823)
+,C000382,,1775-09-12,,,Gabriel,M,kg:/m/08vq52,402521,,10932.0,1716.0,Christie,,,,,,,,,,,Q2120012,Gabriel Christie (Maryland)
+,D000254,,,,,George,M,kg:/m/08t7kg,403392,,12144.0,2512.0,Dent,,,,,,,,,,,Q219449,George Dent
+,S001119,,1759-02-27,,,Zephaniah,M,kg:/m/08t5zc,410571,,22520.0,9127.0,Swift,,,,,,,,,,,Q181432,Zephaniah Swift
+,N000109,,1741-04-03,,,Nathaniel,M,kg:/m/09q65p,408193,,18966.0,6932.0,Niles,,,,,,,,,,,Q1966777,Nathaniel Niles (politician)
+,T000403,,1745-06-25,,,Thomas,M,kg:/m/06rg8t,410972,,23126.0,9501.0,Tucker,,,Tudor,,,,,,,,Q464466,Thomas Tudor Tucker
+,S000994,,1769-08-19,,,John,M,kg:/m/027sqbj,410452,,22369.0,9014.0,Stratton,,,,,,,,,,,Q940006,John Stratton (Virginia politician)
+,H000359,,1757-06-18,,,Jonathan,M,kg:/m/0cwd51,405228,,14723.0,4204.0,Havens,,,Nicoll,,,,,,,,Q543677,Jonathan Nicoll Havens
+,B000198,,1750-01-29,,,Bailey,M,kg:/m/0csf26,401197,,9027.0,484.0,Bartlett,,,,,,,,,,,Q252932,Bailey Bartlett
+,G000502,,1764-01-15,,,William,M,kg:/m/04f8nb,404847,,14195.0,3859.0,Grove,,,Barry,,,,,,,,Q2577976,William Barry Grove
+,R000350,,1741-03-22,,,Moses,M,kg:/m/05k_0t,409321,,,7989.0,Robinson,,,,,,,,,,,Q888648,Moses Robinson
+,H000916,,1742-02-20,,,Daniel,M,kg:/m/04vc5n,405761,,15416.0,4695.0,Huger,,,,,,,,,,,Q1161182,Daniel Huger
+,H000129,,1827-08-17,,,John,M,kg:/m/02rksff,405011,,14445.0,4008.0,Hammond,,,,,,,,,,,Q6237494,John Hammond (congressman)
+,C000817,,1768-10-30,,,Leonard,M,kg:/m/03b0_j,402935,,11478.0,2099.0,Covington,,,,,,,,,,,Q576801,Leonard Covington
+,B000167,,1761-12-21,,,Robert,M,kg:/m/027gy1,401169,,8986.0,456.0,Barnwell,,,,,,,,,,,Q2156471,Robert Barnwell
+,R000550,,1760-09-20,,,John,M,kg:/m/08ldzv,409506,,,8150.0,Rutherfurd,,,,,,,,,,,Q376716,John Rutherfurd
+,T000232,,,,,Mark,M,kg:/m/0262lcf,410811,,22914.0,9353.0,Thomson,,,,,,,,,,,Q1900462,Mark Thomson
+,U000022,,1768-12-27,,,George,M,kg:/m/02ppnyt,411045,,20857.0,9567.0,Upham,,,Baxter,,,,,,,,Q1506917,George B. Upham
+,P000378,,1769-05-09,,,Thomas,M,kg:/m/07612x,408772,,19747.0,7478.0,Plater,,,,,,,,,,,Q895790,Thomas Plater
+,S000330,,1737-12-01,,,William,M,kg:/m/0261t46,409827,,21547.0,8440.0,Shepard,,,,,,,,,,,Q2580542,William Shepard
+,H000475,,1768-08-07,,,Archibald,M,kg:/m/0kt898,405338,,14870.0,4303.0,Henderson,,,,,,,,,,,Q633176,Archibald Henderson (politician)
+,H001025,,1840-07-23,,,John,M,kg:/m/04fdb0,405861,,15549.0,4788.0,Hyman,,,Adams,,,,,,,,Q1571195,John Adams Hyman
+,D000157,,,,,William,M,kg:/m/04f920,412032,,12026.0,2432.0,Dawson,,,Johnson,,,,,,,,Q2579535,William Johnston Dawson
+,D000073,,1758-10-12,,,James,M,kg:/m/0b2wsc,403211,,11921.0,2355.0,Davenport,,,,,,,,,,,Q744560,James Davenport (Connecticut congressman)
+,G000482,,1767-12-18,,,Gaylord,M,kg:/m/0268jct,404827,,14172.0,3840.0,Griswold,,,,,,,,,,,Q2913240,Gaylord Griswold
+,H000750,,1738-06-09,,,Samuel,M,kg:/m/04htnn,405601,,15210.0,4546.0,Holten,,,,,,,,,,,Q1716923,Samuel Holten
+,E000075,,,,,John,M,kg:/m/08rgfg,403764,,,2866.0,Edwards,,,,,,,,,,,Q432795,John Edwards (Kentucky politician)
+,B000660,,1752-05-17,,,Thomas,M,kg:/m/027lktd,401622,,9639.0,877.0,Boude,,,,,,,,,,,Q7787759,Thomas Boude
+,L000201,,1732-01-20,,,Richard,M,kg:/m/06k58,406704,,16846.0,5565.0,Lee,,,Henry,,,,,,,,Q725907,Richard Henry Lee
+,H000090,,1743-10-06,,,Silas,M,kg:/m/02682wd,404972,,14398.0,3972.0,Halsey,,,,,,,,,,,Q3610119,Silas Halsey
+,T000052,,,,,Josiah,M,kg:/m/0b2f92,410640,,,9189.0,Tattnall,,,,,,,,,,,Q357713,Josiah Tattnall (Senator)
+,H000331,,1762-04-08,,,Seth,M,kg:/m/0261krh,405201,,14691.0,4181.0,Hastings,,,,,,,,,,,Q2274757,Seth Hastings
+,S001047,,1740-08-23,,,Jonathan,M,kg:/m/06qk1k,410501,,22432.0,9062.0,Sturges,,,,,,,,,,,Q1703315,Jonathan Sturges
+,J000017,,1757-09-21,,,James,M,kg:/m/086n88,405923,,15714.0,4854.0,Jackson,,,,,,,,,,,Q357646,James Jackson (Georgia politician)
+,M000226,,1760-12-29,,,Stevens,M,kg:/m/04bz1d,407244,,,6063.0,Mason,,,Thomson,,,,,,,,Q331107,Stevens Thomson Mason (Virginia)
+,B000546,,1742-03-21,,,Theodorick,M,kg:/m/033mf4,401521,,9479.0,786.0,Bland,,,,,,,,,,,Q1749152,Theodorick Bland (congressman)
+,C000704,,,,,Frederick,M,kg:/m/026pyj9,402829,,11336.0,2005.0,Conrad,,,,,,,,,,,Q5497567,Frederick Conrad
+,B001014,,1753-11-09,,,Daniel,M,kg:/m/02663gk,401964,,10087.0,1195.0,Buck,,,,,,,,,,,Q179529,Daniel Buck
+,D000296,,1761-05-14,,,Samuel,M,kg:/m/034v0t,403419,,12194.0,2550.0,Dexter,,,,,,,,,,,Q594570,Samuel Dexter
+,S000567,,,,,John,M,kg:/m/02r2h7,410048,,,8645.0,Smith,,,,,,,,,,,Q541460,John Smith (Ohio Senator)
+,A000191,,1760-11-23,,,Isaac,M,kg:/m/026py1w,400846,,8521.0,169.0,Anderson,,,,,,,,,,,Q6075856,Isaac Anderson (congressman)
+,P000393,,1759-06-25,,,William,M,kg:/m/04jvdg,408787,,,7493.0,Plumer,,,,,,,,,,,Q132185,William Plumer
+,L000492,,1758-08-14,,,John,M,kg:/m/026pz2j,406979,,17206.0,5822.0,Lucas,,,Baptiste Charles,,,,,,,,Q3170532,John Baptiste Charles Lucas
+,S000349,,1721-04-19,,,Roger,M,kg:/m/01mp_3,409845,,21573.0,8457.0,Sherman,,,,,,,,,,,Q354721,Roger Sherman
+,G000196,,,,,James,M,kg:/m/04glyk,412152,,13812.0,3594.0,Gillespie,,,,,,,,,,,Q974466,James Gillespie
+,S000524,,1748-10-29,,,Daniel,M,kg:/m/04bv59,410007,,,8608.0,Smith,,,,,,,,,,,Q343267,Daniel Smith (surveyor)
+,M000439,,1821-09-15,,,William,M,kg:/m/0dfcp9,407438,,17875.0,6243.0,McFarland,,,,,,,,,,,Q2579937,William McFarland
+,F000224,,1734-12-17,,,William,M,kg:/m/01mpvf,404179,,13251.0,3237.0,Floyd,,,,,,,,,,,Q1381060,William Floyd
+,D000165,,1760-10-16,,,Jonathan,M,kg:/m/01rc0c,403297,,12038.0,2440.0,Dayton,,,,,,,,,,,Q461697,Jonathan Dayton
+,C000764,,1754-12-02,,,William,M,kg:/m/046j74,402884,,11412.0,2058.0,Cooper,,,,,,,,,,,Q10393681,William Cooper (judge)
+,B000991,,,,,Nathan,M,kg:/m/04f9l2,401943,,10055.0,1176.0,Bryan,,,,,,,,,,,Q1563170,Nathan Bryan
+,G000403,,,,,William,M,kg:/m/03zxy1,404753,,14074.0,3771.0,Grayson,,,,,,,,,,,Q471060,William Grayson
+,S000866,,,,,Samuel,M,kg:/m/0557st,410328,,22211.0,8896.0,Sterett,,,,,,,,,,,Q1203736,Samuel Sterett
+,R000548,,1728-10-20,,,Robert,M,kg:/m/09w5n7,409504,,20756.0,8148.0,Rutherford,,,,,,,,,,,Q2158678,Robert Rutherford (congressman)
+,M000359,,,,,Andrew,M,kg:/m/0269qq_,412166,,17773.0,6172.0,McCord,,,,,,,,,,,Q723180,Andrew McCord
+,T000143,,1776-07-01,,,Samuel,M,kg:/m/0kt6ym,410725,,22806.0,9271.0,Thatcher,,,,,,,,,,,Q1558755,Samuel Thatcher
+,C000563,,1769-02-11,,,James,M,kg:/m/0g6n74,402694,,11154.0,1881.0,Cochran,,,,,,,,,,,Q1619212,James Cochran (New York politician)
+,J000227,,,,,James,M,kg:/m/0h69vf,412060,,15979.0,5038.0,Jones,,,,,,,,,,,Q613651,James Jones (Georgia)
+,J000012,,1757-01-09,,,George,M,kg:/m/07w2x0,405919,,15707.0,4850.0,Jackson,,,,,,,,,,,Q1507645,George Jackson (Virginia politician)
+,H000629,,1743-04-01,,,William,M,kg:/m/04htg_,405486,,15063.0,4441.0,Hindman,,,,,,,,,,,Q5806411,William Hindman
+,V000104,,1758-12-23,,,John,M,kg:/m/04mpqv,411159,,20999.0,9676.0,Vining,,,,,,,,,,,Q1700934,John Vining
+,P000102,,1745-12-24,,,William,M,kg:/m/01r022,408510,,19400.0,7231.0,Paterson,,,,,,,,,,,Q729054,William Paterson (judge)
+,E000014,,1773-06-20,,,Peter,M,kg:/m/0f9m2s,403710,,12619.0,2819.0,Early,,,,,,,,,,,Q2074623,Peter Early
+,W000202,,1750-04-06,,,James,M,kg:/m/02qkt0,411373,,,9874.0,Watson,,,,,,,,,,,Q438181,James Watson (New York)
+,R000244,,1844-05-09,,,Edwin,M,kg:/m/02rmb19,409220,,20386.0,7896.0,Ridgely,,,Reed,,,,,,,,Q1294902,Edwin R. Ridgely
+,H000140,,,,,Wade,M,kg:/m/0fckcm,405022,,14456.0,4019.0,Hampton,,,,,,,,,,,Q266695,Wade Hampton I
+,T000389,,1740-03-26,,,Jonathan,M,kg:/m/01rbqk,410958,,23110.0,9489.0,Trumbull,,,,,,,,Jr.,,,Q881004,Jonathan Trumbull Jr.
+,L000336,,,,,James,M,kg:/m/0262ldg,406829,,17010.0,5687.0,Linn,,,,,,,,,,,Q177100,James Linn
+,M000336,,,,,Blair,M,kg:/m/0266635,412070,,17742.0,6155.0,McClenachan,,,,,,,,,,,Q4924141,Blair McClenachan
+,M000891,,,,,Andrew,M,kg:/m/08j3vb,407863,,18452.0,6625.0,Moore,,,,,,,,,,,Q506358,Andrew Moore (politician)
+,W000491,,1751-01-01,,,Benjamin,M,kg:/m/02j23l,411648,,23799.0,10136.0,Williams,,,,,,,,,,,Q817741,Benjamin Williams
+,L000195,,1756-01-29,,,Henry,M,kg:/m/023ypm,406698,,16838.0,5559.0,Lee,,,,,,,,,,,Q450175,Henry Lee III
+,H000266,,,,,Carter,M,kg:/m/04w9yq,412155,,14614.0,4127.0,Harrison,,,Bassett,,,,,,,,Q1045838,Carter Bassett Harrison
+,M000282,,1826-10-08,,,Stephen,M,kg:/m/02rkwlf,407299,,17671.0,6110.0,Mayham,,,Lorenzo,,,,,,,,Q2757435,Stephen L. Mayham
+,P000101,,,,,John,M,kg:/m/026bzk,408509,,19398.0,7230.0,Paterson,,,,,,,,,,,Q3388847,John Paterson (New York politician)
+,P000514,,1765-08-02,,,Francis,M,kg:/m/09x877,408899,,19915.0,7603.0,Preston,,,,,,,,,,,Q1441699,Francis Preston
+,S000555,,,,,Isaac,M,kg:/m/0261985,410037,,21822.0,8637.0,Smith,,,,,,,,,,,Q1673446,Isaac Smith (New Jersey)
+,G000012,,1756-06-03,,,George,M,kg:/m/03_mdj,404389,,13580.0,3430.0,Gale,,,,,,,,,,,Q1619320,George Gale (congressman)
+,L000401,,1753-09-09,,,George,M,kg:/m/060v2g,406892,,,5744.0,Logan,,,,,,,,,,,Q5541811,George Logan
+,H000368,,1754-08-15,,,Benjamin,M,kg:/m/02g9m0,405237,,14735.0,4212.0,Hawkins,,,,,,,,,,,Q2896102,Benjamin Hawkins
+,A000100,,1756-03-05,,,Nathaniel,M,kg:/m/02j24n,400758,,8397.0,88.0,Alexander,,,,,,,,,,,Q888330,Nathaniel Alexander (governor)
+,V000083,,1758-11-20,,,Abraham,M,kg:/m/08hxzf,411139,,20975.0,9658.0,Venable,,,Bedford,,,,,,,,Q329740,Abraham B. Venable
+,P000036,,,,,Beriah,M,kg:/m/026j1w4,408446,,19323.0,7173.0,Palmer,,,,,,,,,,,Q1972930,Beriah Palmer
+,S000832,,1764-11-16,,,John,M,kg:/m/04f8lz,410296,,22170.0,8869.0,Steele,,,,,,,,,,,Q1701809,John Steele (North Carolina politician)
+,E000010,,1760-11-28,,,Samuel,M,kg:/m/0264j61,403706,,12614.0,2816.0,Earle,,,,,,,,,,,Q2218177,Samuel Earle
+,W000046,,,,,Benjamin,M,kg:/m/02q6b7x,411226,,23271.0,9735.0,Walker,,,,,,,,,,,Q1446684,Benjamin Walker (New York)
+,R000092,,,,,Jacob,M,kg:/m/066k0l,409072,,20197.0,7763.0,Read,,,,,,,,,,,Q176134,Jacob Read
+,S000743,,1756-12-10,,,Peleg,M,kg:/m/02pmtm1,410212,,22056.0,8802.0,Sprague,,,,,,,,,,,Q1754256,Peleg Sprague (New Hampshire politician)
+,G000173,,1756-03-25,,,Ezekiel,M,kg:/m/08zt16,404539,,13783.0,3573.0,Gilbert,,,,,,,,,,,Q868795,Ezekiel Gilbert
+,L000120,,,,,John,M,kg:/m/0294pf,406626,,16748.0,5498.0,Laurance,,,,,,,,,,,Q457691,John Laurance
+,M000614,,1776-10-18,,,Cowles,M,kg:/m/0g3vv6,407603,,18093.0,6393.0,Mead,,,,,,,,,,,Q970707,Cowles Mead
+,W000059,,1744-02-13,,,John,M,kg:/m/03zy19,411238,,23286.0,9747.0,Walker,,,,,,,,,,,Q450549,John Walker (Virginia politician)
+,G000020,,1761-01-29,,,Albert,M,kg:/m/01p369,404397,,13588.0,3437.0,Gallatin,,,,,,,,,,,Q500046,Albert Gallatin
+,P000018,,1743-04-17,,,John,M,kg:/m/03rvds,408429,,19304.0,7156.0,Page,,,,,,,,,,,Q732158,John Page (Virginia politician)
+,O000060,,1735-10-01,,,Simeon,M,kg:/m/0d4dhm,408335,,,7048.0,Olcott,,,,,,,,,,,Q2287091,Simeon Olcott
+,B000425,,1768-08-26,,,Silas,M,kg:/m/027cgwx,401411,,9327.0,679.0,Betton,,,,,,,,,,,Q374166,Silas Betton
+,E000060,,1753-08-12,,,Benjamin,M,kg:/m/08v3d9,403755,,12673.0,2859.0,Edwards,,,,,,,,,,,Q868544,Benjamin Edwards (Maryland)
+,I000053,,,,,Ralph,M,kg:/m/0376kk,412129,,15684.0,4837.0,Izard,,,,,,,,,,,Q969896,Ralph Izard
+,L000200,,1761-01-20,,,Richard,M,kg:/m/08tvdf,406703,,16844.0,5564.0,Lee,,,Bland,,,,,,,,Q2149095,Richard Bland Lee
+,V000045,,1754-01-13,,,Isaac,M,kg:/m/027l3t7,411089,,20930.0,9621.0,Van Horne,,,,,,,,,,,Q13219845,Isaac Van Horne
+,T000361,,1743-02-06,,,Thomas,M,kg:/m/08z7z9,410931,,23076.0,9463.0,Tredwell,,,,,,,,,,,Q2427741,Thomas Tredwell
+,N000100,,1770-05-15,,,Joseph,M,kg:/m/07fndm,408185,,18957.0,6925.0,Nicholson,,,Hopper,,,,,,,,Q2655517,Joseph Hopper Nicholson
+,G000500,,1737-07-23,,,Jonathan,M,kg:/m/08tx4v,404845,,14192.0,3857.0,Grout,,,,,,,,,,,Q1703183,Jonathan Grout
+,M000157,,1755-09-24,,,John,M,kg:/m/015rgm,407179,,17518.0,6003.0,Marshall,,,,,,,,,,,Q310829,John Marshall
+,L000204,,1760-07-03,,,Silas,M,kg:/m/0261td3,406707,,16849.0,5568.0,Lee,,,,,,,,,,,Q2285671,Silas Lee
+,D000243,,1771-12-17,,,John,M,,403381,,12132.0,2501.0,Dennis,,,,,,,,,,,Q2695487,John Dennis (1771–1806)
+,P000320,,1739-09-13,,,Andrew,M,kg:/m/01k1kl,408719,,19670.0,7425.0,Pickens,,,,,,,,,,,Q506733,Andrew Pickens (congressman)
+,G000248,,1768-07-17,,,Calvin,M,kg:/m/0f75b8,404610,,13877.0,3639.0,Goddard,,,,,,,,,,,Q1027656,Calvin Goddard (politician)
+,W000211,,1749-08-27,,,John,M,kg:/m/02mrwr,411380,,23469.0,9881.0,Watts,,,,,,,,,,,Q1702113,John Watts (New York politician)
+,M000976,,1752-01-31,,,Gouverneur,M,kg:/m/027tww,407944,,18552.0,6703.0,Morris,,,,,,,,,,,Q714960,Gouverneur Morris
+,L000097,,1753-08-03,,,Simon,M,kg:/m/02rjzd0,406604,,16715.0,5477.0,Larned,,,,,,,,,,,Q2287657,Simon Larned
+,B000396,,,,,Lemuel,M,kg:/m/096ssd,401387,,9288.0,656.0,Benton,,,,,,,,,,,Q1817142,Lemuel Benton
+,D000528,,,,,Alexander,M,kg:/m/02rlzp5,403637,,12488.0,2756.0,Duncan,,,,,,,,,,,Q1414512,Alexander Duncan (politician)
+,P000468,,1753-06-29,,,Samuel,M,kg:/m/0d1ybr,408854,,,7559.0,Potter,,,John,,,,,,,,Q431949,Samuel J. Potter
+,S000471,,1752-05-24,,,Thomson,M,kg:/m/0bgnk4,409961,,21727.0,8563.0,Skinner,,,Joseph,,,,,,,,Q2428699,Thomson J. Skinner
+,B000735,,1739-11-13,,,Theophilus,M,kg:/m/0csf02,401695,,9733.0,947.0,Bradbury,,,,,,,,,,,Q2419098,Theophilus Bradbury
+,E000257,,,,,Thomas,M,kg:/m/07wkyn,412146,,12917.0,3021.0,Evans,,,,,,,,,,,Q2423731,Thomas Evans (congressman)
+,J000198,,1733-12-15,,,Samuel,M,kg:/m/02j2g3,406093,,15947.0,5012.0,Johnston,,,,,,,,,,,Q730149,Samuel Johnston
+,R000215,,1753-04-18,,,John,M,kg:/m/02663bs,409191,,20349.0,7870.0,Richards,,,,,,,,,,,Q6254769,John Richards (Pennsylvania)
+,S000222,,1746-05-09,,,Theodore,M,kg:/m/01stb3,409727,,21411.0,8344.0,Sedgwick,,,,,,,,,,,Q331209,Theodore Sedgwick
+,G000279,,1756-03-21,,,Samuel,M,kg:/m/0266lw0,404641,,13915.0,3668.0,Goode,,,,,,,,,,,Q2218312,Samuel Goode
+,M000031,,1737-07-20,,,William,M,kg:/m/02d56c,407058,,,5891.0,Maclay,,,,,,,,,,,Q442393,William Maclay (Pennsylvania senator)
+,G000466,,,,,Samuel,M,kg:/m/089cbk,404811,,14153.0,3825.0,Griffin,,,,,,,,,,,Q1571504,Samuel Griffin
+,S000015,,1754-04-20,,,Peter,M,kg:/m/026j1yk,409535,,21150.0,8175.0,Sailly,,,,,,,,,,,Q2040024,Peter Sailly
+,G000235,,1739-07-13,,,Henry,M,kg:/m/091382,404597,,13861.0,3628.0,Glen,,,,,,,,,,,Q1281998,Henry Glen
+,C000226,,,,,Levi,M,kg:/m/02vzs0g,412140,,10739.0,1575.0,Casey,,,,,,,,,,,Q1821849,Levi Casey (politician)
+,W000352,,,,,Alexander,M,kg:/m/07v7xs,411514,,23635.0,10006.0,White,,,,,,,,,,,Q2643271,Alexander White (Virginia)
+,W000094,,1765-02-22,,,Robert,M,kg:/m/0266468,411273,,23325.0,9779.0,Waln,,,,,,,,,,,Q7350826,Robert Waln
+,P000058,,1768-06-17,,,Isaac,M,kg:/m/0265tpy,408468,,19347.0,7192.0,Parker,,,,,,,,,,,Q927036,Isaac Parker (congressman)
+,F000365,,1766-05-01,,,Nathaniel,M,kg:/m/0260vht,404311,,13430.0,3358.0,Freeman,,,,,,,,Jr.,,,Q1966740,Nathaniel Freeman Jr.
+,M000622,,1744-11-26,,,Alexander,M,kg:/m/04f8w6,407611,,18102.0,6401.0,Mebane,,,,,,,,,,,Q2545396,Alexander Mebane
+,D000138,,,,,Thomas,M,kg:/m/026643w,412031,,12004.0,2413.0,Davis,,,Terry,,,,,,,,Q2427593,Thomas Terry Davis
+,P000108,,1746-04-26,,,John,M,kg:/m/073kkn,408516,,19407.0,7235.0,Patten,,,,,,,,,,,Q1435759,John Patten (American politician)
+,B000697,,,,,Walter,M,kg:/m/0glxr7,401659,,9686.0,911.0,Bowie,,,,,,,,,,,Q576779,Walter Bowie
+,W000513,,,,,John,M,kg:/m/0344_f,411671,,23825.0,10159.0,Williams,,,,,,,,,,,Q6264325,"John Williams (Salem, New York)"
+,S000242,,1756-03-04,,,Joshua,M,kg:/m/06ll_8,409746,,21435.0,8363.0,Seney,,,,,,,,,,,Q501799,Joshua Seney
+,S001095,,,,,John,M,kg:/m/0264jfz,410548,,22492.0,9107.0,Swanwick,,,,,,,,,,,Q13219839,John Swanwick
+,N000121,,1916-03-23,,,Robert,M,kg:/m/027l9q6,408205,,18981.0,6944.0,Nodar,,,Joseph,,,,,Jr.,,,Q1103414,Robert Nodar Jr.
+,W000722,,,,,Henry,M,kg:/m/0266hwb,411874,,24079.0,10352.0,Woods,,,,,,,,,,,Q13219863,Henry Woods (Pennsylvania)
+,L000389,,,,,Matthew,M,kg:/m/04fd_f,406881,,17076.0,5734.0,Locke,,,,,,,,,,,Q974307,Matthew Locke (U.S. Congress)
+,H000661,,1738-05-06,,,John,M,kg:/m/067yvr,405516,,,4469.0,Hobart,,,Sloss,,,,,,,,Q437169,John Sloss Hobart
+,T000348,,1755-02-02,,,Uriah,M,kg:/m/04sc1l,410919,,23062.0,9452.0,Tracy,,,,,,,,,,,Q650446,Uriah Tracy
+,H000570,,1747-06-25,,,Daniel,M,kg:/m/0498nv,405432,,14991.0,4390.0,Hiester,,,,,,,,,,,Q1203858,Daniel Hiester
+,C000600,,1758-10-07,,,Joshua,M,kg:/m/08sqhg,402729,,11202.0,1914.0,Coit,,,,,,,,,,,Q1701028,Joshua Coit
+,S000412,,,,,Peter,M,kg:/m/09l13b,409906,,21650.0,8511.0,Silvester,,,,,,,,,,,Q2078354,Peter Silvester (1734–1808)
+,C000525,,1769-03-02,,,De,M,kg:/m/0fd_1,402659,,,1847.0,Clinton,,,Witt,,,,,,,,Q527462,DeWitt Clinton
+,B000084,,1754-11-22,,,Abraham,M,kg:/m/02myz5,401086,,8884.0,379.0,Baldwin,,,,,,,,,,,Q329766,Abraham Baldwin
+,S000595,,1762-01-06,,,Nathaniel,M,kg:/m/01dzj8,410075,,21870.0,8671.0,Smith,,,,,,,,,,,Q1966804,Nathaniel Smith
+,G000488,,1762-05-21,,,Roger,M,kg:/m/0b0xyh,404833,,14179.0,3846.0,Griswold,,,,,,,,,,,Q680830,Roger Griswold
+,M000571,,1764-03-02,,,William,M,kg:/m/0czh9d,407563,,18038.0,,McMillan,,,,,,,,,,,Q2579966,William McMillan (congressman)
+,C000627,,,,,John,M,kg:/m/0d05wz,402756,,,1939.0,Colhoun,,,Ewing,,,,,,,,Q1699879,John E. Colhoun
+,F000100,,1748-06-08,,,William,M,kg:/m/02pz57,404057,,13100.0,3128.0,Few,,,,,,,,,,,Q664099,William Few
+,H000431,,1758-05-08,,,John,M,kg:/m/09xbp3,405297,,14811.0,4269.0,Heath,,,,,,,,,,,Q195030,John Heath (politician)
+,G000139,,1744-07-17,,,Elbridge,M,kg:/m/02sp2,404507,,13737.0,3541.0,Gerry,,,,,,,,,,,Q219797,Elbridge Gerry
+,M000983,,1760-11-02,,,Lewis,M,kg:/m/0266jm2,407951,,18559.0,6710.0,Morris,,,Richard,,,,,,,,Q1822150,Lewis R. Morris
+,L000364,,1732-05-14,,,Samuel,M,kg:/m/038l9k,406856,,17047.0,5713.0,Livermore,,,,,,,,,,,Q450568,Samuel Livermore
+,T000183,,1744-12-30,,,Richard,M,kg:/m/0265_h3,410764,,22856.0,9308.0,Thomas,,,,,,,,,,,Q7329439,Richard Thomas (Pennsylvania)
+,K000093,,1757-10-27,,,Jonas,M,kg:/m/02rjw68,406261,,16194.0,5167.0,Kendall,,,,,,,,,,,Q1702978,Jonas Kendall
+,B000929,,1757-09-12,,,John,M,kg:/m/033z5s,401881,,9979.0,1118.0,Brown,,,,,,,,,,,Q433454,John Brown (Kentucky)
+,F000282,,,,,Uriah,M,kg:/m/04cjt9,404232,,13328.0,3285.0,Forrest,,,,,,,,,,,Q868551,Uriah Forrest
+,M000057,,,,,Patrick,M,kg:/m/043svt,407085,,17398.0,5917.0,Magruder,,,,,,,,,,,Q709047,Patrick Magruder
+,H000348,,1749-01-09,,,John,M,kg:/m/02qky7,405217,,14711.0,4193.0,Hathorn,,,,,,,,,,,Q499736,John Hathorn
+,H000995,,1736-04-19,,,Benjamin,M,kg:/m/04vfjf,405835,,15507.0,4766.0,Huntington,,,,,,,,,,,Q581141,Benjamin Huntington
+,V000049,,,,,John,M,kg:/m/0260w10,411091,,20934.0,9625.0,Van Ness,,,Peter,,,,,,,,Q2370227,John Peter Van Ness
+,B000927,,1736-01-27,,,John,M,kg:/m/033qzm,401882,,9976.0,1116.0,Brown,,,,,,,,,,,Q1661398,John Brown (Rhode Island)
+,P000026,,1757-01-21,,,Elijah,M,kg:/m/0b0xrk,408437,,,7164.0,Paine,,,,,,,,,,,Q382730,Elijah Paine
+,E000153,,,,,Lucas,M,kg:/m/0260v_n,403844,,12782.0,2941.0,Elmendorf,,,Conrad,,,,,,,,Q1873063,Lucas Elmendorf
+,H000870,,1755-07-27,,,Benjamin,M,kg:/m/0d1yg7,405717,,,4656.0,Howland,,,,,,,,,,,Q432864,Benjamin Howland
+,D000324,,1739-04-05,,,Philemon,M,kg:/m/03zxkh,403444,,12231.0,2576.0,Dickinson,,,,,,,,,,,Q2702466,Philemon Dickinson
+,K000253,,,,,John,M,kg:/m/093cqs,406412,,16393.0,5310.0,Kittera,,,Wilkes,,,,,,,,Q6262359,John W. Kittera
+,B000097,,1761-12-14,,,Simeon,M,kg:/m/01z_rm,401099,,8899.0,392.0,Baldwin,,,,,,,,,,,Q1290741,Simeon Baldwin
+,M000166,,,,,Alexander,M,kg:/m/02j2c6,407188,,,6012.0,Martin,,,,,,,,,,,Q642264,Alexander Martin
+,G000294,,1761-03-24,,,Elizur,M,kg:/m/047kry,404653,,13937.0,3679.0,Goodrich,,,,,,,,,,,Q1331367,Elizur Goodrich
+,P000482,,,,,Leven,M,kg:/m/027c67n,408867,,19877.0,7573.0,Powell,,,,,,,,,,,Q137858,Leven Powell
+,O000041,,1756-12-03,,,Aaron,M,kg:/m/070cr1,408324,,,7029.0,Ogden,,,,,,,,,,,Q302436,Aaron Ogden
+,L000178,,1750-11-15,,,Amasa,M,kg:/m/08sr8s,406680,,16819.0,5543.0,Learned,,,,,,,,,,,Q455350,Amasa Learned
+,L000377,,,,,James,M,kg:/m/05r_rm,406869,,,5725.0,Lloyd,,,,,,,,,,,Q433351,James Lloyd (Maryland politician)
+,W000633,,1739-05-14,,,Paine,M,kg:/m/03zy2r,411787,,23968.0,10272.0,Wingate,,,,,,,,,,,Q1638165,Paine Wingate
+,C000624,,1747-03-02,,,Isaac,M,kg:/m/03zcsx,402753,,11231.0,1936.0,Coles,,,,,,,,,,,Q1673374,Isaac Coles
+,D000069,,,,,Franklin,M,kg:/m/0b1tyl,403207,,11916.0,2351.0,Davenport,,,,,,,,,,,Q376701,Franklin Davenport
+,G000311,,1739-10-31,,,James,M,kg:/m/09143y,404669,,13956.0,3695.0,Gordon,,,,,,,,,,,Q868475,James Gordon (New York)
+,S000570,,1765-02-12,,,John,M,kg:/m/04_gh_,410052,,21839.0,8651.0,Smith,,,Cotton,,,,,,,,Q884572,John Cotton Smith
+,M001063,,1750-01-01,,,Frederick,M,kg:/m/01d0wm,408029,,18657.0,6781.0,Muhlenberg,,,Augustus Conrad,,,,,,,,Q724629,Frederick Muhlenberg
+,P000298,,1749-10-21,,,Oliver,M,kg:/m/02h5nk,408698,,19644.0,7403.0,Phelps,,,,,,,,,,,Q7087756,Oliver Phelps
+,H000111,,1754-11-25,,,John,M,kg:/m/027lkp8,404993,,14422.0,3992.0,Hamilton,,,,,,,,,,,Q13219639,John Hamilton (congressman)
+,C000863,,1761-10-31,,,William,M,kg:/m/02611by,402978,,11535.0,2139.0,Craik,,,,,,,,,,,Q868556,William Craik
+,C000369,,1752-11-15,,,Nathaniel,M,kg:/m/0cvgv1,402508,,,1706.0,Chipman,,,,,,,,,,,Q433382,Nathaniel Chipman
+,O000067,,1743-11-02,,,Gideon,M,kg:/m/026kz1l,408340,,19150.0,7055.0,Olin,,,,,,,,,,,Q1523133,Gideon Olin
+,A000129,,1763-06-12,,,John,M,kg:/m/026640s,400785,,8440.0,112.0,Allen,,,,,,,,,,,Q1564861,John Allen (Connecticut)
+,C000572,,,,,William,M,kg:/m/03jz31,402701,,,1888.0,Cocke,,,,,,,,,,,Q5610267,William Cocke
+,S000912,,,,,John,M,kg:/m/0266jdj,412107,,22265.0,8938.0,Stewart,,,,,,,,,,,Q13219831,John Stewart (Pennsylvania)
+,M001119,,1760-02-09,,,William,M,kg:/m/08vs3_,408082,,18724.0,6830.0,Murray,,,Vans,,,,,,,,Q1721684,William Vans Murray
+,M000155,,,,,Humphrey,M,kg:/m/08g5df,407176,,,6000.0,Marshall,,,,,,,,,,,Q1386353,Humphrey Marshall (politician)
+,P000021,,1765-02-04,,,Robert,M,kg:/m/0266psb,408432,,19307.0,7159.0,Page,,,,,,,,,,,Q1485195,Robert Page (Virginia politician)
+,S000312,,1755-11-16,,,James,M,kg:/m/0d6zvq,409810,,21524.0,8423.0,Sheafe,,,,,,,,,,,Q1681092,James Sheafe
+,L000294,,,,,Thomas,M,kg:/m/07yz26,412064,,16959.0,5649.0,Lewis,,,,,,,,,,,Q1311499,"Thomas Lewis, Jr."
+,S000154,,1733-11-20,,,Philip,M,kg:/m/01stsb,409661,,21330.0,8282.0,Schuyler,,,John,,,,,,,,Q1115886,Philip Schuyler
+,J000036,,1726-06-09,,,Israel,M,kg:/m/09q5_d,405941,,15735.0,4871.0,Jacobs,,,,,,,,,,,Q6087007,Israel Jacobs
+,R000448,,1762-07-12,,,James,M,kg:/m/043p20,409412,,,8070.0,Ross,,,,,,,,,,,Q503524,James Ross (Pennsylvania politician)
+,R000120,,1751-11-11,,,John,M,kg:/m/0cj8ly,409100,,20229.0,7788.0,Reed,,,,,,,,,,,Q1701549,John Reed Sr.
+,C000143,,1919-04-11,,,Hugh,M,kg:/m/02rk8f,402292,,10631.0,10508.0,Carey,,,Leo,,,,,,175.0,,Q878798,Hugh Carey
+,M000824,,1769-02-12,,,Nahum,M,kg:/m/02rl49n,407799,,18364.0,6571.0,Mitchell,,,,,,,,,,,Q1963764,Nahum Mitchell
+,H000811,,1753-03-13,,,David,M,kg:/m/02rkypv,405659,,15285.0,4600.0,Hough,,,,,,,,,,,Q1174770,David Hough (New Hampshire)
+,T000025,,,,,Benjamin,M,kg:/m/0g1tj1,410614,,22663.0,9165.0,Taliaferro,,,,,,,,,,,Q817706,Benjamin Taliaferro
+,M000946,,,,,Daniel,M,kg:/m/01jkp9,407914,,18518.0,6674.0,Morgan,,,,,,,,,,,Q2767,Daniel Morgan
+,S000149,,1764-02-10,,,Martin,M,kg:/m/0268j7p,409656,,21323.0,8277.0,Schuneman,,,Gerretsen,,,,,,,,Q1107759,Martin G. Schuneman
+,B000875,,,,,David,M,kg:/m/0ks048,401832,,9909.0,1072.0,Brooks,,,,,,,,,,,Q1173839,David Brooks (politician)
+,W000551,,1735-12-05,,,Hugh,M,kg:/m/02pyy0,411707,,23868.0,10193.0,Williamson,,,,,,,,,,,Q663151,Hugh Williamson
+,M000985,,1734-01-20,,,Robert,M,kg:/m/01hh_b,407953,,18562.0,6712.0,Morris,,,,,,,,,,,Q464876,Robert Morris (financier)
+,B000989,,1773-08-18,,,Joseph,M,kg:/m/0g3lp6,401941,,10053.0,1174.0,Bryan,,,,,,,,,,,Q1706694,Joseph Bryan
+,A000307,,,,,John,M,kg:/m/02__xr,400951,,8686.0,259.0,Ashe,,,Baptista,,,,,,,,Q1699261,John Baptista Ashe (Continental Congress)
+,W000127,,1727-11-26,,,Artemas,M,kg:/m/01l7tx,411302,,23364.0,9808.0,Ward,,,,,,,,,,,Q321887,Artemas Ward
+,P000490,,1835-05-29,,,Horace,M,kg:/m/02rhh3b,408875,,19886.0,7580.0,Powers,,,Henry,,,,,,,,Q1452059,H. Henry Powers
+,B000661,,1740-05-02,,,Elias,M,kg:/m/02rjz,401623,,9640.0,878.0,Boudinot,,,,,,,,,,,Q51753,Elias Boudinot
+,H000695,,1760-09-10,,,John,M,kg:/m/027lkk4,405548,,15143.0,4498.0,Hoge,,,,,,,,,,,Q6239524,John Hoge
+,S000563,,1759-11-29,,,Jeremiah,M,kg:/m/0851nn,410045,,21832.0,8644.0,Smith,,,,,,,,,,,Q2734279,Jeremiah Smith (lawyer)
+,D000578,,1752-12-06,,,Gabriel,M,kg:/m/037q61,403681,,12544.0,2796.0,Duvall,,,,,,,,,,,Q1489164,Gabriel Duvall
+,F000178,,,,,Thomas,M,kg:/m/021h9p,404133,,13194.0,3196.0,Fitzsimons,,,,,,,,,,,Q671958,Thomas Fitzsimons
+,G000526,,1753-03-13,,,James,M,kg:/m/01vr5z,404870,,14224.0,3877.0,Gunn,,,,,,,,,,,Q956982,James Gunn (senator)
+,R000051,,1768-10-01,,,Thomas,M,kg:/m/07pt80,409032,,20140.0,7727.0,Randolph,,,Mann,,,,,,,,Q881117,Thomas Mann Randolph Jr.
+,W000526,,1747-06-18,,,Lemuel,M,kg:/m/0261tjm,411683,,23840.0,10169.0,Williams,,,,,,,,,,,Q1470256,Lemuel Williams
+,C000538,,1739-03-16,,,George,M,kg:/m/01mpsj,402671,,11120.0,1859.0,Clymer,,,,,,,,,,,Q708913,George Clymer
+,V000039,,1754-09-27,,,Peter,M,kg:/m/08zsxb,411084,,20924.0,9615.0,Van Gaasbeck,,,,,,,,,,,Q499513,Peter Van Gaasbeck
+,S001009,,1745-01-09,,,Caleb,M,kg:/m/03d7pr,410466,,,9028.0,Strong,,,,,,,,,,,Q546613,Caleb Strong
+,M000013,,,,,James,M,kg:/m/02pp9xm,412066,,17344.0,5879.0,Machir,,,,,,,,,,,Q1680754,James Machir
+,S000582,,1738-02-26,,,Josiah,M,kg:/m/0261kqs,410063,,21854.0,8662.0,Smith,,,,,,,,,,,Q1708662,Josiah Smith
+,L000115,,1752-04-24,,,Henry,M,kg:/m/05p0c0,406621,,16741.0,5494.0,Latimer,,,,,,,,,,,Q450169,Henry Latimer (senator)
+,S000339,,,,,John,M,kg:/m/08xx82,409836,,21558.0,8448.0,Sherburne,,,Samuel,,,,,,,,Q1684009,John Samuel Sherburne
+,M000645,,1759-05-17,,,John,M,kg:/m/08sw4r,407631,,18132.0,6418.0,Mercer,,,Francis,,,,,,,,Q880672,John Francis Mercer
+,E000114,,1768-11-01,,,Christopher,M,kg:/m/0d2r5z,403805,,,2903.0,Ellery,,,,,,,,,,,Q447135,Christopher Ellery
+,F000368,,1753-04-13,,,Frederick,M,kg:/m/02_31t,404314,,13434.0,3361.0,Frelinghuysen,,,,,,,,,,,Q5497813,Frederick Frelinghuysen (general)
+,F000313,,1752-04-29,,,Theodore,M,kg:/m/03zxpg,404262,,,3315.0,Foster,,,,,,,,,,,Q431894,Theodore Foster
+,B001133,,1756-02-06,,,Aaron,M,kg:/m/0fsc6,402077,,,1302.0,Burr,,,,,,,,,,,Q179090,Aaron Burr
+,B000570,,1749-03-26,,,William,M,kg:/m/01rfbf,401543,,9512.0,806.0,Blount,,,,,,,,,,,Q767446,William Blount
+,P000231,,1767-04-05,,,Elias,M,kg:/m/0f81q4,408634,,19565.0,7344.0,Perkins,,,,,,,,,,,Q1329117,Elias Perkins
+,H000841,,1752-06-04,,,John,M,kg:/m/0dhm7,405688,,15326.0,4628.0,Howard,,,Eager,,,,,,,,Q653713,John Eager Howard
+,C000005,,1756-12-15,,,Samuel,M,kg:/m/04h048,402167,,10448.0,1380.0,Cabell,,,Jordan,,,,,,,,Q82462,Samuel Jordan Cabell
+,C000497,,1744-07-20,,,Joshua,M,kg:/m/0886hv,402634,,,1823.0,Clayton,,,,,,,,,,,Q652987,Joshua Clayton
+,G000286,,1748-09-20,,,Benjamin,M,kg:/m/089c8h,404647,,13925.0,3674.0,Goodhue,,,,,,,,,,,Q817516,Benjamin Goodhue
+,M000029,,1741-06-17,,,Samuel,M,kg:/m/08nl9z,407057,,17363.0,5890.0,Maclay,,,,,,,,,,,Q2218628,Samuel Maclay
+,E000155,,1745-11-29,,,Jonathan,M,kg:/m/03zxl_,403846,,12784.0,2943.0,Elmer,,,,,,,,,,,Q929830,Jonathan Elmer
+,S000140,,,,,Cornelius,M,kg:/m/09q5dw,409648,,21310.0,8272.0,Schoonmaker,,,Corneliusen,,,,,,,,Q653373,Cornelius C. Schoonmaker
+,W000216,,1745-01-01,,,Anthony,M,kg:/m/0k2g0,411384,,23476.0,9885.0,Wayne,,,,,,,,,,,Q574116,Anthony Wayne
+,S000633,,,,,William,M,kg:/m/096s4v,410107,,21917.0,8702.0,Smith,,,Loughton,,,,,,,,Q2579645,William Loughton Smith
+,G000211,,,,,Alexander,M,kg:/m/096sf7,404574,,13832.0,3607.0,Gillon,,,,,,,,,,,Q2642191,Alexander Gillon
+,S001029,,,,,William,M,kg:/m/04f9hn,412181,,22410.0,9048.0,Strudwick,,,Francis,,,,,,,,Q2578868,William Francis Strudwick
+,V000012,,,,,John,M,kg:/m/08ztfr,411070,,20893.0,9591.0,Van Alen,,,Evert,,,,,,,,Q1103463,John Evert Van Alen
+,L000478,,1740-01-07,,,Christian,M,kg:/m/026pyc4,406967,,17189.0,5812.0,Lower,,,,,,,,,,,Q5109863,Christian Lower
+,P000381,,1769-06-30,,,Jonas,M,kg:/m/0g6nk4,408775,,19750.0,7481.0,Platt,,,,,,,,,,,Q1486836,Jonas Platt
+,C000163,,,,,Thomas,M,kg:/m/08t6dm,402311,,10658.0,1518.0,Carnes,,,Petters,,,,,,,,Q1526302,Thomas P. Carnes
+,T000262,,1763-01-14,,,George,M,kg:/m/0g6p4n,410836,,22952.0,9376.0,Tibbits,,,,,,,,,,,Q1508356,George Tibbits
+,F000220,,1769-10-03,,,John,M,kg:/m/07t05p,404176,,13247.0,3233.0,Floyd,,,,,,,,,,,Q1572340,John Floyd (Georgia politician)
+,H000986,,,,,Narsworthy,M,kg:/m/02z2l7v,412054,,15497.0,,Hunter,,,,,,,,,,,Q1965415,Narsworthy Hunter
+,G000318,,1763-04-12,,,William,M,kg:/m/0260vmy,404675,,13965.0,3701.0,Gordon,,,,,,,,,,,Q2578998,William Gordon (New Hampshire politician)
+,W000783,,1737-03-02,,,Henry,M,kg:/m/03tpf2,411931,,24156.0,10405.0,Wynkoop,,,,,,,,,,,Q5730595,Henry Wynkoop
+,F000364,,1745-03-21,,,Jonathan,M,kg:/m/0260vf1,404310,,13429.0,3357.0,Freeman,,,,,,,,,,,Q1703164,Jonathan Freeman (representative)
+,H000133,,1757-09-21,,,Samuel,M,kg:/m/0g3lyw,405015,,14449.0,4012.0,Hammond,,,,,,,,,,,Q2218348,Samuel Hammond
+,T000019,,1751-01-11,,,Silas,M,kg:/m/02mr25,410609,,22655.0,9161.0,Talbot,,,,,,,,,,,Q12410052,Silas Talbot
+,C000240,,1876-07-29,,,Bryant,M,kg:/m/0gt6dw,402385,,10756.0,1589.0,Castellow,,,Thomas,,,,,,,,Q995149,Bryant Thomas Castellow
+,B000669,,1755-09-09,,,Benjamin,M,kg:/m/03q11d,401631,,9649.0,884.0,Bourne,,,,,,,,,,,Q817423,Benjamin Bourne
+,C000418,,1726-02-15,,,Abraham,M,kg:/m/01mpsy,402557,,10975.0,1750.0,Clark,,,,,,,,,,,Q329870,Abraham Clark
+,S000557,,1759-04-04,,,Israel,M,kg:/m/08lb80,410039,,21824.0,8639.0,Smith,,,,,,,,,,,Q328445,Israel Smith
+,D000333,,1770-05-05,,,William,M,kg:/m/09vxkg,403451,,12241.0,2583.0,Dickson,,,,,,,,,,,Q1654107,William Dickson (congressman)
+,P000577,,1774-01-07,,,Samuel,M,kg:/m/09vj8y,408960,,19997.0,7658.0,Purviance,,,Dinsmore,,,,,,,,Q2218126,Samuel D. Purviance
+,S000961,,,,,Michael,M,kg:/m/07xtws,410420,,22329.0,8983.0,Stone,,,Jenifer,,,,,,,,Q219505,Michael J. Stone
+,W000534,,,,,Robert,M,kg:/m/04fs05,412118,,23849.0,10176.0,Williams,,,,,,,,,,,Q2159211,Robert Williams (North Carolina politician)
+,C000710,,,,,Benjamin,M,kg:/m/03xb7p,402834,,11343.0,2010.0,Contee,,,,,,,,,,,Q868334,Benjamin Contee
+,L000067,,1741-06-26,,,John,M,kg:/m/02ctc_,406576,,16671.0,5449.0,Langdon,,,,,,,,,,,Q554454,John Langdon (politician)
+,P000473,,1753-07-19,,,Richard,M,kg:/m/05rgs3,408858,,19865.0,7564.0,Potts,,,,,,,,,,,Q6054920,Richard Potts
+,A000282,,1758-11-25,,,John,M,kg:/m/02j18m,400922,,8656.0,233.0,Armstrong,,,,,,,,Jr.,,,Q1381657,John Armstrong Jr.
+,C000012,,,,,Lambert,M,kg:/m/031gtk,402174,,10457.0,1387.0,Cadwalader,,,,,,,,,,,Q1119528,Lambert Cadwalader (representative)
+,D000269,,1926-09-15,,,Edward,M,kg:/m/03186c,403405,,12162.0,2525.0,Derwinski,,,Joseph,,,,,,290.0,,Q546986,Ed Derwinski
+,A000280,,1748-08-29,,,James,M,kg:/m/094g01,400920,,8653.0,231.0,Armstrong,,,,,,,,,,,Q6128836,James Armstrong (Pennsylvania)
+,B001086,,1743-06-16,,,Aedanus,M,kg:/m/03yccv,402032,,10177.0,1260.0,Burke,,,,,,,,,,,Q380504,Aedanus Burke
+,M000423,,1756-02-15,,,Joseph,M,kg:/m/033sd0,407424,,17856.0,6229.0,McDowell,,,,,,,,,,,Q1524227,"Joseph McDowell, Jr."
+,H000488,,1743-08-15,,,Thomas,M,kg:/m/0265_d0,405351,,14885.0,4315.0,Henderson,,,,,,,,,,,Q435140,Thomas Henderson (New Jersey)
+,C000009,,1752-12-03,,,George,M,kg:/m/043103,402171,,,1384.0,Cabot,,,,,,,,,,,Q382723,George Cabot
+,M000261,,1814-11-07,,,James,M,kg:/m/026m4wt,407279,,17645.0,6090.0,Maurice,,,,,,,,,,,Q111581,James Maurice
+,R000091,,1733-09-18,,,George,M,kg:/m/01mrhw,409071,,20195.0,7762.0,Read,,,,,,,,,,,Q471303,George Read (U.S. statesman)
+,W000377,,1749-06-16,,,James,M,kg:/m/06t1db,411538,,23662.0,,White,,,,,,,,,,,Q532708,James White (North Carolina politician)
+,A000174,,1758-04-09,,,Fisher,M,kg:/m/01gycn,400829,,8498.0,154.0,Ames,,,,,,,,,,,Q1194576,Fisher Ames
+,L000528,,1749-01-25,,,Samuel,M,kg:/m/0bz0b0,407012,,17252.0,5850.0,Lyman,,,,,,,,,,,Q2218595,Samuel Lyman
+,C000406,,1749-02-01,,,Thomas,M,kg:/m/054btk,402545,,10960.0,1739.0,Claiborne,,,,,,,,,,,Q2423017,Thomas Claiborne (1749–1812)
+,D000582,,1764-12-15,,,Theodore,M,kg:/m/0bk88b,403685,,12549.0,2800.0,Dwight,,,,,,,,,,,Q1364108,Theodore Dwight (elder)
+,M000424,,1758-02-25,,,Joseph,M,kg:/m/033sft,407423,,17857.0,6230.0,McDowell,,,,,,,,,,,Q1707603,"Joseph ""Pleasant Gardens"" McDowell"
+,N000142,,,,,William,M,kg:/m/06gh8j,408226,,,6963.0,North,,,,,,,,,,,Q6017855,William North
+,B001053,,1735-10-10,,,Stephen,M,kg:/m/0261t2h,402001,,10132.0,1232.0,Bullock,,,,,,,,,,,Q2344581,Stephen Bullock
+,H000611,,1767-05-01,,,William,M,kg:/m/09v612,405470,,15040.0,4426.0,Hill,,,Henry,,,,,,,,Q1650242,William Henry Hill (North Carolina)

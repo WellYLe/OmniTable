@@ -1,0 +1,58 @@
+BillOfMaterialsID,ProductAssemblyID,ComponentID,StartDate,EndDate,UnitMeasureCode,BOMLevel,PerAssemblyQty,ModifiedDate
+1.87×10^+03,7.28×10^+02,three hundred and twenty-five,MMX-VI-XIX,zero,EA,2.00×10^+00,2.0,two thousand and ten.six.five
+2.96×10^+03,7.87×10^+02,eight hundred and ninety-four,MMX-IX-XV,2010-11-14 00:00:00.0,EA,1.00×10^+00,2.0,two thousand and ten.eleven.fourteen
+3.29×10^+03,7.94×10^+02,nine hundred and fifty-two,MMX-XII-XXIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.nine
+5.60×10^+02,9.19×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+3.12×10^+03,7.85×10^+02,eight hundred and twenty-four,MMX-XII-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.one
+1.67×10^+03,,nine hundred and seventy-eight,MMX-VI-XIX,zero,EA,0.00×10^+00,1.0,two thousand and ten.six.five
+1.69×10^+03,7.86×10^+02,nine hundred and seven,MMX-VI-XIX,zero,EA,1.00×10^+00,1.0,two thousand and ten.six.five
+2.14×10^+03,7.62×10^+02,eight hundred and twenty-six,MMX-VII-VIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.six.twenty-four
+1.36×10^+03,5.21×10^+02,nine hundred and fifteen,MMX-VI-IX,zero,EA,2.00×10^+00,1.0,two thousand and ten.five.twenty-six
+2.81×10^+03,9.64×10^+02,nine hundred and forty-five,MMX-IX-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.nine.one
+1.27×10^+03,9.83×10^+02,nine hundred and six,MMX-VI-IX,zero,EA,1.00×10^+00,1.0,two thousand and ten.five.twenty-six
+4.72×10^+02,7.52×10^+02,eight hundred and seven,MMX-III-XVIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.three.four
+2.59×10^+03,9.54×10^+02,eight hundred and seven,MMX-VIII-V,2010-10-04 00:00:00.0,EA,1.00×10^+00,2.0,two thousand and ten.ten.four
+1.85×10^+03,7.43×10^+02,three hundred and twenty-five,MMX-VI-XIX,zero,EA,2.00×10^+00,2.0,two thousand and ten.six.five
+1.44×10^+03,8.38×10^+02,three hundred and twenty-four,MMX-VI-IX,zero,EA,2.00×10^+00,2.0,two thousand and ten.five.twenty-six
+6.44×10^+02,9.00×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+5.78×10^+02,7.39×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+3.24×10^+03,9.97×10^+02,nine hundred and ninety-four,MMX-XII-XXIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.nine
+2.00×10^+03,3.00×10^+00,two,MMX-VII-VIII,zero,EA,3.00×10^+00,10.0,two thousand and ten.six.twenty-four
+9.53×10^+02,9.05×10^+02,five hundred and thirty-three,MMX-V-XXVI,zero,EA,2.00×10^+00,1.0,two thousand and ten.five.twelve
+3.27×10^+03,9.59×10^+02,eight hundred and ninety-seven,MMX-XII-XXIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.nine
+2.99×10^+03,7.82×10^+02,nine hundred and fifty-two,MMX-XII-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.one
+2.01×10^+03,8.15×10^+02,four hundred,MMX-VII-VIII,zero,EA,2.00×10^+00,1.0,two thousand and ten.six.twenty-four
+2.12×10^+03,7.67×10^+02,nine hundred and forty-five,MMX-VII-VIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.six.twenty-four
+1.25×10^+03,9.75×10^+02,eight hundred and thirty-five,MMX-VI-IX,zero,EA,1.00×10^+00,1.0,two thousand and ten.five.twenty-six
+5.50×10^+02,7.48×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+2.71×10^+03,9.80×10^+02,nine hundred and fifty-two,MMX-IX-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.nine.one
+5.86×10^+02,7.23×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+5.74×10^+02,7.43×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+6.28×10^+02,7.18×10^+02,four hundred and ninety-three,MMX-III-XVIII,zero,OZ,2.00×10^+00,8.0,two thousand and ten.three.four
+3.09×10^+03,,seven hundred and ninety-two,MMX-XII-XV,zero,EA,0.00×10^+00,1.0,two thousand and ten.twelve.one
+2.40×10^+02,9.01×10^+02,five hundred and thirty-four,MMX-III-IV,zero,EA,2.00×10^+00,1.0,two thousand and ten.two.eighteen
+6.17×10^+02,8.34×10^+02,eight hundred and three,MMX-III-XVIII,zero,EA,2.00×10^+00,1.0,two thousand and ten.three.four
+2.32×10^+02,7.17×10^+02,five hundred and thirty-four,MMX-III-IV,zero,EA,2.00×10^+00,1.0,two thousand and ten.two.eighteen
+3.35×10^+03,9.69×10^+02,nine hundred and ninety-six,MMX-XII-XXIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.nine
+8.38×10^+02,9.54×10^+02,nine hundred and forty-five,MMX-V-XXVI,zero,EA,1.00×10^+00,1.0,two thousand and ten.five.twelve
+3.22×10^+03,9.49×10^+02,three hundred and twenty,MMX-XII-XXIII,zero,EA,2.00×10^+00,3.0,two thousand and ten.twelve.nine
+6.16×10^+02,8.33×10^+02,five hundred and thirty-two,MMX-III-XVIII,zero,EA,2.00×10^+00,4.0,two thousand and ten.three.four
+2.49×10^+02,8.93×10^+02,eight hundred and four,MMX-III-IV,zero,EA,2.00×10^+00,1.0,two thousand and ten.two.eighteen
+1.48×10^+03,9.25×10^+02,five hundred and thirty-four,MMX-VI-IX,zero,EA,2.00×10^+00,1.0,two thousand and ten.five.twenty-six
+1.12×10^+03,7.53×10^+02,five hundred and nineteen,MMX-V-XXVI,2010-07-25 00:00:00.0,EA,1.00×10^+00,2.0,two thousand and ten.seven.twenty-five
+4.50×10^+02,,eight hundred,MMX-III-XVIII,zero,EA,0.00×10^+00,1.0,two thousand and ten.three.four
+3.18×10^+03,7.35×10^+02,three hundred and ninety-nine,MMX-XII-XV,zero,EA,2.00×10^+00,1.0,two thousand and ten.twelve.one
+2.12×10^+03,7.61×10^+02,nine hundred and fifty,MMX-VII-VIII,zero,EA,1.00×10^+00,1.0,two thousand and ten.six.twenty-four
+1.79×10^+03,7.61×10^+02,nine hundred and forty-five,MMX-VI-XIX,zero,EA,1.00×10^+00,1.0,two thousand and ten.six.five
+3.00×10^+01,9.80×10^+02,nine hundred and seven,MMX-III-IV,zero,EA,1.00×10^+00,1.0,two thousand and ten.two.eighteen
+3.92×10^+02,,nine hundred and eighty-one,MMX-III-XVIII,zero,EA,0.00×10^+00,1.0,two thousand and ten.three.four
+2.35×10^+03,7.83×10^+02,eight hundred and six,MMX-VIII-V,zero,EA,1.00×10^+00,1.0,two thousand and ten.seven.twenty-two
+1.93×10^+02,7.37×10^+02,five hundred and thirty-four,MMX-III-IV,zero,EA,2.00×10^+00,1.0,two thousand and ten.two.eighteen
+3.01×10^+03,9.89×10^+02,eight hundred and eight,MMX-XII-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.twelve.one
+1.90×10^+03,8.91×10^+02,three hundred and twenty-five,MMX-VI-XIX,zero,EA,2.00×10^+00,2.0,two thousand and ten.six.five
+2.27×10^+03,9.75×10^+02,eight hundred and ninety-four,MMX-VII-VIII,2010-09-06 00:00:00.0,EA,1.00×10^+00,2.0,two thousand and ten.nine.six
+2.82×10^+03,9.65×10^+02,nine hundred and forty-five,MMX-XI-XV,zero,EA,1.00×10^+00,1.0,two thousand and ten.eleven.one
+8.88×10^+02,7.66×10^+02,nine hundred and fifty,MMX-V-XXVI,zero,EA,1.00×10^+00,1.0,two thousand and ten.five.twelve
+1.33×10^+03,9.86×10^+02,eight hundred and ninety-four,MMX-VI-IX,zero,EA,1.00×10^+00,1.0,two thousand and ten.five.twenty-six
+3.72×10^+02,8.08×10^+02,three hundred and twenty-eight,MMX-III-XVIII,zero,EA,2.00×10^+00,2.0,two thousand and ten.three.four
+2.09×10^+02,8.33×10^+02,five hundred and thirty-four,MMX-III-IV,zero,EA,2.00×10^+00,1.0,two thousand and ten.two.eighteen

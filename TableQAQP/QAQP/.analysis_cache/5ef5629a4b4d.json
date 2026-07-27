@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["age"], "aggregation_column": null, "filter_columns": ["age"], "filter_hint": "age > 60", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a COUNT with a filter on age. The dataset is small (1338 rows), so a full scan is efficient and accurate. No sampling or AQP is needed."}

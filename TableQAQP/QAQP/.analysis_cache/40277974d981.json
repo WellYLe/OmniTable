@@ -1,1 +1,0 @@
-{"question_type": "mode", "relevant_columns": ["class_type"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a mode (most frequent value) question on a single column. With only 101 rows, the entire table can be scanned quickly and accurately. No sampling or AQP is needed."}

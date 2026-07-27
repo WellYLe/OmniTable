@@ -1,1 +1,0 @@
-{"question_type": "count_distinct", "relevant_columns": ["Tier 1"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT DISTINCT question on a single column (Tier 1). With only 703 rows, a full scan is trivial and exact. No sampling or AQP is needed."}

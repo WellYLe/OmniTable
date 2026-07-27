@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["medium"], "aggregation_column": null, "filter_columns": ["medium"], "filter_hint": "medium = 'T'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple COUNT with a filter. The table has only 24 rows, so a full scan is trivial and exact. No sampling or AQP is needed."}

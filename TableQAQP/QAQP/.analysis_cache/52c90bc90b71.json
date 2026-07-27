@@ -1,1 +1,0 @@
-{"question_type": "exists", "relevant_columns": ["venomous"], "aggregation_column": null, "filter_columns": ["venomous"], "filter_hint": "venomous = 1", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple existence check. With only 101 rows, we can filter directly for venomous = 1. No sampling or AQP needed; a full scan is trivial."}

@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["Y"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This question asks for unique values of column Y sorted from bottom to top. Since the table has only 517 rows, a full scan is efficient and accurate. No sampling or AQP is needed."}

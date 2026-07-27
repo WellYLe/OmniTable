@@ -1,0 +1,29 @@
+playerID,useFirst,firstName,middleName,lastName,nameGiven,fullGivenName,nameSuffix,nameNick,pos,firstseason,lastseason,height,weight,college,collegeOther,birthDate,birthCity,birthState,birthCountry,highSchool,hsCity,hsState,hsCountry,deathDate,race
+malonmo01,Moses,Moses,Eugene,Malone,,,,Mo,C-F,0.0,0.0,82.0,215.0,none,,1955-03-23,Petersburg,VA,USA,Petersburg,Petersburg,VA,USA,0000-00-00,B
+bridgbi01,Bill,William,C.,Bridges,,,,"Bill, Big Bill",F-C,0.0,0.0,77.0,228.0,Kansas,,1939-04-04,Hobbs,NM,USA,Hobbs,Hobbs,NM,USA,0000-00-00,B
+schicjo01,,John,,Schick,,,,"Johnny, Long John",C-F,0.0,0.0,78.0,230.0,Ohio State,Yale,0000-00-00,,,,Central,Bridgeport,CT,USA,0000-00-00,W
+digreer01,Ernie,Ernest,,DiGregorio,,,,"Ernie, Ernie D.",G,0.0,0.0,72.0,180.0,Providence,,1951-01-15,North Providence,RI,USA,North Providence,North Providence,RI,USA,0000-00-00,W
+brookke01,Kevin,Kevin,,Brooks,,,,,F,0.0,0.0,78.0,200.0,Southwestern Louisiana,,1969-10-12,Beaufort,SC,USA,White Castle,White Castle,LA,USA,0000-00-00,B
+alwinbo01,,Robert,H.,Alwin,,,,Bob,G,0.0,0.0,70.0,145.0,Wisconsin,,1920-08-12,,,,East ,Madison,WI,USA,2003-10-08,W
+griffpa01,Paul,Paul,Arthur,Griffin,,,,Griff,F-C,0.0,0.0,81.0,205.0,Western Michigan,,1954-01-20,Shelby,MI,USA,Shelby,Shelby,MI,USA,0000-00-00,W
+barnema01,Marvin,Marvin,Jerome,Barnes,,,,"Good News, The Magnificent",F-C,0.0,0.0,80.0,210.0,Providence,,1952-07-27,Providence,RI,USA,Central,Providence,RI,USA,0000-00-00,B
+nailole01,Lee,Lee,,Nailon,,,,,F,0.0,0.0,80.0,234.0,Texas Christian,Southeastern CC / Butler Co. CC,1975-02-22,South Bend,IN,USA,Clay,South Bend,IN,USA,0000-00-00,B
+johnsda01,Dave,Dave,M.,Johnson,,,,,G-F,0.0,0.0,79.0,210.0,Syracuse,,1970-11-16,Morgan City,LA,USA,Morgan City / Maine Central,Morgan City / Pittsfield,LA / ME,USA,0000-00-00,B
+anderdw01,Dwight,Dwight,Anthony,Anderson,,,,,G,0.0,0.0,75.0,175.0,USC,Kentucky,1960-12-28,Dayton,OH,USA,Roth,Dayton,OH,USA,0000-00-00,B
+rosegl01,Glen,Glen,,Rose,,,,,,,,,,,,,,,,,,,,0000-00-00,
+grunfer01,Ernie,Ernest,,Grunfeld,,,,"Ernie, Stump",G-F,0.0,0.0,78.0,210.0,Tennessee,,1955-04-24,Satu-Mare,,ROM,Forest Hills,Forest Hills,NY,USA,0000-00-00,W
+burdeti01,Ticky,Luther,D.,Burden,,,,Ticky,G,0.0,0.0,74.0,185.0,Utah,,1953-02-28,Haines City,FL,USA,Philip Schuyler,Albany,NY,USA,0000-00-00,B
+osiewle01,,Leo,,Osiewalski,,,,,F,0.0,0.0,76.0,190.0,none,,1921-09-25,,,,Menasha,Menasha,WI,USA,0000-00-00,W
+lockhda01,Darrell,Darrell,,Lockhart,,,,,C,0.0,0.0,81.0,245.0,Auburn,,1960-09-14,Thomaston,GA,USA,Robert E. Lee,Thomaston,GA,USA,0000-00-00,B
+hawessp01,Spencer,Spencer,Mason,Hawes,,,,,C,0.0,0.0,84.0,244.0,Washington,,1988-04-28,Seattle,WA,USA,Seattle Prep,Seattle,WA,USA,0000-00-00,W
+josepco01,Cory,Cory,Ephram,Joseph,,,,,G,0.0,0.0,75.0,185.0,Texas,,1991-08-20,Toronto,ON,CAN,Pickering / Findlay College Prep,Ajax / Henderson,ON / NV,CAN/USA,0000-00-00,B
+willich02,Chuck,Edward,,Williams,,,,Chuck,G,0.0,0.0,74.0,175.0,Colorado,,1946-06-06,Boulder,CO,USA,East,Denver,CO ,USA,0000-00-00,B
+thomawi01,Willis,Willis,,Thomas,,,,Lefty,G,0.0,0.0,74.0,185.0,Tennessee State,Harbor JC,0000-00-00,,,,Jefferson,Los Angeles,CA,USA,0000-00-00,B
+leekase01,,Seward,,Leeka,,,,Sew,G,0.0,0.0,73.0,185.0,Iowa,North Carolina State,1907-09-15,,,,,,,,0000-00-00,W
+rittejo01,,John,,Ritter,,,,,,0.0,0.0,76.0,190.0,St. Benedict's,,1940-05-12,,,,Wathena,Wathena,KS,USA,0000-00-00,
+brannbo01,Bob,Robert,Warren,Brannum,,,,"Bob, Beeb, The Tank",F-C,0.0,0.0,77.0,205.0,Michigan State,Kentucky,1926-05-28,Winfield,KS,USA,Winfield,Winfield,KS,USA,2005-02-05,W
+bradtma01,Mark,Mark,Robert,Bradtke,,,,Hoges,C-F,0.0,0.0,82.0,265.0,none,,1968-09-27,Adelaide,,AUS,Redcliffe,Redcliffe,,AUS,0000-00-00,W
+borylvi01,Vince,Vincent,Joseph,Boryla,,,,"Vince, Moose",F,0.0,0.0,76.5,210.0,Denver,Notre Dame/Navy,1927-03-11,East Chicago,IN,USA,Washington,East Chicago,IN,USA,0000-00-00,W
+sanchpe01,Pepe,Juan,Ignacio,Sanchez,,,,Pepe,G,0.0,0.0,76.0,195.0,Temple,,1977-05-08,Bahia Blanca,,ARG,EEM No. 3,,,ARG,0000-00-00,W
+hubbame01,,Merrill,Smith,Hubbard,,,,,F,0.0,0.0,76.0,205.0,Hamline,,1925-10-19,St. Paul,MN,USA,Marshall,St. Paul,MN,USA,2002-12-03,W
+morrich01,Chris,Christopher,Vernard,Morris,,,,Chris,F,0.0,0.0,80.0,210.0,Auburn,,1966-01-20,Atlanta,GA,USA,Douglass,Atlanta,GA,USA,0000-00-00,B

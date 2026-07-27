@@ -1,0 +1,22 @@
+circuitId,circuitRef,name,location,country,lat,lng,alt,url
+6,monaco,Circuit de Monaco,Monte-Carlo,Monaco,forty-three point seven three four seven,7.42056,,http://en.wikipedia.org/wiki/Circuit_de_Monaco
+47,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,fifty-seven point two six five three,13.6042,,http://en.wikipedia.org/wiki/Scandinavian_Raceway
+14,monza,Autodromo Nazionale di Monza,Monza,Italy,forty-five point six one five six,9.28111,,http://en.wikipedia.org/wiki/Autodromo_Nazionale_Monza
+64,ain-diab,Ain Diab,Casablanca,Morocco,thirty-three point five seven eight six,-7.6875,,http://en.wikipedia.org/wiki/Ain-Diab_Circuit
+24,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,twenty-four point four six seven two,54.6031,,http://en.wikipedia.org/wiki/Yas_Marina_Circuit
+52,tremblant,Circuit Mont-Tremblant,Quebec,Canada,forty-six point one eight seven seven,-74.6099,,http://en.wikipedia.org/wiki/Circuit_Mont-Tremblant
+61,avus,AVUS,Berlin,Germany,fifty-two point four eight zero six,13.2514,,http://en.wikipedia.org/wiki/AVUS
+33,phoenix,Phoenix street circuit,Phoenix,USA,thirty-three point four four seven nine,-112.075,,http://en.wikipedia.org/wiki/Phoenix_street_circuit
+2,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,two point seven six zero eight three,101.738,,http://en.wikipedia.org/wiki/Sepang_International_Circuit
+30,kyalami,Kyalami,Midrand,South Africa,minus twenty-five point nine eight nine four,28.0767,,http://en.wikipedia.org/wiki/Kyalami
+51,charade,Charade Circuit,Clermont-Ferrand,France,forty-five point seven four seven two,3.03889,,http://en.wikipedia.org/wiki/Charade_Circuit
+11,hungaroring,Hungaroring,Budapest,Hungary,forty-seven point five seven eight nine,19.2486,,http://en.wikipedia.org/wiki/Hungaroring
+35,yeongam,Korean International Circuit,Yeongam County,Korea,thirty-four point seven three three three,126.417,,http://en.wikipedia.org/wiki/Korean_International_Circuit
+58,aintree,Aintree,Liverpool,UK,fifty-three point four seven six nine,-2.94056,,http://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit
+20,nurburgring,Nürburgring,Nürburg,Germany,fifty point three three five six,6.9475,,http://en.wikipedia.org/wiki/N%C3%BCrburgring
+56,george,Prince George Circuit,Eastern Cape Province,South Africa,minus thirty-three point zero four eight six,27.8736,,http://en.wikipedia.org/wiki/Prince_George_Circuit
+18,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,minus twenty-three point seven zero three six,-46.6997,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace
+36,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,minus twenty-two point nine seven five six,-43.395,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet
+49,montjuic,Montjuïc,Barcelona,Spain,forty-one point three six six four,2.15167,,http://en.wikipedia.org/wiki/Montju%C3%AFc_circuit
+7,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,forty-five point five,-73.5228,,http://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve
+41,dijon,Dijon-Prenois,Dijon,France,forty-seven point three six two five,4.89913,,http://en.wikipedia.org/wiki/Dijon-Prenois

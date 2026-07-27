@@ -1,0 +1,17 @@
+DepartmentID,Name,GroupName,ModifiedDate
+I,Engineering,Research and Development,two thousand and eight.four.thirty
+II,Tool Design,Research and Development,two thousand and eight.four.thirty
+III,Sales,Sales and Marketing,two thousand and eight.four.thirty
+IV,Marketing,Sales and Marketing,two thousand and eight.four.thirty
+V,Purchasing,Inventory Management,two thousand and eight.four.thirty
+VI,Research and Development,Research and Development,two thousand and eight.four.thirty
+VII,Production,Manufacturing,two thousand and eight.four.thirty
+VIII,Production Control,Manufacturing,two thousand and eight.four.thirty
+IX,Human Resources,Executive General and Administration,two thousand and eight.four.thirty
+X,Finance,Executive General and Administration,two thousand and eight.four.thirty
+XI,Information Services,Executive General and Administration,two thousand and eight.four.thirty
+XII,Document Control,Quality Assurance,two thousand and eight.four.thirty
+XIII,Quality Assurance,Quality Assurance,two thousand and eight.four.thirty
+XIV,Facilities and Maintenance,Executive General and Administration,two thousand and eight.four.thirty
+XV,Shipping and Receiving,Inventory Management,two thousand and eight.four.thirty
+XVI,Executive,Executive General and Administration,two thousand and eight.four.thirty

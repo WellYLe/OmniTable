@@ -1,0 +1,50 @@
+ProductID,BusinessEntityID,AverageLeadTime,StandardPrice,LastReceiptCost,LastReceiptDate,MinOrderQty,MaxOrderQty,OnOrderQty,UnitMeasureCode,ModifiedDate
+four hundred and five,1.69×10^+03,XIX,3.72×10^+01,thirty-nine point zero seven zero five,MMXI-VIII-IV,one,5.00×10^+00,zero,CAN,MMXI-VIII-IV
+eight hundred and eighty-four,1.64×10^+03,XXX,4.00×10^+01,forty-one point five seven,MMXIV-VII-XXIV,five thousand,1.00×10^+04,six thousand point zero,EA,MMXV-VIII-XII
+eight hundred and seventy-six,1.55×10^+03,XLV,4.80×10^+01,thirty-three point eight eight,MMXIV-VII-XXIV,one hundred,5.00×10^+02,two hundred and fifty point zero,EA,MMXV-VIII-XII
+nine hundred and thirty-five,1.51×10^+03,XVIII,3.00×10^+01,thirty-one point four eight nine five,MMXI-VIII-XXVII,one hundred,1.00×10^+03,three hundred point zero,EA,MMXI-VIII-XXVII
+four hundred and thirty-six,1.53×10^+03,XIX,3.95×10^+01,forty-one point four five four,MMXI-VIII-XXVIII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XXVIII
+three hundred and seventy,1.50×10^+03,XVII,4.15×10^+01,forty-three point five five four,MMXI-VIII-XVIII,one,5.00×10^+00,three point zero,CS,MMXI-VIII-XVIII
+three hundred and forty-two,1.60×10^+03,XV,3.72×10^+01,thirty-nine point zero seven zero five,MMXI-VIII-XXVI,one,5.00×10^+00,three point zero,CTN,MMXI-VIII-XXVI
+four hundred and sixty-six,1.58×10^+03,XVIII,4.33×10^+01,forty-five point four two three,MMXI-VIII-XXVII,one,5.00×10^+00,zero,CAN,MMXI-VIII-XXVII
+four hundred and fifty-five,1.66×10^+03,XVI,4.33×10^+01,forty-five point four two three,MMXI-VII-XXII,one,5.00×10^+00,zero,CTN,MMXI-VII-XXII
+three hundred and fifty-seven,1.52×10^+03,XVIII,3.79×10^+00,three point nine seven nine five,MMXI-VIII-XXVII,twenty,1.00×10^+02,zero,PAK,MMXI-VIII-XXVII
+four hundred and thirteen,1.62×10^+03,XVII,3.72×10^+01,thirty-nine point zero seven zero five,MMXI-VIII-XXV,one,5.00×10^+00,zero,CAN,MMXI-VIII-XXV
+nine hundred and thirty-one,1.59×10^+03,XIX,3.27×10^+01,thirty-four point three four five five,MMXI-VIII-XXVIII,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XXVIII
+four hundred and ten,1.69×10^+03,XIX,3.52×10^+01,thirty-six point nine seven zero five,MMXI-VIII-X,one,5.00×10^+00,zero,CAN,MMXI-VIII-X
+four hundred and twenty-three,1.53×10^+03,XIX,4.34×10^+01,forty-five point five eight zero five,MMXI-VIII-XVII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XVII
+five hundred and twenty-three,1.62×10^+03,XVI,9.89×10^+00,ten point three eight four five,MMXI-VIII-XXVII,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XXVII
+three hundred and ninety-five,1.56×10^+03,XVI,3.72×10^+01,thirty-nine point zero seven zero five,MMXI-VIII-IV,one,5.00×10^+00,zero,CTN,MMXI-VIII-IV
+nine hundred and thirty-two,1.59×10^+03,XIX,3.74×10^+01,thirty-nine point two three eight five,MMXI-VIII-XXVIII,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XXVIII
+nine hundred and thirty-nine,1.59×10^+03,XVI,4.60×10^+01,forty-eight point two eight nine five,MMXI-VIII-XXVIII,one hundred,1.00×10^+03,three hundred point zero,EA,MMXI-VIII-XXVIII
+four hundred and ninety-four,1.69×10^+03,XVII,5.07×10^+01,fifty-three point two zero three five,MMXI-VIII-XXV,twenty,1.00×10^+02,sixty point zero,GAL,MMXI-VIII-XXV
+three hundred and ninety-one,1.54×10^+03,XV,3.52×10^+01,thirty-six point nine seven zero five,MMXI-VIII-VII,one,5.00×10^+00,three point zero,CTN,MMXI-VIII-VII
+four hundred and seventy-three,1.58×10^+03,XVIII,3.73×10^+01,thirty-nine point one two three,MMXI-VIII-XXI,one,5.00×10^+00,zero,CAN,MMXI-VIII-XXI
+four hundred and six,1.69×10^+03,XIX,4.13×10^+01,forty-three point three four four,MMXI-VIII-IV,one,5.00×10^+00,zero,CAN,MMXI-VIII-IV
+four hundred and forty-two,1.66×10^+03,XVI,4.14×10^+01,forty-three point four eight zero five,MMXI-VIII-XXII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XXII
+three hundred and seventy-nine,1.54×10^+03,XV,3.52×10^+01,thirty-six point nine seven zero five,MMXI-VIII-XX,one,5.00×10^+00,zero,CTN,MMXI-VIII-XX
+three hundred and eighty-four,1.54×10^+03,XV,4.12×10^+01,forty-three point two seven zero five,MMXI-VIII-I,one,5.00×10^+00,three point zero,CTN,MMXI-VIII-I
+three hundred and sixty,1.55×10^+03,XIX,4.33×10^+01,forty-five point four two three,MMXI-VIII-XI,one,5.00×10^+00,zero,CS,MMXI-VIII-XI
+nine hundred and nine,1.70×10^+03,XVII,2.90×10^+01,thirty point four three nine five,MMXI-VIII-XIII,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XIII
+four hundred and six,1.62×10^+03,XVII,4.32×10^+01,forty-five point three seven zero five,MMXI-VIII-XII,one,5.00×10^+00,three point zero,CAN,MMXI-VIII-XII
+seven hundred and eleven,1.52×10^+03,XLV,1.39×10^+01,thirteen point zero eight,MMXIV-VII-II,fifty,7.50×10^+02,three hundred point zero,EA,MMXV-VIII-XII
+three hundred and seventy-five,1.56×10^+03,XVI,4.12×10^+01,forty-three point two seven zero five,MMXI-VIII-X,one,5.00×10^+00,zero,CTN,MMXI-VIII-X
+three hundred and twenty,1.60×10^+03,XVII,4.52×10^+01,forty-seven point four seven zero five,MMXI-VIII-XIX,one,5.00×10^+00,zero,CAN,MMXI-VIII-XIX
+four hundred and forty-nine,1.66×10^+03,XVI,4.15×10^+01,forty-three point five five four,MMXI-VIII-XXVIII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XXVIII
+four hundred and twenty-six,1.53×10^+03,XIX,4.14×10^+01,forty-three point four eight zero five,MMXI-VIII-XVII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XVII
+six hundred and seventy-nine,1.69×10^+03,XV,5.90×10^+00,six point one nine five,MMXI-VIII-XXVI,one hundred,1.00×10^+03,three hundred point zero,EA,MMXI-VIII-XXVI
+three hundred and sixty-seven,1.55×10^+03,XIX,4.33×10^+01,forty-five point four nine six five,MMXI-VIII-XXIX,one,5.00×10^+00,zero,CS,MMXI-VIII-XXIX
+eight hundred and eighty-three,1.64×10^+03,XXX,4.00×10^+01,forty-one point five seven,MMXIV-VII-XXIV,five thousand,1.00×10^+04,six thousand point zero,EA,MMXV-VIII-XII
+nine hundred and thirty-six,1.66×10^+03,XV,4.60×10^+01,forty-eight point two eight nine five,MMXI-VIII-XXVI,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XXVI
+nine hundred and thirty,1.50×10^+03,XIX,4.05×10^+01,forty-two point five one four five,MMXI-VIII-XXIX,one hundred,1.00×10^+03,zero,EA,MMXI-VIII-XXIX
+three hundred and forty-three,1.62×10^+03,XIX,4.73×10^+01,forty-nine point six four four,MMXI-VIII-XXII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XXII
+four hundred and twenty-eight,1.49×10^+03,XVII,4.13×10^+01,forty-three point three two three,MMXI-VIII-XXV,one,5.00×10^+00,zero,CTN,MMXI-VIII-XXV
+four hundred and thirty-seven,1.67×10^+03,XVI,3.54×10^+01,thirty-seven point one eight zero five,MMXI-VIII-XVII,one,5.00×10^+00,zero,CTN,MMXI-VIII-XVII
+eight hundred and fifty-four,1.59×10^+03,LX,3.24×10^+01,thirty point nine four,MMXIV-V-XIV,five hundred,8.00×10^+03,seven hundred and fifty point zero,EA,MMXV-VIII-XII
+three hundred and eighty-two,1.54×10^+03,XV,4.12×10^+01,forty-three point two seven zero five,MMXI-VIII-I,one,5.00×10^+00,three point zero,CTN,MMXI-VIII-I
+three hundred and fifty-nine,1.50×10^+03,XVII,4.54×10^+01,forty-seven point six eight zero five,MMXI-VIII-XXIX,one,5.00×10^+00,three point zero,CS,MMXI-VIII-XXIX
+three hundred and seventeen,1.58×10^+03,XIX,2.82×10^+01,twenty-nine point five seven eight five,MMXI-VIII-XXIX,one hundred,1.00×10^+03,three hundred point zero,EA,MMXI-VIII-XXIX
+four hundred and forty-two,1.54×10^+03,XVII,4.13×10^+01,forty-three point three nine six five,MMXI-VIII-VI,one,5.00×10^+00,zero,CTN,MMXI-VIII-VI
+four hundred and seventy,1.58×10^+03,XVIII,3.93×10^+01,forty-one point two two three,MMXI-VIII-XIV,one,5.00×10^+00,zero,CAN,MMXI-VIII-XIV
+eight hundred and sixty,1.68×10^+03,XV,8.75×10^+00,nine point one five,MMXIV-V-XXII,five hundred,5.00×10^+03,seven hundred point zero,EA,MMXV-VIII-XII
+three hundred and sixty-eight,1.55×10^+03,XIX,3.93×10^+01,forty-one point two two three,MMXI-VIII-XXIX,one,5.00×10^+00,zero,CS,MMXI-VIII-XXIX

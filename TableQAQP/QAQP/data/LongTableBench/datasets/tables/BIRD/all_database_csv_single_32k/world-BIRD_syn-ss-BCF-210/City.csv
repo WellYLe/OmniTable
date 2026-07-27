@@ -1,0 +1,408 @@
+ID,Name,CountryCode,District,Population,index
+316,São Carlos,BRA,São Paulo,187122,315.0
+261,Vila Velha,BRA,Espírito Santo,318758,260.0
+1579,Nara,JPN,Nara,362812,
+3926,Santa Clarita,USA,California,151088,
+231,João Pessoa,BRA,Paraíba,584029,230.0
+146,Sumqayit,AZE,Sumqayit,283000,145.0
+2668,Taxco de Alarcón,MEX,Guerrero,99907,
+3106,Erfurt,DEU,Thüringen,201267,
+401,Ribeirão Pires,BRA,São Paulo,108121,400.0
+3264,Kaohsiung,TWN,Kaohsiung,1475505,
+349,Itapevi,BRA,São Paulo,150664,348.0
+179,Bruxelles [Brussel],BEL,Bryssel,133859,
+153,Rajshahi,BGD,Rajshahi,294056,152.0
+370,Itapecerica da Serra,BRA,São Paulo,126672,369.0
+149,al-Manama,BHR,al-Manama,148000,148.0
+250,Mauá,BRA,São Paulo,375055,249.0
+168,Pabna,BGD,Rajshahi,103277,167.0
+280,Foz do Iguaçu,BRA,Paraná,259425,279.0
+1877,Kökshetau,KAZ,North Kazakstan,123400,
+398,Franco da Rocha,BRA,São Paulo,108964,397.0
+1953,Liaoyang,CHN,Liaoning,492559,
+375,Luziânia,BRA,Goiás,125597,374.0
+2926,Mayagüez,PRI,Mayagüez,98434,
+262,Pelotas,BRA,Rio Grande do Sul,315415,261.0
+304,Petrolina,BRA,Pernambuco,210540,303.0
+308,Juazeiro,BRA,Bahia,201073,307.0
+1813,North York,CAN,Ontario,622632,
+3559,Punto Fijo,VEN,Falcón,167215,
+366,Teresópolis,BRA,Rio de Janeiro,128079,365.0
+393,Santa Rita,BRA,Paraíba,113135,392.0
+269,Franca,BRA,São Paulo,290139,268.0
+1897,Kanton [Guangzhou],CHN,Guangdong,4256300,
+290,Volta Redonda,BRA,Rio de Janeiro,240315,289.0
+302,Mossoró,BRA,Rio Grande do Norte,214901,301.0
+197,Oruro,BOL,Oruro,223553,196.0
+362,Itu,BRA,São Paulo,132736,361.0
+193,Santa Cruz de la Sierra,BOL,Santa Cruz,935361,192.0
+1724,Yaizu,JPN,Shizuoka,117258,
+347,Cachoeiro de Itapemirim,BRA,Espírito Santo,155024,346.0
+327,Alvorada,BRA,Rio Grande do Sul,175574,326.0
+3164,Kitwe,ZMB,Copperbelt,288600,
+765,Quezon,PHL,National Capital Reg,2173831,
+180,Brugge,BEL,West Flanderi,116246,179.0
+276,Itaquaquecetuba,BRA,São Paulo,270874,275.0
+2639,Iguala de la Independencia,MEX,Guerrero,123883,
+1761,Isehara,JPN,Kanagawa,98123,
+315,Marília,BRA,São Paulo,188691,314.0
+319,Divinópolis,BRA,Minas Gerais,185047,318.0
+258,Aparecida de Goiânia,BRA,Goiás,324662,257.0
+177,Charleroi,BEL,Hainaut,200827,176.0
+189,Parakou,BEN,Borgou,103577,188.0
+378,Moji-Guaçu,BRA,São Paulo,123782,377.0
+1296,Santipur,IND,West Bengali,109956,
+407,Santa Cruz do Sul,BRA,Rio Grande do Sul,106734,406.0
+2921,Ponce,PRI,Ponce,186475,
+3392,Adiyaman,TUR,Adiyaman,141529,
+201,Sarajevo,BIH,Federaatio,360000,200.0
+818,Meycauayan,PHL,Central Luzon,163037,
+384,Cabo Frio,BRA,Rio de Janeiro,119503,383.0
+341,Santa Luzia,BRA,Minas Gerais,164704,340.0
+4067,Charlotte Amalie,VIR,St Thomas,13000,
+2462,Lilongwe,MWI,Lilongwe,435964,
+4071,Mount Darwin,ZWE,Harare,164362,
+273,Anápolis,BRA,Goiás,282197,272.0
+3083,Bochum,DEU,Nordrhein-Westfalen,392830,
+2624,Silao,MEX,Guanajuato,134037,
+388,Bragança Paulista,BRA,São Paulo,116929,387.0
+299,Imperatriz,BRA,Maranhão,224564,298.0
+3553,Barinas,VEN,Barinas,217831,
+333,Araçatuba,BRA,São Paulo,169303,332.0
+295,Guarujá,BRA,São Paulo,237206,294.0
+399,Teixeira de Freitas,BRA,Bahia,108441,398.0
+3087,Bonn,DEU,Nordrhein-Westfalen,301048,
+379,Palmas,BRA,Tocantins,121919,378.0
+328,Araraquara,BRA,São Paulo,174381,327.0
+365,Poços de Caldas,BRA,Minas Gerais,129683,364.0
+143,Cairns,AUS,Queensland,92273,142.0
+310,Taboão da Serra,BRA,São Paulo,197550,309.0
+374,Timon,BRA,Maranhão,125812,373.0
+154,Narayanganj,BGD,Dhaka,202134,153.0
+354,Chapecó,BRA,Santa Catarina,144158,353.0
+222,São Luís,BRA,Maranhão,837588,221.0
+253,Campina Grande,BRA,Paraíba,352497,252.0
+1564,Omiya,JPN,Saitama,441649,
+3441,Simferopol,UKR,Krim,339000,
+403,Catanduva,BRA,São Paulo,107761,402.0
+371,Uruguaiana,BRA,Rio Grande do Sul,126305,370.0
+383,Sapucaia do Sul,BRA,Rio Grande do Sul,120217,382.0
+3599,Krasnodar,RUS,Krasnodar,639000,
+217,Guarulhos,BRA,São Paulo,1095874,216.0
+766,Manila,PHL,National Capital Reg,1581082,
+2656,Acuña,MEX,Coahuila de Zaragoza,110388,
+1396,Yazd,IRN,Yazd,326776,
+296,Ribeirão das Neves,BRA,Minas Gerais,232685,295.0
+174,Bridgetown,BRB,St Michael,6070,173.0
+3755,Zeleznogorsk,RUS,Kursk,96900,
+27,Emmen,NLD,Drenthe,105853,
+325,Colombo,BRA,Paraná,177764,324.0
+202,Banja Luka,BIH,Republika Srpska,143079,201.0
+236,Feira de Santana,BRA,Bahia,479992,235.0
+198,Sucre,BOL,Chuquisaca,178426,197.0
+331,Nova Friburgo,BRA,Rio de Janeiro,170697,330.0
+291,Novo Hamburgo,BRA,Rio Grande do Sul,239940,290.0
+288,Caruaru,BRA,Pernambuco,244247,287.0
+252,Olinda,BRA,Pernambuco,354732,
+344,Guarapuava,BRA,Paraná,160510,
+3837,Minneapolis,USA,Minnesota,382618,
+894,Laoag,PHL,Ilocos,94466,
+701,Tarragona,ESP,Katalonia,113016,
+389,Queimados,BRA,Rio de Janeiro,115020,388.0
+2060,Xuchang,CHN,Henan,208815,
+803,Lipa,PHL,Southern Tagalog,218447,
+1539,Fukuoka,JPN,Fukuoka,1308379,
+169,Naogaon,BGD,Rajshahi,101266,168.0
+2857,Khanewal,PAK,Punjab,133000,
+405,Botucatu,BRA,São Paulo,107663,404.0
+161,Nawabganj,BGD,Rajshahi,130577,160.0
+229,Campo Grande,BRA,Mato Grosso do Sul,649593,228.0
+182,Namur,BEL,Namur,105419,181.0
+1622,Shimizu,JPN,Shizuoka,239123,
+3735,Ust-Ilimsk,RUS,Irkutsk,105200,
+249,Campos dos Goytacazes,BRA,Rio de Janeiro,398418,248.0
+254,São José do Rio Preto,BRA,São Paulo,351944,253.0
+188,Djougou,BEN,Atacora,134099,187.0
+251,Carapicuíba,BRA,São Paulo,357552,250.0
+3255,al-Qamishliya,SYR,al-Hasaka,144286,
+294,Cascavel,BRA,Paraná,237510,293.0
+268,Canoas,BRA,Rio Grande do Sul,294125,267.0
+284,Uberaba,BRA,Minas Gerais,249225,283.0
+928,Georgetown,GUY,Georgetown,254000,
+275,Petrópolis,BRA,Rio de Janeiro,279183,274.0
+196,Cochabamba,BOL,Cochabamba,482800,195.0
+155,Rangpur,BGD,Rajshahi,191398,154.0
+323,Jequié,BRA,Bahia,179128,322.0
+145,Gäncä,AZE,Gäncä,299300,144.0
+279,Rio Branco,BRA,Acre,259537,
+227,Natal,BRA,Rio Grande do Norte,688955,226.0
+307,Ipatinga,BRA,Minas Gerais,206338,306.0
+359,Hortolândia,BRA,São Paulo,135755,358.0
+1079,Warangal,IND,Andhra Pradesh,447657,
+245,Joinville,BRA,Santa Catarina,428011,244.0
+74,Quilmes,ARG,Buenos Aires,559249,
+157,Barisal,BGD,Barisal,170232,156.0
+415,Cubatão,BRA,São Paulo,102372,414.0
+278,Ponta Grossa,BRA,Paraná,268013,277.0
+3027,Braila,ROM,Braila,233756,
+3778,Nam Dinh,VNM,Nam Ha,171699,
+332,Jacareí,BRA,São Paulo,170356,331.0
+301,Embu,BRA,São Paulo,222223,300.0
+272,Montes Claros,BRA,Minas Gerais,286058,271.0
+1212,Sikar,IND,Rajasthan,148272,
+166,Tangail,BGD,Dhaka,106004,165.0
+806,Biñan,PHL,Southern Tagalog,201186,
+216,Belém,BRA,Pará,1186926,215.0
+282,Ilhéus,BRA,Bahia,254970,281.0
+152,Khulna,BGD,Khulna,663340,151.0
+326,Americana,BRA,São Paulo,177409,325.0
+317,Sumaré,BRA,São Paulo,186205,316.0
+352,Sobral,BRA,Ceará,146005,351.0
+2418,Guantánamo,CUB,Guantánamo,205078,
+419,Resende,BRA,Rio de Janeiro,100627,418.0
+285,Paulista,BRA,Pernambuco,248473,284.0
+3965,Corona,USA,California,124966,
+178,Liège,BEL,Liège,185639,177.0
+243,São João de Meriti,BRA,Rio de Janeiro,440052,242.0
+234,São José dos Campos,BRA,São Paulo,515553,233.0
+406,Colatina,BRA,Espírito Santo,107354,405.0
+337,Criciúma,BRA,Santa Catarina,167661,336.0
+192,Thimphu,BTN,Thimphu,22000,191.0
+380,Pindamonhangaba,BRA,São Paulo,121904,379.0
+175,Antwerpen,BEL,Antwerpen,446525,174.0
+372,Paranaguá,BRA,Paraná,126076,371.0
+394,Barbacena,BRA,Minas Gerais,113079,
+286,Limeira,BRA,São Paulo,245497,285.0
+162,Dinajpur,BGD,Rajshahi,127815,161.0
+414,Jaraguá do Sul,BRA,Santa Catarina,102580,413.0
+1097,Ujjain,IND,Madhya Pradesh,362266,
+356,Lages,BRA,Santa Catarina,139570,355.0
+351,Camaçari,BRA,Bahia,149146,350.0
+271,Maringá,BRA,Paraná,286461,270.0
+259,Piracicaba,BRA,São Paulo,319104,258.0
+320,Sete Lagoas,BRA,Minas Gerais,182984,319.0
+237,Ribeirão Preto,BRA,São Paulo,473276,236.0
+330,Santa Bárbara d´Oeste,BRA,São Paulo,171657,329.0
+404,Rio Verde,BRA,Goiás,107755,403.0
+3016,Papeete,PYF,Tahiti,25553,
+353,Itajaí,BRA,Santa Catarina,145197,352.0
+9,Eindhoven,NLD,Noord-Brabant,201843,
+350,Cabo de Santo Agostinho,BRA,Pernambuco,149964,349.0
+181,Schaerbeek,BEL,Bryssel,105692,180.0
+2536,Querétaro,MEX,Querétaro de Arteaga,639839,
+2231,Pingliang,CHN,Gansu,99265,
+3676,Engels,RUS,Saratov,189000,
+204,Gaborone,BWA,Gaborone,213017,203.0
+163,Bogra,BGD,Rajshahi,120170,162.0
+200,Tarija,BOL,Tarija,125255,199.0
+387,Camaragibe,BRA,Pernambuco,118968,386.0
+257,Diadema,BRA,São Paulo,335078,256.0
+364,Parnaíba,BRA,Piauí,129756,363.0
+256,Moji das Cruzes,BRA,São Paulo,339194,255.0
+223,Maceió,BRA,Alagoas,786288,222.0
+397,Lauro de Freitas,BRA,Bahia,109236,396.0
+239,Niterói,BRA,Rio de Janeiro,459884,238.0
+2551,Tultitlán,MEX,México,432411,
+318,Presidente Prudente,BRA,São Paulo,185340,317.0
+3116,Leverkusen,DEU,Nordrhein-Westfalen,160841,
+1290,Halisahar,IND,West Bengali,114028,
+1428,Saqqez,IRN,Kordestan,115394,
+274,Florianópolis,BRA,Santa Catarina,281928,273.0
+2917,Coímbra,PRT,Coímbra,96100,
+187,Porto-Novo,BEN,Ouémé,194000,186.0
+355,Cotia,BRA,São Paulo,140042,354.0
+242,Aracaju,BRA,Sergipe,445555,241.0
+81,General San Martín,ARG,Buenos Aires,422542,
+214,Porto Alegre,BRA,Rio Grande do Sul,1314032,213.0
+185,Belmopan,BLZ,Cayo,7105,184.0
+221,Nova Iguaçu,BRA,Rio de Janeiro,862225,220.0
+340,Dourados,BRA,Mato Grosso do Sul,164716,339.0
+241,Juiz de Fora,BRA,Minas Gerais,450288,240.0
+1172,Mira Bhayandar,IND,Maharashtra,175372,
+267,Jundíaí,BRA,São Paulo,296127,266.0
+194,La Paz,BOL,La Paz,758141,193.0
+4075,Khan Yunis,PSE,Khan Yunis,123175,
+199,Potosí,BOL,Potosí,140642,198.0
+225,São Bernardo do Campo,BRA,São Paulo,723132,224.0
+391,Garanhuns,BRA,Pernambuco,114603,390.0
+358,Indaiatuba,BRA,São Paulo,135968,357.0
+679,Jerez de la Frontera,ESP,Andalusia,182660,
+464,Bristol,GBR,England,402000,
+422,Toledo,BRA,Paraná,99387,421.0
+265,Serra,BRA,Espírito Santo,302666,264.0
+277,Vitória,BRA,Espírito Santo,270626,276.0
+191,Hamilton,BMU,Hamilton,1200,190.0
+313,Suzano,BRA,São Paulo,195434,312.0
+2964,Koszalin,POL,Zachodnio-Pomorskie,112375,
+158,Tungi,BGD,Dhaka,168702,157.0
+2475,Kuching,MYS,Sarawak,148059,
+345,Rondonópolis,BRA,Mato Grosso,155115,344.0
+395,Abaetetuba,BRA,Pará,111258,394.0
+3791,Tallinn,EST,Harjumaa,403981,
+329,Itaboraí,BRA,Rio de Janeiro,173977,328.0
+297,Governador Valadares,BRA,Minas Gerais,231724,296.0
+339,Passo Fundo,BRA,Rio Grande do Sul,166343,338.0
+342,Rio Claro,BRA,São Paulo,163551,341.0
+2577,Coacalco de Berriozábal,MEX,México,252270,
+159,Jessore,BGD,Khulna,139710,158.0
+1508,Bolzano,ITA,Trentino-Alto Adige,97232,
+1502,Forlì,ITA,Emilia-Romagna,107475,
+4010,Waterbury,USA,Connecticut,107271,
+173,Gazipur,BGD,Dhaka,96717,172.0
+164,Sylhet,BGD,Sylhet,117396,163.0
+408,Linhares,BRA,Espírito Santo,106278,407.0
+3598,Izevsk,RUS,Udmurtia,652800,
+283,Vitória da Conquista,BRA,Bahia,253587,282.0
+3291,Yuanlin,TWN,Changhwa,126402,
+421,Pouso Alegre,BRA,Minas Gerais,100028,420.0
+219,Campinas,BRA,São Paulo,950043,218.0
+4033,Westminster,USA,Colorado,100940,
+418,Araras,BRA,São Paulo,101046,417.0
+2923,Caguas,PRI,Caguas,140502,
+479,Northampton,GBR,England,196000,
+2701,Nampula,MOZ,Nampula,303346,
+232,Jaboatão dos Guararapes,BRA,Pernambuco,558680,231.0
+3704,Balašiha,RUS,Moskova,132900,
+2213,Shanwei,CHN,Guangdong,107847,
+203,Zenica,BIH,Federaatio,96027,202.0
+293,Santa Maria,BRA,Rio Grande do Sul,238473,292.0
+264,Porto Velho,BRA,Rondônia,309750,263.0
+386,Patos de Minas,BRA,Minas Gerais,119262,385.0
+417,Itaituba,BRA,Pará,101320,416.0
+2818,Salala,OMN,Zufar,131813,
+368,Castanhal,BRA,Pará,127634,367.0
+2851,Kamoke,PAK,Punjab,151000,
+3789,Da Lat,VNM,Lam Dong,106409,
+658,Málaga,ESP,Andalusia,530553,
+3564,Guacara,VEN,Carabobo,131334,
+298,Taubaté,BRA,São Paulo,229130,297.0
+423,Crato,BRA,Ceará,98965,422.0
+338,Boa Vista,BRA,Roraima,167185,337.0
+343,Maracanaú,BRA,Ceará,162022,342.0
+195,El Alto,BOL,La Paz,534466,194.0
+1188,Ganganagar,IND,Rajasthan,161482,
+289,Santarém,BRA,Pará,241771,288.0
+247,Santos,BRA,São Paulo,408748,246.0
+3618,Tšeboksary,RUS,Tšuvassia,459200,
+172,Saidpur,BGD,Rajshahi,96777,171.0
+1165,Ratlam,IND,Madhya Pradesh,183375,
+183,Mons,BEL,Hainaut,90935,182.0
+2379,Kuri,KOR,Kyonggi,142173,
+2423,Matanzas,CUB,Matanzas,123273,
+412,Cachoeirinha,BRA,Rio Grande do Sul,103240,411.0
+844,Malaybalay,PHL,Northern Mindanao,123672,
+363,Nossa Senhora do Socorro,BRA,Sergipe,131351,362.0
+858,Hagonoy,PHL,Central Luzon,111425,
+377,Teófilo Otoni,BRA,Minas Gerais,124489,376.0
+228,Osasco,BRA,São Paulo,659604,227.0
+176,Gent,BEL,East Flanderi,224180,175.0
+205,Francistown,BWA,Francistown,101805,204.0
+360,Caxias,BRA,Maranhão,133980,359.0
+2501,El Jadida,MAR,Doukkala-Abda,119083,
+3610,Nabereznyje Tšelny,RUS,Tatarstan,514700,
+300,Gravataí,BRA,Rio Grande do Sul,223011,299.0
+160,Comilla,BGD,Chittagong,135313,159.0
+213,Recife,BRA,Pernambuco,1378087,212.0
+224,Duque de Caxias,BRA,Rio de Janeiro,746758,223.0
+255,Caxias do Sul,BRA,Rio Grande do Sul,349581,254.0
+270,São Vicente,BRA,São Paulo,286848,269.0
+186,Cotonou,BEN,Atlantique,536827,185.0
+321,Rio Grande,BRA,Rio Grande do Sul,182222,320.0
+324,Arapiraca,BRA,Alagoas,178988,323.0
+1065,Shambajinagar (Aurangabad),IND,Maharashtra,573272,
+305,Barueri,BRA,São Paulo,208426,304.0
+4077,Jabaliya,PSE,North Gaza,113901,
+246,Belford Roxo,BRA,Rio de Janeiro,425194,245.0
+3545,Maracay,VEN,Aragua,444443,
+376,Macaé,BRA,Rio de Janeiro,125597,375.0
+1785,Ibb,YEM,Ibb,103300,
+226,Teresina,BRA,Piauí,691942,225.0
+45,Béjaïa,DZA,Béjaïa,117162,
+322,Itabuna,BRA,Bahia,182148,321.0
+413,Codó,BRA,Maranhão,103153,412.0
+2338,Songnam,KOR,Kyonggi,869094,
+410,Barretos,BRA,São Paulo,104156,409.0
+260,Cariacica,BRA,Espírito Santo,319033,259.0
+240,Cuiabá,BRA,Mato Grosso,453813,239.0
+309,Juazeiro do Norte,BRA,Ceará,199636,308.0
+416,Itabira,BRA,Minas Gerais,102217,415.0
+230,Santo André,BRA,São Paulo,630073,229.0
+170,Sirajganj,BGD,Rajshahi,99669,169.0
+3713,Tšerkessk,RUS,Karatšai-Tšerkessia,121700,
+3352,Ettadhamen,TUN,Ariana,178600,
+2814,Yamoussoukro,CIV,Yamoussoukro,130000,
+215,Manaus,BRA,Amazonas,1255049,214.0
+3575,Valle de la Pascua,VEN,Guárico,95927,
+3341,Ostrava,CZE,Severní Morava,320041,
+555,Puente Alto,CHL,Santiago,386236,
+312,Magé,BRA,Rio de Janeiro,196147,311.0
+1069,Thiruvananthapuram (Trivandrum,IND,Kerala,524006,
+402,Sabará,BRA,Minas Gerais,107781,401.0
+218,Goiânia,BRA,Goiás,1056330,217.0
+266,Betim,BRA,Minas Gerais,302108,265.0
+151,Chittagong,BGD,Chittagong,1392860,150.0
+638,al-Arish,EGY,Shamal Sina,100447,
+3809,Baltimore,USA,Maryland,651154,
+31,Heerlen,NLD,Limburg,95052,
+311,São José dos Pinhais,BRA,Paraná,196884,310.0
+147,Mingäçevir,AZE,Mingäçevir,93900,146.0
+1189,Vizianagaram,IND,Andhra Pradesh,160359,
+335,Praia Grande,BRA,São Paulo,168434,334.0
+303,Várzea Grande,BRA,Mato Grosso,214435,302.0
+3850,Buffalo,USA,New York,292648,
+336,Marabá,BRA,Pará,167795,335.0
+220,São Gonçalo,BRA,Rio de Janeiro,869254,219.0
+306,Viamão,BRA,Rio Grande do Sul,207557,305.0
+235,Uberlândia,BRA,Minas Gerais,487222,234.0
+238,Sorocaba,BRA,São Paulo,466823,237.0
+357,Ferraz de Vasconcelos,BRA,São Paulo,139283,356.0
+409,Apucarana,BRA,Paraná,105114,408.0
+167,Jamalpur,BGD,Dhaka,103556,166.0
+248,Ananindeua,BRA,Pará,400940,247.0
+373,Ibirité,BRA,Minas Gerais,125982,372.0
+2894,Callao,PER,Callao,424294,
+281,Macapá,BRA,Amapá,256033,280.0
+361,São Caetano do Sul,BRA,São Paulo,133321,360.0
+1689,Musashino,JPN,Tokyo-to,134426,
+156,Mymensingh,BGD,Dhaka,188713,155.0
+728,Vereeniging,ZAF,Gauteng,328535,
+3024,Brasov,ROM,Brasov,314225,
+369,Alagoinhas,BRA,Bahia,126820,368.0
+244,Londrina,BRA,Paraná,432257,243.0
+263,Bauru,BRA,São Paulo,313670,262.0
+420,Atibaia,BRA,São Paulo,100356,419.0
+3627,Kurgan,RUS,Kurgan,364700,
+292,Caucaia,BRA,Ceará,238738,291.0
+875,Dumaguete,PHL,Central Visayas,102265,
+334,Barra Mansa,BRA,Rio de Janeiro,168953,333.0
+314,São Leopoldo,BRA,Rio Grande do Sul,189258,313.0
+396,Jaú,BRA,São Paulo,109965,395.0
+2834,Bahawalpur,PAK,Punjab,403408,
+233,Contagem,BRA,Minas Gerais,520801,232.0
+400,Varginha,BRA,Minas Gerais,108314,399.0
+367,Barreiras,BRA,Bahia,127801,
+148,Nassau,BHS,New Providence,172000,147.0
+2230,Haining,CHN,Zhejiang,100478,
+287,Blumenau,BRA,Santa Catarina,244379,286.0
+165,Brahmanbaria,BGD,Chittagong,109032,164.0
+1648,Kodaira,JPN,Tokyo-to,174984,
+385,Itapetininga,BRA,São Paulo,119391,384.0
+2816,Korhogo,CIV,Korhogo,109445,
+346,São José,BRA,Santa Catarina,155105,345.0
+3673,Podolsk,RUS,Moskova,194300,
+3800,Dallas,USA,Texas,1188580,
+348,Nilópolis,BRA,Rio de Janeiro,153383,347.0
+381,Francisco Morato,BRA,São Paulo,121197,380.0
+392,Vitória de Santo Antão,BRA,Pernambuco,113595,391.0
+411,Guaratinguetá,BRA,São Paulo,103433,410.0
+171,Narsinghdi,BGD,Dhaka,98342,
+190,Saint George,BMU,Saint George´s,1800,189.0
+1958,Huangshi,CHN,Hubei,457601,
+1418,Qaemshahr,IRN,Mazandaran,143286,
+2108,Xinyu,CHN,Jiangxi,173524,
+3772,Da Nang,VNM,Quang Nam-Da Nang,382674,
+184,Belize City,BLZ,Belize City,55810,183.0
+2548,Cuautitlán Izcalli,MEX,México,452976,
+382,Bagé,BRA,Rio Grande do Sul,120793,381.0
+390,Araguaína,BRA,Tocantins,114948,389.0
+480,Dudley,GBR,England,192171,

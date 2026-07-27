@@ -1,0 +1,101 @@
+loan_id,account_id,date,amount,duration,payments,status
+"five thousand, three hundred and sixty-eight",2.07×10^+03,"one thousand, nine hundred and ninety-eight.ten.five",4.46×10^+04,24,1860.0,C
+"five thousand, two hundred and six",1.24×10^+03,"one thousand, nine hundred and ninety-seven.nine.seven",1.29×10^+05,24,5356.0,C
+"six thousand, six hundred and five",7.89×10^+03,"one thousand, nine hundred and ninety-seven.ten.fourteen",7.93×10^+04,48,1653.0,C
+"six thousand, seven hundred and thirty",8.52×10^+03,"one thousand, nine hundred and ninety-eight.two.fifteen",9.30×10^+04,12,7753.0,C
+"six thousand, six hundred and seventy-eight",8.17×10^+03,"one thousand, nine hundred and ninety-four.five.twenty",8.03×10^+04,12,6695.0,A
+"six thousand, eight hundred and seventy-seven",9.24×10^+03,"one thousand, nine hundred and ninety-seven.six.nineteen",2.85×10^+05,60,4754.0,C
+"seven thousand, two hundred and ninety-five",1.13×10^+04,"one thousand, nine hundred and ninety-eight.seven.eighteen",2.80×10^+05,60,4674.0,C
+"seven thousand, one hundred and fifteen",1.04×10^+04,"one thousand, nine hundred and ninety-seven.three.four",8.87×10^+04,48,1848.0,C
+"six thousand, four hundred and fifty",7.10×10^+03,"one thousand, nine hundred and ninety-eight.six.ten",2.34×10^+05,48,4882.0,C
+"six thousand, three hundred and nine",6.43×10^+03,"one thousand, nine hundred and ninety-six.eleven.eleven",1.10×10^+05,24,4589.0,A
+"five thousand, five hundred and sixty-three",2.91×10^+03,"one thousand, nine hundred and ninety-six.two.twenty-nine",3.80×10^+05,60,6336.0,C
+"six thousand, one hundred and thirty-seven",5.57×10^+03,"one thousand, nine hundred and ninety-six.four.ten",4.46×10^+04,12,3719.0,A
+"six thousand, five hundred and one",7.42×10^+03,"one thousand, nine hundred and ninety-six.four.twenty-nine",3.03×10^+04,12,2523.0,B
+"six thousand, two hundred and forty-nine",6.14×10^+03,"one thousand, nine hundred and ninety-seven.seven.thirty",6.76×10^+04,24,2817.0,C
+"six thousand, eight hundred and ten",9.01×10^+03,"one thousand, nine hundred and ninety-six.six.eight",1.86×10^+05,48,3883.0,C
+"five thousand, two hundred and twenty-one",1.28×10^+03,"one thousand, nine hundred and ninety-eight.twelve.five",5.25×10^+04,12,4376.0,C
+"six thousand, two hundred and twenty-three",5.99×10^+03,"one thousand, nine hundred and ninety-four.eleven.three",6.11×10^+04,48,1272.0,A
+"five thousand, eight hundred and seventy-eight",4.42×10^+03,"one thousand, nine hundred and ninety-seven.four.one",7.40×10^+04,12,6170.0,A
+"six thousand, seven hundred and five",8.38×10^+03,"one thousand, nine hundred and ninety-seven.seven.twenty-five",3.34×10^+05,48,6951.0,D
+"six thousand, seven hundred and sixty-three",8.77×10^+03,"one thousand, nine hundred and ninety-seven.six.nineteen",8.83×10^+04,48,1839.0,C
+"five thousand, one hundred and fifty-four",9.93×10^+02,"one thousand, nine hundred and ninety-eight.seven.one",1.09×10^+05,60,1812.0,C
+"five thousand, five hundred and ninety-three",3.04×10^+03,"one thousand, nine hundred and ninety-six.four.eighteen",2.78×10^+05,36,7719.0,D
+"seven thousand, one hundred and eighty-nine",1.07×10^+04,"one thousand, nine hundred and ninety-six.three.twenty-one",1.55×10^+05,48,3222.0,C
+"six thousand, two hundred and fifty-four",6.16×10^+03,"one thousand, nine hundred and ninety-seven.twelve.twenty-eight",2.48×10^+05,48,5165.0,C
+"five thousand, nine hundred and thirty-one",4.62×10^+03,"one thousand, nine hundred and ninety-seven.three.seventeen",6.67×10^+04,24,2779.0,D
+"six thousand, one hundred and fifty-three",5.63×10^+03,"one thousand, nine hundred and ninety-five.seven.twenty-five",2.86×10^+05,60,4760.0,C
+"four thousand, nine hundred and fifty-nine",2.00×10^+00,"one thousand, nine hundred and ninety-four.one.five",8.10×10^+04,24,3373.0,A
+"five thousand, eight hundred and eighty-six",4.45×10^+03,"one thousand, nine hundred and ninety-six.ten.thirty-one",1.93×10^+05,36,5354.0,C
+"six thousand, five hundred and ninety-six",7.84×10^+03,"one thousand, nine hundred and ninety-four.six.twenty-five",9.16×10^+04,24,3816.0,A
+"seven thousand, one hundred and sixty-eight",1.06×10^+04,"one thousand, nine hundred and ninety-eight.seven.five",2.08×10^+05,36,5787.0,C
+"five thousand, one hundred and seventy",1.07×10^+03,"one thousand, nine hundred and ninety-four.one.twenty",2.53×10^+05,60,4220.0,C
+"seven thousand, two hundred and fifty",1.11×10^+04,"one thousand, nine hundred and ninety-seven.three.four",1.19×10^+05,48,2482.0,C
+"five thousand, three hundred and sixty",2.04×10^+03,"one thousand, nine hundred and ninety-eight.one.twenty-five",1.76×10^+05,36,4898.0,C
+"six thousand, eight hundred and eighty-seven",9.26×10^+03,"one thousand, nine hundred and ninety-seven.five.eight",3.96×10^+04,12,3298.0,A
+"six thousand, five hundred and thirty-four",7.54×10^+03,"one thousand, nine hundred and ninety-seven.ten.nineteen",5.91×10^+05,60,9847.0,C
+"five thousand, eight hundred and twenty-three",4.14×10^+03,"one thousand, nine hundred and ninety-eight.six.twenty-one",2.13×10^+05,36,5916.0,C
+"five thousand, seven hundred and fifty-eight",3.86×10^+03,"one thousand, nine hundred and ninety-seven.five.two",3.07×10^+05,60,5120.0,D
+"five thousand, six hundred and thirty-four",3.23×10^+03,"one thousand, nine hundred and ninety-seven.five.one",3.90×10^+04,12,3252.0,A
+"five thousand, six hundred and eleven",3.12×10^+03,"one thousand, nine hundred and ninety-six.eleven.fifteen",3.21×10^+05,60,5353.0,C
+"six thousand, four hundred and thirty-five",7.04×10^+03,"one thousand, nine hundred and ninety-seven.six.sixteen",2.89×10^+05,48,6015.0,C
+"six thousand, two hundred and twenty-eight",6.03×10^+03,"one thousand, nine hundred and ninety-three.twelve.one",4.65×10^+05,60,7742.0,B
+"five thousand, five hundred and eighty-six",2.99×10^+03,"one thousand, nine hundred and ninety-six.nine.fourteen",4.87×10^+04,36,1354.0,C
+"seven thousand, two hundred and ninety-four",1.13×10^+04,"one thousand, nine hundred and ninety-eight.nine.twenty-seven",3.92×10^+04,24,1632.0,C
+"six thousand, two hundred and seven",5.91×10^+03,"one thousand, nine hundred and ninety-eight.six.twenty-three",1.85×10^+05,60,3077.0,C
+"five thousand, four hundred and forty-five",2.32×10^+03,"one thousand, nine hundred and ninety-six.six.twenty-nine",4.63×10^+04,24,1930.0,A
+"six thousand, six hundred and thirty-three",8.00×10^+03,"one thousand, nine hundred and ninety-eight.two.five",1.61×10^+05,24,6694.0,C
+"five thousand, four hundred and forty-six",2.33×10^+03,"one thousand, nine hundred and ninety-seven.eight.four",4.83×10^+04,24,2013.0,C
+"five thousand, seven hundred and ninety",4.03×10^+03,"one thousand, nine hundred and ninety-seven.three.twenty",8.43×10^+04,48,1756.0,C
+"five thousand, three hundred and fifty-eight",2.02×10^+03,"one thousand, nine hundred and ninety-seven.one.twenty-one",3.85×10^+04,12,3210.0,A
+five thousand and sixty-three,4.42×10^+02,"one thousand, nine hundred and ninety-seven.seven.ten",3.58×10^+05,48,7455.0,D
+"five thousand, three hundred and fifty",1.97×10^+03,"one thousand, nine hundred and ninety-six.four.twenty-one",2.49×10^+05,48,5194.0,C
+"five thousand, five hundred and fifty-six",2.87×10^+03,"one thousand, nine hundred and ninety-seven.five.nineteen",2.68×10^+05,60,4472.0,C
+"five thousand, nine hundred",4.50×10^+03,"one thousand, nine hundred and ninety-six.one.one",1.35×10^+05,48,2820.0,C
+"five thousand, seven hundred and twenty-five",3.68×10^+03,"one thousand, nine hundred and ninety-six.seven.twenty-three",4.45×10^+05,48,9268.0,C
+"five thousand, six hundred and forty-four",3.29×10^+03,"one thousand, nine hundred and ninety-eight.eleven.twenty-seven",2.76×10^+05,36,7669.0,C
+"five thousand, three hundred and thirteen",1.78×10^+03,"one thousand, nine hundred and ninety-eight.five.twenty-seven",4.32×10^+04,24,1800.0,C
+"five thousand, one hundred and thirty-four",8.25×10^+02,"one thousand, nine hundred and ninety-seven.two.two",5.31×10^+04,12,4423.0,A
+"five thousand, two hundred and sixty-nine",1.53×10^+03,"one thousand, nine hundred and ninety-four.eleven.nineteen",1.64×10^+05,36,4557.0,B
+"six thousand, four hundred and thirty-six",7.05×10^+03,"one thousand, nine hundred and ninety-eight.five.twenty-two",4.95×10^+05,60,8253.0,C
+"five thousand, three hundred and four",1.72×10^+03,"one thousand, nine hundred and ninety-eight.eight.twenty",1.72×10^+05,24,7178.0,C
+"five thousand, eight hundred and forty-one",4.27×10^+03,"one thousand, nine hundred and ninety-eight.eleven.four",4.20×10^+04,12,3499.0,C
+"six thousand, nine hundred and twenty-two",9.42×10^+03,"one thousand, nine hundred and ninety-seven.eight.twenty-six",8.36×10^+04,36,2323.0,C
+seven thousand and sixty-seven,1.01×10^+04,"one thousand, nine hundred and ninety-eight.one.eleven",1.36×10^+05,24,5682.0,C
+"six thousand, nine hundred and eighty-five",9.73×10^+03,"one thousand, nine hundred and ninety-five.eleven.twenty-two",1.14×10^+05,36,3161.0,A
+"six thousand, nine hundred and eighty-six",9.75×10^+03,"one thousand, nine hundred and ninety-five.two.eleven",1.52×10^+05,48,3161.0,D
+"five thousand, eight hundred and sixty-eight",4.36×10^+03,"one thousand, nine hundred and ninety-seven.three.twenty-nine",9.02×10^+04,12,7513.0,A
+"five thousand, two hundred and twelve",1.26×10^+03,"one thousand, nine hundred and ninety-five.five.twenty-nine",7.11×10^+04,36,1974.0,A
+"six thousand, seven hundred and fifteen",8.41×10^+03,"one thousand, nine hundred and ninety-six.five.six",2.21×10^+05,60,3677.0,C
+six thousand and sixty-four,5.22×10^+03,"one thousand, nine hundred and ninety-four.eight.four",1.46×10^+04,12,1219.0,A
+seven thousand and thirty-six,1.00×10^+04,"one thousand, nine hundred and ninety-six.nine.twenty-five",1.95×10^+05,36,5415.0,C
+"six thousand, seven hundred and twenty-seven",8.50×10^+03,"one thousand, nine hundred and ninety-seven.twelve.ten",4.28×10^+04,12,3570.0,A
+"five thousand, eight hundred and eighty",4.42×10^+03,"one thousand, nine hundred and ninety-five.ten.thirty-one",7.38×10^+04,36,2051.0,A
+"five thousand, seven hundred and twenty-three",3.67×10^+03,"one thousand, nine hundred and ninety-four.nine.ten",2.36×10^+04,12,1969.0,A
+"five thousand, one hundred and thirty-two",8.17×10^+02,"one thousand, nine hundred and ninety-five.two.seventeen",5.38×10^+05,60,8975.0,C
+"six thousand, eight hundred and fifty-nine",9.17×10^+03,"one thousand, nine hundred and ninety-eight.three.seven",2.72×10^+05,60,4537.0,C
+"seven thousand, one hundred and eighty-one",1.07×10^+04,"one thousand, nine hundred and ninety-seven.ten.two",1.98×10^+05,24,8242.0,C
+"six thousand, nine hundred and ninety-eight",9.83×10^+03,"one thousand, nine hundred and ninety-four.five.twenty-one",9.76×10^+04,12,8136.0,A
+"five thousand, two hundred and eighty-two",1.58×10^+03,"one thousand, nine hundred and ninety-six.eight.twenty-four",3.89×10^+05,48,8094.0,D
+"six thousand, nine hundred and seventy",9.68×10^+03,"one thousand, nine hundred and ninety-seven.six.seventeen",3.16×10^+04,60,527.0,C
+six thousand and thirteen,5.00×10^+03,"one thousand, nine hundred and ninety-six.two.three",1.29×10^+05,36,3583.0,D
+seven thousand and thirty-four,1.00×10^+04,"one thousand, nine hundred and ninety-six.seven.eleven",1.90×10^+04,36,529.0,C
+"five thousand, one hundred and sixty-nine",1.07×10^+03,"one thousand, nine hundred and ninety-eight.nine.twenty-four",2.53×10^+05,60,4220.0,C
+"six thousand, eight hundred and twenty",9.03×10^+03,"one thousand, nine hundred and ninety-three.twelve.sixteen",3.81×10^+04,12,3179.0,A
+"six thousand, seven hundred and ninety",8.92×10^+03,"one thousand, nine hundred and ninety-eight.six.eight",7.61×10^+04,24,3171.0,C
+"five thousand, three hundred and sixteen",1.80×10^+03,"one thousand, nine hundred and ninety-three.seven.eleven",1.66×10^+05,36,4610.0,A
+"six thousand, one hundred and three",5.38×10^+03,"one thousand, nine hundred and ninety-four.four.seven",1.49×10^+05,60,2489.0,C
+"five thousand, nine hundred and ninety-one",4.86×10^+03,"one thousand, nine hundred and ninety-eight.seven.twenty-seven",3.35×10^+05,48,6983.0,D
+"five thousand, three hundred and seventy-seven",2.12×10^+03,"one thousand, nine hundred and ninety-seven.eight.four",9.24×10^+04,12,7700.0,A
+"five thousand, eight hundred and thirty",4.19×10^+03,"one thousand, nine hundred and ninety-seven.eight.twenty-eight",4.06×10^+05,60,6763.0,C
+"seven thousand, one hundred",1.03×10^+04,"one thousand, nine hundred and ninety-seven.twelve.thirty-one",3.48×10^+05,60,5802.0,C
+"six thousand, two hundred and thirty-four",6.06×10^+03,"one thousand, nine hundred and ninety-eight.five.twenty-eight",5.15×10^+03,12,429.0,C
+"five thousand, nine hundred and eighteen",4.58×10^+03,"one thousand, nine hundred and ninety-four.six.four",3.00×10^+05,36,8339.0,A
+"six thousand, five hundred and eighty",7.77×10^+03,"one thousand, nine hundred and ninety-four.five.twenty-two",1.96×10^+05,48,4085.0,A
+seven thousand and one,9.86×10^+03,"one thousand, nine hundred and ninety-seven.eight.ten",3.01×10^+05,60,5010.0,C
+"seven thousand, two hundred and fifty-nine",1.11×10^+04,"one thousand, nine hundred and ninety-four.one.thirty-one",1.08×10^+05,36,3004.0,A
+"five thousand, seven hundred and twenty-four",3.68×10^+03,"one thousand, nine hundred and ninety-five.two.five",3.16×10^+05,60,5269.0,D
+"six thousand, three hundred and twelve",6.45×10^+03,"one thousand, nine hundred and ninety-eight.five.seventeen",1.09×10^+04,36,304.0,C
+"six thousand, six hundred and fifty-five",8.08×10^+03,"one thousand, nine hundred and ninety-seven.ten.seventeen",2.60×10^+05,60,4340.0,D
+"five thousand, three hundred and eighty-two",2.13×10^+03,"one thousand, nine hundred and ninety-seven.three.seventeen",2.29×10^+04,36,637.0,C
+"four thousand, nine hundred and ninety-six",1.32×10^+02,"one thousand, nine hundred and ninety-six.eleven.six",8.84×10^+04,12,7370.0,A

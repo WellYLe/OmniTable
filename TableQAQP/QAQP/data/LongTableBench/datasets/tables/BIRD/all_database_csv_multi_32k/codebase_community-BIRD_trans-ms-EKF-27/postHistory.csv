@@ -1,0 +1,4 @@
+Id,PostHistoryTypeId,PostId,RevisionGUID,CreationDate,UserId,Text,Comment,UserDisplayName
+2,1,1,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,2010-07-19 19:12:12.0,8.0,Eliciting priors from experts,,
+3,3,1,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,2010-07-19 19:12:12.0,8.0,<bayesian><prior><elicitation>,,
+1,2,1,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,2010-07-19 19:12:12.0,8.0,How should I elicit prior distributions from experts when fitting a Bayesian model?,,

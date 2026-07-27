@@ -1,0 +1,96 @@
+Id,PostTypeId,AcceptedAnswerId,CreaionDate,Score,ViewCount,Body,OwnerUserId,LasActivityDate,Title,Tags,AnswerCount,CommentCount,FavoriteCount,LastEditorUserId,LastEditDate,CommunityOwnedDate,ParentId,ClosedDate,OwnerDisplayName,LastEditorDisplayName
+6,1,,2010-07-19 19:14:44.0,152,29229.0,"<p>Last year, I read a blog post from <a href=""http://anyall.org/"">Brendan O'Connor</a> entitled <a href=""http://anyall.org/blog/2008/12/statistics-vs-machine-learning-fight/"">""Statistics vs. Machine Learning, fight!""</a> that discussed some of the differences between the two fields.  <a href=""http://andrewgelman.com/2008/12/machine_learnin/"">Andrew Gelman responded favorably to this</a>:</p>
+
+<p>Simon Blomberg: </p>
+
+<blockquote>
+  <p>From R's fortunes
+  package: To paraphrase provocatively,
+  'machine learning is statistics minus
+  any checking of models and
+  assumptions'.
+  -- Brian D. Ripley (about the difference between machine learning
+  and statistics) useR! 2004, Vienna
+  (May 2004) :-) Season's Greetings!</p>
+</blockquote>
+
+<p>Andrew Gelman:</p>
+
+<blockquote>
+  <p>In that case, maybe we should get rid
+  of checking of models and assumptions
+  more often. Then maybe we'd be able to
+  solve some of the problems that the
+  machine learning people can solve but
+  we can't!</p>
+</blockquote>
+
+<p>There was also the <a href=""http://projecteuclid.org/euclid.ss/1009213726""><strong>""Statistical Modeling: The Two Cultures""</strong> paper</a> by Leo Breiman in 2001 which argued that statisticians rely too heavily on data modeling, and that machine learning techniques are making progress by instead relying on the <em>predictive accuracy</em> of models.</p>
+
+<p>Has the statistics field changed over the last decade in response to these critiques?  Do the <em>two cultures</em> still exist or has statistics grown to embrace machine learning techniques such as neural networks and support vector machines?</p>
+",5.0,2014-05-29 03:54:31.0,The Two Cultures: statistics vs. machine learning?,<machine-learning>,15.0,5,137.0,22047.0,2013-06-07 06:38:10.0,2010-08-09 13:05:50.0,,,,
+5,2,,2010-07-19 19:14:43.0,81,,"<p>The R-project</p>
+
+<p><a href=""http://www.r-project.org/"">http://www.r-project.org/</a></p>
+
+<p>R is valuable and significant because it was the first widely-accepted Open-Source alternative to big-box packages.  It's mature, well supported, and a standard within many scientific communities.</p>
+
+<ul>
+<li><a href=""http://www.inside-r.org/why-use-r"">Some reasons why it is useful and valuable</a> </li>
+<li>There are some nice tutorials <a href=""http://gettinggeneticsdone.blogspot.com/search/label/ggplot2"">here</a>.</li>
+</ul>
+",23.0,2010-07-19 19:21:15.0,,,,3,,23.0,2010-07-19 19:21:15.0,2010-07-19 19:14:43.0,3.0,,,
+20258,4,,2011-12-27 04:57:30.0,0,,Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses.,27581.0,2013-08-28 21:23:39.0,,,,0,,27581.0,2013-08-28 21:23:39.0,,,,,user7997
+1,1,15.0,2010-07-19 19:12:12.0,23,1278.0,"<p>How should I elicit prior distributions from experts when fitting a Bayesian model?</p>
+",8.0,2010-09-15 21:08:26.0,Eliciting priors from experts,<bayesian><prior><elicitation>,5.0,1,14.0,,,,,,,
+539,1,4183.0,2010-07-23 06:17:10.0,34,9369.0,"<p>In answering <a href=""http://stats.stackexchange.com/questions/206/discrete-and-continuous"" rel=""nofollow"">this question on discrete and continuous data</a> I glibly asserted that it rarely makes sense to treat categorical data as continuous.</p>
+
+<p>On the face of it that seems self-evident, but intuition is often a poor guide for statistics, or at least mine is. So now I'm wondering: is it true? Or are there established analyses for which a transform from categorical data to some continuum is actually useful? Would it make a difference if the data were ordinal?</p>
+",174.0,2013-11-02 11:31:09.0,Does it ever make sense to treat categorical data as continuous?,<categorical-data><continuous-data><data-transformation>,8.0,2,15.0,,,,,,,
+9,2,,2010-07-19 19:16:27.0,13,,"<p><a href=""http://incanter.org/"">Incanter</a> is a Clojure-based, R-like platform (environment + libraries) for statistical computing and graphics. </p>
+",50.0,2010-07-19 19:16:27.0,,,,3,,,,2010-07-19 19:16:27.0,3.0,,,
+30,1,55.0,2010-07-19 19:28:34.0,7,705.0,"<p>Which methods are used for testing random variate generation algorithms?</p>
+",69.0,2011-05-12 18:38:27.0,Testing random variate generation algorithms,<algorithms><hypothesis-testing><random-variable><random-generation>,8.0,2,7.0,919.0,2010-08-25 14:12:54.0,,,,,
+375,1,,2010-07-21 04:34:45.0,7,437.0,"<blockquote>
+  <p><strong>Possible Duplicate:</strong><br>
+  <a href=""http://stats.stackexchange.com/questions/30/testing-random-variate-generation-algorithms"">Testing random variate generation algorithms</a>  </p>
+</blockquote>
+
+
+
+<p>What's a good way to test a series of numbers to see if they're random (or at least psuedo-random)? Is there a good statistical measure of randomness that can be used to determine how random a set is?</p>
+
+<p>More importantly, how can one <em>prove</em> a method of generating numbers is psuedo-random?</p>
+",252.0,2010-07-26 20:12:15.0,Testing (and proving) the randomness of numbers,<random-generation><proof><randomness>,0.0,1,0.0,190.0,2010-07-26 11:26:49.0,,,2013-01-08 20:43:45.0,,
+548,1,559.0,2010-07-23 10:51:52.0,5,571.0,"<p>In an answer to <a href=""http://stats.stackexchange.com/questions/539/does-it-ever-make-sense-to-treat-categorical-data-as-continuous"" rel=""nofollow"">this question about treating categorical data as continuous</a>, optimal scaling was mentioned. How does this method work and how is it applied?</p>
+",266.0,2010-07-23 16:30:41.0,How can I use optimal scaling to scale an ordinal categorical variable?,<categorical-data><data-transformation><optimal-scaling>,1.0,0,,190.0,2010-07-23 11:06:32.0,,,,,
+395,1,,2010-07-21 10:13:25.0,4,174.0,"<p>I have a data set where a series of measurements are being taken each week. In general the data set shows a +/- 1mm change each week with a mean measurement staying at about 0mm. In plotting the data this week it appears that some noticeable movement has occurred at two points and looking back at the data set, it is also possible that movement occurred last week as well. 
+What is the best way of looking at this data set to see how likely it is that the movements that have been seen are real movements rather than just some effect caused by the natural tolerance in the readings.</p>
+
+<p><strong>Edit</strong></p>
+
+<p>Some more information on the data set. Measurements have been taken at 39 locations which should behave in a similar way although only some of the points may show signs of movement. At each point the readings have now been taken 10 times on a bi-weekly basis and up until the most recent set of readings the measurements were between -1mm and 1mm. The measurements can only be taken with mm accuracy so we only receive results to the nearest mm. The results for one of the points showing a movement is 0mm, 1mm, 0mm, -1mm, -1mm, 0mm, -1mm, -1mm, 1mm, 3mm. We are not looking for statistically significant information, just an indicator of what might have occurred. The reason is that if a measurement reaches 5mm in a subsequent week we have a problem and we'd like to be forewarned that this might occur. </p>
+",210.0,2011-02-09 11:30:29.0,How to tell if something happened in a data set which monitors a value over time,<variance><monitoring>,2.0,1,1.0,556.0,2011-02-09 11:30:29.0,,,,,
+173,1,,2010-07-19 23:37:22.0,15,2519.0,"<p>I recently started working for a tuberculosis clinic.  We meet periodically to discuss the number of TB cases we're currently treating, the number of tests administered, etc.  I'd like to start modeling these counts so that we're not just guessing whether something is unusual or not.  Unfortunately, I've had very little training in time series, and most of my exposure has been to models for very continuous data (stock prices) or very large numbers of counts (influenza).  But we deal with 0-18 cases per month (mean 6.68, median 7, var 12.3), which are distributed like this:</p>
+
+<p><img src=""http://img827.imageshack.us/img827/1927/activetbcases.png"" alt=""alt text"" title=""Cases by month""></p>
+
+<p><img src=""http://img827.imageshack.us/img827/4348/tbcasedistribution.png"" alt=""alt text"" title=""Distribution of counts""></p>
+
+<p>I've found a few articles that address models like this, but I'd greatly appreciate hearing suggestions from you - both for approaches and for R packages that I could use to implement those approaches.</p>
+
+<p><strong>EDIT:</strong>  mbq's answer has forced me to think more carefully about what I'm asking here; I got too hung-up on the monthly counts and lost the actual focus of the question.  What I'd like to know is: does the (fairly visible) decline from, say, 2008 onward reflect a downward trend in the overall number of cases?  It looks to me like the number of cases monthly from 2001-2007 reflects a stable process; maybe some seasonality, but overall stable.  From 2008 through the present, it looks like that process is changing: the overall number of cases is declining, even though the monthly counts might wobble up and down due to randomness and seasonality.  How can I test if there's a real change in the process?  And if I can identify a decline, how could I use that trend and whatever seasonality there might be to estimate the number of cases we might see in the upcoming months?</p>
+
+<p>Whew.  Thanks for bearing with me.</p>
+",71.0,2013-02-21 20:25:38.0,"Time series for count data, with counts < 20",<r><time-series><poisson><count-data><epidemiology>,9.0,0,11.0,71.0,2010-07-21 00:25:04.0,,,,,
+2,1,59.0,2010-07-19 19:12:57.0,22,8198.0,"<p>In many different statistical methods there is an ""assumption of normality"".  What is ""normality"" and how do I know if there is normality?</p>
+",24.0,2012-11-12 09:21:54.0,What is normality?,<distributions><normality>,7.0,1,8.0,88.0,2010-08-07 17:56:44.0,,,,,
+4,1,135.0,2010-07-19 19:13:31.0,13,5224.0,"<p>I have two groups of data.  Each with a different distribution of multiple variables.  I'm trying to determine if these two groups' distributions are different in a statistically significant way.  I have the data in both raw form and binned up in easier to deal with discrete categories with frequency counts in each.  </p>
+
+<p>What tests/procedures/methods should I use to determine whether or not these two groups are significantly different and how do I do that in SAS or R (or Orange)?</p>
+",23.0,2010-09-08 03:00:19.0,Assessing the significance of differences in distributions,<distributions><statistical-significance>,5.0,2,2.0,,,,,,,
+3,1,5.0,2010-07-19 19:13:28.0,54,3613.0,"<p>What are some valuable Statistical Analysis open source projects available right now?</p>
+
+<p>Edit: as pointed out by Sharpie, valuable could mean helping you get things done faster or more cheaply.</p>
+",18.0,2013-05-27 14:48:36.0,What are some valuable Statistical Analysis open source projects?,<software><open-source>,19.0,4,36.0,183.0,2011-02-12 05:50:03.0,2010-07-19 19:13:28.0,,,,
+62158,4,,2013-06-20 02:40:30.0,0,,"In Bayesian statistics a prior distribution formalizes information or knowledge (often subjective), available before a sample is seen, in the form of a probability distribution. A distribution with large spread is used when little is known about the parameter(s), while a more narrow prior distribution represents a greater degree of information. ",805.0,2013-06-21 00:22:08.0,,,,0,,805.0,2013-06-21 00:22:08.0,,,,,

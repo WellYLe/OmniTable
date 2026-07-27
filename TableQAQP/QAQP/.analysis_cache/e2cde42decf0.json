@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["wind"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple MIN aggregation on the wind column with no filters. Since the table has only 517 rows, a full scan is trivial and exact. No sampling or AQP is needed."}

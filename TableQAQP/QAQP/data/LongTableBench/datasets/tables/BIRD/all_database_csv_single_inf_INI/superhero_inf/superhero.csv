@@ -1,0 +1,751 @@
+id,superhero_name,full_name,gender_id,eye_colour_id,hair_colour_id,skin_colour_id,race_id,publisher_id,alignment_id,height_cm,weight_kg
+1,3-D Man,Charles Chandler,one,9.00×10^+00,13,1,one point zero,13.0,one point zero,1.88×10^+02,ninety point zero
+2,A-Bomb,Richard Milhouse Jones,one,3.30×10^+01,1,1,twenty-four point zero,13.0,one point zero,2.03×10^+02,four hundred and forty-one point zero
+3,Abe Sapien,Abraham Sapien,one,7.00×10^+00,1,7,thirty-three point zero,3.0,one point zero,1.91×10^+02,sixty-five point zero
+4,Abin Sur,-,one,7.00×10^+00,1,23,fifty-five point zero,4.0,one point zero,1.85×10^+02,ninety point zero
+5,Abomination,Emil Blonsky,one,1.40×10^+01,1,1,twenty-eight point zero,13.0,two point zero,2.03×10^+02,four hundred and forty-one point zero
+6,Abraxas,Abraxas,one,7.00×10^+00,4,1,twelve point zero,13.0,two point zero,0.00×10^+00,zero point zero
+7,Absorbing Man,,one,7.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,1.93×10^+02,one hundred and twenty-two point zero
+8,Adam Monroe,-,one,7.00×10^+00,6,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+9,Adam Strange,Adam Strange,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.85×10^+02,eighty-eight point zero
+10,Agent 13,Sharon Carter,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.73×10^+02,sixty-one point zero
+11,Agent Bob,Bob,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,eighty-one point zero
+12,Agent Zero,Christoph Nord,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,1.91×10^+02,one hundred and four point zero
+13,Air-Walker,Gabriel Lan,one,7.00×10^+00,31,1,one point zero,13.0,two point zero,1.88×10^+02,one hundred and eight point zero
+14,Ajax,,one,9.00×10^+00,4,1,thirteen point zero,13.0,two point zero,1.93×10^+02,ninety point zero
+15,Alan Scott,,one,7.00×10^+00,6,1,one point zero,4.0,one point zero,1.80×10^+02,ninety point zero
+16,Alex Mercer,Alexander J. Mercer,one,1.00×10^+00,1,1,twenty-four point zero,25.0,two point zero,0.00×10^+00,zero point zero
+17,Alex Woolsly,Alex Woolsly,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+18,Alfred Pennyworth,Alfred Thaddeus Crane Pennyworth,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-two point zero
+19,Alien,Xenomorph,one,1.00×10^+00,1,4,fifty-seven point zero,3.0,two point zero,2.44×10^+02,one hundred and sixty-nine point zero
+20,Allan Quatermain,,one,1.00×10^+00,1,1,one point zero,25.0,one point zero,,zero
+21,Amazo,-,one,2.30×10^+01,1,1,five point zero,4.0,two point zero,2.57×10^+02,one hundred and seventy-three point zero
+22,Ammo,-,one,9.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.88×10^+02,one hundred and one point zero
+23,Ando Masahashi,Ando Masahashi,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+24,Angel,Liam,one,1.00×10^+00,1,1,fifty-six point zero,3.0,one point zero,0.00×10^+00,zero point zero
+25,Angel,Liam,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.83×10^+02,sixty-eight point zero
+26,Angel Dust,Christina,two,3.30×10^+01,4,1,forty-two point zero,13.0,one point zero,1.65×10^+02,fifty-seven point zero
+27,Angel Salvadore,Angel Salvadore Bohusk,two,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.63×10^+02,fifty-four point zero
+28,Angela,-,two,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+29,Animal Man,Bernhard Baker,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,eighty-three point zero
+30,Annihilus,Annihilus,one,1.40×10^+01,1,1,one point zero,13.0,two point zero,1.80×10^+02,ninety point zero
+31,Ant-Man,Henry Jonathan Pym,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,2.11×10^+02,one hundred and twenty-two point zero
+32,Ant-Man II,Scott Lang,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,eighty-six point zero
+33,Anti-Monitor,,one,3.30×10^+01,1,1,twenty-one point zero,4.0,two point zero,6.10×10^+01,zero
+34,Anti-Spawn,Jason Wynn,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+35,Anti-Venom,Edward Charles Allan Brock,one,7.00×10^+00,6,1,fifty-two point zero,13.0,zero,2.29×10^+02,three hundred and fifty-eight point zero
+36,Apocalypse,En Sabah Nur,one,2.30×10^+01,4,13,forty-two point zero,13.0,two point zero,2.13×10^+02,one hundred and thirty-five point zero
+37,Aquababy,"Arthur Curry, Jr.",one,7.00×10^+00,6,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+38,Aqualad,Garth,one,7.00×10^+00,4,1,eight point zero,4.0,one point zero,1.78×10^+02,one hundred and six point zero
+39,Aquaman,Orin,one,7.00×10^+00,6,1,eight point zero,4.0,one point zero,1.85×10^+02,one hundred and forty-six point zero
+40,Arachne,Julia Carpenter,two,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.75×10^+02,sixty-three point zero
+41,Archangel,Warren Kenneth Worthington III,one,7.00×10^+00,6,7,forty-two point zero,13.0,one point zero,1.83×10^+02,sixty-eight point zero
+42,Arclight,Philippa Sontag,two,3.00×10^+01,22,1,one point zero,13.0,two point zero,1.73×10^+02,fifty-seven point zero
+43,Ardina,-,two,3.10×10^+01,19,12,two point zero,13.0,one point zero,1.93×10^+02,ninety-eight point zero
+44,Ares,-,one,2.30×10^+01,4,1,twenty-one point zero,4.0,three point zero,2.08×10^+02,one hundred and sixty-two point zero
+45,Ares,-,one,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.85×10^+02,two hundred and seventy point zero
+46,Ariel,Ariel,two,2.20×10^+01,21,1,one point zero,13.0,one point zero,1.65×10^+02,fifty-nine point zero
+47,Armor,Hisako Ichiki,two,4.00×10^+00,4,1,one point zero,13.0,one point zero,1.63×10^+02,fifty point zero
+48,Arsenal,"Roy William Harper, Jr.",one,1.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+49,Astro Boy,,one,9.00×10^+00,4,1,one point zero,1.0,one point zero,,zero
+50,Atlas,-,one,7.00×10^+00,9,1,twenty-one point zero,4.0,two point zero,1.98×10^+02,one hundred and twenty-six point zero
+51,Atlas,-,one,9.00×10^+00,23,1,forty-two point zero,13.0,one point zero,1.83×10^+02,one hundred and one point zero
+52,Atlas,Erik Stephan Josten,one,7.00×10^+00,9,1,twenty-one point zero,4.0,two point zero,1.98×10^+02,one hundred and twenty-six point zero
+53,Atlas,Erik Stephan Josten,one,9.00×10^+00,23,1,forty-two point zero,13.0,one point zero,1.83×10^+02,one hundred and one point zero
+54,Atom,Albert Pratt,one,7.00×10^+00,23,1,one point zero,4.0,one point zero,1.78×10^+02,sixty-eight point zero
+55,Atom Girl,Salu Digby,two,4.00×10^+00,4,1,one point zero,4.0,one point zero,1.68×10^+02,fifty-four point zero
+56,Atom II,Raymond Palmer,one,9.00×10^+00,3,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,eighty-one point zero
+57,Atom III,,one,1.00×10^+00,23,1,one point zero,4.0,one point zero,,zero
+58,Atom IV,Ryan Choi,one,9.00×10^+00,4,1,one point zero,4.0,one point zero,0.00×10^+00,seventy-two point zero
+59,Aurora,Jeanne-Marie Beaubier,two,7.00×10^+00,4,1,forty-two point zero,13.0,one point zero,1.80×10^+02,sixty-three point zero
+60,Azazel,-,one,3.30×10^+01,4,23,forty-five point zero,13.0,two point zero,1.83×10^+02,sixty-seven point zero
+61,Azrael,Michael Washington Lane,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+62,Aztar,Aztar,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+63,Bananaman,-,one,1.00×10^+00,1,1,twenty-four point zero,1.0,one point zero,0.00×10^+00,zero point zero
+64,Bane,-,one,1.00×10^+00,1,1,twenty-four point zero,4.0,two point zero,2.03×10^+02,one hundred and eighty point zero
+65,Banshee,Sean Cassidy,one,1.40×10^+01,29,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,seventy-seven point zero
+66,Bantam,Roberto Velasquez,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.65×10^+02,fifty-four point zero
+67,Batgirl,Mary Elizabeth Kane,two,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.70×10^+02,fifty-seven point zero
+68,Batgirl II,Barbara Gordon,two,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.70×10^+02,fifty-seven point zero
+69,Batgirl III,Helena Rosa Bertinelli,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+70,Batgirl IV,Cassandra Cain,two,1.40×10^+01,4,1,twenty-four point zero,4.0,one point zero,1.65×10^+02,fifty-two point zero
+71,Batgirl V,,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+72,Batgirl VI,Stephanie Brown,two,7.00×10^+00,6,1,one point zero,4.0,one point zero,1.68×10^+02,sixty-one point zero
+73,Batman,Bruce Wayne,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,ninety-five point zero
+74,Batman II,Richard John Grayson,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-nine point zero
+75,Batman III,Terrence McGinnis,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-seven point zero
+76,Battlestar,Lemar Hoskins,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.98×10^+02,one hundred and thirty-three point zero
+77,Batwoman V,,two,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,zero
+78,Beak,,one,4.00×10^+00,31,1,one point zero,13.0,one point zero,1.75×10^+02,sixty-three point zero
+79,Beast,Henry Philip McCoy,one,7.00×10^+00,7,7,forty-two point zero,13.0,one point zero,1.80×10^+02,one hundred and eighty-one point zero
+80,Beast Boy,Garfield Mark Logan,one,1.40×10^+01,14,14,twenty-four point zero,4.0,one point zero,1.73×10^+02,sixty-eight point zero
+81,Beetle,-,one,1.00×10^+00,1,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+82,Ben 10,Benjamin Kirby Tennyson,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+83,Beta Ray Bill,Beta Ray Bill (translation of his Korbinite name),one,1.00×10^+00,1,1,one point zero,13.0,one point zero,2.01×10^+02,two hundred and sixteen point zero
+84,Beyonder,-,one,1.00×10^+00,1,1,twenty-one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+85,Bi-Beast,-,one,4.00×10^+00,1,1,five point zero,13.0,one point zero,2.29×10^+02,one hundred and fifty-eight point zero
+86,Big Barda,Barda Free,two,7.00×10^+00,4,1,forty-four point zero,4.0,two point zero,1.88×10^+02,one hundred and thirty-five point zero
+87,Big Daddy,Damon Macready,one,1.00×10^+00,1,1,one point zero,8.0,one point zero,0.00×10^+00,zero point zero
+88,Big Man,Frederick Foswell,one,7.00×10^+00,9,1,one point zero,13.0,two point zero,1.65×10^+02,seventy-one point zero
+89,Bill Harken,-,one,1.00×10^+00,1,1,three point zero,21.0,one point zero,0.00×10^+00,zero point zero
+90,Billy Kincaid,,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,,zero
+91,Binary,Carol Susan Jane Danvers,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.80×10^+02,fifty-four point zero
+92,Bionic Woman,Jamie Wells Sommers,two,7.00×10^+00,4,1,thirteen point zero,1.0,one point zero,0.00×10^+00,zero point zero
+93,Bird-Brain,-,three,1.00×10^+00,1,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+94,Bird-Man,,one,1.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,,zero
+95,Bird-Man II,,one,1.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,,zero
+96,Birdman,Ray Randal,one,1.00×10^+00,1,1,twenty-one point zero,6.0,one point zero,0.00×10^+00,zero point zero
+97,Bishop,Lucas Bishop,one,9.00×10^+00,1,1,forty-two point zero,13.0,one point zero,1.98×10^+02,one hundred and twenty-four point zero
+98,Bizarro,Bizarro,one,4.00×10^+00,4,31,nine point zero,4.0,three point zero,1.91×10^+02,one hundred and fifty-five point zero
+99,Black Abbott,,one,2.30×10^+01,4,1,one point zero,13.0,two point zero,,zero
+100,Black Adam,Teth-Adam,one,9.00×10^+00,4,1,one point zero,4.0,two point zero,1.91×10^+02,one hundred and thirteen point zero
+101,Black Bolt,Blackagar Boltagon,one,7.00×10^+00,4,1,thirty-four point zero,13.0,one point zero,1.88×10^+02,ninety-five point zero
+102,Black Canary,Dinah Drake Lance,two,7.00×10^+00,6,1,forty-one point zero,4.0,one point zero,1.70×10^+02,fifty-nine point zero
+103,Black Canary II,Dinah Laurel Lance,two,7.00×10^+00,6,1,forty-one point zero,4.0,one point zero,1.70×10^+02,fifty-nine point zero
+104,Black Cat,Felicia Hardy,two,1.40×10^+01,6,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,fifty-four point zero
+105,Black Flash,-,one,1.00×10^+00,1,1,twenty-one point zero,4.0,three point zero,0.00×10^+00,zero point zero
+106,Black Goliath,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+107,Black Knight III,Dane Whitman,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,eighty-six point zero
+108,Black Lightning,Jefferson Pierce,one,9.00×10^+00,1,1,one point zero,4.0,one point zero,1.85×10^+02,ninety point zero
+109,Black Mamba,Tanya Sealy,two,1.40×10^+01,4,1,one point zero,13.0,two point zero,1.70×10^+02,fifty-two point zero
+110,Black Manta,-,one,4.00×10^+00,1,1,twenty-four point zero,4.0,two point zero,1.88×10^+02,ninety-two point zero
+111,Black Panther,T'Challa,one,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,ninety point zero
+112,Black Widow,,two,1.40×10^+01,3,1,twenty-four point zero,13.0,one point zero,1.70×10^+02,fifty-nine point zero
+113,Black Widow II,Yelena Belova,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.70×10^+02,sixty-one point zero
+114,Blackout,-,one,2.30×10^+01,31,31,seventeen point zero,13.0,two point zero,1.91×10^+02,one hundred and four point zero
+115,Blackwing,Joseph Manfredi,one,7.00×10^+00,4,1,one point zero,13.0,two point zero,1.85×10^+02,eighty-six point zero
+116,Blackwulf,Lucian,one,2.30×10^+01,31,1,two point zero,13.0,zero,1.88×10^+02,eighty-eight point zero
+117,Blade,Eric Brooks,one,9.00×10^+00,4,1,fifty-six point zero,13.0,one point zero,1.88×10^+02,ninety-seven point zero
+118,Blaquesmith,,three,4.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+119,Bling!,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,1.68×10^+02,sixty-eight point zero
+120,Blink,Clarice Ferguson,two,1.40×10^+01,18,21,forty-two point zero,13.0,one point zero,1.65×10^+02,fifty-six point zero
+121,Blizzard,-,one,1.00×10^+00,9,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+122,Blizzard II,Donald Gill,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,1.75×10^+02,seventy-seven point zero
+123,Blob,Frederick J. Dukes,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,1.78×10^+02,two hundred and thirty point zero
+124,Bloodaxe,Jackie Lukus,two,7.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,2.18×10^+02,four hundred and ninety-five point zero
+125,Bloodhawk,Lemuel Krug,one,4.00×10^+00,1,1,forty-two point zero,13.0,one point zero,0.00×10^+00,zero point zero
+126,Bloodwraith,Sean Dolan,one,3.10×10^+01,1,1,one point zero,13.0,two point zero,3.05×10^+03,zero point zero
+127,Blue Beetle,Daniel Garrett,one,7.00×10^+00,9,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+128,Blue Beetle II,Theodore Kord,one,7.00×10^+00,9,1,one point zero,4.0,one point zero,1.83×10^+02,eighty-six point zero
+129,Blue Beetle III,Jaime Reyes,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+130,Boba Fett,-,one,9.00×10^+00,4,1,twenty-six point zero,5.0,two point zero,1.83×10^+02,zero point zero
+131,Bolt,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+132,Bomb Queen,-,two,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+133,Boom-Boom,Tabitha Smith,two,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.65×10^+02,fifty-five point zero
+134,Boomer,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+135,Booster Gold,Michael Jon Carter,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.96×10^+02,ninety-seven point zero
+136,Box,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+137,Box III,,three,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.93×10^+02,one hundred and ten point zero
+138,Box IV,Madison Jeffries,three,9.00×10^+00,10,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+139,Brainiac,Vril Dox,one,1.40×10^+01,1,14,five point zero,4.0,two point zero,1.98×10^+02,one hundred and thirty-five point zero
+140,Brainiac 5,Querl Dox,one,1.40×10^+01,6,1,one point zero,4.0,one point zero,1.70×10^+02,sixty-one point zero
+141,Brother Voodoo,Jericho Drumm,one,9.00×10^+00,11,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,ninety-nine point zero
+143,Brundlefly,Sethaniel Brundle,one,1.00×10^+00,1,1,forty-two point zero,1.0,three point zero,1.93×10^+02,zero point zero
+144,Buffy,Buffy Anne Summers,two,1.40×10^+01,6,1,twenty-four point zero,3.0,one point zero,1.57×10^+02,fifty-two point zero
+145,Bullseye,Lester,one,7.00×10^+00,6,1,twenty-four point zero,13.0,two point zero,1.83×10^+02,ninety point zero
+146,Bumblebee,Karen Beecher-Duncan,two,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.70×10^+02,fifty-nine point zero
+147,Bumbleboy,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+148,Bushido,Ryuko Orsono,one,1.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+149,Cable,Nathan Christopher Charles Summers Dayspring,one,7.00×10^+00,31,1,forty-two point zero,13.0,one point zero,2.03×10^+02,one hundred and fifty-eight point zero
+150,Callisto,Callisto,two,7.00×10^+00,4,1,one point zero,13.0,two point zero,1.75×10^+02,seventy-four point zero
+151,Cameron Hicks,-,one,1.00×10^+00,1,1,three point zero,21.0,one point zero,0.00×10^+00,zero point zero
+152,Cannonball,,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.83×10^+02,eighty-one point zero
+153,Captain America,Steven Grant Rogers,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,one hundred and eight point zero
+154,Captain Atom,Nathaniel Christopher Adam,one,7.00×10^+00,28,28,twenty-eight point zero,4.0,one point zero,1.93×10^+02,ninety point zero
+155,Captain Britain,Brian Braddock,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.98×10^+02,one hundred and sixteen point zero
+156,Captain Cold,Leonard Snart,one,9.00×10^+00,9,1,twenty-four point zero,4.0,three point zero,0.00×10^+00,zero point zero
+157,Captain Epic,-,one,7.00×10^+00,9,1,one point zero,22.0,one point zero,1.88×10^+02,zero point zero
+158,Captain Hindsight,Jack Brolin,one,1.00×10^+00,4,1,twenty-four point zero,19.0,one point zero,0.00×10^+00,zero point zero
+159,Captain Mar-vell,Mar-Vell,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.88×10^+02,one hundred and eight point zero
+160,Captain Marvel,,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.93×10^+02,one hundred and one point zero
+161,Captain Marvel,,two,7.00×10^+00,6,1,twenty-nine point zero,13.0,one point zero,1.80×10^+02,seventy-four point zero
+162,Captain Marvel II,Frederick Christopher Freeman,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.75×10^+02,seventy-four point zero
+163,Captain Midnight,,one,1.00×10^+00,1,1,twenty-four point zero,3.0,one point zero,,zero
+164,Captain Planet,-,one,2.30×10^+01,14,1,twenty-one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+165,Captain Universe,-,three,1.00×10^+00,1,1,twenty-one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+166,Carnage,,one,1.40×10^+01,23,1,fifty-two point zero,13.0,two point zero,1.85×10^+02,eighty-six point zero
+167,Cat,Shirlee Bryant,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.73×10^+02,sixty-one point zero
+168,Cat II,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+169,Catwoman,Selina Kyle,two,1.40×10^+01,4,1,twenty-four point zero,4.0,one point zero,1.75×10^+02,sixty-one point zero
+170,Cecilia Reyes,,three,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.70×10^+02,sixty-two point zero
+171,Century,-,one,3.10×10^+01,31,13,two point zero,13.0,one point zero,2.01×10^+02,ninety-seven point zero
+172,Cerebra,Shakti Haddad,two,1.00×10^+00,1,1,forty-two point zero,13.0,one point zero,0.00×10^+00,zero point zero
+173,Chamber,Jonothon Evan Starsmore,one,9.00×10^+00,9,1,forty-two point zero,13.0,one point zero,1.75×10^+02,sixty-three point zero
+174,Chameleon,Dmitri Anatoly Nikolayevich Smerdyakov,one,1.00×10^+00,1,1,one point zero,4.0,two point zero,,zero
+175,Chameleon,Dmitri Anatoly Nikolayevich Smerdyakov,one,1.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,0.00×10^+00,zero point zero
+176,Changeling,Kevin Sidney,one,9.00×10^+00,4,1,one point zero,13.0,two point zero,1.80×10^+02,eighty-one point zero
+177,Cheetah,Priscilla Rich,two,1.40×10^+01,6,1,twenty-four point zero,4.0,two point zero,1.63×10^+02,fifty point zero
+178,Cheetah II,Deborah Domaine,two,1.40×10^+01,9,1,twenty-four point zero,4.0,two point zero,1.70×10^+02,fifty-five point zero
+179,Cheetah III,Barbara Ann Minerva,two,9.00×10^+00,9,1,twenty-four point zero,4.0,two point zero,1.75×10^+02,fifty-four point zero
+180,Chewbacca,-,one,7.00×10^+00,9,1,zero,5.0,one point zero,2.26×10^+02,one hundred and eleven point zero
+181,Chromos,,one,9.00×10^+00,25,1,one point zero,22.0,two point zero,1.85×10^+02,eighty-six point zero
+182,Chuck Norris,,one,1.00×10^+00,1,1,one point zero,1.0,one point zero,1.78×10^+02,zero
+183,Citizen Steel,Nathaniel Heywood,one,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,one hundred and seventy point zero
+184,Claire Bennet,Claire Bennet,two,7.00×10^+00,6,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+185,Clea,Clea,three,1.00×10^+00,31,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+186,Cloak,Tyrone Johnson,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,2.26×10^+02,seventy point zero
+187,Clock King,William Tockman,one,7.00×10^+00,4,1,twenty-four point zero,4.0,two point zero,1.78×10^+02,seventy-eight point zero
+188,Cogliostro,Cain,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+189,Colin Wagner,,one,1.30×10^+01,9,1,one point zero,7.0,one point zero,,zero
+190,Colossal Boy,,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+191,Colossus,Piotr Nikolaievitch Rasputin,one,2.80×10^+01,4,1,forty-two point zero,13.0,one point zero,2.26×10^+02,two hundred and twenty-five point zero
+192,Copycat,Vanessa Carlysle,two,2.30×10^+01,31,7,forty-two point zero,13.0,three point zero,1.83×10^+02,sixty-seven point zero
+193,Corsair,Christopher Summers,one,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.91×10^+02,seventy-nine point zero
+194,Cottonmouth,Burchell Clemens,one,9.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.83×10^+02,ninety-nine point zero
+195,Crimson Crusader,Rory Destine,one,7.00×10^+00,29,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+196,Crimson Dynamo,Anton Vanko,one,9.00×10^+00,1,1,one point zero,13.0,one point zero,1.80×10^+02,one hundred and four point zero
+197,Crystal,Crystallia Amaquelin Maximoff,two,1.40×10^+01,23,1,thirty-four point zero,13.0,one point zero,1.68×10^+02,fifty point zero
+198,Curse,,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,,zero
+199,Cy-Gor,-,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+200,Cyborg,Victor Stone,one,9.00×10^+00,4,1,thirteen point zero,4.0,one point zero,1.98×10^+02,one hundred and seventy-three point zero
+201,Cyborg Superman,Henry Henshaw,one,7.00×10^+00,4,1,thirteen point zero,4.0,two point zero,0.00×10^+00,zero point zero
+202,Cyclops,Scott Summers,one,9.00×10^+00,9,1,forty-two point zero,13.0,one point zero,1.91×10^+02,eighty-eight point zero
+203,Cypher,Douglas Aaron Ramsey,three,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.75×10^+02,sixty-eight point zero
+204,Dagger,Tandy Bowen,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.65×10^+02,fifty-two point zero
+205,Danny Cooper,,one,9.00×10^+00,6,1,one point zero,7.0,one point zero,,zero
+206,Daphne Powell,Daphne Powell,two,1.00×10^+00,1,1,one point zero,2.0,one point zero,0.00×10^+00,zero point zero
+207,Daredevil,,one,7.00×10^+00,23,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,ninety point zero
+208,Darkhawk,Christopher Powell,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.85×10^+02,eighty-one point zero
+209,Darkman,Peyton Westlake,one,1.00×10^+00,1,1,twenty-four point zero,24.0,one point zero,0.00×10^+00,zero point zero
+210,Darkseid,Uxas,one,2.30×10^+01,1,13,forty-four point zero,4.0,two point zero,2.67×10^+02,eight hundred and seventeen point zero
+211,Darkside,,three,1.00×10^+00,1,1,one point zero,1.0,two point zero,,zero
+212,Darkstar,Laynia Petrovna,two,9.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.68×10^+02,fifty-six point zero
+213,Darth Maul,-,one,3.50×10^+01,1,24,fifteen point zero,5.0,two point zero,1.70×10^+02,zero point zero
+214,Darth Vader,Anakin Skywalker,one,3.30×10^+01,1,1,thirteen point zero,5.0,two point zero,1.98×10^+02,one hundred and thirty-five point zero
+215,Dash,Dashiell Robert Parr,one,7.00×10^+00,6,1,twenty-four point zero,3.0,one point zero,1.22×10^+02,twenty-seven point zero
+216,Data,-,one,3.30×10^+01,9,1,five point zero,20.0,one point zero,0.00×10^+00,zero point zero
+217,Dazzler,Alison Blaire,two,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.73×10^+02,fifty-two point zero
+218,Deadman,Boston Brand,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,ninety point zero
+219,Deadpool,,one,9.00×10^+00,1,1,forty-two point zero,13.0,three point zero,1.88×10^+02,ninety-five point zero
+220,Deadshot,Floyd Lawton,one,9.00×10^+00,9,1,twenty-four point zero,4.0,two point zero,1.85×10^+02,ninety-one point zero
+221,Deathlok,Luther Manning,one,9.00×10^+00,13,1,thirteen point zero,13.0,one point zero,1.93×10^+02,one hundred and seventy-eight point zero
+222,Deathstroke,Slade Joseph Wilson,one,7.00×10^+00,31,1,twenty-four point zero,4.0,three point zero,1.93×10^+02,one hundred and one point zero
+223,Demogoblin,-,one,2.30×10^+01,1,1,seventeen point zero,13.0,two point zero,1.85×10^+02,ninety-five point zero
+224,Destroyer,-,one,1.00×10^+00,1,1,one point zero,13.0,two point zero,1.88×10^+02,three hundred and eighty-three point zero
+225,Diamondback,Willis Stryker,one,9.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.93×10^+02,ninety point zero
+226,DL Hawkins,Daniel Lawrence Hawkins,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+227,Doc Samson,Leonard Samson,one,7.00×10^+00,14,1,twenty-eight point zero,13.0,one point zero,1.98×10^+02,one hundred and seventy-one point zero
+228,Doctor Doom,Victor von Doom,one,9.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,2.01×10^+02,one hundred and eighty-seven point zero
+229,Doctor Doom II,Kristoff Vernard,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,2.01×10^+02,one hundred and thirty-two point zero
+230,Doctor Fate,Kent Nelson,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,eighty-nine point zero
+231,Doctor Octopus,Otto Octavius,one,9.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,1.75×10^+02,one hundred and ten point zero
+232,Doctor Strange,Stephen Vincent Strange,one,1.30×10^+01,4,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,eighty-one point zero
+233,Domino,Neena Thurman,two,7.00×10^+00,4,31,twenty-four point zero,13.0,one point zero,1.73×10^+02,fifty-four point zero
+234,Donatello,-,one,1.40×10^+01,1,14,forty-two point zero,9.0,one point zero,0.00×10^+00,zero point zero
+235,Donna Troy,Donna Hinckley Stacey Troy,two,7.00×10^+00,4,1,four point zero,4.0,one point zero,1.75×10^+02,sixty-three point zero
+236,Doomsday,Doomsday,one,2.30×10^+01,31,1,two point zero,4.0,two point zero,2.44×10^+02,four hundred and twelve point zero
+237,Doppelganger,-,one,3.10×10^+01,1,1,one point zero,13.0,two point zero,1.96×10^+02,one hundred and four point zero
+238,Dormammu,Dormammu,one,3.30×10^+01,1,1,one point zero,13.0,two point zero,1.85×10^+02,zero point zero
+239,Dr Manhattan,Jonathan Osterman,one,3.10×10^+01,1,7,twenty-seven point zero,4.0,one point zero,0.00×10^+00,zero point zero
+240,Drax the Destroyer,Arthur Sampson Douglas,one,2.30×10^+01,1,14,twenty-five point zero,13.0,one point zero,1.93×10^+02,three hundred and six point zero
+241,Ego,Ego,three,1.00×10^+00,1,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+242,Elastigirl,Helen Parr,two,9.00×10^+00,9,1,twenty-four point zero,3.0,one point zero,1.68×10^+02,fifty-six point zero
+243,Electro,Maxwell Dillon,one,7.00×10^+00,3,1,twenty-four point zero,13.0,two point zero,1.80×10^+02,seventy-four point zero
+244,Elektra,Elektra Natchios,two,7.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.75×10^+02,fifty-nine point zero
+245,Elle Bishop,-,two,7.00×10^+00,6,1,one point zero,15.0,two point zero,0.00×10^+00,zero point zero
+246,Elongated Man,Ralph Dibny,one,7.00×10^+00,23,1,one point zero,4.0,one point zero,1.85×10^+02,eighty point zero
+247,Emma Frost,Emma Frost,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.78×10^+02,sixty-five point zero
+248,Enchantress,-,two,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.68×10^+02,fifty-seven point zero
+249,Energy,-,two,1.00×10^+00,1,1,one point zero,7.0,one point zero,0.00×10^+00,zero point zero
+250,ERG-1,,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+251,Ethan Hunt,,one,9.00×10^+00,9,1,twenty-four point zero,1.0,one point zero,1.68×10^+02,zero
+252,Etrigan,Jason Blood,one,2.30×10^+01,1,33,seventeen point zero,4.0,three point zero,1.93×10^+02,two hundred and three point zero
+253,Evil Deadpool,-,one,3.10×10^+01,23,1,forty-two point zero,13.0,two point zero,1.88×10^+02,ninety-five point zero
+254,Evilhawk,Dargin Bokk,one,2.30×10^+01,4,14,two point zero,13.0,two point zero,1.91×10^+02,one hundred and six point zero
+255,Exodus,Bennet du Paris,one,7.00×10^+00,4,23,forty-two point zero,13.0,two point zero,1.83×10^+02,eighty-eight point zero
+256,Fabian Cortez,,three,7.00×10^+00,9,1,one point zero,13.0,two point zero,1.96×10^+02,ninety-six point zero
+257,Falcon,Samuel Thomas Wilson,one,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,one hundred and eight point zero
+258,Fallen One II,-,one,4.00×10^+00,7,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+259,Faora,Faora Hu-Ul,two,1.00×10^+00,1,1,thirty-seven point zero,4.0,two point zero,0.00×10^+00,zero point zero
+260,Feral,Maria Callasantos,three,3.30×10^+01,20,1,one point zero,13.0,one point zero,1.75×10^+02,fifty point zero
+261,Fighting Spirit,,two,1.00×10^+00,23,1,one point zero,4.0,one point zero,,zero
+262,Fin Fang Foom,-,one,2.30×10^+01,1,14,thirty-five point zero,13.0,one point zero,9.75×10^+02,eighteen thousand point zero
+263,Firebird,Bonita Juarez,two,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.65×10^+02,fifty-six point zero
+264,Firelord,Pyreus Kril,three,3.10×10^+01,33,1,one point zero,13.0,one point zero,1.93×10^+02,ninety-nine point zero
+265,Firestar,Angelica Jones,two,1.40×10^+01,23,1,forty-two point zero,13.0,one point zero,1.73×10^+02,fifty-six point zero
+266,Firestorm,Jason Rusch,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,ninety-one point zero
+267,Firestorm II,Ronald Raymond,one,7.00×10^+00,3,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,ninety-one point zero
+268,Fixer,Paul Norbert Ebersol,three,2.30×10^+01,1,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+269,Flash,Jason Peter Garrick,one,7.00×10^+00,11,1,twenty-four point zero,4.0,one point zero,1.80×10^+02,eighty-one point zero
+270,Flash Gordon,,one,1.00×10^+00,1,1,one point zero,1.0,one point zero,,zero
+271,Flash II,Bartholomew Henry Allen,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,eighty-eight point zero
+272,Flash III,Wallace Rudolph West,one,1.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,eighty-six point zero
+273,Flash IV,Bartholomew Allen II,one,3.30×10^+01,3,1,twenty-four point zero,4.0,one point zero,1.57×10^+02,fifty-two point zero
+274,Forge,-,three,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.83×10^+02,eighty-one point zero
+275,Franklin Richards,Franklin Benjamin Richards,one,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.42×10^+02,forty-five point zero
+276,Franklin Storm,Dr. Franklin Storm,three,7.00×10^+00,13,1,one point zero,13.0,one point zero,1.88×10^+02,ninety-two point zero
+277,Frenzy,Joanna Cargill,two,9.00×10^+00,4,1,one point zero,13.0,two point zero,2.11×10^+02,one hundred and four point zero
+278,Frigga,Frigga,two,7.00×10^+00,31,1,one point zero,13.0,one point zero,1.80×10^+02,one hundred and sixty-seven point zero
+279,Galactus,,one,4.00×10^+00,4,1,twelve point zero,13.0,three point zero,8.76×10^+02,sixteen point zero
+280,Gambit,Remy Etienne LeBeau,one,2.30×10^+01,9,1,forty-two point zero,13.0,one point zero,1.85×10^+02,eighty-one point zero
+281,Gamora,Gamora Zen Whoberi Ben Titan,two,3.30×10^+01,4,14,sixty point zero,13.0,one point zero,1.83×10^+02,seventy-seven point zero
+282,Garbage Man,Richard Ethan Morse,one,1.00×10^+00,1,1,forty-two point zero,4.0,one point zero,0.00×10^+00,zero point zero
+283,Gary Bell,Gary Bell,one,1.00×10^+00,1,1,three point zero,21.0,one point zero,0.00×10^+00,zero point zero
+284,General Zod,Dru-Zod,one,4.00×10^+00,4,1,thirty-seven point zero,4.0,two point zero,0.00×10^+00,zero point zero
+285,Genesis,Tyler Dayspring,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.85×10^+02,eighty-six point zero
+286,Ghost Rider,,one,2.30×10^+01,1,1,seventeen point zero,13.0,one point zero,1.88×10^+02,ninety-nine point zero
+287,Ghost Rider II,Daniel Ketch,three,1.00×10^+00,1,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+288,Giant-Man,Henry Jonathan Pym,one,1.00×10^+00,1,1,twenty-four point zero,13.0,one point zero,0.00×10^+00,zero point zero
+289,Giant-Man II,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+290,Giganta,Doris Zuel,two,1.40×10^+01,23,1,one point zero,4.0,two point zero,6.25×10^+03,six hundred and thirty point zero
+291,Gladiator,Kallark,one,7.00×10^+00,7,22,fifty-one point zero,13.0,three point zero,1.98×10^+02,two hundred and sixty-eight point zero
+292,Goblin Queen,Madelyne Jennifer Pryor,two,1.40×10^+01,23,1,one point zero,13.0,two point zero,1.68×10^+02,fifty point zero
+293,Godzilla,-,three,1.00×10^+00,1,1,zero,1.0,two point zero,1.08×10^+04,ninety million point zero
+294,Gog,-,one,1.00×10^+00,1,1,one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+295,Goku,Kakarot,one,1.00×10^+00,1,1,forty-nine point zero,17.0,one point zero,1.75×10^+02,sixty-two point zero
+296,Goliath,,one,1.00×10^+00,1,1,twenty-four point zero,13.0,one point zero,,zero
+297,Goliath IV,,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.83×10^+02,ninety point zero
+298,Gorilla Grodd,Grodd,one,3.30×10^+01,4,1,twenty-two point zero,4.0,two point zero,1.98×10^+02,two hundred and seventy point zero
+299,Granny Goodness,-,two,7.00×10^+00,31,1,one point zero,4.0,two point zero,1.78×10^+02,one hundred and fifteen point zero
+300,Gravity,Greg Willis,one,7.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,seventy-nine point zero
+301,Greedo,-,one,2.20×10^+01,1,14,forty-eight point zero,5.0,two point zero,1.70×10^+02,zero point zero
+302,Green Arrow,Oliver Jonas Queen,one,1.40×10^+01,6,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,eighty-eight point zero
+303,Green Goblin,,one,7.00×10^+00,3,1,twenty-four point zero,13.0,two point zero,1.80×10^+02,eighty-three point zero
+304,Green Goblin II,Harold Osborn,one,7.00×10^+00,3,1,one point zero,13.0,two point zero,1.78×10^+02,seventy-seven point zero
+305,Green Goblin III,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,1.83×10^+02,eighty-eight point zero
+306,Green Goblin IV,Phillip Benjamin Urich,one,1.40×10^+01,9,1,one point zero,13.0,one point zero,1.78×10^+02,seventy-nine point zero
+307,Green Lantern,Alan Ladd Wellington Scott,one,7.00×10^+00,6,1,one point zero,4.0,one point zero,1.80×10^+02,ninety point zero
+308,Green Lantern II,Guy Darrin Gardner,one,7.00×10^+00,23,1,thirty-two point zero,4.0,one point zero,1.88×10^+02,ninety-five point zero
+309,Green Lantern III,John Stewart,one,1.40×10^+01,4,1,twenty-four point zero,4.0,one point zero,1.85×10^+02,ninety point zero
+310,Green Lantern IV,-,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+311,Green Lantern V,Jessica Viviana Cruz,two,1.40×10^+01,9,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+312,Groot,Groot,one,3.30×10^+01,1,1,nineteen point zero,13.0,one point zero,7.01×10^+02,four thousand point zero
+313,Guardian,Dr. James McDonald Hudson,one,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,0.00×10^+00,zero point zero
+314,Guy Gardner,,one,7.00×10^+00,23,1,thirty-two point zero,4.0,one point zero,1.88×10^+02,ninety-five point zero
+315,Hal Jordan,,one,9.00×10^+00,9,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,ninety point zero
+316,Han Solo,Han Solo,one,9.00×10^+00,9,1,twenty-four point zero,5.0,one point zero,1.83×10^+02,seventy-nine point zero
+317,Hancock,John Hancock,one,9.00×10^+00,4,1,twenty-four point zero,18.0,one point zero,1.88×10^+02,zero point zero
+318,Harley Quinn,Harleen Francis Quinzel,two,7.00×10^+00,6,1,twenty-four point zero,4.0,two point zero,1.70×10^+02,sixty-three point zero
+319,Harry Potter,-,one,1.40×10^+01,4,1,twenty-four point zero,11.0,one point zero,0.00×10^+00,zero point zero
+320,Havok,,one,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.83×10^+02,seventy-nine point zero
+321,Hawk,Henry Hall,one,2.30×10^+01,9,1,one point zero,4.0,one point zero,1.85×10^+02,eighty-nine point zero
+322,Hawkeye,Clinton Francis Barton,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.91×10^+02,one hundred and four point zero
+323,Hawkeye II,Katherine Elizabeth Bishop,two,7.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.65×10^+02,fifty-seven point zero
+324,Hawkgirl,,two,1.40×10^+01,23,1,one point zero,4.0,one point zero,1.75×10^+02,sixty-one point zero
+325,Hawkman,Carter Hall,one,7.00×10^+00,9,1,two point zero,4.0,one point zero,1.85×10^+02,eighty-eight point zero
+326,Hawkwoman,Shayera Hol,two,1.40×10^+01,23,1,one point zero,4.0,one point zero,1.75×10^+02,fifty-four point zero
+327,Hawkwoman II,Sharon Parker,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+328,Hawkwoman III,Shayera Thal,two,7.00×10^+00,23,1,one point zero,4.0,one point zero,1.70×10^+02,sixty-five point zero
+329,He-Man,-,one,1.00×10^+00,1,1,twenty-four point zero,,one point zero,0.00×10^+00,zero point zero
+330,Heat Wave,Mick Rory,one,7.00×10^+00,1,1,twenty-four point zero,4.0,two point zero,1.80×10^+02,eighty-one point zero
+331,Hela,-,two,1.40×10^+01,4,1,seven point zero,13.0,two point zero,2.13×10^+02,two hundred and twenty-five point zero
+332,Hellboy,Anung Un Rama,one,1.20×10^+01,4,1,seventeen point zero,3.0,one point zero,2.59×10^+02,one hundred and fifty-eight point zero
+333,Hellcat,,two,7.00×10^+00,23,1,twenty-four point zero,13.0,one point zero,1.73×10^+02,sixty-one point zero
+334,Hellstorm,Daimon Hellstrom,one,2.30×10^+01,23,1,one point zero,13.0,one point zero,1.85×10^+02,eighty-one point zero
+335,Hercules,Heracles,one,7.00×10^+00,9,1,sixteen point zero,13.0,one point zero,1.96×10^+02,one hundred and forty-six point zero
+336,Hiro Nakamura,Hiro Nakamura,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+337,Hit-Girl,Mindy McCready,two,1.00×10^+00,1,1,twenty-four point zero,8.0,one point zero,0.00×10^+00,zero point zero
+338,Hobgoblin,Roderick Kingsley,one,7.00×10^+00,13,1,one point zero,13.0,two point zero,1.80×10^+02,eighty-three point zero
+339,Hollow,Monet St. Croix,two,7.00×10^+00,23,1,one point zero,13.0,one point zero,1.70×10^+02,zero point zero
+340,Hope Summers,Hope Summers,two,1.40×10^+01,23,1,one point zero,13.0,one point zero,1.68×10^+02,forty-eight point zero
+341,Howard the Duck,Howard (Last name unrevealed),one,9.00×10^+00,33,1,one point zero,13.0,one point zero,7.90×10^+01,eighteen point zero
+342,Hulk,Robert Bruce Banner,one,1.40×10^+01,14,14,twenty-eight point zero,13.0,one point zero,2.44×10^+02,six hundred and thirty point zero
+343,Human Torch,Jonathan Lowell Spencer Storm,one,7.00×10^+00,6,1,twenty-eight point zero,13.0,one point zero,1.78×10^+02,seventy-seven point zero
+344,Huntress,Helena Rosa Bertinelli,two,7.00×10^+00,4,1,one point zero,4.0,one point zero,1.80×10^+02,fifty-nine point zero
+345,Husk,Paige Elisabeth Guthrie,two,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.70×10^+02,fifty-eight point zero
+346,Hybrid,,one,9.00×10^+00,4,1,fifty-two point zero,13.0,one point zero,1.75×10^+02,seventy-seven point zero
+347,Hydro-Man,Morris Bench,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,1.88×10^+02,one hundred and nineteen point zero
+348,Hyperion,-,one,7.00×10^+00,23,1,eighteen point zero,13.0,one point zero,1.83×10^+02,two hundred and seven point zero
+349,Iceman,Robert Louis Drake,one,9.00×10^+00,9,1,forty-two point zero,13.0,one point zero,1.73×10^+02,sixty-five point zero
+350,Impulse,Bartholomew Allen II,one,3.30×10^+01,3,1,twenty-four point zero,4.0,one point zero,1.70×10^+02,sixty-five point zero
+351,Indiana Jones,Henry Walton Jones Jr.,one,1.00×10^+00,1,1,twenty-four point zero,5.0,one point zero,1.83×10^+02,seventy-nine point zero
+352,Indigo,-,two,1.00×10^+00,22,1,two point zero,4.0,three point zero,0.00×10^+00,zero point zero
+353,Ink,Eric Gitter,one,7.00×10^+00,1,1,forty-two point zero,13.0,one point zero,1.80×10^+02,eighty-one point zero
+354,Invisible Woman,,two,7.00×10^+00,6,1,twenty-eight point zero,13.0,one point zero,1.68×10^+02,fifty-four point zero
+355,Iron Fist,Daniel Thomas Rand-K'ai,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.80×10^+02,seventy-nine point zero
+356,Iron Man,Anthony Edward Stark,one,7.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.98×10^+02,one hundred and ninety-one point zero
+357,Iron Monger,Obadiah Stane,one,7.00×10^+00,1,1,one point zero,13.0,two point zero,0.00×10^+00,two thousand point zero
+358,Isis,Adrianna Tomaz,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+359,Jack Bauer,,one,1.00×10^+00,1,1,one point zero,1.0,one point zero,,zero
+360,Jack of Hearts,Jonathan Hart,one,8.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.55×10^+02,seventy-nine point zero
+361,Jack-Jack,Jac-jack Parr,one,7.00×10^+00,9,1,twenty-four point zero,3.0,one point zero,7.10×10^+01,fourteen point zero
+362,James Bond,,one,7.00×10^+00,6,1,twenty-four point zero,23.0,one point zero,1.83×10^+02,zero
+363,James Bond (Craig),James Bond,one,7.00×10^+00,6,1,twenty-four point zero,,one point zero,1.83×10^+02,zero point zero
+364,James T. Kirk,James Tiberius Kirk,one,1.60×10^+01,9,1,twenty-four point zero,20.0,one point zero,1.78×10^+02,seventy-seven point zero
+365,Jar Jar Binks,-,one,3.30×10^+01,1,20,twenty-three point zero,5.0,one point zero,1.93×10^+02,zero point zero
+366,Jason Bourne,,one,1.00×10^+00,1,1,twenty-four point zero,1.0,one point zero,,zero
+367,Jason Voorhees,-,one,9.00×10^+00,23,1,twenty-four point zero,3.0,two point zero,1.91×10^+02,one hundred and thirteen point zero
+368,Jean Grey,Jean Grey-Summers,two,1.40×10^+01,23,1,forty-two point zero,13.0,one point zero,1.68×10^+02,fifty-two point zero
+369,Jean-Luc Picard,-,one,1.00×10^+00,1,1,twenty-four point zero,20.0,one point zero,0.00×10^+00,zero point zero
+370,Jennifer Kale,Jennifer Kale,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.68×10^+02,fifty-five point zero
+371,Jesse Quick,Jessica Belle Chambers,two,1.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+372,Jessica Cruz,,two,1.40×10^+01,9,1,twenty-four point zero,4.0,one point zero,,zero
+373,Jessica Jones,,two,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.70×10^+02,fifty-six point zero
+374,Jessica Sanders,,two,1.00×10^+00,1,1,one point zero,15.0,one point zero,,zero
+375,Jigsaw,Billy Russo,one,7.00×10^+00,4,1,one point zero,13.0,two point zero,1.88×10^+02,one hundred and thirteen point zero
+376,Jim Powell,Jim Powell,one,1.00×10^+00,1,1,one point zero,2.0,one point zero,0.00×10^+00,zero point zero
+377,JJ Powell,JJ Powell,one,1.00×10^+00,1,1,one point zero,2.0,one point zero,0.00×10^+00,zero point zero
+378,Johann Krauss,,one,1.00×10^+00,1,1,one point zero,3.0,one point zero,,zero
+379,John Constantine,John Constantine,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,zero point zero
+380,John Stewart,,one,1.40×10^+01,4,1,twenty-four point zero,4.0,one point zero,1.85×10^+02,ninety point zero
+381,John Wraith,John Wraith,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.83×10^+02,eighty-eight point zero
+382,Joker,Jack Napier,one,1.40×10^+01,14,31,twenty-four point zero,4.0,two point zero,1.96×10^+02,eighty-six point zero
+383,Jolt,Helen Takahama,two,7.00×10^+00,4,1,one point zero,13.0,one point zero,1.65×10^+02,forty-nine point zero
+384,Jubilee,Jubilation Lee,two,2.30×10^+01,4,1,forty-two point zero,13.0,one point zero,1.65×10^+02,fifty-two point zero
+385,Judge Dredd,Joseph Dredd,one,1.00×10^+00,1,1,twenty-four point zero,16.0,one point zero,1.88×10^+02,zero point zero
+386,Juggernaut,Cain Marko,one,7.00×10^+00,23,1,twenty-four point zero,13.0,three point zero,2.87×10^+02,eight hundred and fifty-five point zero
+387,Junkpile,-,one,1.00×10^+00,1,1,forty-two point zero,13.0,two point zero,0.00×10^+00,zero point zero
+388,Justice,Vance Astrovik,one,1.60×10^+01,9,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,eighty-one point zero
+389,Jyn Erso,-,two,1.40×10^+01,9,1,twenty-four point zero,5.0,one point zero,0.00×10^+00,zero point zero
+390,K-2SO,,one,3.10×10^+01,1,1,five point zero,5.0,one point zero,2.13×10^+02,zero
+391,Kang,Nathaniel Richards,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,1.91×10^+02,one hundred and four point zero
+392,Karate Kid,-,one,9.00×10^+00,9,1,twenty-four point zero,4.0,one point zero,1.73×10^+02,seventy-two point zero
+393,Kathryn Janeway,Kathryn M. Janeway,two,1.00×10^+00,1,1,twenty-four point zero,20.0,one point zero,0.00×10^+00,zero point zero
+394,Katniss Everdeen,-,two,1.00×10^+00,1,1,twenty-four point zero,1.0,one point zero,0.00×10^+00,zero point zero
+395,Kevin 11,Kevin Ethan Levin,one,1.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+396,Kick-Ass,Dave Lizewski,one,7.00×10^+00,6,1,twenty-four point zero,8.0,one point zero,0.00×10^+00,zero point zero
+397,Kid Flash,Wallace Rudolph West,one,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+398,Kid Flash II,Bartholomew Allen II,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+399,Killer Croc,Waylon Jones,one,2.30×10^+01,1,14,forty-one point zero,4.0,two point zero,2.44×10^+02,three hundred and fifty-six point zero
+400,Killer Frost,-,two,7.00×10^+00,6,7,twenty-four point zero,4.0,two point zero,0.00×10^+00,zero point zero
+401,Kilowog,,one,2.30×10^+01,1,21,ten point zero,4.0,one point zero,2.34×10^+02,three hundred and twenty-four point zero
+402,King Kong,-,one,3.30×10^+01,4,1,six point zero,1.0,one point zero,3.05×10^+03,nine million point zero
+403,King Shark,-,one,4.00×10^+00,1,1,six point zero,4.0,two point zero,0.00×10^+00,zero point zero
+404,Kingpin,Wilson Grant Fisk,one,7.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,2.01×10^+02,two hundred and three point zero
+405,Klaw,Ulysses Klaw,one,2.30×10^+01,1,23,twenty-four point zero,13.0,two point zero,1.88×10^+02,ninety-seven point zero
+406,Kool-Aid Man,,one,4.00×10^+00,1,23,one point zero,1.0,one point zero,,zero
+407,Kratos,-,one,1.00×10^+00,1,1,sixteen point zero,25.0,one point zero,1.98×10^+02,one hundred and eight point zero
+408,Kraven II,Alyosha Kravinoff,one,9.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.91×10^+02,ninety-nine point zero
+409,Kraven the Hunter,,one,9.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.83×10^+02,one hundred and six point zero
+410,Krypto,Krypto the Superdog,one,7.00×10^+00,31,1,thirty-seven point zero,4.0,one point zero,6.40×10^+01,eighteen point zero
+411,Kyle Rayner,,one,1.40×10^+01,4,1,twenty-four point zero,4.0,one point zero,1.80×10^+02,seventy-nine point zero
+412,Kylo Ren,-,one,1.00×10^+00,1,1,twenty-four point zero,5.0,two point zero,0.00×10^+00,zero point zero
+413,Lady Bullseye,-,two,1.00×10^+00,4,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+414,Lady Deathstrike,Yuriko Oyama,two,9.00×10^+00,4,1,thirteen point zero,13.0,two point zero,1.75×10^+02,fifty-eight point zero
+415,Leader,Samuel Sterns,one,1.40×10^+01,1,1,one point zero,13.0,two point zero,1.78×10^+02,sixty-three point zero
+416,Leech,-,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+417,Legion,,one,1.50×10^+01,4,1,forty-two point zero,13.0,one point zero,1.75×10^+02,fifty-nine point zero
+418,Leonardo,-,one,7.00×10^+00,1,14,forty-two point zero,9.0,one point zero,0.00×10^+00,zero point zero
+419,Lex Luthor,Alexander 'Lex' Joseph Luthor,one,1.40×10^+01,1,1,twenty-four point zero,4.0,two point zero,1.88×10^+02,ninety-five point zero
+420,Light Lass,Ayla Ranzz,two,7.00×10^+00,23,1,one point zero,4.0,one point zero,1.65×10^+02,fifty-four point zero
+421,Lightning Lad,Garth Ranzz,one,7.00×10^+00,23,1,one point zero,4.0,one point zero,1.55×10^+02,sixty-five point zero
+422,Lightning Lord,Mekt Ranzz,one,7.00×10^+00,23,1,one point zero,4.0,two point zero,1.91×10^+02,ninety-five point zero
+423,Living Brain,-,three,3.30×10^+01,1,1,one point zero,13.0,two point zero,1.98×10^+02,three hundred and sixty point zero
+424,Living Tribunal,-,three,7.00×10^+00,1,12,twelve point zero,13.0,three point zero,0.00×10^+00,zero point zero
+425,Liz Sherman,Elizabeth Anne Sherman,two,1.00×10^+00,1,1,one point zero,3.0,one point zero,0.00×10^+00,zero point zero
+426,Lizard,Curtis Connors,one,2.30×10^+01,1,1,twenty-four point zero,13.0,two point zero,2.03×10^+02,two hundred and thirty point zero
+427,Lobo,-,one,2.30×10^+01,4,8,fourteen point zero,4.0,three point zero,2.29×10^+02,two hundred and eighty-eight point zero
+428,Loki,Loki Laufeyson,one,1.40×10^+01,4,1,seven point zero,13.0,two point zero,1.93×10^+02,two hundred and thirty-six point zero
+429,Longshot,-,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,thirty-six point zero
+430,Lucifer Morningstar,-,one,2.00×10^+00,6,1,twenty-one point zero,4.0,three point zero,1.78×10^+02,seventy-nine point zero
+431,Luke Cage,Luke Cage,one,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.98×10^+02,one hundred and ninety-one point zero
+432,Luke Campbell,,one,1.00×10^+00,1,1,one point zero,15.0,two point zero,,zero
+433,Luke Skywalker,Luke Skywalker,one,7.00×10^+00,6,1,twenty-four point zero,5.0,one point zero,1.68×10^+02,seventy-seven point zero
+434,Luna,Luna Maximoff,two,1.00×10^+00,1,1,twenty-four point zero,13.0,one point zero,0.00×10^+00,zero point zero
+435,Lyja,Lyja,two,1.40×10^+01,14,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+436,Mach-IV,Abner Jenkins,one,9.00×10^+00,9,1,one point zero,13.0,two point zero,1.80×10^+02,seventy-nine point zero
+437,Machine Man,"X-51, Aaron Stack",three,2.30×10^+01,4,1,one point zero,13.0,one point zero,1.83×10^+02,three hundred and eighty-three point zero
+438,Magneto,Erik Magnus Lensherr,one,1.30×10^+01,31,1,forty-two point zero,13.0,two point zero,1.88×10^+02,eighty-six point zero
+439,Magog,David Reid,one,7.00×10^+00,6,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+440,Magus,-,one,4.00×10^+00,1,1,one point zero,13.0,two point zero,1.83×10^+02,zero point zero
+441,Man of Miracles,-,three,7.00×10^+00,28,1,twenty-one point zero,10.0,zero,0.00×10^+00,zero point zero
+442,Man-Bat,Robert Kirkland Langstrom,one,9.00×10^+00,9,1,twenty-four point zero,4.0,three point zero,0.00×10^+00,zero point zero
+443,Man-Thing,Dr. Theodore Sallis,one,2.30×10^+01,1,14,one point zero,13.0,one point zero,2.13×10^+02,two hundred and twenty-five point zero
+444,Man-Wolf,John Jameson,one,9.00×10^+00,3,1,one point zero,13.0,one point zero,1.88×10^+02,ninety point zero
+445,Mandarin,Khan,one,7.00×10^+00,31,1,twenty-four point zero,13.0,two point zero,1.88×10^+02,ninety-seven point zero
+446,Mantis,-,two,1.40×10^+01,4,14,twenty-nine point zero,13.0,one point zero,1.68×10^+02,fifty-two point zero
+447,Martian Manhunter,J'onn J'onzz,one,2.30×10^+01,1,14,forty point zero,4.0,one point zero,2.01×10^+02,one hundred and thirty-five point zero
+448,Marvel Girl,Rachel Anne Summers,two,1.40×10^+01,23,1,one point zero,13.0,one point zero,1.70×10^+02,fifty-six point zero
+449,Master Brood,,one,7.00×10^+00,4,1,one point zero,22.0,one point zero,1.83×10^+02,eighty-one point zero
+450,Master Chief,John-117,one,9.00×10^+00,9,1,twenty-five point zero,14.0,one point zero,2.13×10^+02,zero point zero
+451,Match,Kent Connor,one,4.00×10^+00,4,1,one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+452,Matt Parkman,Matthew Parkman,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+453,Maverick,Christopher Bradley,one,7.00×10^+00,4,1,one point zero,13.0,one point zero,1.93×10^+02,one hundred and ten point zero
+454,Maxima,-,two,9.00×10^+00,23,1,one point zero,4.0,two point zero,1.80×10^+02,seventy-two point zero
+455,Maya Herrera,Maya Herrera,two,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+456,Medusa,Medusalith Amaquelin Boltagon,two,1.40×10^+01,23,1,thirty-four point zero,13.0,one point zero,1.80×10^+02,fifty-nine point zero
+457,Meltdown,Tabitha Smith,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.65×10^+02,fifty-four point zero
+458,Mephisto,-,one,3.10×10^+01,4,1,one point zero,13.0,two point zero,1.98×10^+02,one hundred and forty point zero
+459,Mera,-,two,7.00×10^+00,23,1,eight point zero,4.0,one point zero,1.75×10^+02,seventy-two point zero
+460,Metallo,John Corben,one,1.40×10^+01,9,1,five point zero,4.0,two point zero,1.96×10^+02,ninety point zero
+461,Metamorpho,Rex Mason,one,4.00×10^+00,1,1,one point zero,4.0,one point zero,1.85×10^+02,ninety point zero
+462,Meteorite,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+463,Metron,Metron,one,7.00×10^+00,4,1,one point zero,4.0,one point zero,1.85×10^+02,eighty-six point zero
+464,Micah Sanders,Micah Sanders,one,9.00×10^+00,4,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+465,Michelangelo,-,one,7.00×10^+00,1,14,forty-two point zero,9.0,one point zero,0.00×10^+00,zero point zero
+466,Micro Lad,Gim Allon,one,1.30×10^+01,9,1,one point zero,4.0,one point zero,1.83×10^+02,seventy-seven point zero
+467,Mimic,Calvin Montgomery Rankin,one,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.88×10^+02,one hundred and one point zero
+468,Minna Murray,,two,1.00×10^+00,1,1,one point zero,25.0,one point zero,,zero
+469,Misfit,Charlotte Gage-Radcliffe,two,7.00×10^+00,23,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+470,Miss Martian,M'gann M'orzz,two,2.30×10^+01,23,1,one point zero,4.0,one point zero,1.78×10^+02,sixty-one point zero
+471,Mister Fantastic,Reed Richards,one,9.00×10^+00,9,1,twenty-eight point zero,13.0,one point zero,1.85×10^+02,eighty-one point zero
+472,Mister Freeze,Victor Fries,one,1.00×10^+00,1,1,twenty-four point zero,4.0,two point zero,1.83×10^+02,eighty-six point zero
+473,Mister Knife,-,one,7.00×10^+00,9,1,fifty point zero,13.0,two point zero,0.00×10^+00,zero point zero
+474,Mister Mxyzptlk,Mr. Mxyzptlk,one,1.00×10^+00,1,1,twenty-one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+475,Mister Sinister,Dr. Nathaniel Essex,one,2.30×10^+01,4,1,twenty-five point zero,13.0,two point zero,1.96×10^+02,one hundred and twenty-eight point zero
+476,Mister Zsasz,Victor Zsasz,one,7.00×10^+00,6,1,twenty-four point zero,4.0,two point zero,1.73×10^+02,sixty-eight point zero
+477,Mockingbird,Barbara Morse,two,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.75×10^+02,sixty-one point zero
+478,MODOK,-,one,3.10×10^+01,9,1,thirteen point zero,13.0,two point zero,3.66×10^+02,three hundred and thirty-eight point zero
+479,Mogo,Mogo,one,1.00×10^+00,1,1,forty-seven point zero,4.0,one point zero,0.00×10^+00,zero point zero
+480,Mohinder Suresh,,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,,zero
+481,Molecule Man,-,one,7.00×10^+00,9,1,twenty-eight point zero,13.0,two point zero,1.70×10^+02,sixty-three point zero
+482,Moloch,Edgar William Jacobi,one,1.00×10^+00,1,1,one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+483,Molten Man,Mark Raxton,one,1.20×10^+01,12,1,one point zero,13.0,two point zero,1.96×10^+02,two hundred and forty-eight point zero
+484,Monarch,Nathaniel Christopher Adam,one,7.00×10^+00,31,1,one point zero,4.0,one point zero,1.93×10^+02,ninety point zero
+485,Monica Dawson,Monica Dawson,two,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+486,Moon Knight,Marc Spector,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,one hundred and one point zero
+487,Moonstone,Dr. Karla Sofen,two,7.00×10^+00,6,1,one point zero,13.0,two point zero,1.80×10^+02,fifty-nine point zero
+488,Morlun,Morlun,one,3.20×10^+01,4,1,one point zero,13.0,two point zero,1.88×10^+02,seventy-nine point zero
+489,Morph,Kevin Sydney,one,3.10×10^+01,1,1,one point zero,13.0,one point zero,1.78×10^+02,seventy-nine point zero
+490,Moses Magnum,Moses Magnum,one,9.00×10^+00,4,1,one point zero,13.0,two point zero,1.75×10^+02,seventy-two point zero
+491,Mr Immortal,-,one,7.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.88×10^+02,seventy point zero
+492,Mr Incredible,Robert Parr,one,7.00×10^+00,6,1,twenty-four point zero,3.0,one point zero,2.01×10^+02,one hundred and fifty-eight point zero
+493,Ms Marvel II,Sharon Ventura,two,7.00×10^+00,23,1,one point zero,13.0,one point zero,1.73×10^+02,sixty-one point zero
+494,Multiple Man,James Arthur,one,7.00×10^+00,9,1,one point zero,13.0,one point zero,1.80×10^+02,seventy point zero
+495,Mysterio,Quentin Beck,one,9.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,1.80×10^+02,seventy-nine point zero
+496,Mystique,Raven Darkholme,two,3.30×10^+01,26,7,forty-two point zero,13.0,two point zero,1.78×10^+02,fifty-four point zero
+497,Namor,,one,1.30×10^+01,4,1,eight point zero,13.0,one point zero,1.88×10^+02,one hundred and twenty-five point zero
+498,Namora,Aquaria Nautica Neptunia,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.80×10^+02,eighty-five point zero
+499,Namorita,Namorita Prentiss,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.68×10^+02,one hundred and one point zero
+500,Naruto Uzumaki,-,one,7.00×10^+00,33,1,twenty-four point zero,17.0,one point zero,1.78×10^+02,fifty-four point zero
+501,Nathan Petrelli,,one,9.00×10^+00,1,1,one point zero,15.0,one point zero,,zero
+502,Nebula,-,two,7.00×10^+00,1,7,thirty-eight point zero,13.0,two point zero,1.85×10^+02,eighty-three point zero
+503,Negasonic Teenage Warhead,-,two,4.00×10^+00,4,1,forty-two point zero,13.0,one point zero,0.00×10^+00,zero point zero
+504,Nick Fury,Nicholas Joseph Fury,one,9.00×10^+00,11,1,twenty-four point zero,13.0,one point zero,1.85×10^+02,ninety-nine point zero
+505,Nightcrawler,Kurt Wagner,one,3.30×10^+01,17,1,one point zero,13.0,one point zero,1.75×10^+02,eighty-eight point zero
+506,Nightwing,Richard John Grayson,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-nine point zero
+507,Niki Sanders,Nicole Sanders,two,7.00×10^+00,6,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+508,Nina Theroux,-,two,1.00×10^+00,1,1,three point zero,21.0,one point zero,0.00×10^+00,zero point zero
+509,Nite Owl II,Daniel Dreiberg,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+510,Northstar,Jean-Paul Beaubier,one,7.00×10^+00,4,1,one point zero,13.0,one point zero,1.80×10^+02,eighty-three point zero
+511,Nova,Richard Rider,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.85×10^+02,eighty-six point zero
+513,Odin,-,one,7.00×10^+00,31,1,twenty-one point zero,13.0,one point zero,2.06×10^+02,two hundred and ninety-three point zero
+514,Offspring,Luke O'Brian,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+515,Omega Red,Arkady Gregorivich,one,2.30×10^+01,6,1,one point zero,13.0,two point zero,2.11×10^+02,one hundred and ninety-one point zero
+516,Omniscient,,one,9.00×10^+00,4,1,one point zero,22.0,one point zero,1.80×10^+02,sixty-five point zero
+517,One Punch Man,-,one,1.00×10^+00,1,1,twenty-four point zero,17.0,one point zero,1.75×10^+02,sixty-nine point zero
+518,One-Above-All,-,three,1.00×10^+00,1,1,twelve point zero,13.0,three point zero,0.00×10^+00,zero point zero
+519,Onslaught,Onslaught,one,2.30×10^+01,1,1,forty-two point zero,13.0,two point zero,3.05×10^+02,four hundred and five point zero
+520,Oracle,Barbara Gordon,two,7.00×10^+00,23,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,fifty-nine point zero
+521,Osiris,Amon Tomaz,one,9.00×10^+00,9,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+522,Overtkill,,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,,zero
+523,Ozymandias,Adrian Alexander Veidt,one,7.00×10^+00,6,1,twenty-four point zero,4.0,two point zero,0.00×10^+00,zero point zero
+524,Parademon,-,three,1.00×10^+00,1,1,forty-six point zero,4.0,two point zero,0.00×10^+00,zero point zero
+525,Paul Blart,-,one,1.00×10^+00,1,1,twenty-four point zero,18.0,one point zero,1.70×10^+02,one hundred and seventeen point zero
+526,Penance,,three,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+527,Penance I,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+528,Penance II,Robert Baldwin,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.83×10^+02,eighty-nine point zero
+529,Penguin,Oswald Chesterfield Cobblepot,one,7.00×10^+00,4,1,twenty-four point zero,4.0,two point zero,1.57×10^+02,seventy-nine point zero
+530,Peter Petrelli,Peter Petrelli,one,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+531,Phantom,Christopher Walker,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+532,Phantom Girl,Tinya Wazzo,two,7.00×10^+00,4,1,one point zero,4.0,one point zero,1.68×10^+02,fifty-four point zero
+533,Phantom Stranger,-,one,4.00×10^+00,4,1,twenty-four point zero,4.0,three point zero,1.88×10^+02,eighty-three point zero
+534,Phoenix,Jean Grey-Summers,two,1.40×10^+01,23,1,forty-two point zero,13.0,one point zero,1.68×10^+02,fifty-two point zero
+535,Plantman,-,one,1.40×10^+01,13,1,forty-two point zero,13.0,two point zero,1.83×10^+02,eighty-seven point zero
+536,Plastic Lad,,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+537,Plastic Man,Patrick O'Brian,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.85×10^+02,eighty point zero
+538,Plastique,Bette Sans Souci,two,7.00×10^+00,23,1,one point zero,4.0,two point zero,1.68×10^+02,fifty-five point zero
+539,Poison Ivy,Pamela Lillian Isley,two,1.40×10^+01,23,14,twenty-four point zero,4.0,two point zero,1.68×10^+02,fifty point zero
+540,Polaris,Lorna Sally Dane,two,1.40×10^+01,14,1,forty-two point zero,13.0,one point zero,1.70×10^+02,fifty-two point zero
+541,Power Girl,Kara Zor-L,two,7.00×10^+00,6,1,thirty-seven point zero,4.0,one point zero,1.80×10^+02,eighty-one point zero
+542,Power Man,-,one,1.00×10^+00,1,1,forty-two point zero,13.0,one point zero,0.00×10^+00,zero point zero
+543,Predator,Yautja,one,1.00×10^+00,1,1,fifty-eight point zero,3.0,two point zero,2.13×10^+02,two hundred and thirty-four point zero
+544,Professor X,Charles Francis Xavier,one,7.00×10^+00,1,1,forty-two point zero,13.0,one point zero,1.83×10^+02,eighty-six point zero
+545,Professor Zoom,Eobard Thawne,one,7.00×10^+00,29,1,twenty-four point zero,4.0,two point zero,1.80×10^+02,eighty-one point zero
+546,Proto-Goblin,Nels Van Adder,one,1.40×10^+01,6,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+547,Psylocke,Elizabeth Braddock,two,7.00×10^+00,22,1,forty-two point zero,13.0,one point zero,1.80×10^+02,seventy point zero
+548,Punisher,Francis Castiglione,one,7.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,ninety point zero
+549,Purple Man,Zebediah Killgrave,one,2.20×10^+01,22,22,twenty-four point zero,13.0,two point zero,1.80×10^+02,seventy-four point zero
+550,Pyro,St. John Allerdyce,one,7.00×10^+00,6,1,one point zero,13.0,two point zero,1.78×10^+02,sixty-eight point zero
+551,Q,-,one,1.00×10^+00,1,1,twenty-one point zero,20.0,zero,0.00×10^+00,zero point zero
+552,Quake,Daisy Louise Johnson,two,9.00×10^+00,4,1,zero,13.0,one point zero,1.63×10^+02,fifty-two point zero
+553,Quantum,,one,1.00×10^+00,1,1,one point zero,7.0,one point zero,,zero
+554,Question,Charles Victor Szasz,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,eighty-three point zero
+555,Quicksilver,Pietro Django Maximoff,one,7.00×10^+00,28,1,forty-two point zero,13.0,one point zero,1.83×10^+02,seventy-nine point zero
+556,Quill,Maxwell Jordan,one,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.63×10^+02,fifty-six point zero
+557,Ra's Al Ghul,Ra's Al Ghul,one,1.40×10^+01,13,1,twenty-four point zero,4.0,two point zero,1.93×10^+02,ninety-seven point zero
+558,Rachel Pirzad,-,two,1.00×10^+00,1,1,three point zero,21.0,one point zero,0.00×10^+00,zero point zero
+559,Rambo,,one,9.00×10^+00,4,1,twenty-four point zero,1.0,one point zero,1.78×10^+02,eighty-three point zero
+560,Raphael,-,one,1.00×10^+00,1,14,forty-two point zero,9.0,one point zero,0.00×10^+00,zero point zero
+561,Raven,Rachel Roth,two,1.70×10^+01,4,1,twenty-four point zero,4.0,three point zero,1.65×10^+02,fifty point zero
+562,Ray,Raymond C. Terrill,one,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy point zero
+563,Razor-Fist II,Douglas Scott,one,7.00×10^+00,1,1,one point zero,13.0,two point zero,1.91×10^+02,one hundred and seventeen point zero
+564,Red Arrow,,one,1.40×10^+01,23,1,twenty-four point zero,4.0,one point zero,1.80×10^+02,eighty-three point zero
+565,Red Hood,Jason Peter Todd,one,7.00×10^+00,4,1,twenty-four point zero,4.0,three point zero,1.83×10^+02,eighty-one point zero
+566,Red Hulk,Thaddeus E. Ross,one,3.30×10^+01,4,23,twenty-eight point zero,13.0,three point zero,2.13×10^+02,six hundred and thirty point zero
+567,Red Mist,Chris Genovese,one,1.00×10^+00,1,1,one point zero,8.0,two point zero,0.00×10^+00,zero point zero
+568,Red Robin,Timothy Jackson Drake,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.65×10^+02,fifty-six point zero
+569,Red Skull,Johann Shmidt,one,7.00×10^+00,1,1,one point zero,13.0,two point zero,1.88×10^+02,one hundred and eight point zero
+570,Red Tornado,,one,1.40×10^+01,1,1,five point zero,4.0,one point zero,1.85×10^+02,one hundred and forty-six point zero
+571,Redeemer II,,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,,zero
+572,Redeemer III,,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,,zero
+573,Renata Soliz,,two,1.00×10^+00,1,1,one point zero,7.0,one point zero,,zero
+574,Rey,-,two,1.60×10^+01,9,1,twenty-four point zero,5.0,one point zero,2.97×10^+02,zero point zero
+575,Rhino,Aleksei Mikhailovich Sytsevich,one,9.00×10^+00,9,1,twenty-eight point zero,13.0,two point zero,1.96×10^+02,three hundred and twenty point zero
+576,Rick Flag,Richard Rogers Flag,one,7.00×10^+00,9,1,one point zero,4.0,two point zero,1.85×10^+02,eighty-five point zero
+577,Riddler,Edward Nigma,one,1.00×10^+00,1,1,one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+578,Rip Hunter,-,one,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+579,Ripcord,,two,1.40×10^+01,4,1,one point zero,13.0,one point zero,1.80×10^+02,seventy-two point zero
+580,Robin,Richard John Grayson,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-nine point zero
+581,Robin II,Jason Peter Todd,one,7.00×10^+00,23,1,twenty-four point zero,4.0,one point zero,1.83×10^+02,one hundred and one point zero
+582,Robin III,Timothy Jackson Drake,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.65×10^+02,fifty-six point zero
+583,Robin V,Damian Wayne,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.37×10^+02,thirty-eight point zero
+584,Robin VI,Carrie Kelley,two,1.40×10^+01,23,1,twenty-four point zero,4.0,three point zero,0.00×10^+00,zero point zero
+585,Robocop,Alexander James Murphy,one,1.00×10^+00,1,1,thirteen point zero,1.0,one point zero,1.88×10^+02,zero point zero
+586,Rocket Raccoon,Rocket Raccoon,one,9.00×10^+00,9,1,six point zero,13.0,one point zero,1.22×10^+02,twenty-five point zero
+587,Rogue,Anna Marie,two,1.40×10^+01,11,1,one point zero,13.0,one point zero,1.73×10^+02,fifty-four point zero
+588,Ronin,,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.91×10^+02,one hundred and four point zero
+589,Rorschach,Walter Joseph Kovacs,one,7.00×10^+00,23,1,twenty-four point zero,4.0,one point zero,1.68×10^+02,sixty-three point zero
+590,Sabretooth,Victor Creed,one,2.00×10^+00,6,1,forty-two point zero,13.0,two point zero,1.98×10^+02,one hundred and seventy-one point zero
+591,Sage,Tessa,two,7.00×10^+00,4,1,one point zero,13.0,one point zero,1.70×10^+02,sixty-one point zero
+592,Sandman,-,one,9.00×10^+00,9,1,twenty-four point zero,13.0,three point zero,1.85×10^+02,two hundred and three point zero
+593,Sasquatch,Walter Langkowski,one,2.30×10^+01,19,1,one point zero,13.0,one point zero,3.05×10^+02,nine hundred point zero
+594,Saturn Girl,Imra Ardeen-Ranzz,two,7.00×10^+00,6,1,zero,4.0,one point zero,1.70×10^+02,fifty-nine point zero
+595,Sauron,-,one,1.00×10^+00,1,1,thirty-nine point zero,12.0,two point zero,2.79×10^+02,zero point zero
+596,Savage Dragon,Kurr,one,1.00×10^+00,1,1,one point zero,10.0,one point zero,0.00×10^+00,zero point zero
+597,Scarecrow,Jonathan Crane,one,7.00×10^+00,9,1,twenty-four point zero,4.0,two point zero,1.83×10^+02,sixty-three point zero
+598,Scarlet Spider,Benjamin Reilly,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,seventy-four point zero
+599,Scarlet Spider II,Kaine Parker,one,9.00×10^+00,9,1,eleven point zero,13.0,one point zero,1.93×10^+02,one hundred and thirteen point zero
+600,Scarlet Witch,Wanda Maximoff,two,7.00×10^+00,9,1,forty-two point zero,13.0,two point zero,1.70×10^+02,fifty-nine point zero
+601,Scorpia,Elaine Coll,two,1.40×10^+01,23,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+602,Scorpion,MacDonald Gargan,one,9.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,2.11×10^+02,three hundred and ten point zero
+603,Sebastian Shaw,Sebastian Hiram Shaw,one,1.00×10^+00,1,1,forty-two point zero,13.0,two point zero,0.00×10^+00,zero point zero
+604,Sentry,Robert Reynolds,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.88×10^+02,eighty-seven point zero
+606,Shadow King,Amahl Farouk,three,2.30×10^+01,1,1,one point zero,13.0,one point zero,1.85×10^+02,one hundred and forty-nine point zero
+607,Shadow Lass,-,two,4.00×10^+00,4,7,fifty-three point zero,4.0,one point zero,1.73×10^+02,fifty-four point zero
+608,Shadowcat,Katherine Pryde,two,1.60×10^+01,9,1,forty-two point zero,13.0,one point zero,1.68×10^+02,fifty point zero
+609,Shang-Chi,Shang-Chi,one,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,seventy-nine point zero
+610,Shatterstar,Gaveedra Seven,one,9.00×10^+00,23,1,one point zero,13.0,one point zero,1.91×10^+02,eighty-eight point zero
+611,Shazam,William Joseph Batson,one,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.93×10^+02,one hundred and one point zero
+612,She-Hulk,Jennifer Walters,two,1.40×10^+01,14,1,twenty-four point zero,13.0,one point zero,2.01×10^+02,three hundred and fifteen point zero
+613,She-Ra,-,two,1.00×10^+00,1,1,twenty-four point zero,,one point zero,0.00×10^+00,zero point zero
+614,She-Thing,Sharon Ventura,two,7.00×10^+00,1,1,twenty-eight point zero,13.0,one point zero,1.83×10^+02,one hundred and fifty-three point zero
+615,Shocker,Herman Schultz,one,9.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,1.75×10^+02,seventy-nine point zero
+616,Shriek,Frances Louise Barrison,two,3.40×10^+01,4,1,one point zero,13.0,one point zero,1.73×10^+02,fifty-two point zero
+617,Shrinking Violet,,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+618,Sif,Sif,two,7.00×10^+00,4,1,seven point zero,13.0,one point zero,1.88×10^+02,one hundred and ninety-one point zero
+619,Silk,-,two,9.00×10^+00,4,1,twenty-four point zero,13.0,one point zero,0.00×10^+00,zero point zero
+620,Silk Spectre,,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,,zero
+621,Silk Spectre II,Laurie Juspeczyk,two,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+622,Silver Surfer,Norrin Radd,one,3.10×10^+01,1,28,two point zero,13.0,one point zero,1.93×10^+02,one hundred and one point zero
+623,Silverclaw,Maria de Guadalupe Santiago,two,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.57×10^+02,fifty point zero
+624,Simon Baz,,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,,zero
+625,Sinestro,Thaal Sinestro,one,4.00×10^+00,4,23,thirty-six point zero,4.0,three point zero,2.01×10^+02,ninety-two point zero
+626,Siren,Hila,two,7.00×10^+00,22,1,eight point zero,4.0,two point zero,1.75×10^+02,seventy-two point zero
+627,Siren II,,two,4.00×10^+00,1,1,one point zero,4.0,two point zero,,zero
+628,Siryn,Theresa Rourke Cassidy,two,7.00×10^+00,29,1,one point zero,13.0,two point zero,1.68×10^+02,fifty-two point zero
+629,Skaar,-,one,1.40×10^+01,4,1,one point zero,13.0,one point zero,1.98×10^+02,one hundred and eighty point zero
+630,Snake-Eyes,,one,1.00×10^+00,1,1,six point zero,13.0,two point zero,,zero
+631,Snowbird,Narya,two,3.10×10^+01,6,1,one point zero,13.0,one point zero,1.78×10^+02,forty-nine point zero
+632,Sobek,Yurrd the Unknown,one,3.10×10^+01,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+633,Solomon Grundy,Cyrus Gold,one,4.00×10^+00,31,1,sixty-one point zero,4.0,two point zero,2.79×10^+02,four hundred and thirty-seven point zero
+634,Songbird,Melissa Joan Gold,two,1.40×10^+01,27,1,one point zero,13.0,one point zero,1.65×10^+02,sixty-five point zero
+635,Space Ghost,Thaddeus Bach,one,1.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,1.88×10^+02,one hundred and thirteen point zero
+636,Spawn,Al Simmons,one,9.00×10^+00,4,1,seventeen point zero,10.0,one point zero,2.11×10^+02,four hundred and five point zero
+637,Spectre,-,one,3.10×10^+01,1,31,twenty-one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+638,Speedball,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+640,Speedy,Thea Dearden Queen,two,1.40×10^+01,9,1,twenty-four point zero,4.0,one point zero,0.00×10^+00,zero point zero
+641,Spider-Carnage,Benjamin Reilly,one,1.00×10^+00,1,1,fifty-two point zero,13.0,two point zero,0.00×10^+00,zero point zero
+642,Spider-Girl,May 'Mayday' Parker,two,7.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.70×10^+02,fifty-four point zero
+643,Spider-Gwen,Gwendolyne Stacy,two,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.65×10^+02,fifty-six point zero
+644,Spider-Man,Peter Benjamin Parker,one,1.60×10^+01,9,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,seventy-four point zero
+646,Spider-Woman,Jessica Drew,two,1.40×10^+01,4,1,twenty-four point zero,13.0,one point zero,1.78×10^+02,fifty-nine point zero
+647,Spider-Woman II,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+648,Spider-Woman III,Martha Franklin,two,9.00×10^+00,9,1,one point zero,13.0,one point zero,1.73×10^+02,fifty-five point zero
+649,Spider-Woman IV,,two,2.30×10^+01,31,1,one point zero,13.0,two point zero,1.78×10^+02,fifty-eight point zero
+650,Spock,-,one,9.00×10^+00,4,1,thirty-one point zero,20.0,one point zero,1.85×10^+02,eighty-one point zero
+651,Spyke,,one,9.00×10^+00,6,1,forty-two point zero,13.0,one point zero,1.83×10^+02,eighty-three point zero
+652,Stacy X,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+653,Star-Lord,Peter Jason Quill,one,7.00×10^+00,6,1,thirty point zero,13.0,one point zero,1.88×10^+02,seventy-nine point zero
+654,Stardust,-,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+655,Starfire,Koriand'r,two,1.40×10^+01,3,19,fifty-four point zero,4.0,one point zero,1.93×10^+02,seventy-one point zero
+656,Stargirl,Courtney Whitmore,two,7.00×10^+00,6,1,twenty-four point zero,4.0,one point zero,1.65×10^+02,sixty-two point zero
+657,Static,Virgil Ovid Hawkins,one,9.00×10^+00,4,1,forty-two point zero,4.0,one point zero,1.70×10^+02,sixty-three point zero
+658,Steel,John Henry Irons,one,9.00×10^+00,1,1,twenty-four point zero,4.0,one point zero,2.01×10^+02,one hundred and thirty-one point zero
+659,Stephanie Powell,Stephanie Powell,two,1.00×10^+00,6,1,one point zero,2.0,one point zero,0.00×10^+00,zero point zero
+660,Steppenwolf,-,one,2.30×10^+01,4,31,forty-four point zero,4.0,two point zero,1.83×10^+02,ninety-one point zero
+661,Storm,Ororo Munroe,two,7.00×10^+00,31,1,forty-two point zero,13.0,one point zero,1.80×10^+02,fifty-seven point zero
+662,Stormtrooper,-,one,1.00×10^+00,1,1,twenty-four point zero,5.0,two point zero,1.83×10^+02,zero point zero
+663,Sunspot,Roberto DaCosta,one,9.00×10^+00,4,1,forty-two point zero,13.0,one point zero,1.73×10^+02,seventy-seven point zero
+664,Superboy,Kon-El / Conner Kent,one,7.00×10^+00,4,1,one point zero,4.0,one point zero,1.70×10^+02,sixty-eight point zero
+665,Superboy-Prime,Kal-El,one,7.00×10^+00,5,1,thirty-seven point zero,4.0,two point zero,1.80×10^+02,seventy-seven point zero
+666,Supergirl,Kara Zor-El,two,7.00×10^+00,6,1,thirty-seven point zero,4.0,one point zero,1.65×10^+02,fifty-four point zero
+667,Superman,Clark Joseph Kent (Kal-El),one,7.00×10^+00,4,1,thirty-seven point zero,4.0,one point zero,1.91×10^+02,one hundred and one point zero
+668,Surtur,-,one,3.30×10^+01,23,1,twenty-one point zero,13.0,two point zero,3.05×10^+04,zero point zero
+669,Swamp Thing,Alec Holland,one,2.30×10^+01,1,14,twenty-one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+670,Swarm,Fritz von Meyer,one,3.30×10^+01,1,33,forty-two point zero,13.0,two point zero,1.96×10^+02,forty-seven point zero
+671,Sylar,Gabriel Gray,one,1.00×10^+00,1,1,one point zero,15.0,two point zero,0.00×10^+00,zero point zero
+672,Synch,Everett Thomas,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.80×10^+02,seventy-four point zero
+673,T-1000,Cyberdyne Systems Series 1000 Terminator,one,1.00×10^+00,1,28,five point zero,3.0,two point zero,1.83×10^+02,one hundred and forty-six point zero
+674,T-800,Cyberdyne Systems Series 800 Terminator Model 101,one,2.30×10^+01,1,1,thirteen point zero,3.0,two point zero,0.00×10^+00,one hundred and seventy-six point zero
+675,T-850,Cyberdyne Systems Series 850 Terminator,one,2.30×10^+01,1,1,thirteen point zero,3.0,two point zero,0.00×10^+00,one hundred and ninety-eight point zero
+676,T-X,Cyberdyne Systems Series X Terminator,two,1.00×10^+00,1,28,thirteen point zero,3.0,two point zero,0.00×10^+00,one hundred and forty-nine point zero
+677,Taskmaster,-,one,9.00×10^+00,9,1,twenty-four point zero,13.0,two point zero,1.88×10^+02,ninety-nine point zero
+678,Tempest,Angel Salvadore Bohusk,two,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.63×10^+02,fifty-four point zero
+679,Thanos,Thanos,one,2.30×10^+01,1,22,eighteen point zero,13.0,two point zero,2.01×10^+02,four hundred and forty-three point zero
+680,Thanos (Infinity Gauntlet),-,one,2.30×10^+01,1,1,eighteen point zero,13.0,two point zero,2.01×10^+02,four hundred and forty-three point zero
+681,The Cape,,one,1.00×10^+00,1,1,one point zero,1.0,one point zero,,zero
+682,The Comedian,Edward Morgen Blake,one,9.00×10^+00,4,1,twenty-four point zero,4.0,three point zero,1.88×10^+02,one hundred and one point zero
+683,The Presence,-,one,1.00×10^+00,1,1,twenty-one point zero,4.0,three point zero,0.00×10^+00,zero point zero
+684,Thing,Benjamin Jacob Grimm,one,7.00×10^+00,1,1,twenty-eight point zero,13.0,one point zero,1.83×10^+02,two hundred and twenty-five point zero
+685,Thor,Thor Odinson,one,7.00×10^+00,6,1,seven point zero,13.0,one point zero,1.98×10^+02,two hundred and eighty-eight point zero
+686,Thor Girl,Tarene,two,7.00×10^+00,6,1,seven point zero,13.0,one point zero,1.75×10^+02,one hundred and forty-three point zero
+687,Thunderbird,John Proudstar,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.85×10^+02,one hundred and one point zero
+688,Thunderbird II,,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+689,Thunderbird III,,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.75×10^+02,seventy-four point zero
+690,Thunderstrike,Eric Kevin Masterson,one,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.98×10^+02,two hundred and eighty-eight point zero
+691,Thundra,Thundra,two,1.40×10^+01,23,1,one point zero,13.0,one point zero,2.18×10^+02,one hundred and fifty-eight point zero
+692,Tiger Shark,Todd Arliss,one,1.30×10^+01,1,13,twenty-four point zero,13.0,two point zero,1.85×10^+02,two hundred and three point zero
+693,Tigra,Greer Grant Nelson,two,1.40×10^+01,3,1,one point zero,13.0,one point zero,1.78×10^+02,eighty-one point zero
+694,Tinkerer,Phineas Mason,one,9.00×10^+00,31,1,one point zero,13.0,two point zero,1.63×10^+02,fifty-four point zero
+695,Titan,,one,1.00×10^+00,1,1,one point zero,7.0,one point zero,,zero
+696,Toad,Mortimer Toynbee,one,4.00×10^+00,9,14,forty-two point zero,13.0,three point zero,1.75×10^+02,seventy-six point zero
+697,Toxin,,one,7.00×10^+00,9,1,fifty-two point zero,13.0,one point zero,1.91×10^+02,one hundred and seventeen point zero
+698,Tracy Strauss,Tracy Strauss,two,1.00×10^+00,1,1,one point zero,15.0,one point zero,0.00×10^+00,zero point zero
+699,Trickster,,one,7.00×10^+00,6,1,twenty-four point zero,4.0,zero,1.83×10^+02,eighty-one point zero
+700,Trigon,-,one,3.30×10^+01,4,23,twenty-one point zero,4.0,two point zero,0.00×10^+00,zero point zero
+701,Triplicate Girl,Luornu Durgo,two,2.20×10^+01,9,1,one point zero,4.0,one point zero,1.68×10^+02,fifty-nine point zero
+702,Triton,-,one,1.40×10^+01,1,14,thirty-four point zero,13.0,one point zero,1.88×10^+02,eighty-six point zero
+703,Two-Face,Harvey Dent,one,1.00×10^+00,1,1,one point zero,4.0,two point zero,1.83×10^+02,eighty-two point zero
+704,Ultragirl,Tsu-Zana,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.68×10^+02,one hundred and five point zero
+705,Ultron,,one,2.30×10^+01,1,28,five point zero,13.0,two point zero,2.06×10^+02,three hundred and thirty-one point zero
+706,Utgard-Loki,-,one,7.00×10^+00,31,1,twenty point zero,13.0,two point zero,1.52×10^+03,fifty-eight thousand point zero
+707,Vagabond,,two,7.00×10^+00,29,1,one point zero,13.0,one point zero,1.68×10^+02,fifty-four point zero
+708,Valerie Hart,,two,1.60×10^+01,4,1,one point zero,22.0,one point zero,1.75×10^+02,fifty-six point zero
+709,Valkyrie,Brunnhilde,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.91×10^+02,two hundred and fourteen point zero
+710,Vanisher,-,one,1.40×10^+01,1,1,one point zero,13.0,two point zero,1.65×10^+02,seventy-nine point zero
+711,Vegeta,-,one,1.00×10^+00,4,1,forty-nine point zero,17.0,two point zero,1.68×10^+02,seventy-three point zero
+712,Venom,Edward Charles Allan Brock,one,7.00×10^+00,29,1,fifty-two point zero,13.0,two point zero,1.91×10^+02,one hundred and seventeen point zero
+713,Venom II,Angelo Fortunato,one,9.00×10^+00,4,1,one point zero,13.0,two point zero,1.75×10^+02,fifty point zero
+714,Venom III,MacDonald Gargan,one,9.00×10^+00,9,1,fifty-two point zero,13.0,two point zero,2.29×10^+02,three hundred and thirty-four point zero
+715,Venompool,-,one,1.00×10^+00,1,1,fifty-two point zero,13.0,zero,2.26×10^+02,zero point zero
+716,Vertigo II,,two,7.00×10^+00,28,1,one point zero,13.0,one point zero,1.68×10^+02,fifty-two point zero
+717,Vibe,Francisco Paco Ramon,one,9.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.78×10^+02,seventy-one point zero
+719,Vindicator,Heather McNeil Hudson,two,1.40×10^+01,23,1,twenty-four point zero,13.0,one point zero,1.65×10^+02,fifty-four point zero
+720,Violator,-,one,1.00×10^+00,1,1,one point zero,10.0,two point zero,0.00×10^+00,zero point zero
+721,Violet Parr,Violet Parr,two,3.00×10^+01,4,1,twenty-four point zero,3.0,one point zero,1.37×10^+02,forty-one point zero
+722,Vision,,one,1.20×10^+01,1,23,five point zero,13.0,one point zero,1.91×10^+02,one hundred and thirty-five point zero
+723,Vision II,,three,2.30×10^+01,1,1,one point zero,13.0,one point zero,1.91×10^+02,one hundred and thirty-five point zero
+724,Vixen,Mari Jiwe McCabe,two,2.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.75×10^+02,sixty-three point zero
+725,Vulcan,Gabriel Summers,one,4.00×10^+00,4,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+726,Vulture,Adrian Toomes,one,9.00×10^+00,1,1,twenty-four point zero,13.0,two point zero,1.80×10^+02,seventy-nine point zero
+727,Walrus,Hubert Carpent,one,7.00×10^+00,4,1,twenty-four point zero,13.0,two point zero,1.83×10^+02,one hundred and sixty-two point zero
+728,War Machine,James Rupert Rhodes,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.85×10^+02,ninety-five point zero
+729,Warbird,,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.80×10^+02,fifty-four point zero
+730,Warlock,Adam Warlock,one,2.30×10^+01,6,1,one point zero,13.0,one point zero,1.88×10^+02,one hundred and eight point zero
+731,Warp,Emil LaSalle,one,9.00×10^+00,4,1,one point zero,4.0,two point zero,1.73×10^+02,sixty-seven point zero
+732,Warpath,James Proudstar,one,9.00×10^+00,4,1,forty-two point zero,13.0,one point zero,2.18×10^+02,one hundred and fifty-eight point zero
+733,Wasp,Janet Van Dyne,two,7.00×10^+00,3,1,twenty-four point zero,13.0,one point zero,1.63×10^+02,fifty point zero
+734,Watcher,Uatu,one,1.00×10^+00,1,1,one point zero,13.0,one point zero,0.00×10^+00,zero point zero
+735,Weapon XI,Weapon XI,one,1.00×10^+00,1,1,one point zero,13.0,two point zero,0.00×10^+00,zero point zero
+736,White Canary,-,two,9.00×10^+00,4,1,twenty-four point zero,4.0,two point zero,0.00×10^+00,zero point zero
+737,White Queen,Emma Grace Frost,two,7.00×10^+00,6,1,one point zero,13.0,one point zero,1.78×10^+02,sixty-five point zero
+738,Wildfire,Drake Burroughs,one,1.00×10^+00,1,1,one point zero,4.0,one point zero,0.00×10^+00,zero point zero
+739,Winter Soldier,,one,9.00×10^+00,9,1,twenty-four point zero,13.0,one point zero,1.75×10^+02,one hundred and seventeen point zero
+740,Wiz Kid,,three,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.40×10^+02,thirty-nine point zero
+741,Wolfsbane,Rahne Sinclair,two,1.40×10^+01,3,1,one point zero,13.0,one point zero,3.66×10^+02,four hundred and seventy-three point zero
+742,Wolverine,James Howlett,one,7.00×10^+00,4,1,forty-two point zero,13.0,one point zero,1.60×10^+02,one hundred and thirty-five point zero
+743,Wonder Girl,Cassandra Elizabeth Sandsmark,two,7.00×10^+00,6,1,sixteen point zero,4.0,one point zero,1.65×10^+02,fifty-one point zero
+744,Wonder Man,Simon Williams,one,2.30×10^+01,4,1,one point zero,13.0,one point zero,1.88×10^+02,one hundred and seventy-one point zero
+745,Wonder Woman,Diana of Themyscira,two,7.00×10^+00,4,1,four point zero,4.0,one point zero,1.83×10^+02,seventy-four point zero
+746,Wondra,,two,1.00×10^+00,1,1,one point zero,13.0,one point zero,,zero
+747,Wyatt Wingfoot,Wyatt Wingfoot,one,9.00×10^+00,4,1,one point zero,13.0,one point zero,1.96×10^+02,one hundred and seventeen point zero
+748,X-23,Laura Kinney,two,1.40×10^+01,4,1,forty-three point zero,13.0,one point zero,1.55×10^+02,fifty point zero
+749,X-Man,Nate Grey,one,7.00×10^+00,9,1,one point zero,13.0,one point zero,1.75×10^+02,sixty-one point zero
+750,Yellow Claw,,one,7.00×10^+00,1,1,one point zero,13.0,two point zero,1.88×10^+02,ninety-five point zero
+751,Yellowjacket,,one,7.00×10^+00,6,1,twenty-four point zero,13.0,one point zero,1.83×10^+02,eighty-three point zero
+752,Yellowjacket II,Rita DeMara,two,7.00×10^+00,29,1,twenty-four point zero,13.0,one point zero,1.65×10^+02,fifty-two point zero
+753,Ymir,Ymir,one,3.10×10^+01,1,31,twenty point zero,13.0,one point zero,3.05×10^+04,zero point zero
+754,Yoda,Yoda,one,9.00×10^+00,31,14,fifty-nine point zero,5.0,one point zero,6.60×10^+01,seventeen point zero
+755,Zatanna,,two,7.00×10^+00,4,1,twenty-four point zero,4.0,one point zero,1.70×10^+02,fifty-seven point zero
+756,Zoom,Hunter Zolomon,one,2.30×10^+01,9,1,one point zero,4.0,two point zero,1.85×10^+02,eighty-one point zero

@@ -1,0 +1,1033 @@
+Id,TagName,Count,ExcerptPostId,WikiPostId
+1,bayesian,"one thousand, three hundred and forty-two","twenty thousand, two hundred and fifty-eight point zero","twenty thousand, two hundred and fifty-seven point zero"
+2,prior,one hundred and sixty-eight,"sixty-two thousand, one hundred and fifty-eight point zero","sixty-two thousand, one hundred and fifty-seven point zero"
+3,elicitation,six,zero,zero
+4,normality,one hundred and ninety-one,"sixty-seven thousand, eight hundred and fifteen point zero","sixty-seven thousand, eight hundred and fourteen point zero"
+5,open-source,thirteen,zero,zero
+6,distributions,"one thousand, eight hundred and eighty",eight thousand and forty-six point zero,eight thousand and forty-five point zero
+9,machine-learning,"two thousand, five hundred and sixty-four",nine thousand and sixty-six point zero,nine thousand and sixty-five point zero
+10,dataset,five hundred and fourteen,"twenty thousand, four hundred and ninety point zero","twenty thousand, four hundred and eighty-nine point zero"
+11,sample,two hundred and nineteen,"twenty-eight thousand, two hundred and seventy-six point zero","twenty-eight thousand, two hundred and seventy-five point zero"
+12,population,one hundred and twenty,"sixty-nine thousand, two hundred and eighty-seven point zero","sixty-nine thousand, two hundred and eighty-six point zero"
+15,measurement,ninety-seven,"sixty-six thousand, three hundred and nineteen point zero","sixty-six thousand, three hundred and eighteen point zero"
+16,scales,one hundred and fifty-seven,zero,zero
+17,interpolation,seventy-five,"sixty-four thousand, three hundred and eighty-seven point zero","sixty-four thousand, three hundred and eighty-six point zero"
+18,multivariable,thirty,zero,zero
+21,anova,"one thousand, three hundred and thirty-three","nine thousand, two hundred and fifty-one point zero","nine thousand, two hundred and fifty point zero"
+23,census,twenty-three,"sixty-three thousand, four hundred and fifty point zero","sixty-three thousand, four hundred and forty-nine point zero"
+26,frequentist,seventy-five,"eighty-seven thousand, one hundred and fifty-six point zero","eighty-seven thousand, one hundred and fifty-five point zero"
+27,pdf,three hundred and ten,"forty thousand, five hundred and twenty-six point zero","forty thousand, five hundred and twenty-five point zero"
+28,cdf,one hundred and twenty-seven,"forty thousand, nine hundred and twelve point zero","forty thousand, nine hundred and eleven point zero"
+30,time-series,"two thousand, seven hundred and thirty-seven",three thousand and seventeen point zero,three thousand and sixteen point zero
+33,standard-deviation,four hundred and thirty-seven,"twenty-eight thousand, two hundred and eighteen point zero","twenty-eight thousand, two hundred and seventeen point zero"
+37,algorithms,two hundred and ninety-two,"twenty-one thousand, eight hundred and sixty-three point zero","twenty-one thousand, eight hundred and sixty-two point zero"
+38,hypothesis-testing,two thousand,three thousand and nineteen point zero,three thousand and eighteen point zero
+39,p-value,four hundred and eighty-seven,"twenty-eight thousand, three hundred and thirty-six point zero","twenty-eight thousand, three hundred and thirty-five point zero"
+41,r,"seven thousand, two hundred and forty-four","two thousand, three hundred and thirty-one point zero","two thousand, two hundred and fifty-four point zero"
+44,poisson,four hundred and ninety,"twenty-eight thousand, two hundred and twelve point zero","twenty-eight thousand, two hundred and eleven point zero"
+46,overdispersion,forty-one,"sixty-seven thousand, six hundred and ninety-six point zero","sixty-seven thousand, six hundred and ninety-five point zero"
+47,correlation,"one thousand, five hundred and eighty-five","eight thousand, five hundred and fifty-six point zero","eight thousand, five hundred and fifty-five point zero"
+48,teaching,seventy-five,zero,zero
+50,logit,one hundred and sixty-nine,"twenty-eight thousand, one hundred and ninety-four point zero","twenty-eight thousand, one hundred and ninety-three point zero"
+52,transportation,three,zero,zero
+54,data-visualization,nine hundred and eighty-two,"twenty thousand, four hundred and eighty-four point zero","twenty thousand, four hundred and eighty-three point zero"
+55,clustering,"one thousand, one hundred and eleven",three thousand and fifteen point zero,three thousand and fourteen point zero
+58,pattern-recognition,one hundred and forty-three,"sixty-eight thousand, seven hundred and seventy-two point zero","sixty-eight thousand, seven hundred and seventy-one point zero"
+59,random-variable,three hundred and sixteen,"thirty-three thousand, four hundred and eighty point zero","thirty-three thousand, four hundred and seventy-nine point zero"
+60,error,two hundred and thirty-six,"sixty-three thousand, five hundred and fifty-five point zero","sixty-three thousand, five hundred and fifty-four point zero"
+62,neural-networks,five hundred and thirty-five,"fifty thousand, seven hundred and sixty point zero","fifty thousand, seven hundred and fifty-nine point zero"
+67,statistical-bias,seven,zero,zero
+72,nonparametric,five hundred and fifty-nine,"twenty thousand, four hundred and ninety-two point zero","twenty thousand, four hundred and ninety-one point zero"
+74,forecasting,six hundred and eight,"three thousand, one hundred and ninety point zero","three thousand, one hundred and eighty-nine point zero"
+75,garch,one hundred and seventeen,"sixty-two thousand, three hundred and ninety-eight point zero","sixty-two thousand, three hundred and ninety-seven point zero"
+76,volatility-forecasting,twenty-one,zero,zero
+77,ordinal,three hundred and four,"thirty-eight thousand, three hundred and thirty-five point zero","thirty-eight thousand, three hundred and thirty-four point zero"
+78,summary-statistics,one hundred and ninety-seven,"twenty-six thousand, nine hundred and thirty-six point zero","twenty-six thousand, nine hundred and thirty-five point zero"
+79,signal-processing,ninety-eight,"thirty-eight thousand, three hundred and sixty-nine point zero","thirty-eight thousand, three hundred and sixty-eight point zero"
+82,blog,three,zero,zero
+85,multiple-comparisons,four hundred and fifty-seven,"nine thousand, two hundred and eighty-six point zero","nine thousand, two hundred and eighty-five point zero"
+86,power,one hundred and sixty-five,"twenty-eight thousand, nine hundred and seventy-nine point zero","twenty-eight thousand, nine hundred and seventy-eight point zero"
+87,methodology,eighty-three,"ninety thousand, six hundred and seventy-three point zero","ninety thousand, six hundred and seventy-two point zero"
+88,theory,seventy-one,zero,zero
+89,definition,fifty-five,zero,zero
+93,k-nearest-neighbour,one hundred and five,"sixty-eight thousand, eight hundred and fifty-eight point zero","sixty-eight thousand, eight hundred and fifty-seven point zero"
+94,classification,"one thousand, three hundred and thirty-eight","twenty thousand, two hundred and sixty-two point zero","twenty thousand, two hundred and sixty-one point zero"
+102,library,fourteen,zero,zero
+109,pca,seven hundred and seventy-four,"eight thousand, five hundred and seventy-nine point zero","eight thousand, five hundred and seventy-eight point zero"
+110,scores,fifty-three,zero,zero
+111,regression,"five thousand, four hundred and thirteen","eight thousand, one hundred and seventy-two point zero","eight thousand, one hundred and seventy-one point zero"
+113,mcmc,three hundred and seventeen,"twenty-eight thousand, three hundred and thirty-two point zero","twenty-eight thousand, three hundred and thirty-one point zero"
+117,polling,seventeen,zero,zero
+118,kde,thirty-seven,"twenty-one thousand, four hundred and ninety-eight point zero","twenty-one thousand, four hundred and ninety-seven point zero"
+119,kernel,two hundred and nineteen,"sixty-five thousand, nine hundred and fifty-five point zero","sixty-five thousand, nine hundred and fifty-four point zero"
+120,count-data,one hundred and seventy-one,"thirty-eight thousand, five hundred and nineteen point zero","thirty-eight thousand, five hundred and eighteen point zero"
+121,epidemiology,one hundred and thirty-five,"twenty-six thousand, six hundred and eighteen point zero","twenty-six thousand, six hundred and seventeen point zero"
+122,outliers,three hundred and seven,"thirty-three thousand, four hundred and eighty-two point zero","thirty-three thousand, four hundred and eighty-one point zero"
+124,seasonality,ninety-eight,"seventy-nine thousand, seven hundred and thirty-one point zero","seventy-nine thousand, seven hundred and thirty point zero"
+125,contingency-tables,one hundred and twenty-six,"sixty-two thousand, one hundred and seventy-three point zero","sixty-two thousand, one hundred and seventy-two point zero"
+126,categorical-data,eight hundred and thirty-eight,"twenty-eight thousand, two hundred and ten point zero","twenty-eight thousand, two hundred and nine point zero"
+127,data-mining,six hundred and sixty-eight,"nineteen thousand, four hundred and twenty-four point zero","nineteen thousand, four hundred and twenty-three point zero"
+128,fitting,one hundred and eighty-nine,zero,zero
+129,t-test,six hundred and eighty-one,"twenty-six thousand, nine hundred and thirty-eight point zero","twenty-six thousand, nine hundred and thirty-seven point zero"
+130,interval,fifty,zero,zero
+131,generalized-linear-model,seven hundred and fifty-six,"eighteen thousand, four hundred and two point zero","eighteen thousand, four hundred and one point zero"
+132,discrete-data,one hundred and fifty-two,"twenty-eight thousand, nine hundred and seventy-seven point zero","twenty-eight thousand, nine hundred and seventy-six point zero"
+133,continuous-data,one hundred and forty-eight,"sixty-three thousand, five hundred and eighty point zero","sixty-three thousand, five hundred and seventy-nine point zero"
+135,statistical-significance,"one thousand, three hundred and sixty-two","twenty thousand, two hundred and sixty point zero","twenty thousand, two hundred and fifty-nine point zero"
+136,protovis,two,"eighty thousand, seven hundred and sixty-nine point zero","eighty thousand, seven hundred and sixty-eight point zero"
+138,minimum,thirty-two,"eighty thousand, four hundred and thirty-one point zero","eighty thousand, four hundred and thirty point zero"
+141,online,sixty,"twenty-two thousand, one hundred point zero",twenty-two thousand and ninety-nine point zero
+143,maximum,forty-one,"eighty thousand, four hundred and seventy-two point zero","eighty thousand, four hundred and seventy-one point zero"
+144,finance,one hundred and twenty-four,"sixty-four thousand, six hundred and forty-six point zero","sixty-four thousand, six hundred and forty-five point zero"
+147,variance,seven hundred and sixty-six,"eighteen thousand, six hundred and two point zero","eighteen thousand, six hundred and one point zero"
+148,boosting,ninety-seven,"sixty-seven thousand, five hundred and eighty-eight point zero","sixty-seven thousand, five hundred and eighty-seven point zero"
+150,csv-file,six,sixty-six thousand and sixty-six point zero,sixty-six thousand and sixty-five point zero
+152,application,thirty-two,zero,zero
+157,random-effects-model,two hundred and seventy-seven,"thirty-five thousand, two hundred and eighty-nine point zero","thirty-five thousand, two hundred and eighty-eight point zero"
+158,sample-size,four hundred and twenty,"fifty thousand, seven hundred and fifty-seven point zero","fifty thousand, seven hundred and fifty-six point zero"
+159,estimation,eight hundred and eighty-five,"twenty thousand, four hundred and eighty-eight point zero","twenty thousand, four hundred and eighty-seven point zero"
+160,least-squares,four hundred and eight,"twenty-eight thousand, two hundred and twenty-six point zero","twenty-eight thousand, two hundred and twenty-five point zero"
+161,maximum-likelihood,five hundred and eighty-six,"twenty-eight thousand, three hundred and twenty-nine point zero","twenty-eight thousand, three hundred and twenty-eight point zero"
+162,spatial,two hundred and twenty-nine,"sixty-four thousand, seven hundred and seventeen point zero","sixty-four thousand, seven hundred and sixteen point zero"
+169,method-of-moments,thirty-six,"sixty-two thousand, six hundred and ninety-eight point zero","sixty-two thousand, six hundred and ninety-seven point zero"
+170,beta-binomial,twenty-nine,"sixty-three thousand, one hundred and eighty-eight point zero","sixty-three thousand, one hundred and eighty-seven point zero"
+171,logarithm,seventy-seven,zero,zero
+173,homogeneity,seventeen,zero,zero
+176,binomial,four hundred and eighty-nine,"eight thousand, nine hundred and forty-four point zero","eight thousand, nine hundred and forty-three point zero"
+177,disease,seven,zero,zero
+179,entropy,one hundred and thirty-five,"sixty-eight thousand, eight hundred and twenty-one point zero","sixty-eight thousand, eight hundred and twenty point zero"
+182,unbalanced-classes,one hundred and four,"eighty-seven thousand, two hundred and fifty-nine point zero","eighty-seven thousand, two hundred and fifty-eight point zero"
+183,median,one hundred and twenty-two,"thirty-two thousand, seven hundred and fifty-nine point zero","thirty-two thousand, seven hundred and fifty-eight point zero"
+186,code,thirty-seven,zero,zero
+188,probability,two thousand and eighty-one,"twenty thousand, two hundred and fifty-six point zero","twenty thousand, two hundred and fifty-five point zero"
+194,proof,one hundred and six,zero,zero
+196,information-retrieval,sixty,zero,zero
+197,monitoring,three,zero,zero
+198,best-practices,fifty-three,zero,zero
+200,mean,four hundred and thirty-nine,"thirty-one thousand, seven hundred and seventy-nine point zero","thirty-one thousand, seven hundred and seventy-eight point zero"
+201,uncertainty,seventy-two,"sixty-eight thousand, five hundred and seventy-six point zero","sixty-eight thousand, five hundred and seventy-five point zero"
+203,science,eight,"sixty-six thousand, three hundred and eighty-two point zero","sixty-six thousand, three hundred and eighty-one point zero"
+204,humor,four,zero,zero
+206,bootstrap,four hundred and forty-eight,"twenty-eight thousand, two hundred and twenty point zero","twenty-eight thousand, two hundred and nineteen point zero"
+207,robust,one hundred and sixty,"seventy-nine thousand, seven hundred and twenty-one point zero","seventy-nine thousand, seven hundred and twenty point zero"
+210,text-mining,two hundred and fifty-two,"twenty-eight thousand, three hundred and thirty-four point zero","twenty-eight thousand, three hundred and thirty-three point zero"
+211,mathematics,forty-seven,zero,zero
+213,mathematical-statistics,nine hundred and eleven,"thirty-three thousand, two hundred and fifty-one point zero","thirty-three thousand, two hundred and fifty point zero"
+215,aic,two hundred and five,"twenty-one thousand, eight hundred and fifty-nine point zero","twenty-one thousand, eight hundred and fifty-eight point zero"
+216,sas,three hundred and thirty-one,"nineteen thousand, eight hundred and sixteen point zero","nineteen thousand, eight hundred and fifteen point zero"
+217,pc-sas,three,zero,zero
+218,feature-selection,four hundred and fifty-two,"thirty-three thousand, four hundred and eighty-six point zero","thirty-three thousand, four hundred and eighty-five point zero"
+219,cross-validation,six hundred and fourteen,"twenty-eight thousand, three hundred and twenty-five point zero","twenty-eight thousand, three hundred and twenty-four point zero"
+220,equivalence,forty-one,"fifty thousand, two hundred and ninety-two point zero","fifty thousand, two hundred and ninety-one point zero"
+221,data-transformation,five hundred and sixty-eight,"fourteen thousand, two hundred and eighty-eight point zero","fourteen thousand, two hundred and eighty-seven point zero"
+222,optimal-scaling,seventeen,zero,zero
+223,loss-functions,sixty-one,"one hundred and twelve thousand, five hundred and eighteen point zero","one hundred and twelve thousand, five hundred and seventeen point zero"
+225,model-comparison,eighty-nine,"seventy thousand, nine hundred and eight point zero","seventy thousand, nine hundred and seven point zero"
+229,sem,one hundred and eighty-five,"sixteen thousand, two hundred and ninety-seven point zero","sixteen thousand, two hundred and ninety-six point zero"
+231,econometrics,four hundred and sixty-three,"seven thousand, three hundred and eighty-one point zero","seven thousand, three hundred and eighty point zero"
+233,post-hoc,one hundred and fifty,"thirty-eight thousand, eight hundred and seventy-eight point zero","thirty-eight thousand, eight hundred and seventy-seven point zero"
+234,sphericity,nineteen,"seventy-six thousand, six hundred and thirty-two point zero","seventy-six thousand, six hundred and thirty-one point zero"
+235,within-subjects,sixteen,zero,zero
+236,bic,sixty-two,"forty thousand, eight hundred and forty-three point zero","forty thousand, eight hundred and forty-two point zero"
+237,model-selection,five hundred and four,three thousand and thirteen point zero,three thousand and twelve point zero
+240,e-m,five,"eighteen thousand, five hundred and sixty-one point zero","eighteen thousand, five hundred and sixty point zero"
+241,intuition,seventy-one,zero,zero
+243,svm,six hundred and sixty-seven,"ten thousand, seven hundred and sixty-five point zero","ten thousand, seven hundred and sixty-four point zero"
+246,spss,eight hundred and thirty-six,"six thousand, one hundred and thirty-seven point zero","six thousand, one hundred and thirty-six point zero"
+249,randomness,fifty-nine,zero,zero
+250,software,one hundred and twenty-eight,"sixty-three thousand, four hundred and seventy-four point zero","sixty-three thousand, four hundred and seventy-three point zero"
+251,image-processing,ninety-eight,forty-three thousand and sixty-eight point zero,forty-three thousand and sixty-seven point zero
+255,random-forest,three hundred and eighty-eight,"sixty-three thousand, three hundred and sixty-three point zero","sixty-three thousand, three hundred and sixty-two point zero"
+256,factor-analysis,three hundred and sixty-nine,"thirty-one thousand, nine hundred and eighty-three point zero","thirty-one thousand, nine hundred and eighty-two point zero"
+257,binary-data,one hundred and eighty-four,"thirty-two thousand, eight hundred and four point zero","thirty-two thousand, eight hundred and three point zero"
+260,censoring,seventy-eight,"sixty-six thousand, three hundred and twenty-three point zero","sixty-six thousand, three hundred and twenty-two point zero"
+262,search-theory,eight,zero,zero
+263,mixed-model,eight hundred and seventy-two,"two thousand, four hundred and seventeen point zero","two thousand, four hundred and sixteen point zero"
+270,real-time,sixteen,zero,zero
+272,uniform,one hundred and thirty-one,"twenty-eight thousand, two hundred and seventy-three point zero","twenty-eight thousand, two hundred and seventy-two point zero"
+274,reliability,one hundred and seventy-seven,sixty-five thousand and thirty-three point zero,sixty-five thousand and thirty-two point zero
+275,confidence-interval,nine hundred and thirty-nine,"eighteen thousand, five hundred and seventy-three point zero","eighteen thousand, five hundred and seventy-two point zero"
+276,credible-interval,twenty-six,zero,zero
+278,mutual-information,eighty-one,zero,zero
+280,degrees-of-freedom,one hundred and three,"sixty-five thousand, one hundred and fifty-one point zero","sixty-five thousand, one hundred and fifty point zero"
+281,multidimensional-scaling,seventy-six,"thirty-eight thousand, eight hundred and twenty-three point zero","thirty-eight thousand, eight hundred and twenty-two point zero"
+283,chi-squared,six hundred and two,"twenty thousand, four hundred and ninety-four point zero","twenty thousand, four hundred and ninety-three point zero"
+284,multicollinearity,two hundred and ten,"sixty-one thousand, eight hundred and thirty-three point zero","sixty-one thousand, eight hundred and thirty-two point zero"
+288,predictive-models,five hundred and ninety,"twenty-eight thousand, two hundred and sixteen point zero","twenty-eight thousand, two hundred and fifteen point zero"
+289,pareto-distribution,forty-one,"seventy-nine thousand, four hundred and forty point zero","seventy-nine thousand, four hundred and thirty-nine point zero"
+290,data-imputation,one hundred and twenty-seven,"twenty-eight thousand, two hundred and seventy point zero","twenty-eight thousand, two hundred and sixty-nine point zero"
+291,control-chart,twenty-three,zero,zero
+294,roc,one hundred and seventy-five,"forty-one thousand, three hundred and nine point zero","forty-one thousand, three hundred and eight point zero"
+295,efficiency,twenty,"twenty thousand, five hundred and forty-one point zero","twenty thousand, five hundred and forty point zero"
+296,likelihood-function,eighty-one,"sixty-five thousand, one hundred and forty-nine point zero","sixty-five thousand, one hundred and forty-eight point zero"
+297,data-generating-process,nine,zero,zero
+299,permutation,one hundred and twenty-five,"sixty-one thousand, three hundred and eighty-three point zero","sixty-one thousand, three hundred and eighty-two point zero"
+300,combination,forty-nine,zero,zero
+303,bioinformatics,seventy-three,sixty-two thousand and seventy-eight point zero,sixty-two thousand and seventy-seven point zero
+304,careers,twenty-two,"one hundred and thirteen thousand, four hundred and seventy point zero","one hundred and thirteen thousand, four hundred and sixty-nine point zero"
+305,repeated-measures,seven hundred and eighty-six,"twenty-one thousand, eight hundred and fifty-seven point zero","twenty-one thousand, eight hundred and fifty-six point zero"
+306,parametric,eighty-one,zero,zero
+307,stata,four hundred and sixty,four thousand and thirty-seven point zero,four thousand and thirty-six point zero
+308,games,fifty-nine,"sixty-one thousand, three hundred and eighty-eight point zero","sixty-one thousand, three hundred and eighty-seven point zero"
+309,directional-statistics,twenty-one,"seventy-three thousand, four hundred and eighty-two point zero","seventy-three thousand, four hundred and eighty-one point zero"
+310,moments,one hundred and two,"fifty-one thousand, six hundred and thirty-one point zero","fifty-one thousand, six hundred and thirty point zero"
+312,variability,twenty-five,zero,zero
+313,link-function,thirty-two,"thirty-seven thousand, six hundred and three point zero","thirty-seven thousand, six hundred and two point zero"
+319,stochastic-processes,two hundred and forty-six,"sixty-five thousand, two hundred and ninety-four point zero","sixty-five thousand, two hundred and ninety-three point zero"
+320,wavelet,thirty-two,zero,zero
+321,modeling,six hundred and twenty-four,"twenty thousand, two hundred and sixty-four point zero","twenty thousand, two hundred and sixty-three point zero"
+322,books,one hundred and seventy-four,thirteen thousand and thirty point zero,thirteen thousand and twenty-nine point zero
+323,lasso,two hundred and twenty-five,"twenty-eight thousand, nine hundred point zero","twenty-eight thousand, eight hundred and ninety-nine point zero"
+325,ridge-regression,one hundred and thirteen,"seventy-nine thousand, four hundred and seventy-three point zero","seventy-nine thousand, four hundred and seventy-two point zero"
+328,odds-ratio,one hundred and one,"twenty-eight thousand, three hundred and five point zero","twenty-eight thousand, three hundred and four point zero"
+329,validation,one hundred and thirty-six,"sixty-four thousand, eight hundred and twenty-four point zero","sixty-four thousand, eight hundred and twenty-three point zero"
+332,funnel-plot,twelve,zero,zero
+333,java,fifty-eight,"sixty-four thousand, three hundred and ninety-one point zero","sixty-four thousand, three hundred and ninety point zero"
+334,relative-risk,thirty-two,"forty-six thousand, seven hundred and twenty-five point zero","forty-six thousand, seven hundred and twenty-four point zero"
+336,order-statistics,seventy-nine,"fifty-nine thousand, three hundred and seventy-three point zero","fifty-nine thousand, three hundred and seventy-two point zero"
+337,conditional-probability,three hundred and eighty-five,"sixty-three thousand, four hundred and fifty-nine point zero","sixty-three thousand, four hundred and fifty-eight point zero"
+338,predictor,ninety-three,"thirty-two thousand, five hundred and fourteen point zero","thirty-two thousand, five hundred and thirteen point zero"
+340,python,three hundred and eighty-six,"eight thousand, five hundred and seventy-seven point zero","eight thousand, five hundred and seventy-six point zero"
+341,compression,thirteen,zero,zero
+342,kullback-leibler,seventy-two,zero,zero
+345,type-i-errors,forty-eight,"sixty-five thousand, five hundred and sixty point zero","sixty-five thousand, five hundred and fifty-nine point zero"
+346,type-ii-errors,eighteen,"sixty-five thousand, five hundred and seventy-one point zero","sixty-five thousand, five hundred and seventy point zero"
+347,terminology,two hundred and twenty-four,"sixty-five thousand, six hundred and twenty-two point zero","sixty-five thousand, six hundred and twenty-one point zero"
+348,smoothing,one hundred and ten,zero,zero
+349,splines,eighty-one,"sixty-five thousand, one hundred and fifty-five point zero","sixty-five thousand, one hundred and fifty-four point zero"
+351,z-statistic,twenty-three,zero,zero
+353,small-sample,one hundred and forty-nine,forty-eight thousand and three point zero,forty-eight thousand and two point zero
+354,intraclass-correlation,seventy-five,"sixty-seven thousand, eight hundred and twenty-two point zero","sixty-seven thousand, eight hundred and twenty-one point zero"
+355,aggregation,fifty-six,"twenty-eight thousand, two hundred and eighty point zero","twenty-eight thousand, two hundred and seventy-nine point zero"
+356,interpretation,four hundred and forty-one,"twenty-eight thousand, four hundred and fifty-three point zero","twenty-eight thousand, four hundred and fifty-two point zero"
+357,effect-size,one hundred and seventy-seven,"sixty-five thousand, one hundred and thirty-nine point zero","sixty-five thousand, one hundred and thirty-eight point zero"
+358,dynamic-regression,twenty-six,"nine thousand, eight hundred and sixty-one point zero","nine thousand, eight hundred and sixty point zero"
+359,standard-error,three hundred and fifty,"twenty-eight thousand, six hundred and sixty-seven point zero","twenty-eight thousand, six hundred and sixty-six point zero"
+361,negative-binomial,one hundred and fifty-seven,"twenty-eight thousand, two hundred and sixty-six point zero","twenty-eight thousand, two hundred and sixty-five point zero"
+362,computational-statistics,one hundred and seventy-five,sixty-nine thousand and sixty point zero,sixty-nine thousand and fifty-nine point zero
+363,computing,twenty-eight,zero,zero
+364,engineering-statistics,three,zero,zero
+368,latex,eleven,"eighty thousand, six hundred and ninety point zero","eighty thousand, six hundred and eighty-nine point zero"
+369,plyr,two,"eighty thousand, six hundred and seventy-nine point zero","eighty thousand, six hundred and seventy-eight point zero"
+373,networks,seventy,zero,zero
+377,variance-covariance,one hundred and twenty,"sixty-three thousand, four hundred and ten point zero","sixty-three thousand, four hundred and nine point zero"
+378,matlab,five hundred and eighty-one,"seventeen thousand, seven hundred and sixty-five point zero","seventeen thousand, seven hundred and sixty-four point zero"
+379,experiment-design,four hundred and twelve,"fifty thousand, seven hundred and eleven point zero","fifty thousand, seven hundred and ten point zero"
+380,genetic-algorithms,fifty-three,zero,zero
+383,survival,five hundred and twenty,"thirty-three thousand, two hundred and fifty-three point zero","thirty-three thousand, two hundred and fifty-two point zero"
+384,hazard,sixty-seven,"forty-seven thousand, three hundred and thirty-five point zero","forty-seven thousand, three hundred and thirty-four point zero"
+386,power-analysis,two hundred and eleven,"twenty-eight thousand, nine hundred and twenty-seven point zero","twenty-eight thousand, nine hundred and twenty-six point zero"
+387,gui,three,"sixty-five thousand, eight hundred and twenty-three point zero","sixty-five thousand, eight hundred and twenty-two point zero"
+388,learning,fifty-eight,zero,zero
+389,point-process,forty-two,zero,zero
+390,cross-correlation,eighty,zero,zero
+391,cohens-d,thirty-two,"forty thousand, nine hundred and fifteen point zero","forty thousand, nine hundred and fourteen point zero"
+393,conferences,five,zero,zero
+394,scale-invariance,thirteen,zero,zero
+396,partitioning,forty-six,zero,zero
+397,asymptotics,ninety-two,"sixty-nine thousand, three hundred and one point zero","sixty-nine thousand, three hundred point zero"
+398,psychometrics,one hundred and fifty,"two thousand, six hundred and one point zero","two thousand, six hundred point zero"
+399,psychology,forty-two,"sixty-five thousand, seven hundred and forty-two point zero","sixty-five thousand, seven hundred and forty-one point zero"
+401,proportion,two hundred and forty-five,"sixty-three thousand, four hundred and four point zero","sixty-three thousand, four hundred and three point zero"
+402,igraph,ten,"sixteen thousand, three hundred and sixty-seven point zero","sixteen thousand, three hundred and sixty-six point zero"
+403,normalization,two hundred and forty-four,"fourteen thousand, two hundred and eighty-two point zero","fourteen thousand, two hundred and eighty-one point zero"
+405,markov-process,two hundred and ten,"twenty-eight thousand, nine hundred and two point zero","twenty-eight thousand, nine hundred and one point zero"
+406,association-measure,fifty,zero,zero
+407,ordered-variables,thirty,zero,zero
+409,meta-analysis,one hundred and ninety-nine,"sixty-five thousand, one hundred and thirty-seven point zero","sixty-five thousand, one hundred and thirty-six point zero"
+410,reproducible-research,seventeen,zero,zero
+411,sweave,nine,"eighty thousand, six hundred and eighty-eight point zero","eighty thousand, six hundred and eighty-seven point zero"
+412,journals,nine,zero,zero
+414,goodness-of-fit,two hundred and eighty-nine,"sixty-four thousand, three hundred and seventy-seven point zero","sixty-four thousand, three hundred and seventy-six point zero"
+416,truncation,thirty-nine,zero,zero
+419,cointegration,one hundred and eight,"sixty-nine thousand, three hundred and eleven point zero","sixty-nine thousand, three hundred and ten point zero"
+420,stationarity,one hundred and thirty-six,"sixty-two thousand, one hundred and sixty-two point zero","sixty-two thousand, one hundred and sixty-one point zero"
+421,exponential,one hundred and forty-two,sixty-eight thousand and sixty-three point zero,sixty-eight thousand and sixty-two point zero
+422,particle-filter,twenty-four,zero,zero
+423,kalman-filter,one hundred and one,"sixty-two thousand, one hundred and sixty-four point zero","sixty-two thousand, one hundred and sixty-three point zero"
+425,multivariate-analysis,six hundred and thirty-six,"twenty-one thousand, eight hundred and eighty-three point zero","twenty-one thousand, eight hundred and eighty-two point zero"
+427,missing-data,three hundred and forty-two,"sixty-four thousand, two hundred and twenty-one point zero","sixty-four thousand, two hundred and twenty point zero"
+428,topologies,four,zero,zero
+429,causal-inference,one hundred and thirty-nine,"sixty-five thousand, one hundred and forty-one point zero","sixty-five thousand, one hundred and forty point zero"
+430,sampling,seven hundred and forty-three,"fourteen thousand, one hundred and twenty-one point zero","fourteen thousand, one hundred and twenty point zero"
+436,expected-value,two hundred and sixty-seven,"twenty-eight thousand, three hundred and three point zero","twenty-eight thousand, three hundred and two point zero"
+437,fraud,twelve,zero,zero
+438,metropolis-hastings,sixty-eight,"sixty-eight thousand, nine hundred and seventy-seven point zero","sixty-eight thousand, nine hundred and seventy-six point zero"
+441,kurtosis,fifty-six,"sixty-six thousand, five hundred and forty-two point zero","sixty-six thousand, five hundred and forty-one point zero"
+442,multinomial,two hundred and forty-eight,"twenty-eight thousand, seven hundred and ninety-four point zero","twenty-eight thousand, seven hundred and ninety-three point zero"
+443,cart,two hundred and fifty-three,"thirty-one thousand, two hundred and eighty-eight point zero","thirty-one thousand, two hundred and eighty-seven point zero"
+446,loess,twenty-seven,sixty-three thousand and eighty-seven point zero,sixty-three thousand and eighty-six point zero
+447,curve-fitting,one hundred and fifty-four,zero,zero
+448,discontinuity,fifteen,"eighty thousand, three hundred and ninety-four point zero","eighty thousand, three hundred and ninety-three point zero"
+449,monte-carlo,two hundred and forty-seven,"fifteen thousand, three hundred and forty-five point zero","fifteen thousand, three hundred and forty-four point zero"
+451,ancova,one hundred and seventy-four,"twenty-one thousand, eight hundred and sixty-seven point zero","twenty-one thousand, eight hundred and sixty-six point zero"
+452,philosophical,thirty-three,zero,zero
+454,central-limit-theorem,one hundred and twenty-three,"sixty-five thousand, one hundred and forty-seven point zero","sixty-five thousand, one hundred and forty-six point zero"
+455,approximation,one hundred and eleven,zero,zero
+459,rule-of-thumb,twenty-one,zero,zero
+460,gpu,four,zero,zero
+461,parallel-computing,fifteen,zero,zero
+462,likelihood-ratio,one hundred and twenty-eight,"sixty-eight thousand, six hundred and fourteen point zero","sixty-eight thousand, six hundred and thirteen point zero"
+463,kolmogorov-smirnov,one hundred and fifty-three,"forty thousand, four hundred and thirty-five point zero","forty thousand, four hundred and thirty-four point zero"
+465,autocorrelation,three hundred and twenty,"sixty-one thousand, eight hundred and eighty-one point zero","sixty-one thousand, eight hundred and eighty point zero"
+467,panel-data,three hundred and thirty-one,"sixty-five thousand, one hundred and thirty-five point zero","sixty-five thousand, one hundred and thirty-four point zero"
+469,multilevel-analysis,three hundred and nineteen,"thirty-three thousand, four hundred and eighty-eight point zero","thirty-three thousand, four hundred and eighty-seven point zero"
+471,rating,forty-five,zero,zero
+473,non-independent,ninety-seven,"ninety-two thousand, three hundred and nineteen point zero","ninety-two thousand, three hundred and eighteen point zero"
+476,precision-recall,eighty-nine,zero,zero
+478,job,six,zero,zero
+480,microarray,thirty-five,zero,zero
+481,survey,three hundred and fifty-seven,"twenty-eight thousand, four hundred and eleven point zero","twenty-eight thousand, four hundred and ten point zero"
+486,clinical-trials,fifty-four,"thirty-five thousand, seven hundred and ninety-three point zero","thirty-five thousand, seven hundred and ninety-two point zero"
+488,latent-class,twenty-seven,zero,zero
+489,independence,two hundred and fifteen,"sixty-two thousand, one hundred and sixty-nine point zero","sixty-two thousand, one hundred and sixty-eight point zero"
+490,basic-concepts,one hundred and fifty-eight,zero,zero
+491,business-intelligence,sixteen,zero,zero
+492,information-theory,one hundred and eleven,"thirty-three thousand, seven hundred and twenty-nine point zero","thirty-three thousand, seven hundred and twenty-eight point zero"
+493,discriminant-analysis,one hundred and eighteen,"thirty-one thousand, nine hundred and eighty-seven point zero","thirty-one thousand, nine hundred and eighty-six point zero"
+494,frailty,eighteen,zero,zero
+495,dimensionality-reduction,one hundred and eighty-six,"forty thousand, four hundred and thirty-three point zero","forty thousand, four hundred and thirty-two point zero"
+497,project-management,twelve,zero,zero
+498,latent-variable,ninety,"sixty-eight thousand, six hundred and twenty-seven point zero","sixty-eight thousand, six hundred and twenty-six point zero"
+499,matrix,two hundred and eight,"sixty-five thousand, five hundred and eighty-eight point zero","sixty-five thousand, five hundred and eighty-seven point zero"
+501,quantiles,one hundred and forty-four,"thirty-eight thousand, three hundred and forty-four point zero","thirty-eight thousand, three hundred and forty-three point zero"
+505,nonlinear-regression,two hundred and sixty-one,"eight thousand, nine hundred and forty-six point zero","eight thousand, nine hundred and forty-five point zero"
+507,inference,three hundred,"forty-one thousand, two hundred and ninety-nine point zero","forty-one thousand, two hundred and ninety-eight point zero"
+508,eda,sixty,"fourteen thousand, one hundred and fifteen point zero","fourteen thousand, one hundred and fourteen point zero"
+509,heteroscedasticity,two hundred and forty-nine,"twenty-eight thousand, two hundred and fifty-nine point zero","twenty-eight thousand, two hundred and fifty-eight point zero"
+510,contrasts,ninety-one,zero,zero
+516,log-linear,thirty-two,"ninety thousand, eight hundred and four point zero","ninety thousand, eight hundred and three point zero"
+517,cross-section,forty,"sixty-eight thousand, seven hundred and fifty point zero","sixty-eight thousand, seven hundred and forty-nine point zero"
+518,dice,forty-one,"sixty-three thousand, two hundred and ninety-nine point zero","sixty-three thousand, two hundred and ninety-eight point zero"
+523,correspondence-analysis,thirty,"ninety-nine thousand, two hundred and ninety-one point zero","ninety-nine thousand, two hundred and ninety point zero"
+525,big-list,thirty-six,"nine thousand, two hundred and ten point zero","nine thousand, two hundred and nine point zero"
+529,normal-distribution,"one thousand, one hundred and sixty-five","twenty thousand, four hundred and eighty-six point zero","twenty thousand, four hundred and eighty-five point zero"
+530,splus,five,"eighty thousand, six hundred and seventy-seven point zero","eighty thousand, six hundred and seventy-six point zero"
+531,instrumental-variables,eighty-one,"sixty-eight thousand, seven hundred and twelve point zero","sixty-eight thousand, seven hundred and eleven point zero"
+532,mode,twenty-eight,sixty-nine thousand and fifty-two point zero,sixty-nine thousand and fifty-one point zero
+533,beta,forty,"forty thousand, eight hundred and thirty-four point zero","forty thousand, eight hundred and thirty-three point zero"
+534,histogram,one hundred and fifty-four,"forty thousand, four hundred and thirty-one point zero","forty thousand, four hundred and thirty point zero"
+537,empirical,forty-four,zero,zero
+538,excel,one hundred and eighty-one,"fifteen thousand, six hundred and fifty-four point zero","fifteen thousand, six hundred and fifty-three point zero"
+539,fractal,eight,zero,zero
+540,propensity-scores,forty-two,"fifteen thousand, three hundred and thirty-two point zero","fifteen thousand, three hundred and thirty-one point zero"
+541,large-data,one hundred and fifty-four,"fifty-five thousand, nine hundred and three point zero","fifty-five thousand, nine hundred and two point zero"
+546,biostatistics,one hundred and fifty-five,"sixty-three thousand, five hundred and sixty-three point zero","sixty-three thousand, five hundred and sixty-two point zero"
+550,genetics,one hundred and five,"sixty-four thousand, six hundred and sixty-five point zero","sixty-four thousand, six hundred and sixty-four point zero"
+551,referee,two,"sixty-five thousand, five hundred and eleven point zero","sixty-five thousand, five hundred and ten point zero"
+553,matplotlib,twelve,"eighty thousand, seven hundred and seventy-six point zero","eighty thousand, seven hundred and seventy-five point zero"
+554,assumptions,two hundred and one,"twenty-eight thousand, two hundred and sixty-one point zero","twenty-eight thousand, two hundred and sixty point zero"
+556,multicore,three,zero,zero
+557,tables,twenty-two,zero,zero
+558,inter-rater,eighty-four,"forty thousand, five hundred and twenty-three point zero","forty thousand, five hundred and twenty-two point zero"
+559,copula,sixty,"sixty-two thousand, six hundred and eighty-eight point zero","sixty-two thousand, six hundred and eighty-seven point zero"
+560,jmp,twenty-four,"sixty-five thousand, three hundred and thirty-one point zero","sixty-five thousand, three hundred and thirty point zero"
+562,dendrogram,twenty-one,"seventy-nine thousand, seven hundred and forty-four point zero","seventy-nine thousand, seven hundred and forty-three point zero"
+563,boxplot,sixty-two,"sixty-two thousand, four hundred and four point zero","sixty-two thousand, four hundred and three point zero"
+564,longitudinal,one hundred and forty-one,"thirty-eight thousand, eight hundred and eighty point zero","thirty-eight thousand, eight hundred and seventy-nine point zero"
+565,unbiased-estimator,one hundred and nineteen,"twenty-eight thousand, two hundred and sixty-eight point zero","twenty-eight thousand, two hundred and sixty-seven point zero"
+567,updating,seven,zero,zero
+569,unsupervised-learning,one hundred and five,"fifty-eight thousand, eight hundred and twenty-three point zero","fifty-eight thousand, eight hundred and twenty-two point zero"
+571,yates-correction,five,zero,zero
+572,barplot,twenty-one,"sixty-three thousand, three hundred and seventy-four point zero","sixty-three thousand, three hundred and seventy-three point zero"
+574,quality-control,thirty,zero,zero
+575,distance-functions,one hundred and fifty-three,"sixty-eight thousand, six hundred and twenty-one point zero","sixty-eight thousand, six hundred and twenty point zero"
+579,javascript,seven,"eighty thousand, seven hundred and seventy-four point zero","eighty thousand, seven hundred and seventy-three point zero"
+580,dataframe,twenty-nine,"sixty-three thousand, three hundred and ten point zero","sixty-three thousand, three hundred and nine point zero"
+585,c++,twenty-one,"sixty-two thousand, eight hundred and eighty-five point zero","sixty-two thousand, eight hundred and eighty-four point zero"
+586,e1071,fourteen,"sixty-five thousand, three hundred and twenty-three point zero","sixty-five thousand, three hundred and twenty-two point zero"
+587,naive-bayes,one hundred and fifty-eight,eighty-six thousand and twenty-eight point zero,eighty-six thousand and twenty-seven point zero
+589,random-generation,one hundred and ninety,"sixty-one thousand, three hundred and eighty-six point zero","sixty-one thousand, three hundred and eighty-five point zero"
+591,arima,three hundred and eighty,"twenty-eight thousand, seven hundred and ninety-two point zero","twenty-eight thousand, seven hundred and ninety-one point zero"
+592,intervention-analysis,thirty-six,"twenty-eight thousand, seven hundred and seventy-four point zero","twenty-eight thousand, seven hundred and seventy-three point zero"
+594,gls,thirty-nine,"sixty-five thousand, three hundred and thirty-seven point zero","sixty-five thousand, three hundred and thirty-six point zero"
+595,em-algorithm,twenty-four,"sixty-two thousand, two hundred and thirty-three point zero","sixty-two thousand, two hundred and thirty-two point zero"
+596,prediction-limit,eight,zero,zero
+597,gibbs,ninety-one,"sixty-two thousand, six hundred and twenty point zero","sixty-two thousand, six hundred and nineteen point zero"
+599,failure,twelve,zero,zero
+601,marginal,seventy-eight,"sixty-eight thousand, eight hundred and twenty-four point zero","sixty-eight thousand, eight hundred and twenty-three point zero"
+602,matrix-decomposition,seventy,zero,zero
+603,svd,one hundred and twenty-one,"forty thousand, four hundred and thirty-eight point zero","forty thousand, four hundred and thirty-seven point zero"
+605,numerics,twenty-two,"ninety-four thousand, two hundred and eighty-seven point zero","ninety-four thousand, two hundred and eighty-six point zero"
+608,sql,fifteen,"eighty thousand, seven hundred and five point zero","eighty thousand, seven hundred and four point zero"
+616,graphical-model,one hundred and thirty-eight,zero,zero
+617,manova,one hundred and nineteen,"nineteen thousand, eight hundred and forty-nine point zero","nineteen thousand, eight hundred and forty-eight point zero"
+619,reinforcement-learning,twenty-six,"ninety thousand, nine hundred and forty-six point zero","ninety thousand, nine hundred and forty-five point zero"
+620,recommender-system,one hundred and six,"sixty-six thousand, five hundred and five point zero","sixty-six thousand, five hundred and four point zero"
+621,optimization,four hundred and twenty-nine,"twenty-eight thousand, five hundred and thirty-five point zero","twenty-eight thousand, five hundred and thirty-four point zero"
+622,stepwise-regression,seventy-four,"sixty-five thousand, one hundred and sixty-seven point zero","sixty-five thousand, one hundred and sixty-six point zero"
+623,lognormal,one hundred and thirty-five,"sixty-two thousand, one hundred and sixty-six point zero","sixty-two thousand, one hundred and sixty-five point zero"
+627,resources,eleven,zero,zero
+628,fixed-effects-model,one hundred and sixty,"thirty-two thousand, seven hundred and eleven point zero","thirty-two thousand, seven hundred and ten point zero"
+629,matrix-inverse,thirty-three,zero,zero
+631,simulation,three hundred and twenty-nine,"thirty thousand, four hundred and thirty-eight point zero","thirty thousand, four hundred and thirty-seven point zero"
+632,bugs,ninety-two,"forty thousand, five hundred and twenty-one point zero","forty thousand, five hundred and twenty point zero"
+633,sign-test,ten,zero,zero
+634,wilcoxon,one hundred and twenty-one,"sixty-three thousand, four hundred and six point zero","sixty-three thousand, four hundred and five point zero"
+636,interaction,five hundred and fourteen,"thirty-three thousand, four hundred and eighty-four point zero","thirty-three thousand, four hundred and eighty-three point zero"
+639,elastic-net,thirty-four,zero,zero
+640,regularization,one hundred and thirty-one,"ninety-nine thousand, five hundred and ninety-eight point zero","ninety-nine thousand, five hundred and ninety-seven point zero"
+641,dlm,twenty-four,"eighty thousand, seven hundred and eighty point zero","eighty thousand, seven hundred and seventy-nine point zero"
+642,ggplot2,seventy-eight,"eight thousand, three hundred and sixty-two point zero","eight thousand, three hundred and sixty-one point zero"
+644,ranks,thirty-five,zero,zero
+648,mgcv,twenty-five,"sixty-five thousand, three hundred and twenty-six point zero","sixty-five thousand, three hundred and twenty-five point zero"
+652,history,thirty-nine,"eighteen thousand, six hundred and thirty-five point zero","eighteen thousand, six hundred and thirty-four point zero"
+653,calibration,thirty-three,"seventy thousand, eight hundred and eighty-seven point zero","seventy thousand, eight hundred and eighty-six point zero"
+656,descriptive-statistics,one hundred and thirty-eight,"sixty-two thousand, three hundred and twenty-two point zero","sixty-two thousand, three hundred and twenty-one point zero"
+661,pls,forty-four,"ninety-three thousand, one hundred and eighty-six point zero","ninety-three thousand, one hundred and eighty-five point zero"
+663,rpart,forty-four,"twenty-eight thousand, two hundred and eighty-two point zero","twenty-eight thousand, two hundred and eighty-one point zero"
+667,error-propagation,sixty,"sixty-eight thousand, five hundred and seventy point zero","sixty-eight thousand, five hundred and sixty-nine point zero"
+668,spearman,seventy-four,"sixty-two thousand, three hundred and thirty-two point zero","sixty-two thousand, three hundred and thirty-one point zero"
+669,bounds,forty-nine,zero,zero
+672,shrinkage,twenty-nine,zero,zero
+673,optimal-stopping,ten,zero,zero
+675,resampling,ninety-one,"sixty-five thousand, eight hundred and sixteen point zero","sixty-five thousand, eight hundred and fifteen point zero"
+676,extreme-value,seventy-two,"thirty-five thousand, four hundred and sixty-three point zero","thirty-five thousand, four hundred and sixty-two point zero"
+685,bradley-terry-model,five,zero,zero
+688,graph-theory,seventy-six,"seventy-one thousand, one hundred and eighty-three point zero","seventy-one thousand, one hundred and eighty-two point zero"
+691,sums-of-squares,sixty-seven,zero,zero
+694,r-squared,one hundred and seventy,"forty-seven thousand, three hundred and thirty-two point zero","forty-seven thousand, three hundred and thirty-one point zero"
+697,split-plot,thirty-two,zero,zero
+700,threshold,forty,zero,zero
+702,students-t,twenty-two,sixty-seven thousand and eighty point zero,sixty-seven thousand and seventy-nine point zero
+703,diagnostic,fifty-six,zero,zero
+704,signal-detection,twenty-eight,"ninety-two thousand, four hundred and eighty-nine point zero","ninety-two thousand, four hundred and eighty-eight point zero"
+708,residuals,two hundred and eighty-two,"thirty-eight thousand, three hundred and forty-two point zero","thirty-eight thousand, three hundred and forty-one point zero"
+712,interactive-visualization,sixteen,zero,zero
+717,ranking,one hundred and fifty-eight,"sixty-two thousand, one hundred and sixty point zero","sixty-two thousand, one hundred and fifty-nine point zero"
+720,levenes-test,twenty-two,"twenty-eight thousand, two hundred and seventy-eight point zero","twenty-eight thousand, two hundred and seventy-seven point zero"
+721,weighted-mean,sixty-three,"sixty-two thousand, four hundred and forty-two point zero","sixty-two thousand, four hundred and forty-one point zero"
+722,deviance,forty,"sixty-seven thousand, eight hundred and nineteen point zero","sixty-seven thousand, eight hundred and eighteen point zero"
+725,odds,eighteen,"sixty-five thousand, three hundred and twenty-eight point zero","sixty-five thousand, three hundred and twenty-seven point zero"
+726,delta-method,thirty-two,"ten thousand, seven hundred and fifty-six point zero","ten thousand, seven hundred and fifty-five point zero"
+730,weka,ninety-five,"sixty-four thousand, three hundred and seventy-four point zero","sixty-four thousand, three hundred and seventy-three point zero"
+731,linear-model,four hundred and seventy-three,"twenty-eight thousand, two hundred and twenty-four point zero","twenty-eight thousand, two hundred and twenty-three point zero"
+732,trend,one hundred and eight,seventy-nine thousand and eighty-six point zero,seventy-nine thousand and eighty-five point zero
+733,spatio-temporal,thirty-one,seventy-four thousand and thirty-one point zero,seventy-four thousand and thirty point zero
+735,gnuplot,seven,"eighty thousand, seven hundred and seventy-eight point zero","eighty thousand, seven hundred and seventy-seven point zero"
+736,tukey-hsd,forty-seven,zero,zero
+737,dirichlet-distribution,seventy-six,"sixty-eight thousand, five hundred and forty point zero","sixty-eight thousand, five hundred and thirty-nine point zero"
+738,gamma-distribution,one hundred and fifty-three,"twenty-nine thousand, one hundred and forty-eight point zero","twenty-nine thousand, one hundred and forty-seven point zero"
+739,integral,forty-seven,zero,zero
+740,mediation,seventy,"sixty-five thousand, one hundred and sixty-nine point zero","sixty-five thousand, one hundred and sixty-eight point zero"
+741,moderator,nine,zero,zero
+742,multiple-regression,eight hundred and seventy-five,"ten thousand, two hundred and seventy-three point zero","ten thousand, two hundred and seventy-two point zero"
+743,publication-bias,ten,zero,zero
+746,simpsons-paradox,eleven,zero,zero
+748,white-noise,thirty,zero,zero
+749,units,thirteen,zero,zero
+752,density-function,thirty-four,zero,zero
+753,jags,one hundred and twenty-three,"twenty-nine thousand, nine hundred and thirty-one point zero","twenty-nine thousand, nine hundred and thirty point zero"
+754,fourier-transform,thirty-six,zero,zero
+755,rotation,twenty-two,zero,zero
+758,generative-models,twenty-two,zero,zero
+759,nls,twenty-four,"twenty-two thousand, one hundred and eleven point zero","twenty-two thousand, one hundred and ten point zero"
+760,meta-regression,twenty-three,"eighty-seven thousand, five hundred and forty-six point zero","eighty-seven thousand, five hundred and forty-five point zero"
+761,self-organizing-maps,twenty-nine,zero,zero
+762,stratification,forty-six,zero,zero
+764,errors-in-variables,fourteen,"seventy-nine thousand, four hundred and fifty-three point zero","seventy-nine thousand, four hundred and fifty-two point zero"
+765,web,twenty-two,zero,zero
+769,lmer,two hundred and sixty-seven,"twenty-eight thousand, two hundred and ninety-seven point zero","twenty-eight thousand, two hundred and ninety-six point zero"
+770,state-space-models,forty,zero,zero
+771,chow-test,seventeen,"sixty-nine thousand, one hundred and eight point zero","sixty-nine thousand, one hundred and seven point zero"
+772,change-point,sixty-eight,zero,zero
+778,non-central,thirteen,zero,zero
+779,t-distribution,sixty-six,sixty-three thousand and ninety point zero,sixty-three thousand and eighty-nine point zero
+781,confounding,fifty-five,"forty-seven thousand, three hundred and seventeen point zero","forty-seven thousand, three hundred and sixteen point zero"
+783,binning,thirty-six,"sixty-three thousand, four hundred and forty-five point zero","sixty-three thousand, four hundred and forty-four point zero"
+785,average,one hundred and fifty-one,"forty-one thousand, five hundred and two point zero","forty-one thousand, five hundred and one point zero"
+786,non-response,seventeen,zero,zero
+787,max-margin,four,zero,zero
+788,pivot,seven,"sixty-two thousand, nine hundred and thirty-six point zero","sixty-two thousand, nine hundred and thirty-five point zero"
+791,composite,thirty-seven,zero,zero
+793,zipf,eleven,zero,zero
+796,churn,eleven,zero,zero
+800,structural-change,twenty-seven,zero,zero
+801,functional-data-analysis,twenty-one,"eighty-four thousand, two hundred and twenty-three point zero","eighty-four thousand, two hundred and twenty-two point zero"
+802,measurement-error,one hundred and twenty-one,"sixty-five thousand, one hundred and forty-five point zero","sixty-five thousand, one hundred and forty-four point zero"
+804,bias,one hundred and seventy,"forty thousand, six hundred and eighty-three point zero","forty thousand, six hundred and eighty-two point zero"
+805,ica,fifteen,"forty-five thousand, one hundred and ninety-six point zero","forty-five thousand, one hundred and ninety-five point zero"
+807,mixture,one hundred and forty-three,"eight thousand, eight hundred and forty-two point zero","eight thousand, eight hundred and forty-one point zero"
+808,notation,eighty-six,"fifty thousand, four hundred and thirteen point zero","fifty thousand, four hundred and twelve point zero"
+809,kruskal-wallis,seventy-four,"sixty-two thousand, four hundred and six point zero","sixty-two thousand, four hundred and five point zero"
+810,fisher,forty-four,"sixty-five thousand, two hundred and nine point zero","sixty-five thousand, two hundred and eight point zero"
+811,information,eighteen,zero,zero
+813,likert,two hundred and twenty-five,"thirty thousand, six hundred and eighteen point zero","thirty thousand, six hundred and seventeen point zero"
+816,pie-chart,ten,zero,zero
+820,granger-causality,thirty-nine,"sixty-eight thousand, nine hundred and eighty-six point zero","sixty-eight thousand, nine hundred and eighty-five point zero"
+823,decision-theory,sixty-four,zero,zero
+825,gee,one hundred and seven,"twenty-eight thousand, two hundred and forty-one point zero","twenty-eight thousand, two hundred and forty point zero"
+826,conjoint-analysis,seventeen,fifty-seven thousand and eighty-two point zero,fifty-seven thousand and eighty-one point zero
+827,function,thirty-six,zero,zero
+828,matching,sixty-nine,zero,zero
+829,case-control-study,thirty-eight,"sixty-five thousand, three hundred and thirty-nine point zero","sixty-five thousand, three hundred and thirty-eight point zero"
+830,arma,one hundred and twenty-nine,"forty thousand, eight hundred and thirty-two point zero","forty thousand, eight hundred and thirty-one point zero"
+831,rank-correlation,forty-six,"sixty-three thousand, four hundred and twenty-six point zero","sixty-three thousand, four hundred and twenty-five point zero"
+832,rapidminer,seventeen,"eighty thousand, seven hundred and eighty-two point zero","eighty thousand, seven hundred and eighty-one point zero"
+835,finite-population,thirty-three,zero,zero
+839,lsa,thirty-one,"twenty-five thousand, two hundred and eighty point zero","twenty-five thousand, two hundred and seventy-nine point zero"
+840,index-decomposition,eleven,zero,zero
+843,queueing,twenty-nine,zero,zero
+844,correlated-predictors,nine,zero,zero
+847,ab-test,fifty-two,"twenty-one thousand, eight hundred and eighty-one point zero","twenty-one thousand, eight hundred and eighty point zero"
+849,interval-censoring,sixteen,"sixty-six thousand, three hundred and twenty-one point zero","sixty-six thousand, three hundred and twenty point zero"
+850,mathematica,sixteen,"nine thousand, eight hundred and fifty-six point zero","nine thousand, eight hundred and fifty-five point zero"
+851,profile-likelihood,sixteen,zero,zero
+854,scatterplot,seventy,"sixty-two thousand, five hundred and eighteen point zero","sixty-two thousand, five hundred and seventeen point zero"
+855,importance,thirty-nine,zero,zero
+856,k-means,two hundred and four,"thirty-eight thousand, five hundred and seventeen point zero","thirty-eight thousand, five hundred and sixteen point zero"
+857,logrank,fourteen,zero,zero
+861,maximum-entropy,thirty-eight,zero,zero
+862,fuzzy-set,eight,zero,zero
+863,tobit-regression,thirty-five,"sixty-eight thousand, nine hundred and sixty-two point zero","sixty-eight thousand, nine hundred and sixty-one point zero"
+865,cox-model,two hundred and eight,"forty thousand, four hundred and forty point zero","forty thousand, four hundred and thirty-nine point zero"
+869,covariance,three hundred and twenty-eight,"twenty-eight thousand, nine hundred and twenty-nine point zero","twenty-eight thousand, nine hundred and twenty-eight point zero"
+870,hotelling,twelve,zero,zero
+873,gaussian-process,one hundred and twenty-seven,"sixty-eight thousand, four hundred and eleven point zero","sixty-eight thousand, four hundred and ten point zero"
+875,probit,one hundred and eleven,"thirty-seven thousand, six hundred point zero","thirty-seven thousand, five hundred and ninety-nine point zero"
+877,education,thirty-seven,zero,zero
+881,path-model,twenty-three,zero,zero
+883,weighted-sampling,eighty-four,zero,zero
+885,mann-whitney-u-test,one hundred and sixteen,"twenty-two thousand, two hundred and seventy-five point zero","twenty-two thousand, two hundred and seventy-four point zero"
+886,multivariate-regression,seventy-six,"fifty thousand, two hundred and ninety-seven point zero","fifty thousand, two hundred and ninety-six point zero"
+887,f-test,seventy,"fifty thousand, five hundred and twenty-eight point zero","fifty thousand, five hundred and twenty-seven point zero"
+890,exponential-smoothing,forty-nine,"forty-seven thousand, eight hundred and fifty-one point zero","forty-seven thousand, eight hundred and fifty point zero"
+892,observational-study,thirty-four,zero,zero
+905,f-distribution,twenty-one,"seventy-nine thousand, four hundred and thirty-eight point zero","seventy-nine thousand, four hundred and thirty-seven point zero"
+908,checking,nine,zero,zero
+911,distance,one hundred and thirty-two,zero,zero
+912,metric,fifty-three,"sixty-seven thousand, one hundred and eighteen point zero","sixty-seven thousand, one hundred and seventeen point zero"
+913,biplot,eighteen,"eighty-one thousand, two hundred and sixteen point zero","eighty-one thousand, two hundred and fifteen point zero"
+914,rjags,thirty-one,"sixty-five thousand, three hundred and thirty-four point zero","sixty-five thousand, three hundred and thirty-three point zero"
+915,repeatability,ten,zero,zero
+917,blocking,twenty,zero,zero
+923,neuroimaging,six,zero,zero
+924,bivariate,sixty-seven,zero,zero
+926,auc,sixty-five,"forty thousand, eight hundred and thirty-six point zero","forty thousand, eight hundred and thirty-five point zero"
+927,glmnet,seventy-seven,"forty-eight thousand, eight hundred and fifty-eight point zero","forty-eight thousand, eight hundred and fifty-seven point zero"
+930,identifiability,twenty-seven,zero,zero
+934,nonparametric-bayes,thirty-eight,"sixty-five thousand, three hundred and fifty-two point zero","sixty-five thousand, three hundred and fifty-one point zero"
+936,sources,three,zero,zero
+937,scoring,thirty-five,zero,zero
+938,regression-coefficients,two hundred and sixty-six,"sixty-six thousand, four hundred and fifty-six point zero","sixty-six thousand, four hundred and fifty-five point zero"
+939,numpy,nineteen,"eighty thousand, six hundred and ninety-five point zero","eighty thousand, six hundred and ninety-four point zero"
+941,knowledge-discovery,five,zero,zero
+942,bonferroni,fifty-eight,"sixty thousand, two hundred and ninety-one point zero","sixty thousand, two hundred and ninety point zero"
+943,binary,one hundred and seven,"sixty-three thousand, four hundred and thirteen point zero","sixty-three thousand, four hundred and twelve point zero"
+945,autoregressive,one hundred and twenty-eight,"sixty-five thousand, one hundred and forty-three point zero","sixty-five thousand, one hundred and forty-two point zero"
+951,sequential-analysis,thirty-three,"thirty-four thousand, three hundred and eighty-six point zero","thirty-four thousand, three hundred and eighty-five point zero"
+956,conditional-expectation,one hundred and five,"seventy-six thousand, nine hundred and forty-one point zero","seventy-six thousand, nine hundred and forty point zero"
+957,power-law,forty-four,"forty-five thousand, three hundred and twenty-five point zero","forty-five thousand, three hundred and twenty-four point zero"
+958,untagged,eighteen,"forty-six thousand, seven hundred and eighty-seven point zero","forty-six thousand, seven hundred and eighty-six point zero"
+959,hypergeometric,fifty,"sixty-three thousand, one hundred and nine point zero","sixty-three thousand, one hundred and eight point zero"
+960,zero-inflation,ninety,"forty-one thousand, four hundred and fifty-nine point zero","forty-one thousand, four hundred and fifty-eight point zero"
+963,feature-construction,sixty-five,zero,zero
+964,kappa,thirty-seven,"sixty-one thousand, one hundred and thirteen point zero","sixty-one thousand, one hundred and twelve point zero"
+967,standardization,one hundred and fifty-nine,"fourteen thousand, two hundred and eighty-six point zero","fourteen thousand, two hundred and eighty-five point zero"
+968,calc,three,"thirteen thousand, six hundred and forty-two point zero","thirteen thousand, six hundred and forty-one point zero"
+969,random-matrix,seventeen,zero,zero
+970,amos,thirty-four,"twenty-one thousand, eight hundred and sixty-five point zero","twenty-one thousand, eight hundred and sixty-four point zero"
+972,ward,six,zero,zero
+973,curves,nineteen,zero,zero
+975,logistic,"one thousand, six hundred and twenty-four","twenty-eight thousand, three hundred and twenty-seven point zero","twenty-eight thousand, three hundred and twenty-six point zero"
+978,caret,eighty-seven,"forty-five thousand, seven hundred and twenty-eight point zero","forty-five thousand, seven hundred and twenty-seven point zero"
+979,lme,one hundred and eleven,sixty-five thousand and twenty point zero,sixty-five thousand and nineteen point zero
+980,validity,thirty-seven,"forty-one thousand, six hundred and thirty-one point zero","forty-one thousand, six hundred and thirty point zero"
+983,rasch,six,"thirty-four thousand, one hundred and twenty-two point zero","thirty-four thousand, one hundred and twenty-one point zero"
+985,irt,fifty-one,"thirty-four thousand, one hundred and twenty-four point zero","thirty-four thousand, one hundred and twenty-three point zero"
+988,density,fifty-three,"sixty-eight thousand, nine hundred and three point zero","sixty-eight thousand, nine hundred and two point zero"
+989,pmml,four,"fourteen thousand, six hundred and nine point zero","fourteen thousand, six hundred and eight point zero"
+993,rejection-sampling,twenty,"ninety thousand, two hundred and twenty-three point zero","ninety thousand, two hundred and twenty-two point zero"
+994,posterior,one hundred and forty-one,"sixty-eight thousand, nine hundred and seventy-one point zero","sixty-eight thousand, nine hundred and seventy point zero"
+995,abc,nine,"forty thousand, nine hundred and forty-four point zero","forty thousand, nine hundred and forty-three point zero"
+1004,minitab,thirty-one,"eighty thousand, seven hundred and nine point zero","eighty thousand, seven hundred and eight point zero"
+1006,natural-language,sixty-six,zero,zero
+1009,centering,thirty-one,"eighty-one thousand, three hundred and thirty-eight point zero","eighty-one thousand, three hundred and thirty-seven point zero"
+1010,quasi-monte-carlo,twelve,zero,zero
+1011,macroeconomics,thirteen,"seventy-nine thousand, two hundred and thirteen point zero","seventy-nine thousand, two hundred and twelve point zero"
+1013,randomization,fifty-four,zero,zero
+1015,neweywest,ten,zero,zero
+1016,convergence,one hundred and fifty-one,"sixty-nine thousand, two hundred and eighty-one point zero","sixty-nine thousand, two hundred and eighty point zero"
+1017,lags,forty,zero,zero
+1018,model-based-clustering,twenty,zero,zero
+1031,2sls,sixteen,"twenty-one thousand, eight hundred and seventy-nine point zero","twenty-one thousand, eight hundred and seventy-eight point zero"
+1033,group-differences,one hundred and sixty-seven,"sixty-nine thousand, two hundred and eighty-five point zero","sixty-nine thousand, two hundred and eighty-four point zero"
+1036,reporting,fifty-six,zero,zero
+1037,media,eight,"sixteen thousand, four hundred and twenty point zero","sixteen thousand, four hundred and nineteen point zero"
+1039,prediction-interval,seventy-three,zero,zero
+1040,trimmed-mean,thirteen,"sixty-three thousand, three hundred and forty-two point zero","sixty-three thousand, three hundred and forty-one point zero"
+1044,out-of-sample,thirty-five,zero,zero
+1047,expectation-maximization,one hundred and one,"seventeen thousand, nine hundred and nine point zero","seventeen thousand, nine hundred and eight point zero"
+1048,gam,eighty-two,"forty-three thousand, eight hundred and one point zero","forty-three thousand, eight hundred point zero"
+1049,nominal,forty-eight,"eighty-one thousand, one hundred and ninety-six point zero","eighty-one thousand, one hundred and ninety-five point zero"
+1050,confirmatory-factor,sixty-six,thirty-eight thousand and thirty-four point zero,thirty-eight thousand and thirty-three point zero
+1052,gbm,forty-nine,"sixty-seven thousand, five hundred and ninety point zero","sixty-seven thousand, five hundred and eighty-nine point zero"
+1054,anderson-darling,eighteen,"thirty-five thousand, two hundred and fifty-one point zero","thirty-five thousand, two hundred and fifty point zero"
+1055,latin-square,five,"one hundred and three thousand, six hundred and fifty-one point zero","one hundred and three thousand, six hundred and fifty point zero"
+1057,treatment-effect,forty,"sixty-eight thousand, eight hundred and ninety-two point zero","sixty-eight thousand, eight hundred and ninety-one point zero"
+1058,c#,thirteen,"sixty-six thousand, eight hundred and forty-one point zero","sixty-six thousand, eight hundred and forty point zero"
+1061,synthetic-data,thirteen,zero,zero
+1064,google-spreadsheet,three,zero,zero
+1068,suppressor,six,zero,zero
+1069,partial,thirteen,zero,zero
+1070,partial-correlation,thirty-seven,zero,zero
+1071,references,four hundred and fifty-four,"thirty-six thousand, one hundred and ninety point zero","thirty-six thousand, one hundred and eighty-nine point zero"
+1073,bayes-network,sixty-four,zero,zero
+1074,wishart,twenty-four,zero,zero
+1075,inverse-gamma,sixteen,"sixty-two thousand, nine hundred and thirteen point zero","sixty-two thousand, nine hundred and twelve point zero"
+1077,pearson,one hundred and twenty-two,"sixty-five thousand, seven hundred and four point zero","sixty-five thousand, seven hundred and three point zero"
+1079,presentation,ten,zero,zero
+1080,consistency,forty-nine,"twenty-eight thousand, two hundred and thirty-nine point zero","twenty-eight thousand, two hundred and thirty-eight point zero"
+1081,lars,eighteen,"forty-seven thousand, nine hundred and eighty-six point zero","forty-seven thousand, nine hundred and eighty-five point zero"
+1084,gis,ten,"sixty-eight thousand, nine hundred and ninety-one point zero","sixty-eight thousand, nine hundred and ninety point zero"
+1087,quasi-binomial,six,zero,zero
+1094,hac,four,zero,zero
+1095,generalized-least-squares,twenty-four,"sixty-seven thousand, eight hundred and thirteen point zero","sixty-seven thousand, eight hundred and twelve point zero"
+1096,residual-analysis,twenty-eight,zero,zero
+1097,linear-algebra,sixty-seven,"sixty-eight thousand, seven hundred and eighty point zero","sixty-eight thousand, seven hundred and seventy-nine point zero"
+1098,parameterization,fifty-seven,zero,zero
+1100,elections,five,zero,zero
+1101,coefficient-of-variation,twenty-nine,zero,zero
+1105,dummy-variables,three,zero,zero
+1106,summations,seventeen,zero,zero
+1108,ensemble,fifty-two,zero,zero
+1109,unit-root,sixty-one,"eighty thousand, three hundred and ninety-two point zero","eighty thousand, three hundred and ninety-one point zero"
+1111,variogram,thirty-one,zero,zero
+1114,quantile-regression,sixty,"sixty-eight thousand, five hundred and thirty-seven point zero","sixty-eight thousand, five hundred and thirty-six point zero"
+1116,minimum-variance,two,zero,zero
+1124,piecewise-linear,twenty,zero,zero
+1126,package,twenty-three,zero,zero
+1129,life-expectancy,six,zero,zero
+1130,demography,fourteen,"fifty-six thousand, one hundred and two point zero","fifty-six thousand, one hundred and one point zero"
+1132,phd,four,zero,zero
+1133,academia,eight,zero,zero
+1134,canonical-correlation,twenty-seven,"seventy-two thousand, five hundred and thirty-eight point zero","seventy-two thousand, five hundred and thirty-seven point zero"
+1135,marketing,twenty,zero,zero
+1136,performance,sixty-two,zero,zero
+1137,forecast,thirty-one,zero,zero
+1139,model,two hundred and twenty-five,"sixty-six thousand, four hundred and forty-three point zero","sixty-six thousand, four hundred and forty-two point zero"
+1140,scipy,forty-four,"eighty thousand, seven hundred and seven point zero","eighty thousand, seven hundred and six point zero"
+1143,prediction,three hundred and sixty,seventy-nine thousand and eighty-three point zero,seventy-nine thousand and eighty-two point zero
+1147,polynomial,sixty-four,"ninety-two thousand, two hundred and seventy point zero","ninety-two thousand, two hundred and sixty-nine point zero"
+1149,weighted-regression,sixty-three,"ninety-nine thousand, three hundred and forty-one point zero","ninety-nine thousand, three hundred and forty point zero"
+1150,glmer,fifty-five,sixty-five thousand and seventy-one point zero,sixty-five thousand and seventy point zero
+1151,probability-inequalities,fifty,zero,zero
+1154,mgf,twenty-three,"forty-one thousand, three hundred and thirteen point zero","forty-one thousand, three hundred and twelve point zero"
+1155,ecology,twenty-eight,zero,zero
+1156,spearman-rho,forty,"sixty-four thousand, nine hundred and forty-eight point zero","sixty-four thousand, nine hundred and forty-seven point zero"
+1157,paired-data,fifty-three,zero,zero
+1158,association-rules,thirty-five,zero,zero
+1159,statistical-learning,thirty-eight,zero,zero
+1160,multi-class,sixty-three,zero,zero
+1161,segmentation,twenty-five,zero,zero
+1166,frequency,eighty-eight,"eighty thousand, four hundred and seventy-five point zero","eighty thousand, four hundred and seventy-four point zero"
+1167,oversampling,thirteen,zero,zero
+1168,operations-research,nine,"twenty-one thousand, seven hundred and ninety-six point zero","twenty-one thousand, seven hundred and ninety-five point zero"
+1169,gini,twenty,zero,zero
+1171,data-cleaning,twenty-six,"forty-seven thousand, three hundred and twenty-one point zero","forty-seven thousand, three hundred and twenty point zero"
+1174,internet,six,sixty-six thousand and thirteen point zero,sixty-six thousand and twelve point zero
+1175,conjugate-prior,fifty-one,zero,zero
+1177,euclidean,twenty-six,zero,zero
+1178,conditioning,eighteen,zero,zero
+1180,method-comparison,thirty-six,zero,zero
+1183,bernoulli-distribution,sixty-three,"sixty-eight thousand, five hundred and thirty-five point zero","sixty-eight thousand, five hundred and thirty-four point zero"
+1184,geometric-distribution,sixteen,"sixty-two thousand, eight hundred and ninety-one point zero","sixty-two thousand, eight hundred and ninety point zero"
+1185,weibull,fifty-six,"fifty-five thousand, six hundred and forty-five point zero","fifty-five thousand, six hundred and forty-four point zero"
+1186,gumbel,eight,zero,zero
+1187,winbugs,fifty-eight,"forty-seven thousand, nine hundred and thirty-six point zero","forty-seven thousand, nine hundred and thirty-five point zero"
+1190,umvue,fourteen,zero,zero
+1191,exponential-family,forty-two,"sixty-six thousand, five hundred and twenty-one point zero","sixty-six thousand, five hundred and twenty point zero"
+1198,similarities,one hundred and four,zero,zero
+1201,gradient-descent,fifty-seven,zero,zero
+1202,importance-sampling,twenty-six,"seventy-nine thousand, two hundred and nineteen point zero","seventy-nine thousand, two hundred and eighteen point zero"
+1205,rms,thirty-two,"sixty-two thousand, eight hundred and ninety-three point zero","sixty-two thousand, eight hundred and ninety-two point zero"
+1209,multiarmed-bandit,sixteen,zero,zero
+1211,sparse,sixty,"sixty-seven thousand, six hundred and ninety-four point zero","sixty-seven thousand, six hundred and ninety-three point zero"
+1212,paradox,thirteen,"twenty-three thousand, eight hundred and forty-eight point zero","twenty-three thousand, eight hundred and forty-seven point zero"
+1213,libsvm,one hundred and thirty-two,"sixty-four thousand, seven hundred and thirty-five point zero","sixty-four thousand, seven hundred and thirty-four point zero"
+1214,social-science,seventeen,zero,zero
+1217,nlp,sixty,"forty-one thousand, three hundred and eleven point zero","forty-one thousand, three hundred and ten point zero"
+1218,database,eleven,"sixty-six thousand, three hundred and eighty-six point zero","sixty-six thousand, three hundred and eighty-five point zero"
+1220,lorenz-curve,two,"sixty-five thousand, five hundred and eight point zero","sixty-five thousand, five hundred and seven point zero"
+1221,geomarketing,two,zero,zero
+1224,scikit-learn,one hundred and four,"twenty-four thousand, four hundred and thirty-six point zero","twenty-four thousand, four hundred and thirty-five point zero"
+1225,incidence-rate-ratio,fifteen,zero,zero
+1227,kaplan-meier,forty-two,zero,zero
+1230,statistical-control,twenty-eight,zero,zero
+1231,multiple-imputation,one hundred and eight,forty-nine thousand and thirty-five point zero,forty-nine thousand and thirty-four point zero
+1232,risk,thirty-four,zero,zero
+1233,point-estimation,thirty-two,"eighty thousand, three hundred and sixty-eight point zero","eighty thousand, three hundred and sixty-seven point zero"
+1234,offset,twenty-three,"seventy-one thousand, eight hundred and seventy-six point zero","seventy-one thousand, eight hundred and seventy-five point zero"
+1235,skewness,one hundred and forty,thirty-two thousand and twelve point zero,thirty-two thousand and eleven point zero
+1239,communication,twenty-eight,"twenty-five thousand, eight hundred and fifty-three point zero","twenty-five thousand, eight hundred and fifty-two point zero"
+1240,ruby,six,sixty-six thousand and twenty point zero,sixty-six thousand and nineteen point zero
+1242,beta-regression,twenty-two,"forty thousand, eight hundred and forty-five point zero","forty thousand, eight hundred and forty-four point zero"
+1243,bayes,one hundred and seventeen,"sixty-eight thousand, six hundred and ten point zero","sixty-eight thousand, six hundred and nine point zero"
+1244,unit-information-prior,three,zero,zero
+1246,big-data,twenty-eight,"forty-four thousand, one hundred and twenty-two point zero","forty-four thousand, one hundred and twenty-one point zero"
+1253,tolerance-interval,eleven,zero,zero
+1254,confidence-distribution,six,zero,zero
+1257,change-scores,nineteen,ninety-two thousand and thirty-seven point zero,ninety-two thousand and thirty-six point zero
+1258,kernel-trick,forty-five,zero,zero
+1259,fiducial,five,"twenty-seven thousand, eight hundred and fifty-seven point zero","twenty-seven thousand, eight hundred and fifty-six point zero"
+1260,paired-comparisons,eighty-one,zero,zero
+1262,dyadic-data,seven,"twenty-seven thousand, one hundred and forty-nine point zero","twenty-seven thousand, one hundred and forty-eight point zero"
+1264,geometry,eighteen,zero,zero
+1266,linear-dynamical-system,six,zero,zero
+1267,spatial-interaction-model,five,zero,zero
+1269,general-additive-model,six,zero,zero
+1270,non-nested,eight,zero,zero
+1272,nested,seventy-five,zero,zero
+1277,data-association,eight,zero,zero
+1278,dirichlet-process,thirty-one,zero,zero
+1279,twin,nine,zero,zero
+1282,segmented-regression,ten,zero,zero
+1284,likelihood,one hundred and twenty,"sixty-five thousand, nine hundred and seventy-four point zero","sixty-five thousand, nine hundred and seventy-three point zero"
+1285,train,forty-two,zero,zero
+1287,na,five,zero,zero
+1289,multilabel,sixteen,zero,zero
+1290,quasi-likelihood,thirteen,"sixty-seven thousand, eight hundred and eleven point zero","sixty-seven thousand, eight hundred and ten point zero"
+1291,courses,five,zero,zero
+1292,exploratory-analysis,five,zero,zero
+1293,lm,sixty-nine,"sixty-three thousand, two hundred and ninety-six point zero","sixty-three thousand, two hundred and ninety-five point zero"
+1294,absolute-risk,five,"sixty-three thousand, three hundred and seventy-six point zero","sixty-three thousand, three hundred and seventy-five point zero"
+1295,rare-events,twenty-nine,"one hundred and three thousand, two hundred and ninety point zero","one hundred and three thousand, two hundred and eighty-nine point zero"
+1297,two-step-estimation,ten,"twenty-nine thousand, eight hundred and thirty point zero","twenty-nine thousand, eight hundred and twenty-nine point zero"
+1299,eigenvalues,sixty-one,"eighty-one thousand, six hundred and ninety-eight point zero","eighty-one thousand, six hundred and ninety-seven point zero"
+1302,poisson-process,sixty,zero,zero
+1303,data-management,six,zero,zero
+1304,hyperparameter,twenty-eight,zero,zero
+1305,z-test,forty-five,"seventy-nine thousand, three hundred and nine point zero","seventy-nine thousand, three hundred and eight point zero"
+1306,interarrival-time,six,zero,zero
+1307,representative,eleven,zero,zero
+1308,mad,sixteen,"thirty thousand, two hundred and forty-one point zero","thirty thousand, two hundred and forty point zero"
+1309,mse,thirty-eight,"thirty thousand, four hundred and fifty-four point zero","thirty thousand, four hundred and fifty-three point zero"
+1310,quadratic-form,twenty-five,zero,zero
+1313,pitch-game,two,zero,zero
+1319,mplus,fifteen,"eighty thousand, six hundred and ninety-three point zero","eighty thousand, six hundred and ninety-two point zero"
+1321,case-cohort,nine,"sixty-five thousand, three hundred and eighteen point zero","sixty-five thousand, three hundred and seventeen point zero"
+1322,social-network,thirty-eight,"thirty-eight thousand, eight hundred and fifty-eight point zero","thirty-eight thousand, eight hundred and fifty-seven point zero"
+1323,filter,thirty-six,zero,zero
+1324,topic-models,fifty-eight,zero,zero
+1325,glmm,one hundred and fifty-five,"thirty-two thousand, four hundred and fifty-eight point zero","thirty-two thousand, four hundred and fifty-seven point zero"
+1327,rlm,five,"sixty-five thousand, three hundred and twenty point zero","sixty-five thousand, three hundred and nineteen point zero"
+1328,constrained-regression,nineteen,zero,zero
+1329,automatic-algorithms,four,zero,zero
+1334,jackknife,nine,"thirty-eight thousand, eight hundred and fifty-five point zero","thirty-eight thousand, eight hundred and fifty-four point zero"
+1336,fuzzy,twenty-three,zero,zero
+1338,mixed-effect,one hundred and fifty,"sixty-five thousand, one hundred and seventy-two point zero","sixty-five thousand, one hundred and seventy-one point zero"
+1339,climate,nine,zero,zero
+1343,gllamm,seven,"thirty-seven thousand, five hundred and fifty-one point zero","thirty-seven thousand, five hundred and fifty point zero"
+1344,sequence-analysis,thirty-two,"thirty-four thousand, three hundred and eighty-eight point zero","thirty-four thousand, three hundred and eighty-seven point zero"
+1345,traminer,thirty-eight,"thirty-five thousand, two hundred and forty-four point zero","thirty-five thousand, two hundred and forty-three point zero"
+1347,adjustment,eighteen,zero,zero
+1356,qq-plot,forty-five,"thirty-eight thousand, eight hundred and sixty point zero","thirty-eight thousand, eight hundred and fifty-nine point zero"
+1361,local-statistics,three,zero,zero
+1362,var,seventy-seven,"thirty-five thousand, seven hundred and thirty-four point zero","thirty-five thousand, seven hundred and thirty-three point zero"
+1364,fdr,forty,"thirty-eight thousand, eight hundred and fifty-one point zero","thirty-eight thousand, eight hundred and fifty point zero"
+1368,perl,three,"eighty thousand, six hundred and eighty-five point zero","eighty thousand, six hundred and eighty-four point zero"
+1371,arithmetic,thirty-five,zero,zero
+1372,discussion,four,zero,zero
+1373,nonlinear,sixty-five,zero,zero
+1374,hierarchical-bayesian,one hundred and three,"thirty-seven thousand, five hundred and forty-nine point zero","thirty-seven thousand, five hundred and forty-eight point zero"
+1375,stan,seventeen,"fifty-four thousand, eight hundred and thirty-eight point zero","fifty-four thousand, eight hundred and thirty-seven point zero"
+1380,deming-regression,six,zero,zero
+1381,pooling,thirty-two,zero,zero
+1382,consulting,two,"thirty-eight thousand, four hundred and seventy-three point zero","thirty-eight thousand, four hundred and seventy-two point zero"
+1384,error-in-variables,four,zero,zero
+1386,coda,four,"fifty-two thousand, eight hundred and eighty-one point zero","fifty-two thousand, eight hundred and eighty point zero"
+1388,capture-mark-recapture,nine,"forty-nine thousand, eight hundred and forty-three point zero","forty-nine thousand, eight hundred and forty-two point zero"
+1390,sentiment-analysis,eleven,zero,zero
+1392,autoencoders,eleven,zero,zero
+1395,estimators,seventy-five,"sixty-eight thousand, five hundred and sixty-seven point zero","sixty-eight thousand, five hundred and sixty-six point zero"
+1396,blue,three,"forty thousand, six hundred and ninety point zero","forty thousand, six hundred and eighty-nine point zero"
+1397,confidence,fifty-four,zero,zero
+1398,sensitivity-analysis,twenty-one,"forty thousand, eight hundred and twenty-five point zero","forty thousand, eight hundred and twenty-four point zero"
+1402,clustered-standard-errors,thirty-three,"fifty-one thousand, six hundred and nine point zero","fifty-one thousand, six hundred and eight point zero"
+1403,bagging,twenty-one,zero,zero
+1404,deep-learning,sixty-seven,zero,zero
+1405,deep-belief-networks,thirty-five,zero,zero
+1406,politics,three,zero,zero
+1412,quotation,four,zero,zero
+1414,iid,thirty,"forty-four thousand, six hundred and ninety-six point zero","forty-four thousand, six hundred and ninety-five point zero"
+1415,replication,twenty-two,zero,zero
+1420,geostatistics,seventeen,zero,zero
+1421,arch,fifteen,zero,zero
+1423,gamm4,four,"sixty-five thousand, three hundred and five point zero","sixty-five thousand, three hundred and four point zero"
+1424,crossover-study,seven,"forty-four thousand, eight hundred and ten point zero","forty-four thousand, eight hundred and nine point zero"
+1425,rocr,two,"forty-four thousand, eight hundred and twenty-four point zero","forty-four thousand, eight hundred and twenty-three point zero"
+1428,fat-tails,sixteen,"forty-five thousand, four hundred and ninety-five point zero","forty-five thousand, four hundred and ninety-four point zero"
+1429,dependence,seventeen,zero,zero
+1431,determinant,six,zero,zero
+1433,univariate,twenty-two,"forty-six thousand, one hundred and thirty-three point zero","forty-six thousand, one hundred and thirty-two point zero"
+1435,pymc,fifty-four,"forty-six thousand, six hundred and thirty-seven point zero","forty-six thousand, six hundred and thirty-six point zero"
+1436,risk-difference,two,"forty-six thousand, seven hundred and twenty-seven point zero","forty-six thousand, seven hundred and twenty-six point zero"
+1437,nnt,one,"forty-six thousand, seven hundred and thirty-two point zero","forty-six thousand, seven hundred and thirty-one point zero"
+1438,discriminant,nineteen,zero,zero
+1439,rbm,forty-five,zero,zero
+1444,value-of-information,six,"forty-seven thousand, eight hundred and thirty-four point zero","forty-seven thousand, eight hundred and thirty-three point zero"
+1449,cv.glm,four,"sixty-five thousand, three hundred and nine point zero","sixty-five thousand, three hundred and eight point zero"
+1451,average-precision,twelve,zero,zero
+1453,generalized-moments,thirty-three,forty-nine thousand and five point zero,forty-nine thousand and four point zero
+1454,gaussian-mixture,ninety-two,sixty-nine thousand and seven point zero,sixty-nine thousand and six point zero
+1455,growth-model,twenty-four,zero,zero
+1457,vif,twenty-six,"forty-nine thousand, one hundred and sixteen point zero","forty-nine thousand, one hundred and fifteen point zero"
+1458,programming,twenty-two,zero,zero
+1460,ergodic,ten,zero,zero
+1462,ecm,five,"seventy-seven thousand, four hundred and fifty-five point zero","seventy-seven thousand, four hundred and fifty-four point zero"
+1463,numerical-integration,twenty-four,"sixty-eight thousand, six hundred and sixteen point zero","sixty-eight thousand, six hundred and fifteen point zero"
+1466,duan-smearing,one,"forty-nine thousand, eight hundred and seventy-nine point zero","forty-nine thousand, eight hundred and seventy-eight point zero"
+1468,environmental-data,six,zero,zero
+1469,non-inferiority,four,"fifty thousand, two hundred and ninety-four point zero","fifty thousand, two hundred and ninety-three point zero"
+1471,compositional-data,eleven,zero,zero
+1473,sandwich,seven,"eighty-six thousand, five hundred and fourteen point zero","eighty-six thousand, five hundred and thirteen point zero"
+1475,computer-vision,twenty,zero,zero
+1477,imputation,four,zero,zero
+1479,spectral-analysis,twenty-four,zero,zero
+1480,growth-mixture-model,ten,"fifty-one thousand, five hundred and fifty point zero","fifty-one thousand, five hundred and forty-nine point zero"
+1482,cluster-sample,twenty-seven,"fifty-one thousand, six hundred and two point zero","fifty-one thousand, six hundred and one point zero"
+1483,self-study,"one thousand, seven hundred and eighty-four","fifty-one thousand, nine hundred and fifty-two point zero","fifty-one thousand, nine hundred and fifty-one point zero"
+1484,classification-tree,forty-four,"fifty-six thousand, six hundred and forty-seven point zero","fifty-six thousand, six hundred and forty-six point zero"
+1485,heuristic,three,"fifty-two thousand, five hundred and forty-nine point zero","fifty-two thousand, five hundred and forty-eight point zero"
+1486,cost-maximization,eleven,zero,zero
+1487,poisson-regression,ninety-two,"fifty-two thousand, five hundred and forty-seven point zero","fifty-two thousand, five hundred and forty-six point zero"
+1488,mixed,forty,zero,zero
+1489,effects,eighteen,zero,zero
+1491,chemometrics,ten,zero,zero
+1493,timelines,three,zero,zero
+1495,test-equating,two,"fifty-four thousand, six hundred and two point zero","fifty-four thousand, six hundred and one point zero"
+1501,fishersexact,eighty-seven,"fifty-five thousand, nine hundred and seventy-two point zero","fifty-five thousand, nine hundred and seventy-one point zero"
+1502,mice,twenty,"fifty-five thousand, six hundred and ninety-seven point zero","fifty-five thousand, six hundred and ninety-six point zero"
+1503,qsar,one,fifty-six thousand and twenty-eight point zero,fifty-six thousand and twenty-seven point zero
+1505,k-medoids,nine,zero,zero
+1510,valuation,eight,zero,zero
+1513,uninformative-prior,twelve,zero,zero
+1515,penalized,thirteen,zero,zero
+1519,qualitative,eight,zero,zero
+1526,supervised-learning,sixty-two,zero,zero
+1529,age,five,zero,zero
+1530,non-stationary,thirty-seven,"sixty-two thousand, one hundred and fifty-five point zero","sixty-two thousand, one hundred and fifty-four point zero"
+1532,markov-chain,eighty-one,one hundred and three thousand and forty-nine point zero,one hundred and three thousand and forty-eight point zero
+1534,double-blind,one,"sixty thousand, two hundred and eighty-seven point zero","sixty thousand, two hundred and eighty-six point zero"
+1537,benchmark,six,zero,zero
+1540,variance-decomposition,four,zero,zero
+1545,endogeneity,twenty-seven,"sixty-one thousand, one hundred and twenty point zero","sixty-one thousand, one hundred and nineteen point zero"
+1548,regression-to-the-mean,five,zero,zero
+1549,puzzle,three,"sixty-one thousand, five hundred and eighty-six point zero","sixty-one thousand, five hundred and eighty-five point zero"
+1550,mfcc,four,zero,zero
+1551,population-ecology,four,zero,zero
+1552,specificity,eleven,"sixty-two thousand, nine hundred and seventy-eight point zero","sixty-two thousand, nine hundred and seventy-seven point zero"
+1553,sensitivity,twenty-one,"sixty-two thousand, nine hundred and eighty point zero","sixty-two thousand, nine hundred and seventy-nine point zero"
+1554,underdispersion,six,"sixty-seven thousand, six hundred and ninety-eight point zero","sixty-seven thousand, six hundred and ninety-seven point zero"
+1557,artificial-intelligence,twenty,zero,zero
+1558,np,two,"sixty-two thousand, seven hundred and one point zero","sixty-two thousand, seven hundred point zero"
+1560,joint-distribution,one hundred and nine,"sixty-two thousand, three hundred and forty-three point zero","sixty-two thousand, three hundred and forty-two point zero"
+1561,starting-values,five,"sixty-three thousand, four hundred and twenty-one point zero","sixty-three thousand, four hundred and twenty point zero"
+1562,recursive-model,four,zero,zero
+1565,pivot-table,three,"sixty-two thousand, nine hundred and thirty-four point zero","sixty-two thousand, nine hundred and thirty-three point zero"
+1567,underdetermined,ten,"sixty-three thousand, two hundred and sixty-five point zero","sixty-three thousand, two hundred and sixty-four point zero"
+1568,mcnemar-test,twenty-eight,"sixty-five thousand, five hundred and thirty-five point zero","sixty-five thousand, five hundred and thirty-four point zero"
+1569,subset,twenty-one,zero,zero
+1570,planned-comparisons-test,six,zero,zero
+1572,coefficient,thirty-seven,zero,zero
+1573,anosim,two,"eighty thousand, six hundred and seventy-one point zero","eighty thousand, six hundred and seventy point zero"
+1577,coverage-probability,seven,zero,zero
+1579,overfitting,fifty-nine,"eighty-one thousand, three hundred and sixty-three point zero","eighty-one thousand, three hundred and sixty-two point zero"
+1580,lifetable,three,zero,zero
+1581,polr,four,"eighty thousand, six hundred and eighty-one point zero","eighty thousand, six hundred and eighty point zero"
+1582,error-message,twenty-seven,"sixty-four thousand, three hundred and sixty-seven point zero","sixty-four thousand, three hundred and sixty-six point zero"
+1585,lme4,one hundred and three,"sixty-five thousand, three hundred and three point zero","sixty-five thousand, three hundred and two point zero"
+1587,eviews,nineteen,"sixty-four thousand, eight hundred and seventy-one point zero","sixty-four thousand, eight hundred and seventy point zero"
+1590,kendall-tau,sixteen,"sixty-four thousand, nine hundred and forty-six point zero","sixty-four thousand, nine hundred and forty-five point zero"
+1591,ronald-fisher,two,sixty-five thousand and seventy-six point zero,sixty-five thousand and seventy-five point zero
+1592,fisher-information,twenty-nine,sixty-nine thousand and fifty-seven point zero,sixty-nine thousand and fifty-six point zero
+1593,fisher-transform,six,"sixty-four thousand, nine hundred and ninety-five point zero","sixty-four thousand, nine hundred and ninety-four point zero"
+1594,cholesky,seven,zero,zero
+1596,optimal,four,zero,zero
+1597,covariate,thirty-six,"sixty-six thousand, four hundred and fifty-two point zero","sixty-six thousand, four hundred and fifty-one point zero"
+1599,difference-in-difference,thirty-two,"sixty-eight thousand, six hundred and sixty-eight point zero","sixty-eight thousand, six hundred and sixty-seven point zero"
+1600,musical-data-analysis,four,zero,zero
+1601,rmr,two,"eighty-one thousand, two hundred and thirty-two point zero","eighty-one thousand, two hundred and thirty-one point zero"
+1602,rhadoop,two,"eighty thousand, six hundred and sixty-seven point zero","eighty thousand, six hundred and sixty-six point zero"
+1603,theta-method,two,"sixty-seven thousand, eight hundred and nine point zero","sixty-seven thousand, eight hundred and eight point zero"
+1604,chi-distribution,one,"sixty-seven thousand, one hundred and ten point zero","sixty-seven thousand, one hundred and nine point zero"
+1605,fortran,one,"sixty-seven thousand, two hundred and seventeen point zero","sixty-seven thousand, two hundred and sixteen point zero"
+1607,bernoulli-process,three,zero,zero
+1609,down-sample,two,zero,zero
+1610,competing-risks,four,zero,zero
+1611,time-varying-covariate,twenty-seven,"seventy-six thousand, six hundred and four point zero","seventy-six thousand, six hundred and three point zero"
+1613,gwas,six,"eighty thousand, six hundred and sixty-nine point zero","eighty thousand, six hundred and sixty-eight point zero"
+1614,heterogeneity,six,zero,zero
+1615,variance-test,two,zero,zero
+1616,beta-distribution,fifty,"sixty-eight thousand, five hundred and sixty-one point zero","sixty-eight thousand, five hundred and sixty point zero"
+1619,sufficient-statistics,twenty-four,"seventy-nine thousand, one hundred and ninety-eight point zero","seventy-nine thousand, one hundred and ninety-seven point zero"
+1620,pcoa,four,ninety-nine thousand and forty-five point zero,ninety-nine thousand and forty-four point zero
+1623,population-average,two,"sixty-eight thousand, nine hundred and eighty-one point zero","sixty-eight thousand, nine hundred and eighty point zero"
+1624,subject-specific,one,"sixty-eight thousand, nine hundred and seventy-nine point zero","sixty-eight thousand, nine hundred and seventy-eight point zero"
+1625,clogit,twenty-one,sixty-nine thousand and forty-four point zero,sixty-nine thousand and forty-three point zero
+1626,nlmer,two,sixty-nine thousand and seventy-nine point zero,sixty-nine thousand and seventy-eight point zero
+1627,augmented-dickey-fuller,sixteen,zero,zero
+1628,nlme,forty-two,"sixty-nine thousand, one hundred and ninety-nine point zero","sixty-nine thousand, one hundred and ninety-eight point zero"
+1629,toeplitz,one,"seventy-three thousand, eight hundred and thirty-nine point zero","seventy-three thousand, eight hundred and thirty-eight point zero"
+1634,combinatorics,thirty-four,"sixty-nine thousand, six hundred and eighty point zero","sixty-nine thousand, six hundred and seventy-nine point zero"
+1637,lrt,five,"seventy-one thousand, four hundred point zero","seventy-one thousand, three hundred and ninety-nine point zero"
+1638,random-walk,thirty-four,zero,zero
+1640,singular,five,"seventy-four thousand, four hundred and fifty-five point zero","seventy-four thousand, four hundred and fifty-four point zero"
+1643,dag,six,"seventy-one thousand, one hundred and eighty-one point zero","seventy-one thousand, one hundred and eighty point zero"
+1644,exact-test,eight,zero,zero
+1645,counterbalancing,six,zero,zero
+1646,ram,two,"eighty-one thousand, two hundred and thirty-four point zero","eighty-one thousand, two hundred and thirty-three point zero"
+1647,php,two,"seventy-one thousand, eight hundred and twenty-one point zero","seventy-one thousand, eight hundred and twenty point zero"
+1648,hierarchical,sixty-three,zero,zero
+1649,inferential-statistics,eighteen,zero,zero
+1651,control,thirteen,zero,zero
+1653,continuous,seven,"seventy-three thousand, nine hundred and thirty-four point zero","seventy-three thousand, nine hundred and thirty-three point zero"
+1654,sample-mean,twenty-two,"seventy-four thousand, four hundred and twenty-eight point zero","seventy-four thousand, four hundred and twenty-seven point zero"
+1656,hidden-markov-model,one hundred and seventy,"ninety-nine thousand, five hundred and thirty-nine point zero","ninety-nine thousand, five hundred and thirty-eight point zero"
+1658,dispersion,fourteen,"seventy-four thousand, four hundred and thirty point zero","seventy-four thousand, four hundred and twenty-nine point zero"
+1659,impulse-response,four,"seventy-two thousand, nine hundred and eighty-four point zero","seventy-two thousand, nine hundred and eighty-three point zero"
+1660,kernel-density-estimate,forty-three,"seventy-four thousand, four hundred and fifty-seven point zero","seventy-four thousand, four hundred and fifty-six point zero"
+1661,ggplot,one,"seventy-three thousand, eight hundred and ninety point zero","seventy-three thousand, eight hundred and eighty-nine point zero"
+1662,gmm,one,"seventy-three thousand, four hundred and forty-three point zero","seventy-three thousand, four hundred and forty-two point zero"
+1663,bayesian-network,twenty-six,zero,zero
+1664,structure-learning,two,zero,zero
+1665,bayesian-score,three,zero,zero
+1666,convolution,twenty-six,zero,zero
+1668,missing,two,zero,zero
+1670,runs,one,"seventy-nine thousand, six hundred and seventy-two point zero","seventy-nine thousand, six hundred and seventy-one point zero"
+1671,ode,three,zero,zero
+1672,multivariate,forty-seven,zero,zero
+1673,open-bugs,ten,"eighty thousand, six hundred and sixty-one point zero","eighty thousand, six hundred and sixty point zero"
+1674,confusion-matrix,twenty-two,zero,zero
+1676,car.normal,one,"eighty thousand, seven hundred and sixty-six point zero","eighty thousand, seven hundred and sixty-five point zero"
+1677,car,three,"eighty thousand, six hundred and sixty-five point zero","eighty thousand, six hundred and sixty-four point zero"
+1678,geobugs,one,"eighty thousand, six hundred and sixty-three point zero","eighty thousand, six hundred and sixty-two point zero"
+1679,ratio,twenty-nine,zero,zero
+1681,stacking,five,zero,zero
+1684,nnet,seven,"eighty thousand, six hundred and seventy-three point zero","eighty thousand, six hundred and seventy-two point zero"
+1689,signed-rank-test,three,zero,zero
+1696,cumulants,two,zero,zero
+1697,martingale,five,zero,zero
+1698,systematic,three,zero,zero
+1699,neyman-pearson-lemma,seven,zero,zero
+1701,intercept,twenty-seven,zero,zero
+1703,vecm,eighteen,zero,zero
+1704,laplace-distribution,five,zero,zero
+1706,partial-plot,three,zero,zero
+1707,point-mass-at-zero,four,zero,zero
+1708,clara,one,"eighty-five thousand, eight hundred and thirty-two point zero","eighty-five thousand, eight hundred and thirty-one point zero"
+1710,gretl,five,"eighty-five thousand, eight hundred and twenty-nine point zero","eighty-five thousand, eight hundred and twenty-eight point zero"
+1712,irls,three,zero,zero
+1713,wlln,four,"eighty-two thousand, six hundred and nineteen point zero","eighty-two thousand, six hundred and eighteen point zero"
+1714,radial-basis,seven,zero,zero
+1716,monotone-likelihood-ratio,two,zero,zero
+1718,xorshift,two,"eighty-five thousand, eight hundred and twenty-three point zero","eighty-five thousand, eight hundred and twenty-two point zero"
+1719,cauchy,seven,zero,zero
+1720,plm,eight,zero,zero
+1721,marginal-model,one,"eighty-six thousand, three hundred and thirty-seven point zero","eighty-six thousand, three hundred and thirty-six point zero"
+1723,semiparametric,five,"eighty-six thousand, five hundred and forty-nine point zero","eighty-six thousand, five hundred and forty-eight point zero"
+1724,ordered-logit,twenty,"eighty-six thousand, five hundred and seven point zero","eighty-six thousand, five hundred and six point zero"
+1726,back-transformation,eight,zero,zero
+1728,tweedie-distribution,two,zero,zero
+1733,moving-average,twenty-five,zero,zero
+1735,regression-strategies,thirty,"eighty-eight thousand, nine hundred and sixty-nine point zero","eighty-eight thousand, nine hundred and sixty-eight point zero"
+1736,percentage,nineteen,zero,zero
+1738,jeffreys-prior,three,zero,zero
+1739,cochran-armitage-test,two,zero,zero
+1740,test-for-trend,four,zero,zero
+1744,message-passing,one,zero,zero
+1745,variational-bayes,five,zero,zero
+1746,kriging,three,zero,zero
+1748,moving-window,nine,zero,zero
+1750,improper-probability,one,zero,zero
+1752,f-statistic,five,zero,zero
+1753,contextual-bandit,two,zero,zero
+1754,vowpal-wabbit,five,zero,zero
+1757,naive,one,zero,zero
+1758,semi-supervised,seven,zero,zero
+1759,fractional-factorial,eight,ninety-three thousand and fifty point zero,ninety-three thousand and forty-nine point zero
+1760,disaggregation,two,zero,zero
+1761,robust-standard-error,eleven,zero,zero
+1763,poisson-binomial,nine,"ninety-three thousand, seven hundred and thirty-nine point zero","ninety-three thousand, seven hundred and thirty-eight point zero"
+1764,extremal-dependence,three,zero,zero
+1765,explanatory,five,zero,zero
+1766,choice,six,zero,zero
+1768,probabilistic-programming,three,zero,zero
+1769,mlogit,eight,zero,zero
+1770,flexmix,one,zero,zero
+1772,agreement-statistics,eight,zero,zero
+1773,tost,nine,"ninety-six thousand, two hundred and thirty-five point zero","ninety-six thousand, two hundred and thirty-four point zero"
+1775,rayleigh,nine,"ninety-six thousand, two hundred and nineteen point zero","ninety-six thousand, two hundred and eighteen point zero"
+1777,accuracy,thirty-one,zero,zero
+1779,familywise-error,four,zero,zero
+1780,time-complexity,four,zero,zero
+1783,high-dimensional,fifteen,"one hundred and four thousand, eight hundred and twenty-six point zero","one hundred and four thousand, eight hundred and twenty-five point zero"
+1784,parallel-analysis,five,"ninety-seven thousand, eight hundred and sixty-five point zero","ninety-seven thousand, eight hundred and sixty-four point zero"
+1785,forestry,one,zero,zero
+1786,age-period-cohort,three,zero,zero
+1787,inverse-gaussian-distrib,three,"ninety-nine thousand, one hundred and forty-two point zero","ninety-nine thousand, one hundred and forty-one point zero"
+1788,novelty-detection,one,zero,zero
+1789,largest-value,one,zero,zero
+1790,taguchi,one,zero,zero
+1791,multiple-membership,one,"one hundred thousand, two hundred and seventeen point zero","one hundred thousand, two hundred and sixteen point zero"
+1792,google-trends,one,zero,zero
+1793,taylor-series,two,zero,zero
+1794,edgeworth,one,zero,zero
+1795,record-linkage,two,zero,zero
+1796,noise,eleven,zero,zero
+1797,breusch-pagan,four,zero,zero
+1798,heavy-tailed,seven,zero,zero
+1800,clpc,one,"one hundred and two thousand, nine hundred and thirty-eight point zero","one hundred and two thousand, nine hundred and thirty-seven point zero"
+1801,causality,four,zero,zero
+1802,relabelling,one,zero,zero
+1803,superiority,one,zero,zero
+1804,apriori,two,zero,zero
+1806,astronomy,two,zero,zero
+1809,mixed-design,six,zero,zero
+1810,circular-statistics,ten,"one hundred and nine thousand, four hundred and forty-two point zero","one hundred and nine thousand, four hundred and forty-one point zero"
+1812,cramers-v,six,zero,zero
+1813,pac,one,zero,zero
+1814,rademacher,one,zero,zero
+1815,data-acquisition,one,zero,zero
+1818,collecting-data,one,zero,zero
+1819,manifold-learning,three,"one hundred and seven thousand, six hundred and fifty-nine point zero","one hundred and seven thousand, six hundred and fifty-eight point zero"
+1820,hausman,twenty-seven,"one hundred and seven thousand, eight hundred and one point zero","one hundred and seven thousand, eight hundred point zero"
+1822,dunn-test,five,one hundred and eight thousand and fifty-three point zero,one hundred and eight thousand and fifty-two point zero
+1825,latent-semantic-indexing,one,zero,zero
+1826,nonparametric-density,two,zero,zero
+1828,blup,one,zero,zero
+1829,cochran-q,three,"one hundred and nine thousand, three hundred and sixty-seven point zero","one hundred and nine thousand, three hundred and sixty-six point zero"
+1830,in-sample,two,zero,zero
+1831,explanatory-models,two,zero,zero
+1835,concordance,one,zero,zero
+1836,gambling,one,zero,zero
+1837,canonical,one,zero,zero
+1839,information-geometry,four,"one hundred and eleven thousand, one hundred and sixty-five point zero","one hundred and eleven thousand, one hundred and sixty-four point zero"
+1841,personal-musings,one,zero,zero
+1842,machine,three,zero,zero
+1843,scalability,one,zero,zero
+1844,run-length,one,zero,zero
+1845,lilliefors,one,zero,zero
+1847,mancova,one,zero,zero
+1848,comorbidity,one,zero,zero
+1849,gmmboost,one,one hundred and twelve thousand and sixty-nine point zero,one hundred and twelve thousand and sixty-eight point zero
+1850,glmmlasso,one,one hundred and twelve thousand and seventy-one point zero,one hundred and twelve thousand and seventy point zero
+1851,nonparametric-regression,two,zero,zero
+1852,contrast,one,zero,zero
+1853,cochran-mantel-haenszel,four,zero,zero
+1854,pca-regression,one,zero,zero
+1855,vector-fields,one,zero,zero
+1856,visual-summary,one,zero,zero
+1857,image,one,zero,zero
+1858,stochastic-approximation,two,zero,zero
+1859,ecdf,three,one hundred and fourteen thousand and fifty-eight point zero,one hundred and fourteen thousand and fifty-seven point zero
+1860,gradient,one,zero,zero
+1861,statsmodels,two,zero,zero
+1862,interquartile,one,zero,zero
+1863,range,two,zero,zero
+1864,pharmacy,one,zero,zero
+1865,roxygen2,one,zero,zero
+1866,package-development,one,zero,zero
+1867,generilzed-linear-model,one,zero,zero
+1868,standard,one,zero,zero
+1869,zero-inflated,one,zero,zero

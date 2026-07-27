@@ -1,20 +1,14 @@
 """
 QAQP: Sampler → Judge → Reasoner → Executor pipeline for large-table TableQA.
 """
-import sys
 import os
 import time
 import json
 import re
 import copy
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-autoprep_path = os.path.join(current_dir, '../AutoPrep')
-if autoprep_path not in sys.path:
-    sys.path.insert(0, autoprep_path)
-
 from .agent.base_agent import Logger, df_to_cotable_old, cal_tokens
-from global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
+from .global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
 
 from .agent.sampler import QAQPSampler
 from .agent.judge import QAQPJudge

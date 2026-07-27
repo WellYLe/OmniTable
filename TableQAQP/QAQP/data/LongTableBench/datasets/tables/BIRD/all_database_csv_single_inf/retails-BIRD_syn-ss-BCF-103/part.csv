@@ -1,0 +1,713 @@
+p_partkey,p_type,p_size,p_brand,p_name,p_container,p_mfgr,p_retailprice,p_comment
+220,LARGE ANODIZED TIN,48,Brand#34,dim dark firebrick lawn ghost,WRAP PACK,Manufacturer#3,1120.22,fluffily 
+312,SMALL BURNISHED COPPER,16,Brand#11,hot cream medium peach chocolate,MED BAG,Manufacturer#1,1212.31,slyly unusual request
+371,PROMO BURNISHED STEEL,17,Brand#42,white blue blue tan green,LG PKG,Manufacturer#4,1271.37,express ironic packag
+116,STANDARD BRUSHED COPPER,40,Brand#14,steel orange black dim aquamarine,WRAP DRUM,Manufacturer#1,1016.11,regular dep
+540,ECONOMY ANODIZED TIN,35,Brand#33,magenta violet peach linen sandy,JUMBO DRUM,Manufacturer#3,1440.54,furiously 
+505,LARGE PLATED TIN,32,Brand#53,cornflower rose slate chiffon chartreuse,MED CAN,Manufacturer#5,1405.5,special special pack
+126,LARGE ANODIZED BRASS,33,Brand#12,aquamarine mint dodger brown drab,WRAP DRUM,Manufacturer#1,1026.12,fluffily special water
+191,LARGE POLISHED TIN,21,Brand#54,green peach tomato bisque khaki,LG CAN,Manufacturer#5,1091.19,furiously
+281,ECONOMY BRUSHED COPPER,40,Brand#31,white slate deep chocolate thistle,LG DRUM,Manufacturer#3,1181.28,pending unusual instruc
+73,PROMO ANODIZED BRASS,35,Brand#25,lavender rose ghost bisque grey,SM BOX,Manufacturer#2,973.07,fluffily fina
+304,LARGE PLATED COPPER,44,Brand#55,azure rosy royal coral linen,JUMBO BAG,Manufacturer#5,1204.3,blithel
+306,PROMO BRUSHED TIN,9,Brand#45,green spring thistle misty burnished,SM CASE,Manufacturer#4,1206.3,always ironic somas hi
+197,STANDARD POLISHED COPPER,22,Brand#23,floral forest smoke sky slate,SM BOX,Manufacturer#2,1097.19,slyly bold ideas e
+1660,LARGE BURNISHED BRASS,31,Brand#11,seashell slate magenta brown sandy,LG BOX,Manufacturer#1,1561.66,even fre
+273,SMALL BRUSHED NICKEL,8,Brand#21,blanched chartreuse frosted linen chocolate,LG PKG,Manufacturer#2,1173.27,furiously unusual packa
+142,ECONOMY POLISHED BRASS,47,Brand#45,lawn brown moccasin cream moccasin,LG JAR,Manufacturer#4,1042.14,carefully final acc
+510,LARGE BURNISHED COPPER,13,Brand#43,pale chocolate tomato metallic honeydew,LG PKG,Manufacturer#4,1410.51,regular reques
+187,STANDARD PLATED NICKEL,27,Brand#15,cream almond beige burnished pale,SM CASE,Manufacturer#1,1087.18,blithely
+535,PROMO ANODIZED TIN,45,Brand#21,saddle green light antique cornsilk,WRAP CASE,Manufacturer#2,1435.53,furiousl
+426,ECONOMY PLATED TIN,12,Brand#21,blush black dodger yellow seashell,SM CAN,Manufacturer#2,1326.42,carefully
+171,LARGE BURNISHED BRASS,16,Brand#44,blue lime slate deep moccasin,LG PKG,Manufacturer#4,1071.17,carefully
+369,STANDARD POLISHED BRASS,33,Brand#15,pale royal lawn azure seashell,LG DRUM,Manufacturer#1,1269.36,boldly unusual ac
+75,LARGE BURNISHED STEEL,45,Brand#53,plum sky steel mint ghost,WRAP JAR,Manufacturer#5,975.07,dugouts sle
+432,MEDIUM ANODIZED COPPER,25,Brand#32,almond frosted seashell powder metallic,LG CASE,Manufacturer#3,1332.43,foxes wake. ironic e
+150,LARGE PLATED BRASS,23,Brand#44,khaki honeydew coral sandy plum,SM PKG,Manufacturer#4,1050.15,slyly eve
+537,STANDARD ANODIZED TIN,3,Brand#13,tan pale frosted steel goldenrod,MED DRUM,Manufacturer#1,1437.53,pending packages along
+437,ECONOMY POLISHED TIN,29,Brand#34,metallic misty light brown beige,WRAP BOX,Manufacturer#3,1337.43,packages alongside
+167,STANDARD BURNISHED STEEL,5,Brand#41,frosted green peach salmon wheat,JUMBO CAN,Manufacturer#4,1067.16,furiously regular i
+120,STANDARD POLISHED COPPER,2,Brand#45,dodger peru blush lawn yellow,JUMBO PKG,Manufacturer#4,1020.12,bold requests eat fluf
+120195,MEDIUM BRUSHED TIN,30,Brand#43,gainsboro lavender plum turquoise drab,LG DRUM,Manufacturer#4,1215.19,final dependen
+564,SMALL ANODIZED STEEL,38,Brand#21,almond forest sienna moccasin burnished,WRAP PACK,Manufacturer#2,1464.56,fluffily special p
+130220,STANDARD ANODIZED TIN,2,Brand#13,hot mint seashell cream plum,SM PACK,Manufacturer#1,1250.22,slyly dogged
+573,SMALL BRUSHED COPPER,6,Brand#11,orange khaki sienna honeydew deep,LG BOX,Manufacturer#1,1473.57,unusual requests 
+615,SMALL BRUSHED TIN,35,Brand#21,indian olive yellow gainsboro linen,WRAP CASE,Manufacturer#2,1515.61,regular even court
+258,SMALL POLISHED STEEL,13,Brand#14,seashell firebrick aquamarine rose thistle,LG JAR,Manufacturer#1,1158.25,quickly special war
+43712,SMALL BURNISHED COPPER,17,Brand#23,chartreuse powder lawn orange cornflower,LG BAG,Manufacturer#2,1655.71,bold pending 
+54686,SMALL POLISHED COPPER,45,Brand#45,cyan thistle sandy peru powder,LG JAR,Manufacturer#4,1640.68,quickly regular dug
+559,ECONOMY BRUSHED NICKEL,8,Brand#34,violet chartreuse violet olive navy,MED CASE,Manufacturer#3,1459.55,blithel
+390,ECONOMY POLISHED NICKEL,8,Brand#33,green magenta frosted ivory rosy,LG CASE,Manufacturer#3,1290.39,ironic dependencies b
+136,MEDIUM POLISHED NICKEL,9,Brand#34,drab wheat magenta coral sandy,LG DRUM,Manufacturer#3,1036.13,slyly pend
+391,PROMO BRUSHED BRASS,16,Brand#15,yellow maroon burlywood almond coral,SM DRUM,Manufacturer#1,1291.39,unusual close instr
+257,ECONOMY ANODIZED NICKEL,20,Brand#11,misty cream lavender royal cornflower,SM CASE,Manufacturer#1,1157.25,carefully even 
+77,ECONOMY ANODIZED NICKEL,5,Brand#45,aquamarine ivory navajo tan floral,SM JAR,Manufacturer#4,977.07,furiously unus
+374,LARGE ANODIZED TIN,40,Brand#51,metallic slate magenta royal gainsboro,LG CAN,Manufacturer#5,1274.37,bold iro
+487,ECONOMY ANODIZED NICKEL,14,Brand#35,smoke chartreuse goldenrod lace plum,SM BAG,Manufacturer#3,1387.48,blithely express
+366,SMALL BURNISHED BRASS,5,Brand#24,papaya azure snow almond sky,MED PKG,Manufacturer#2,1266.36,quickly ironic excu
+521,SMALL ANODIZED BRASS,40,Brand#15,snow spring violet red grey,JUMBO BOX,Manufacturer#1,1421.52,dugouts wake slyly unu
+547,STANDARD POLISHED TIN,2,Brand#45,frosted ghost purple almond lime,JUMBO PACK,Manufacturer#4,1447.54,special reg
+329,STANDARD PLATED BRASS,45,Brand#23,light olive cyan black blanched,WRAP CAN,Manufacturer#2,1229.32,blithely 
+355,LARGE BURNISHED NICKEL,33,Brand#31,frosted ivory beige orange slate,SM CAN,Manufacturer#3,1255.35,even ev
+468,SMALL ANODIZED NICKEL,44,Brand#34,navy orchid peru sky blue,JUMBO DRUM,Manufacturer#3,1368.46,blithely ironic gift
+368,PROMO PLATED TIN,31,Brand#33,dim dark wheat smoke forest,MED BOX,Manufacturer#3,1268.36,careful
+292,LARGE ANODIZED STEEL,4,Brand#44,orchid sienna gainsboro peru antique,MED BOX,Manufacturer#4,1192.29,pinto be
+25,MEDIUM POLISHED TIN,1,Brand#33,forest lace chartreuse violet moccasin,SM PKG,Manufacturer#3,925.02,blithely 
+413,PROMO PLATED BRASS,16,Brand#42,rosy seashell medium cornflower yellow,SM DRUM,Manufacturer#4,1313.41,quickly regular 
+607,LARGE BURNISHED STEEL,20,Brand#22,peach drab rosy lavender lace,JUMBO BAG,Manufacturer#2,1507.6,carefully bold ac
+173,SMALL ANODIZED BRASS,41,Brand#35,ghost olive medium dim lavender,LG PKG,Manufacturer#3,1073.17,ironic silent pint
+624,PROMO PLATED BRASS,28,Brand#32,frosted cyan white cream rose,WRAP PKG,Manufacturer#3,1524.62,even packages c
+4,STANDARD BURNISHED BRASS,3,Brand#13,cream turquoise dark thistle light,LG PKG,Manufacturer#1,904.0,even silent pla
+360,LARGE PLATED NICKEL,15,Brand#32,gainsboro azure coral saddle ghost,SM JAR,Manufacturer#3,1260.36,even packages 
+114,MEDIUM BRUSHED BRASS,50,Brand#13,drab ghost burlywood steel indian,MED BAG,Manufacturer#1,1014.11,ironic instructions wak
+470,MEDIUM PLATED NICKEL,16,Brand#12,medium salmon papaya grey drab,JUMBO PKG,Manufacturer#1,1370.47,bold pack
+399,ECONOMY PLATED BRASS,12,Brand#34,sienna white coral cream navy,SM JAR,Manufacturer#3,1299.39,fluffily special 
+151576,SMALL PLATED COPPER,18,Brand#24,navajo smoke azure brown azure,JUMBO DRUM,Manufacturer#2,1627.57,regular regul
+461,PROMO PLATED TIN,6,Brand#54,dim lemon purple chocolate orange,SM DRUM,Manufacturer#5,1361.46,blithely furious depen
+84,ECONOMY BURNISHED TIN,19,Brand#22,forest lawn snow midnight wheat,MED CAN,Manufacturer#2,984.08,fluffily express 
+36,PROMO ANODIZED COPPER,42,Brand#21,magenta firebrick honeydew peach lace,MED BAG,Manufacturer#2,936.03,boldly even requ
+402,MEDIUM BRUSHED COPPER,47,Brand#53,wheat lime slate mint misty,WRAP JAR,Manufacturer#5,1302.4,deposits poach ca
+119,LARGE ANODIZED BRASS,11,Brand#53,spring azure peru wheat khaki,MED BOX,Manufacturer#5,1019.11,ironic ir
+438,MEDIUM POLISHED NICKEL,10,Brand#42,khaki medium saddle navy maroon,SM PKG,Manufacturer#4,1338.43,foxes maintain fluffi
+195,SMALL BURNISHED TIN,7,Brand#24,forest almond pink cornsilk lavender,WRAP PACK,Manufacturer#2,1095.19,slyly regular
+267,LARGE PLATED TIN,37,Brand#44,drab lavender smoke olive burnished,SM DRUM,Manufacturer#4,1167.26,sometimes steal
+223,MEDIUM POLISHED TIN,29,Brand#44,maroon purple linen misty metallic,JUMBO BAG,Manufacturer#4,1123.22,carefully spec
+46672,MEDIUM ANODIZED BRASS,28,Brand#33,floral frosted smoke sky burnished,SM CAN,Manufacturer#3,1618.67,enticingly regular
+33329,STANDARD PLATED BRASS,46,Brand#15,thistle frosted turquoise metallic white,JUMBO PACK,Manufacturer#1,1262.32,bold ironic d
+370,LARGE POLISHED BRASS,42,Brand#35,navajo drab gainsboro ghost olive,JUMBO CAN,Manufacturer#3,1270.37,special pinto be
+262,PROMO ANODIZED COPPER,44,Brand#53,ghost beige purple drab burlywood,WRAP CAN,Manufacturer#5,1162.26,carefully sly dep
+518,ECONOMY POLISHED TIN,28,Brand#35,purple azure rosy blanched lawn,JUMBO CASE,Manufacturer#3,1418.51,careful
+622,STANDARD BRUSHED TIN,19,Brand#31,ghost snow rosy dark navajo,JUMBO CAN,Manufacturer#3,1522.62,final foxes are furiou
+205,STANDARD PLATED TIN,4,Brand#55,sky firebrick magenta blanched khaki,WRAP PACK,Manufacturer#5,1105.2,quickly even packa
+235,LARGE BRUSHED BRASS,34,Brand#21,navy burlywood green pale papaya,WRAP CAN,Manufacturer#2,1135.23,furiously unusual 
+637,PROMO BRUSHED NICKEL,46,Brand#23,hot khaki linen azure violet,SM JAR,Manufacturer#2,1537.63,carefully pending
+153,ECONOMY ANODIZED NICKEL,43,Brand#43,firebrick lace blue green green,JUMBO PACK,Manufacturer#4,1053.15,bravely bol
+179,STANDARD PLATED BRASS,28,Brand#23,moccasin powder orchid snow blanched,LG DRUM,Manufacturer#2,1079.17,ironic unusual or
+553,LARGE BURNISHED STEEL,46,Brand#44,navy maroon peach turquoise navy,MED PKG,Manufacturer#4,1453.55,close regular 
+408,MEDIUM BURNISHED TIN,14,Brand#41,plum puff drab orchid sandy,SM PKG,Manufacturer#4,1308.4,theodolites use 
+300,STANDARD BURNISHED NICKEL,29,Brand#41,orange peach magenta dodger peru,SM BOX,Manufacturer#4,1200.3,final final foxes are
+252,MEDIUM BRUSHED COPPER,27,Brand#34,rose thistle rose misty aquamarine,LG DRUM,Manufacturer#3,1152.25,carefully special instr
+207,MEDIUM ANODIZED STEEL,40,Brand#35,spring moccasin purple midnight forest,LG CASE,Manufacturer#3,1107.2,fluffily ironic ac
+591,SMALL BRUSHED COPPER,50,Brand#14,black thistle steel beige pale,JUMBO CAN,Manufacturer#1,1491.59,regular requests afte
+54938,SMALL POLISHED STEEL,48,Brand#52,lemon orchid peach aquamarine purple,LG CASE,Manufacturer#5,1892.93,accounts cajole boldl
+365,ECONOMY POLISHED TIN,30,Brand#22,floral red ghost gainsboro puff,JUMBO BAG,Manufacturer#2,1265.36,slyly silent deposits 
+337,MEDIUM PLATED STEEL,43,Brand#55,coral purple pale forest khaki,JUMBO CAN,Manufacturer#5,1237.33,pinto beans cajole blit
+9,LARGE BRUSHED BRASS,40,Brand#51,papaya smoke ghost turquoise brown,SM BOX,Manufacturer#5,909.0,carefully unusual 
+101,MEDIUM POLISHED COPPER,4,Brand#41,frosted spring puff lavender navajo,JUMBO PKG,Manufacturer#4,1001.1,bold foxes
+364,MEDIUM BURNISHED NICKEL,6,Brand#54,smoke metallic lace frosted burnished,LG PACK,Manufacturer#5,1264.36,boldly enticing id
+38,PROMO ANODIZED NICKEL,18,Brand#25,rose dark burnished turquoise metallic,JUMBO JAR,Manufacturer#2,938.03,slyly pending account
+243,PROMO BURNISHED COPPER,22,Brand#52,blanched dim tan chiffon brown,MED CASE,Manufacturer#5,1143.24,carefully r
+301,ECONOMY PLATED TIN,19,Brand#25,salmon firebrick antique grey frosted,JUMBO DRUM,Manufacturer#2,1201.3,ideas sleep. blit
+433,LARGE BRUSHED BRASS,20,Brand#55,light dodger puff misty rose,MED CASE,Manufacturer#5,1333.43,carefully unusu
+58,SMALL POLISHED TIN,19,Brand#11,seashell aquamarine steel purple brown,JUMBO BOX,Manufacturer#1,958.05,quickly e
+49,ECONOMY POLISHED TIN,12,Brand#45,dark chartreuse medium sky magenta,LG PKG,Manufacturer#4,949.04,unusual packages amon
+278,LARGE BRUSHED STEEL,35,Brand#24,plum black navajo plum blanched,MED BOX,Manufacturer#2,1178.27,slyly ironic multi
+131775,STANDARD BRUSHED TIN,26,Brand#31,lavender purple blanched red slate,LG PKG,Manufacturer#3,1806.77,fluffily iron
+381,ECONOMY BRUSHED TIN,33,Brand#21,dim turquoise khaki violet navajo,SM PACK,Manufacturer#2,1281.38,instruc
+238,MEDIUM PLATED BRASS,29,Brand#51,pink maroon orange indian light,WRAP BAG,Manufacturer#5,1138.23,carefully 
+198585,STANDARD ANODIZED STEEL,36,Brand#33,lime sky powder tomato linen,SM PACK,Manufacturer#3,1683.58,furiously bold t
+240,ECONOMY ANODIZED STEEL,12,Brand#12,burlywood violet grey black sienna,LG JAR,Manufacturer#1,1140.24,furious deposits slee
+138,PROMO POLISHED BRASS,27,Brand#41,blush gainsboro metallic powder navy,JUMBO PACK,Manufacturer#4,1038.13,blithely pendi
+158,STANDARD PLATED NICKEL,14,Brand#51,deep linen saddle forest burlywood,MED BAG,Manufacturer#5,1058.15,carefully fi
+415,ECONOMY BURNISHED STEEL,15,Brand#43,steel steel rose orange blue,SM BAG,Manufacturer#4,1315.41,slyly ironic asymptote
+232,STANDARD PLATED BRASS,14,Brand#45,dodger cornsilk forest honeydew rosy,LG PACK,Manufacturer#4,1132.23,express silent the
+414,LARGE POLISHED COPPER,44,Brand#41,orange goldenrod lavender chocolate forest,LG BAG,Manufacturer#4,1314.41,special regu
+546,MEDIUM BRUSHED TIN,1,Brand#44,aquamarine beige gainsboro lemon olive,JUMBO JAR,Manufacturer#4,1446.54,thinly p
+115746,ECONOMY PLATED TIN,2,Brand#11,medium chocolate lime orange dark,LG BAG,Manufacturer#1,1761.74,furiously car
+344,LARGE ANODIZED BRASS,37,Brand#53,steel wheat blanched medium maroon,LG CAN,Manufacturer#5,1244.34,furiously even 
+440,LARGE PLATED COPPER,33,Brand#22,peach wheat cream chartreuse khaki,SM BOX,Manufacturer#2,1340.44,carefull
+482,MEDIUM PLATED COPPER,3,Brand#54,white magenta snow forest khaki,SM BOX,Manufacturer#5,1382.48,furiously regular packa
+213,MEDIUM POLISHED NICKEL,21,Brand#22,rose turquoise ghost forest orchid,JUMBO PKG,Manufacturer#2,1113.21,ironic requests are 
+246,LARGE BURNISHED BRASS,44,Brand#15,maroon dodger azure forest purple,SM PKG,Manufacturer#1,1146.24,theodolit
+113,MEDIUM BURNISHED COPPER,11,Brand#51,mint salmon grey plum deep,SM BOX,Manufacturer#5,1013.11,furiously bol
+144,LARGE BURNISHED TIN,33,Brand#41,dim khaki hot tomato papaya,MED BOX,Manufacturer#4,1044.14,slyly regular excu
+588,STANDARD POLISHED STEEL,28,Brand#15,lavender tan dim firebrick metallic,WRAP PKG,Manufacturer#1,1488.58,ironic deposits shal
+26,ECONOMY ANODIZED TIN,38,Brand#42,indian aquamarine cyan firebrick salmon,SM CAN,Manufacturer#4,926.02,fluffily final a
+148,ECONOMY BRUSHED TIN,5,Brand#53,purple black brown purple goldenrod,SM DRUM,Manufacturer#5,1048.14,carefully regular instr
+317,PROMO ANODIZED COPPER,42,Brand#32,smoke magenta indian lawn floral,LG PACK,Manufacturer#3,1217.31,fluffily regula
+572,SMALL ANODIZED NICKEL,2,Brand#21,salmon ivory lace lawn grey,WRAP PACK,Manufacturer#2,1472.57,slyly regu
+595,LARGE PLATED STEEL,1,Brand#34,lime tomato firebrick violet drab,LG CAN,Manufacturer#3,1495.59,slyly regul
+151,LARGE POLISHED NICKEL,37,Brand#25,cornsilk rose hot goldenrod orange,LG PKG,Manufacturer#2,1051.15,bold excuses cajo
+8,STANDARD PLATED BRASS,33,Brand#35,linen dodger papaya lemon tomato,LG CAN,Manufacturer#3,908.0,final packages sl
+140,LARGE PLATED STEEL,46,Brand#53,metallic sky gainsboro burnished olive,JUMBO PACK,Manufacturer#5,1040.14,furiously reg
+350,PROMO ANODIZED TIN,16,Brand#41,misty sandy floral chiffon hot,SM PKG,Manufacturer#4,1250.35,bravely regular requ
+242,ECONOMY POLISHED TIN,9,Brand#34,frosted puff saddle hot chiffon,MED PACK,Manufacturer#3,1142.24,slyly cl
+569,PROMO ANODIZED STEEL,19,Brand#15,linen pale lawn papaya burlywood,SM PKG,Manufacturer#1,1469.56,carefully express accou
+598,STANDARD BRUSHED BRASS,20,Brand#41,lime rosy ghost pale tan,SM CASE,Manufacturer#4,1498.59,slyly bold idea
+112,MEDIUM PLATED BRASS,10,Brand#55,chocolate snow lawn pale brown,MED PKG,Manufacturer#5,1012.11,idly silent asymptot
+583,LARGE BURNISHED STEEL,6,Brand#15,purple misty papaya powder bisque,WRAP BOX,Manufacturer#1,1483.58,slyly reg
+154,ECONOMY ANODIZED NICKEL,12,Brand#12,chartreuse cornflower floral blush cornflower,LG BOX,Manufacturer#1,1054.15,daringly
+87,MEDIUM BURNISHED NICKEL,29,Brand#12,antique dim firebrick rose lime,SM JAR,Manufacturer#1,987.08,unusual pendi
+509,LARGE POLISHED COPPER,6,Brand#22,hot olive red peru turquoise,WRAP CASE,Manufacturer#2,1409.5,requests 
+339,STANDARD BRUSHED NICKEL,25,Brand#34,orange indian blue chartreuse gainsboro,WRAP BOX,Manufacturer#3,1239.33,carefully bold p
+276,MEDIUM POLISHED BRASS,9,Brand#53,burlywood rosy sandy burnished dodger,MED JAR,Manufacturer#5,1176.27,silently even requ
+527,PROMO PLATED TIN,45,Brand#13,wheat orchid coral tan cream,WRAP BOX,Manufacturer#1,1427.52,packages after the s
+318,ECONOMY BRUSHED STEEL,44,Brand#35,maroon pink seashell purple black,SM PKG,Manufacturer#3,1218.31,accounts can u
+7,PROMO POLISHED NICKEL,6,Brand#33,cornsilk lawn forest turquoise royal,MED CASE,Manufacturer#3,907.0,even requests sleep fu
+218,SMALL PLATED BRASS,12,Brand#11,blue ivory lace powder cornsilk,MED DRUM,Manufacturer#1,1118.21,packages wa
+544,SMALL ANODIZED BRASS,24,Brand#25,plum cornflower indian almond sandy,SM PACK,Manufacturer#2,1444.54,quickly fin
+41,STANDARD ANODIZED STEEL,14,Brand#43,mint moccasin peach red plum,LG CAN,Manufacturer#4,941.04,blithely even fr
+157,SMALL BURNISHED COPPER,8,Brand#34,maroon ivory orange floral ivory,MED JAR,Manufacturer#3,1057.15,slyly pending req
+558,LARGE PLATED TIN,29,Brand#32,floral ghost light magenta lace,MED BAG,Manufacturer#3,1458.55,quickly un
+656,STANDARD POLISHED NICKEL,16,Brand#42,hot burnished grey slate drab,LG CAN,Manufacturer#4,1556.65,blithely un
+299,LARGE POLISHED COPPER,44,Brand#23,firebrick puff lemon chartreuse seashell,JUMBO BOX,Manufacturer#2,1199.29,pending requests sle
+18,MEDIUM ANODIZED BRASS,45,Brand#22,brown cornsilk green peru almond,SM DRUM,Manufacturer#2,918.01,furiously final pinto
+201,SMALL BRUSHED TIN,2,Brand#14,cream gainsboro forest plum spring,JUMBO JAR,Manufacturer#1,1101.2,carefully reg
+254,LARGE BURNISHED NICKEL,30,Brand#13,misty sandy tan coral sienna,WRAP CAN,Manufacturer#1,1154.25,fluffily even requests 
+13,SMALL BRUSHED TIN,37,Brand#32,grey violet rose violet peru,LG BOX,Manufacturer#3,913.01,final deposits af
+52,MEDIUM ANODIZED COPPER,25,Brand#35,dark beige lavender magenta antique,WRAP BAG,Manufacturer#3,952.05,ironic 
+455,MEDIUM POLISHED BRASS,5,Brand#12,chartreuse indian orchid chiffon metallic,WRAP JAR,Manufacturer#1,1355.45,bold packages 
+566,LARGE POLISHED STEEL,39,Brand#33,sky gainsboro green spring seashell,WRAP PACK,Manufacturer#3,1466.56,ironic hockey pla
+194,MEDIUM ANODIZED COPPER,7,Brand#22,forest green red tomato ghost,SM PACK,Manufacturer#2,1094.19,slyly ironi
+85990,PROMO PLATED TIN,44,Brand#11,rosy wheat rosy rosy goldenrod,MED BOX,Manufacturer#1,1975.99,furiously p
+363,STANDARD ANODIZED BRASS,17,Brand#12,mint salmon chartreuse slate metallic,JUMBO BOX,Manufacturer#1,1263.36,furious instructi
+72,STANDARD BRUSHED COPPER,28,Brand#51,salmon goldenrod cornflower chartreuse rosy,SM JAR,Manufacturer#5,972.07,packages
+652,ECONOMY POLISHED COPPER,11,Brand#44,linen hot orchid moccasin indian,JUMBO PKG,Manufacturer#4,1552.65,blithely e
+155,ECONOMY ANODIZED STEEL,11,Brand#22,moccasin saddle navy wheat hot,MED JAR,Manufacturer#2,1055.15,ironic even packa
+500,LARGE BRUSHED COPPER,15,Brand#54,tan lace sandy gainsboro violet,MED PKG,Manufacturer#5,1400.5,furiously regular depo
+70,PROMO PLATED STEEL,23,Brand#12,sky green royal peach deep,MED CASE,Manufacturer#1,970.07,dependencies
+117,STANDARD POLISHED TIN,22,Brand#14,ghost rosy bisque plum plum,SM CASE,Manufacturer#1,1017.11,blithely pending foxe
+5,ECONOMY BRUSHED BRASS,7,Brand#14,drab papaya lemon orange yellow,MED PACK,Manufacturer#1,905.0,regular accounts
+451,PROMO ANODIZED BRASS,4,Brand#51,khaki medium puff navajo spring,SM BOX,Manufacturer#5,1351.45,blithely ruthless pla
+275,STANDARD POLISHED TIN,3,Brand#54,orange antique medium lime goldenrod,MED DRUM,Manufacturer#5,1175.27,express final
+24,PROMO BURNISHED TIN,50,Brand#13,lavender violet black dim gainsboro,WRAP CASE,Manufacturer#1,924.02,bold final acc
+280,PROMO PLATED BRASS,31,Brand#52,steel pink rose grey chartreuse,LG DRUM,Manufacturer#5,1180.28,furiously regular theo
+63,MEDIUM POLISHED STEEL,41,Brand#52,saddle saddle lace sandy hot,WRAP BOX,Manufacturer#5,963.06,final reque
+503,SMALL BRUSHED COPPER,25,Brand#12,frosted dim yellow thistle ghost,WRAP PKG,Manufacturer#1,1403.5,quickly s
+600,ECONOMY ANODIZED NICKEL,30,Brand#11,azure blue mint coral navy,LG BOX,Manufacturer#1,1500.6,carefull
+245,SMALL BRUSHED BRASS,32,Brand#52,light papaya ghost almond dim,LG BOX,Manufacturer#5,1145.24,special instructions us
+596,STANDARD BRUSHED NICKEL,12,Brand#32,lime lawn ghost red antique,MED BAG,Manufacturer#3,1496.59,regular
+183,SMALL ANODIZED COPPER,33,Brand#23,firebrick goldenrod peru cream deep,SM JAR,Manufacturer#2,1083.18,carefully
+554,MEDIUM BURNISHED COPPER,45,Brand#21,sky puff lace honeydew moccasin,WRAP BOX,Manufacturer#2,1454.55,fluffily ironic packag
+91720,SMALL BURNISHED BRASS,3,Brand#14,navajo sienna brown violet deep,JUMBO BOX,Manufacturer#1,1711.72,slyly ironic s
+287,LARGE BRUSHED COPPER,48,Brand#41,mint seashell rosy spring lawn,WRAP DRUM,Manufacturer#4,1187.28,express dependencies s
+462,STANDARD PLATED COPPER,12,Brand#45,deep olive lawn olive aquamarine,SM CAN,Manufacturer#4,1362.46,slyly even dep
+62,STANDARD BRUSHED NICKEL,50,Brand#33,pink sandy chartreuse firebrick magenta,MED PKG,Manufacturer#3,962.06,furious
+231,SMALL POLISHED BRASS,16,Brand#24,lime cornflower slate papaya goldenrod,SM DRUM,Manufacturer#2,1131.23,carefully
+45482,PROMO ANODIZED BRASS,30,Brand#45,burnished cyan turquoise orange saddle,LG BAG,Manufacturer#4,1427.48,instructions integrate 
+102,MEDIUM POLISHED COPPER,4,Brand#53,medium coral olive coral blue,MED DRUM,Manufacturer#5,1002.1,furiousl
+161,LARGE POLISHED NICKEL,9,Brand#55,chartreuse linen moccasin drab navy,LG CASE,Manufacturer#5,1061.16,instructions cajo
+411,STANDARD PLATED BRASS,12,Brand#52,drab floral dim rose tomato,JUMBO CASE,Manufacturer#5,1311.41,even notornis haggle c
+182,STANDARD BURNISHED STEEL,1,Brand#33,rose bisque cyan maroon cream,SM JAR,Manufacturer#3,1082.18,foxes against the ca
+167586,ECONOMY BURNISHED COPPER,15,Brand#52,yellow black navy puff azure,MED BAG,Manufacturer#5,1653.58,fluffily final deposit
+297,SMALL BURNISHED STEEL,43,Brand#22,smoke purple orchid olive powder,MED CASE,Manufacturer#2,1197.29,slyly ironic accounts
+541,ECONOMY ANODIZED STEEL,20,Brand#14,magenta orange indian tan steel,JUMBO PKG,Manufacturer#1,1441.54,ironic ironic inst
+19,STANDARD PLATED NICKEL,43,Brand#11,blanched seashell papaya steel spring,LG BOX,Manufacturer#1,919.01,final regular 
+538,ECONOMY BURNISHED BRASS,23,Brand#53,deep medium cyan thistle wheat,MED BOX,Manufacturer#5,1438.53,quickly unusual
+536,PROMO POLISHED STEEL,49,Brand#55,smoke medium light ivory plum,LG BAG,Manufacturer#5,1436.53,ironic pi
+81,MEDIUM BRUSHED NICKEL,28,Brand#51,light rosy ivory dark aquamarine,WRAP CASE,Manufacturer#5,981.08,bold depe
+422,PROMO PLATED COPPER,37,Brand#32,sienna powder purple firebrick turquoise,MED PKG,Manufacturer#3,1322.42,slyly even deposits 
+34,MEDIUM PLATED BRASS,13,Brand#51,azure gainsboro azure maroon chocolate,WRAP CASE,Manufacturer#5,934.03,quickly regular 
+493,LARGE PLATED NICKEL,24,Brand#14,peru rosy blue deep puff,LG CASE,Manufacturer#1,1393.49,ironic bo
+577,STANDARD PLATED NICKEL,21,Brand#43,chiffon papaya hot cyan ghost,LG BAG,Manufacturer#4,1477.57,carefully regular asymp
+127,MEDIUM ANODIZED BRASS,13,Brand#55,sky pink linen sandy blanched,JUMBO BOX,Manufacturer#5,1027.12,slyly final
+115,PROMO BURNISHED STEEL,43,Brand#51,yellow yellow gainsboro forest smoke,WRAP PACK,Manufacturer#5,1015.11,furiously unusual idea
+64,SMALL BRUSHED COPPER,17,Brand#41,navajo beige navy blue sandy,JUMBO PACK,Manufacturer#4,964.06,blithely pend
+141,STANDARD ANODIZED COPPER,43,Brand#21,blue ivory black green deep,MED CASE,Manufacturer#2,1041.14,blithely final 
+655,MEDIUM BURNISHED COPPER,50,Brand#51,powder mint violet rose puff,WRAP DRUM,Manufacturer#5,1555.65,gifts wake blithely. ex
+145,LARGE BRUSHED BRASS,15,Brand#53,lavender wheat metallic metallic lawn,JUMBO BAG,Manufacturer#5,1045.14,even thin foxes accord
+542,PROMO ANODIZED COPPER,29,Brand#13,magenta orange chocolate drab hot,LG CAN,Manufacturer#1,1442.54,express se
+406,LARGE PLATED BRASS,12,Brand#53,cornflower misty burlywood burnished sienna,LG CAN,Manufacturer#5,1306.4,fluffily q
+494,ECONOMY BURNISHED COPPER,23,Brand#45,aquamarine lavender chiffon orchid plum,LG BAG,Manufacturer#4,1394.49,special instru
+174268,LARGE POLISHED TIN,26,Brand#52,orchid peach cornsilk lemon floral,LG JAR,Manufacturer#5,1342.26,furiously ruthless depe
+395,STANDARD POLISHED TIN,17,Brand#13,dark orange maroon deep ivory,LG BAG,Manufacturer#1,1295.39,regular deposits c
+197785,MEDIUM ANODIZED TIN,50,Brand#52,linen metallic medium puff white,WRAP DRUM,Manufacturer#5,1882.78,slyly regular sentim
+425,STANDARD BURNISHED COPPER,2,Brand#52,snow steel chartreuse purple peru,MED BOX,Manufacturer#5,1325.42,furiously ev
+623,STANDARD ANODIZED BRASS,9,Brand#24,white thistle indian papaya floral,SM CASE,Manufacturer#2,1523.62,ironic regular
+124,SMALL BRUSHED COPPER,44,Brand#34,brown red pink smoke blush,LG DRUM,Manufacturer#3,1024.12,silent platelets
+511,SMALL POLISHED STEEL,11,Brand#53,chocolate powder powder steel misty,SM DRUM,Manufacturer#5,1411.51,carefully regular 
+183674,MEDIUM PLATED NICKEL,2,Brand#31,dim spring honeydew forest coral,MED PKG,Manufacturer#3,1757.67,quickly 
+215,SMALL POLISHED NICKEL,26,Brand#35,spring misty green dim sandy,WRAP BAG,Manufacturer#3,1115.21,carefully express req
+174,PROMO PLATED STEEL,49,Brand#41,lace orange peach blue navajo,JUMBO CAN,Manufacturer#4,1074.17,furiously ironic pac
+562,MEDIUM PLATED COPPER,35,Brand#51,black frosted spring peach wheat,JUMBO JAR,Manufacturer#5,1462.56,fluffily express deposi
+491,SMALL POLISHED TIN,44,Brand#15,peru black khaki navy lace,WRAP DRUM,Manufacturer#1,1391.49,final requests a
+632,SMALL BURNISHED COPPER,10,Brand#45,floral green cream gainsboro lavender,WRAP CAN,Manufacturer#4,1532.63,pending accounts b
+385,MEDIUM POLISHED COPPER,36,Brand#15,ivory firebrick aquamarine peach honeydew,WRAP PACK,Manufacturer#1,1285.38,carefully 
+250,MEDIUM BURNISHED STEEL,48,Brand#31,tomato cornflower tan turquoise almond,WRAP JAR,Manufacturer#3,1150.25,carefully regular
+618,STANDARD PLATED BRASS,18,Brand#24,puff indian orchid blanched floral,JUMBO BAG,Manufacturer#2,1518.61,special deposits thro
+186,SMALL BRUSHED STEEL,41,Brand#15,sky smoke yellow tomato spring,JUMBO PACK,Manufacturer#1,1086.18,furiousl
+95035,STANDARD PLATED STEEL,39,Brand#11,snow burnished beige burlywood tomato,LG PACK,Manufacturer#1,1030.03,bold accounts must ha
+460,SMALL PLATED NICKEL,48,Brand#44,sky moccasin drab steel ghost,LG PKG,Manufacturer#4,1360.46,requests a
+149,PROMO BURNISHED TIN,48,Brand#45,aquamarine yellow thistle indian salmon,SM BOX,Manufacturer#4,1049.14,ironic theodolites a
+43,SMALL POLISHED NICKEL,16,Brand#32,rosy sandy puff chartreuse orchid,WRAP PACK,Manufacturer#3,943.04,furiously regular th
+11,PROMO BRUSHED BRASS,40,Brand#41,mint lime mint chartreuse seashell,LG BOX,Manufacturer#4,911.01,furiously regul
+91,PROMO BURNISHED BRASS,18,Brand#21,dark burlywood blush goldenrod pink,LG JAR,Manufacturer#2,991.09,special pend
+283,PROMO ANODIZED TIN,49,Brand#41,cyan steel firebrick goldenrod smoke,JUMBO BAG,Manufacturer#4,1183.28,furiously s
+379,STANDARD POLISHED NICKEL,1,Brand#44,steel chartreuse papaya deep olive,LG JAR,Manufacturer#4,1279.37,blithely even asympt
+348,MEDIUM BRUSHED STEEL,7,Brand#52,dim floral magenta burnished blue,JUMBO BOX,Manufacturer#5,1248.34,slyly final accoun
+204,PROMO BURNISHED BRASS,13,Brand#25,rosy sandy gainsboro mint slate,JUMBO CAN,Manufacturer#2,1104.2,fluffily pend
+45,LARGE BRUSHED NICKEL,36,Brand#24,tomato thistle orchid blush cornflower,LG PACK,Manufacturer#2,945.04,blithely even
+490,MEDIUM BRUSHED BRASS,19,Brand#15,brown cornflower snow firebrick puff,WRAP JAR,Manufacturer#1,1390.49,furiously regular requ
+463,STANDARD POLISHED BRASS,43,Brand#53,lace firebrick coral deep honeydew,WRAP BAG,Manufacturer#5,1363.46,slyly f
+115645,MEDIUM POLISHED STEEL,24,Brand#15,navy lace firebrick black saddle,JUMBO JAR,Manufacturer#1,1660.64,slyly expr
+109,MEDIUM PLATED TIN,39,Brand#55,khaki peru olive light dodger,SM JAR,Manufacturer#5,1009.1,carefully regular acc
+392,SMALL ANODIZED NICKEL,39,Brand#54,black turquoise cornsilk smoke antique,SM BAG,Manufacturer#5,1292.39,regular cou
+476,ECONOMY ANODIZED NICKEL,19,Brand#51,khaki steel forest snow sienna,LG BAG,Manufacturer#5,1376.47,daringly special war
+100,MEDIUM POLISHED NICKEL,32,Brand#42,sienna ivory lawn burlywood rose,WRAP BOX,Manufacturer#4,1000.1,blithel
+277,MEDIUM POLISHED BRASS,45,Brand#15,snow snow goldenrod medium bisque,MED BOX,Manufacturer#1,1177.27,bold excuses snooz
+423,STANDARD BURNISHED BRASS,21,Brand#15,dim puff ghost bisque plum,WRAP CASE,Manufacturer#1,1323.42,blithely 
+37,PROMO PLATED NICKEL,6,Brand#12,steel azure deep metallic snow,WRAP JAR,Manufacturer#1,937.03,special requests integr
+375,SMALL PLATED BRASS,47,Brand#31,tan mint sandy green chiffon,WRAP DRUM,Manufacturer#3,1275.37,thinly spe
+412,LARGE PLATED BRASS,39,Brand#55,plum olive navy thistle black,JUMBO DRUM,Manufacturer#5,1312.41,regular accounts hagg
+502,PROMO BRUSHED COPPER,3,Brand#14,pale ghost cream ghost salmon,LG JAR,Manufacturer#1,1402.5,carefully
+159,LARGE POLISHED NICKEL,12,Brand#13,white moccasin indian salmon chiffon,JUMBO DRUM,Manufacturer#1,1059.15,blithely regular e
+50,PROMO BRUSHED BRASS,38,Brand#12,turquoise moccasin saddle indian bisque,SM PACK,Manufacturer#1,950.05,regular excuses wak
+340,ECONOMY ANODIZED COPPER,35,Brand#33,drab papaya snow goldenrod hot,WRAP PKG,Manufacturer#3,1240.34,packages alongside o
+85947,MEDIUM PLATED COPPER,15,Brand#45,floral cornflower dodger orchid seashell,LG CAN,Manufacturer#4,1932.94,courts 
+264,ECONOMY BURNISHED TIN,14,Brand#41,goldenrod navy misty white seashell,SM DRUM,Manufacturer#4,1164.26,slyly pending war
+181285,STANDARD POLISHED STEEL,8,Brand#55,orange cyan ghost blush indian,WRAP PACK,Manufacturer#5,1366.28,slyly regular brai
+388,STANDARD BRUSHED STEEL,14,Brand#32,midnight cornflower blanched steel royal,MED DRUM,Manufacturer#3,1288.38,final in
+309,PROMO BRUSHED TIN,43,Brand#22,firebrick coral magenta floral white,JUMBO CAN,Manufacturer#2,1209.3,quickly pending
+61,STANDARD BURNISHED BRASS,30,Brand#44,cyan plum ivory lawn salmon,WRAP BAG,Manufacturer#4,961.06,slyly pending asym
+515,LARGE ANODIZED BRASS,46,Brand#15,grey seashell burlywood pale khaki,MED JAR,Manufacturer#1,1415.51,dolphins lose final 
+417,LARGE POLISHED STEEL,28,Brand#13,sandy sandy olive sandy snow,SM CAN,Manufacturer#1,1317.41,pending f
+613,LARGE BURNISHED STEEL,46,Brand#21,sandy almond lace olive brown,SM BAG,Manufacturer#2,1513.61,sly accounts nag. bl
+208,MEDIUM PLATED STEEL,34,Brand#12,chartreuse lavender chocolate lace beige,JUMBO BOX,Manufacturer#1,1108.2,ironic sil
+131747,PROMO PLATED TIN,14,Brand#11,navy chartreuse light royal moccasin,MED BOX,Manufacturer#1,1778.74,fluffily qu
+630,SMALL BRUSHED BRASS,37,Brand#31,tomato red dodger grey tan,MED BOX,Manufacturer#3,1530.63,slyly fluffy r
+131139,MEDIUM PLATED NICKEL,50,Brand#25,maroon peach medium hot ivory,LG PKG,Manufacturer#2,1170.13,silent 
+143,MEDIUM BURNISHED COPPER,5,Brand#52,almond lime smoke olive honeydew,LG BAG,Manufacturer#5,1043.14,express a
+436,MEDIUM BURNISHED BRASS,49,Brand#45,salmon grey maroon wheat lawn,MED BAG,Manufacturer#4,1336.43,express expr
+449,ECONOMY PLATED BRASS,39,Brand#24,blush coral mint almond lace,MED BAG,Manufacturer#2,1349.44,regular water
+92,PROMO POLISHED TIN,3,Brand#14,navy steel chocolate antique steel,JUMBO PKG,Manufacturer#1,992.09,ironic final courts t
+512,PROMO PLATED COPPER,45,Brand#12,dark plum burlywood sandy light,WRAP DRUM,Manufacturer#1,1412.51,slyly final
+192,PROMO BURNISHED COPPER,10,Brand#14,burnished pink cream red navajo,LG PACK,Manufacturer#1,1092.19,accounts 
+429,MEDIUM PLATED NICKEL,30,Brand#51,metallic floral black black brown,LG PKG,Manufacturer#5,1329.42,instructio
+62493,PROMO POLISHED COPPER,1,Brand#45,hot gainsboro goldenrod mint deep,SM JAR,Manufacturer#4,1455.49,careful
+450,SMALL BURNISHED COPPER,44,Brand#33,lace snow magenta medium forest,LG PKG,Manufacturer#3,1350.45,pending reg
+134,SMALL BRUSHED COPPER,42,Brand#55,medium smoke firebrick green medium,JUMBO BAG,Manufacturer#5,1034.13,even packages above
+184985,ECONOMY PLATED STEEL,29,Brand#22,antique aquamarine slate honeydew tan,MED DRUM,Manufacturer#2,2069.98,carefully regu
+332,MEDIUM BRUSHED BRASS,37,Brand#12,steel chiffon gainsboro papaya chocolate,JUMBO PKG,Manufacturer#1,1232.33,slyly pend
+383,ECONOMY BURNISHED STEEL,50,Brand#53,white maroon cyan wheat beige,SM CASE,Manufacturer#5,1283.38,quietly busy theodolit
+650,STANDARD POLISHED BRASS,5,Brand#53,sandy grey puff seashell steel,JUMBO BOX,Manufacturer#5,1550.65,final final theodo
+654,LARGE BURNISHED COPPER,32,Brand#11,chartreuse lace sky blanched lace,JUMBO BAG,Manufacturer#1,1554.65,ironic instructions bo
+265,PROMO POLISHED TIN,27,Brand#42,aquamarine violet aquamarine khaki drab,LG PKG,Manufacturer#4,1165.26,furiously ironic packag
+269,PROMO PLATED NICKEL,33,Brand#14,violet cornsilk maroon moccasin burnished,LG PACK,Manufacturer#1,1169.26,slyly special pack
+253,LARGE ANODIZED COPPER,37,Brand#55,sienna blue hot cream steel,WRAP BOX,Manufacturer#5,1153.25,furiously express fox
+372,SMALL BURNISHED STEEL,35,Brand#12,hot royal lavender plum gainsboro,SM JAR,Manufacturer#1,1272.37,dogged silent reque
+211,LARGE BRUSHED TIN,22,Brand#33,grey sienna mint goldenrod khaki,SM PACK,Manufacturer#3,1111.21,final theodolites nag?
+152,STANDARD PLATED TIN,12,Brand#21,red pale aquamarine sky floral,JUMBO BAG,Manufacturer#2,1052.15,slyly bold deposits c
+168,LARGE POLISHED NICKEL,28,Brand#54,powder aquamarine frosted light navy,SM DRUM,Manufacturer#5,1068.16,ironic package
+21,LARGE BURNISHED COPPER,9,Brand#52,lime midnight khaki drab yellow,MED BAG,Manufacturer#5,921.02,fluffily final theodol
+576,LARGE BRUSHED COPPER,50,Brand#11,orchid royal rose peru goldenrod,LG CASE,Manufacturer#1,1476.57,deposits boost requests
+1848,PROMO BURNISHED STEEL,9,Brand#14,honeydew green turquoise tomato pale,MED JAR,Manufacturer#1,1749.84,stealthily unusual 
+555,ECONOMY ANODIZED BRASS,45,Brand#22,cream linen dark floral goldenrod,LG CAN,Manufacturer#2,1455.55,carefully u
+15,PROMO BRUSHED STEEL,26,Brand#55,honeydew deep rosy sienna sienna,JUMBO DRUM,Manufacturer#5,915.01,carefully re
+551,LARGE POLISHED BRASS,33,Brand#23,spring maroon beige plum cream,SM CASE,Manufacturer#2,1451.55,carefully special req
+606,ECONOMY POLISHED NICKEL,18,Brand#21,slate navajo deep royal black,LG BAG,Manufacturer#2,1506.6,foxes are slyly after 
+172,PROMO BURNISHED TIN,29,Brand#12,dim chartreuse brown bisque ghost,JUMBO CAN,Manufacturer#1,1072.17,regular deposits hagg
+139,MEDIUM ANODIZED STEEL,30,Brand#45,sky antique royal royal cyan,MED BOX,Manufacturer#4,1039.13,furiously final a
+565,STANDARD POLISHED BRASS,35,Brand#45,puff antique chiffon blanched gainsboro,SM JAR,Manufacturer#4,1465.56,requests
+33,STANDARD BRUSHED BRASS,26,Brand#42,burnished pale bisque cornsilk beige,MED CAN,Manufacturer#4,933.03,slyly ironic excu
+294,PROMO BURNISHED NICKEL,1,Brand#25,white spring steel cornflower peru,JUMBO DRUM,Manufacturer#2,1194.29,carefully regular 
+190,PROMO PLATED TIN,22,Brand#24,indian salmon tan dark almond,LG CAN,Manufacturer#2,1090.19,deposits try to w
+443,ECONOMY PLATED BRASS,5,Brand#33,chocolate plum deep tomato green,LG BOX,Manufacturer#3,1343.44,regular final pa
+76,SMALL POLISHED STEEL,33,Brand#41,mint chocolate tomato lawn bisque,WRAP BOX,Manufacturer#4,976.07,carefully ironic pa
+621,PROMO ANODIZED TIN,21,Brand#41,gainsboro blush cyan chiffon maroon,JUMBO PKG,Manufacturer#4,1521.62,special final deposit
+303,ECONOMY BURNISHED NICKEL,40,Brand#53,tan powder lavender sky gainsboro,SM CASE,Manufacturer#5,1203.3,careful
+286,LARGE BURNISHED COPPER,22,Brand#45,lime azure yellow forest plum,MED CAN,Manufacturer#4,1186.28,blithely final ac
+99,ECONOMY PLATED TIN,17,Brand#35,aquamarine lime peach midnight lace,WRAP DRUM,Manufacturer#3,999.09,regular theodo
+545,ECONOMY POLISHED STEEL,1,Brand#33,chartreuse peach almond lemon navajo,LG BOX,Manufacturer#3,1445.54,furiously sl
+345,ECONOMY BRUSHED STEEL,11,Brand#41,brown pale purple slate papaya,LG CASE,Manufacturer#4,1245.34,dogged dolphins
+617,ECONOMY POLISHED NICKEL,27,Brand#45,yellow gainsboro white salmon sandy,JUMBO PACK,Manufacturer#4,1517.61,regular pa
+54,STANDARD ANODIZED TIN,3,Brand#43,saddle saddle metallic plum chocolate,MED BOX,Manufacturer#4,954.05,unusual instruct
+400,SMALL PLATED STEEL,27,Brand#51,orange burnished blue orchid dark,MED PACK,Manufacturer#5,1300.4,fluffily
+106,MEDIUM ANODIZED BRASS,26,Brand#25,antique royal turquoise medium medium,SM BOX,Manufacturer#2,1006.1,unusual requests nag 
+169,SMALL BRUSHED NICKEL,31,Brand#15,spring peru misty grey dim,SM DRUM,Manufacturer#1,1069.16,silent requests wak
+338,LARGE BURNISHED COPPER,28,Brand#31,brown blue powder black violet,JUMBO CAN,Manufacturer#3,1238.33,blithely special acc
+648,MEDIUM ANODIZED NICKEL,9,Brand#34,bisque misty plum forest forest,JUMBO CAN,Manufacturer#3,1548.64,ironic sp
+384,LARGE POLISHED STEEL,23,Brand#51,cornflower wheat magenta yellow chartreuse,MED PKG,Manufacturer#5,1284.38,express t
+29,MEDIUM BRUSHED NICKEL,41,Brand#52,wheat cornflower maroon violet bisque,LG PKG,Manufacturer#5,929.02,blithely regular theo
+217,MEDIUM POLISHED BRASS,2,Brand#44,deep azure indian magenta plum,WRAP JAR,Manufacturer#4,1117.21,slyly regular p
+471,SMALL POLISHED TIN,31,Brand#42,misty lime lace coral rosy,MED DRUM,Manufacturer#4,1371.47,packages are final 
+249,LARGE BURNISHED COPPER,50,Brand#45,lavender mint orange firebrick powder,LG BAG,Manufacturer#4,1149.24,regular accounts slee
+147,SMALL BRUSHED NICKEL,50,Brand#51,midnight antique lavender royal misty,MED CASE,Manufacturer#5,1047.14,fluffily bold platelet
+227,MEDIUM POLISHED STEEL,24,Brand#54,grey dark lace beige seashell,MED PACK,Manufacturer#5,1127.22,ironic accounts a
+295,SMALL POLISHED COPPER,39,Brand#24,lace blush mint metallic blush,WRAP BAG,Manufacturer#2,1195.29,slyly e
+1,LARGE PLATED TIN,31,Brand#43,burlywood plum powder puff mint,LG BAG,Manufacturer#4,901.0,blithely busy reque
+334,PROMO POLISHED BRASS,9,Brand#12,indian rose tomato light plum,WRAP BAG,Manufacturer#1,1234.33,even packages cajole fu
+180,SMALL BRUSHED STEEL,47,Brand#15,sky olive dodger chiffon honeydew,WRAP BOX,Manufacturer#1,1080.18,slyly fi
+456,PROMO BRUSHED TIN,28,Brand#23,blue linen cream deep lace,JUMBO PKG,Manufacturer#2,1356.45,fluffily ironic deposit
+647,STANDARD BRUSHED COPPER,10,Brand#13,drab chartreuse spring plum red,MED CAN,Manufacturer#1,1547.64,furious
+266,MEDIUM POLISHED COPPER,10,Brand#23,dodger khaki azure forest gainsboro,SM BAG,Manufacturer#2,1166.26,quickly bold account
+60747,MEDIUM POLISHED TIN,49,Brand#31,misty drab lavender olive cream,JUMBO PACK,Manufacturer#3,1707.74,express e
+219,STANDARD BURNISHED BRASS,49,Brand#31,blanched lime spring honeydew chiffon,SM JAR,Manufacturer#3,1119.21,fluffily special pi
+410,ECONOMY BURNISHED NICKEL,21,Brand#12,tomato deep steel purple deep,SM PACK,Manufacturer#1,1310.41,asymptotes nag
+484,STANDARD BRUSHED NICKEL,7,Brand#13,burlywood chocolate goldenrod chiffon blanched,LG PACK,Manufacturer#1,1384.48,blithely fu
+453,ECONOMY PLATED STEEL,35,Brand#24,yellow mint puff azure honeydew,MED CAN,Manufacturer#2,1353.45,ironically
+508,PROMO ANODIZED TIN,17,Brand#43,tan magenta aquamarine sandy blush,LG PACK,Manufacturer#4,1408.5,quick packages use ab
+129,MEDIUM PLATED TIN,41,Brand#44,antique rose metallic burnished black,LG BAG,Manufacturer#4,1029.12,pending final packages 
+393,STANDARD BURNISHED NICKEL,23,Brand#23,papaya peru steel papaya papaya,SM BAG,Manufacturer#2,1293.39,fluffily unusual reques
+403,PROMO POLISHED TIN,28,Brand#34,chiffon black smoke violet burnished,JUMBO BOX,Manufacturer#3,1303.4,regular foxes wak
+556,LARGE BRUSHED NICKEL,12,Brand#33,sandy honeydew peru slate cyan,SM CASE,Manufacturer#3,1456.55,ironic platelet
+328,SMALL PLATED BRASS,16,Brand#11,lemon ghost dodger aquamarine navajo,MED CASE,Manufacturer#1,1228.32,foxes alongside of 
+539,LARGE ANODIZED STEEL,10,Brand#23,thistle blanched blanched cornsilk lemon,JUMBO JAR,Manufacturer#2,1439.53,quickly ironic packa
+563,STANDARD PLATED COPPER,12,Brand#42,turquoise tan azure indian chartreuse,WRAP JAR,Manufacturer#4,1463.56,carefully ironic pl
+74980,ECONOMY BURNISHED NICKEL,26,Brand#41,lawn dim puff sky salmon,MED BAG,Manufacturer#4,1954.98,ruthless final asympt
+609,MEDIUM ANODIZED STEEL,37,Brand#34,white blanched forest white mint,JUMBO BOX,Manufacturer#3,1509.6,furiously bold dep
+428,ECONOMY BURNISHED TIN,40,Brand#43,violet metallic black peach cornsilk,JUMBO BOX,Manufacturer#4,1328.42,express regular war
+209,ECONOMY PLATED COPPER,19,Brand#32,misty chocolate cornflower deep sky,MED JAR,Manufacturer#3,1109.2,silently sl
+44716,ECONOMY POLISHED BRASS,8,Brand#32,plum lemon yellow plum puff,JUMBO PACK,Manufacturer#3,1660.71,excuses in place of the
+625,ECONOMY PLATED COPPER,33,Brand#25,cornflower tomato linen orange papaya,SM BAG,Manufacturer#2,1525.62,deposits are slyly. qui
+298,LARGE BURNISHED NICKEL,31,Brand#32,puff peach spring lace orchid,SM CAN,Manufacturer#3,1198.29,bold re
+95,ECONOMY POLISHED NICKEL,47,Brand#41,orchid saddle thistle medium lavender,MED BAG,Manufacturer#4,995.09,slyly fin
+310,STANDARD PLATED STEEL,21,Brand#42,chartreuse navy burnished firebrick maroon,MED JAR,Manufacturer#4,1210.31,deposit
+200,STANDARD PLATED TIN,27,Brand#42,puff red chiffon lemon deep,SM CASE,Manufacturer#4,1100.2,requests are along t
+474,STANDARD POLISHED STEEL,48,Brand#15,spring chiffon grey tan sky,WRAP PKG,Manufacturer#1,1374.47,fluffily ironic deposi
+480,STANDARD POLISHED STEEL,6,Brand#41,navajo aquamarine yellow burlywood chartreuse,SM BAG,Manufacturer#4,1380.48,furiously ironi
+459,MEDIUM BURNISHED STEEL,3,Brand#22,purple goldenrod sandy floral floral,SM PKG,Manufacturer#2,1359.45,carefully ironi
+543,ECONOMY BURNISHED NICKEL,14,Brand#55,seashell chartreuse violet tomato pale,MED BOX,Manufacturer#5,1443.54,carefully even asym
+324,STANDARD ANODIZED BRASS,49,Brand#12,bisque smoke aquamarine medium medium,MED PACK,Manufacturer#1,1224.32,final deposit
+282,ECONOMY ANODIZED BRASS,1,Brand#43,yellow turquoise violet burlywood chocolate,MED BAG,Manufacturer#4,1182.28,blithely expre
+55,PROMO ANODIZED NICKEL,21,Brand#41,rosy tan frosted almond linen,MED JAR,Manufacturer#4,955.05,special thin pac
+79,LARGE BURNISHED STEEL,20,Brand#43,wheat magenta cornsilk turquoise rose,JUMBO BOX,Manufacturer#4,979.07,always regular ideas 
+311,MEDIUM ANODIZED STEEL,40,Brand#35,chartreuse white blush puff navy,JUMBO BAG,Manufacturer#3,1211.31,quickly pendin
+513,STANDARD PLATED STEEL,8,Brand#12,blanched salmon saddle aquamarine mint,WRAP JAR,Manufacturer#1,1413.51,slyly even 
+529,PROMO PLATED COPPER,8,Brand#43,purple midnight rose cornsilk powder,WRAP PACK,Manufacturer#4,1429.52,express regular deposi
+628,ECONOMY PLATED NICKEL,14,Brand#11,goldenrod burnished yellow mint metallic,MED BOX,Manufacturer#1,1528.62,bold instructions
+517,ECONOMY BRUSHED STEEL,20,Brand#41,maroon linen slate chiffon violet,SM DRUM,Manufacturer#4,1417.51,instruction
+170064,SMALL PLATED BRASS,16,Brand#12,maroon chocolate aquamarine orange dodger,WRAP PACK,Manufacturer#1,1134.06,pinto b
+170,ECONOMY PLATED BRASS,38,Brand#13,yellow sky forest cornsilk lime,LG JAR,Manufacturer#1,1070.17,regular platelets caj
+6,STANDARD POLISHED BRASS,19,Brand#55,puff pink lavender azure violet,WRAP CASE,Manufacturer#5,906.0,doggedly 
+135,SMALL POLISHED COPPER,8,Brand#14,orchid turquoise hot burnished papaya,WRAP CAN,Manufacturer#1,1035.13,unusual requests nag ac
+643,ECONOMY ANODIZED BRASS,39,Brand#55,sky seashell blush pale navajo,WRAP BOX,Manufacturer#5,1543.64,dolphins boost
+107,PROMO POLISHED COPPER,21,Brand#21,olive metallic saddle midnight red,SM JAR,Manufacturer#2,1007.1,regular ideas are blith
+435,SMALL POLISHED STEEL,44,Brand#43,purple dodger burnished floral medium,MED DRUM,Manufacturer#4,1335.43,fluffily reg
+481,LARGE POLISHED COPPER,43,Brand#12,sandy frosted chartreuse orange beige,WRAP JAR,Manufacturer#1,1381.48,blithely regular reque
+212,STANDARD BRUSHED STEEL,7,Brand#34,purple sandy cornflower khaki pink,SM BOX,Manufacturer#3,1112.21,carefully even 
+229,SMALL POLISHED COPPER,29,Brand#14,metallic firebrick burlywood seashell frosted,LG PACK,Manufacturer#1,1129.22,requests sleep fu
+427,STANDARD BURNISHED NICKEL,12,Brand#12,khaki blush khaki green dodger,LG CAN,Manufacturer#1,1327.42,even theodolites haggle
+65,PROMO PLATED TIN,26,Brand#34,burnished rose puff bisque linen,LG PKG,Manufacturer#3,965.06,blithely regular ideas
+163,PROMO BRUSHED STEEL,41,Brand#52,frosted goldenrod navy lemon lemon,JUMBO CAN,Manufacturer#5,1063.16,dependenc
+256,LARGE ANODIZED COPPER,5,Brand#13,violet beige metallic hot chartreuse,MED BOX,Manufacturer#1,1156.25,pending even requests 
+635,SMALL PLATED COPPER,45,Brand#55,firebrick forest dim lime tan,SM PKG,Manufacturer#5,1535.63,carefully 
+263,ECONOMY ANODIZED TIN,12,Brand#15,chocolate floral ghost orchid almond,SM DRUM,Manufacturer#1,1163.26,slyly pend
+12,ECONOMY POLISHED STEEL,46,Brand#35,metallic spring red chocolate brown,JUMBO PACK,Manufacturer#3,912.01,regularly eve
+290,ECONOMY PLATED STEEL,19,Brand#45,lime forest gainsboro royal salmon,JUMBO CASE,Manufacturer#4,1190.29,even regular deposits 
+549,MEDIUM BRUSHED STEEL,11,Brand#54,aquamarine antique lime blanched plum,JUMBO CAN,Manufacturer#5,1449.54,ironic instru
+590,LARGE POLISHED NICKEL,37,Brand#44,metallic azure violet smoke lavender,JUMBO PACK,Manufacturer#4,1490.59,blithely pendin
+35,STANDARD ANODIZED TIN,37,Brand#55,slate lime almond lace misty,MED PKG,Manufacturer#5,935.03,quickly express a
+112660,MEDIUM PLATED TIN,39,Brand#52,tomato peach salmon indian burnished,LG CAN,Manufacturer#5,1672.66,ruthlessly i
+82,MEDIUM PLATED NICKEL,30,Brand#32,steel lemon turquoise beige royal,JUMBO BOX,Manufacturer#3,982.08,quickly express acc
+80,SMALL POLISHED COPPER,26,Brand#22,floral metallic ghost aquamarine seashell,MED BAG,Manufacturer#2,980.08,blithely bold package
+66,MEDIUM PLATED NICKEL,18,Brand#32,ivory moccasin forest rose peru,SM CASE,Manufacturer#3,966.06,regular ac
+270,STANDARD BURNISHED NICKEL,40,Brand#51,dim goldenrod rose olive lawn,JUMBO BAG,Manufacturer#5,1170.27,ironic quick
+239,MEDIUM BURNISHED COPPER,41,Brand#52,indian yellow peru rose azure,MED CAN,Manufacturer#5,1139.23,carefully unusual
+419,ECONOMY POLISHED COPPER,27,Brand#33,gainsboro chartreuse burnished dim papaya,JUMBO CASE,Manufacturer#3,1319.41,ruthles
+336,SMALL POLISHED NICKEL,6,Brand#52,azure forest blue white royal,SM JAR,Manufacturer#5,1236.33,quickly re
+90,STANDARD BRUSHED TIN,35,Brand#14,black gainsboro purple midnight khaki,WRAP DRUM,Manufacturer#1,990.09,slyly even requests bel
+184,PROMO BURNISHED BRASS,41,Brand#44,orchid misty navy almond navajo,SM JAR,Manufacturer#4,1084.18,bold bold deposits sl
+557,MEDIUM POLISHED STEEL,20,Brand#41,linen azure blanched black dark,SM JAR,Manufacturer#4,1457.55,regular 
+279,ECONOMY PLATED STEEL,7,Brand#31,beige saddle moccasin dim dim,JUMBO JAR,Manufacturer#3,1179.27,carefully regular do
+321,MEDIUM PLATED TIN,6,Brand#52,tan navy sandy cream salmon,WRAP DRUM,Manufacturer#5,1221.32,quickly 
+472,MEDIUM PLATED BRASS,23,Brand#13,cornflower honeydew turquoise seashell indian,MED PACK,Manufacturer#1,1372.47,ironic pending exc
+326,STANDARD ANODIZED COPPER,31,Brand#54,sky lime sky rose wheat,SM JAR,Manufacturer#5,1226.32,special dependencies a
+397,LARGE POLISHED COPPER,27,Brand#22,slate puff lawn black plum,SM PACK,Manufacturer#2,1297.39,bold excuses 
+198,ECONOMY ANODIZED COPPER,5,Brand#15,beige indian orange forest forest,WRAP BAG,Manufacturer#1,1098.19,furiously
+483,PROMO BURNISHED TIN,15,Brand#12,blush green azure midnight cornsilk,JUMBO JAR,Manufacturer#1,1383.48,unusual packages about 
+97791,PROMO BRUSHED NICKEL,20,Brand#31,pale purple ghost steel mint,SM PACK,Manufacturer#3,1788.79,final ideas boost bl
+430,PROMO BURNISHED BRASS,50,Brand#33,peach powder lemon ghost blue,MED BOX,Manufacturer#3,1330.43,silently b
+108,SMALL POLISHED BRASS,46,Brand#35,slate khaki yellow peru burnished,JUMBO BOX,Manufacturer#3,1008.1,carefully e
+146,PROMO BRUSHED STEEL,5,Brand#13,blush almond linen pink deep,LG PKG,Manufacturer#1,1046.14,final reque
+192832,PROMO POLISHED STEEL,10,Brand#53,rose bisque orange peach midnight,JUMBO JAR,Manufacturer#5,1924.83,express deposits haggl
+377,SMALL ANODIZED TIN,23,Brand#15,chartreuse maroon sandy bisque papaya,LG PACK,Manufacturer#1,1277.37,carefully regu
+3,STANDARD PLATED COPPER,30,Brand#53,dark slate grey steel misty,WRAP CASE,Manufacturer#5,903.0,slyly ironic fox
+234,SMALL PLATED COPPER,38,Brand#45,almond navajo khaki tan goldenrod,SM CASE,Manufacturer#4,1134.23,carefully speci
+531,LARGE PLATED BRASS,48,Brand#31,plum bisque rosy slate turquoise,SM PKG,Manufacturer#3,1431.53,fluffily 
+646,SMALL POLISHED STEEL,37,Brand#52,maroon cornflower cream blue lace,LG BOX,Manufacturer#5,1546.64,ironic pending 
+458,SMALL PLATED STEEL,10,Brand#53,deep bisque beige beige burlywood,LG CAN,Manufacturer#5,1358.45,furiously iro
+162,SMALL POLISHED STEEL,17,Brand#35,ivory pale pink drab dodger,WRAP BOX,Manufacturer#3,1062.16,pending asymptotes ar
+181,SMALL ANODIZED STEEL,5,Brand#45,rosy blanched ivory snow tomato,JUMBO JAR,Manufacturer#4,1081.18,carefully bold theo
+358,PROMO PLATED BRASS,33,Brand#41,spring powder magenta purple khaki,JUMBO CAN,Manufacturer#4,1258.35,deposits afte
+293,MEDIUM BRUSHED BRASS,16,Brand#25,medium coral puff dodger orange,WRAP BAG,Manufacturer#2,1193.29,slyly ironic a
+130,LARGE POLISHED NICKEL,22,Brand#32,smoke red pale saddle plum,MED BAG,Manufacturer#3,1030.13,ironic pinto
+627,SMALL ANODIZED BRASS,48,Brand#12,peru blue grey snow red,LG PKG,Manufacturer#1,1527.62,express re
+530,SMALL BURNISHED COPPER,25,Brand#25,light black moccasin cyan drab,SM JAR,Manufacturer#2,1430.53,theodolites cajole depo
+176,PROMO BURNISHED COPPER,30,Brand#13,gainsboro steel mint snow bisque,MED PKG,Manufacturer#1,1076.17,foxes wake fl
+359,STANDARD BURNISHED STEEL,48,Brand#54,smoke spring bisque seashell bisque,SM PKG,Manufacturer#5,1259.35,slyly brave pac
+604,SMALL ANODIZED BRASS,34,Brand#23,cornflower dark sandy chocolate turquoise,LG PKG,Manufacturer#2,1504.6,quickly e
+467,ECONOMY BURNISHED COPPER,8,Brand#25,grey turquoise olive cream sienna,LG BOX,Manufacturer#2,1367.46,slyly even theodoli
+579,SMALL POLISHED BRASS,46,Brand#43,indian beige firebrick floral orange,SM JAR,Manufacturer#4,1479.57,slyly pe
+636,LARGE PLATED BRASS,29,Brand#24,light thistle saddle lawn chartreuse,JUMBO BAG,Manufacturer#2,1536.63,regular Tiresias acco
+225,SMALL POLISHED TIN,17,Brand#32,grey firebrick gainsboro lavender sandy,LG BAG,Manufacturer#3,1125.22,fluffily final
+89,MEDIUM ANODIZED NICKEL,19,Brand#44,mint black lavender rosy ghost,SM PACK,Manufacturer#4,989.08,deposits run 
+525,PROMO PLATED COPPER,10,Brand#51,ghost metallic yellow puff navy,SM BOX,Manufacturer#5,1425.52,blithely re
+69,STANDARD POLISHED NICKEL,24,Brand#21,steel magenta snow sienna mint,LG BAG,Manufacturer#2,969.06,final reg
+118,STANDARD POLISHED STEEL,1,Brand#53,dodger cream lavender sandy khaki,LG PACK,Manufacturer#5,1018.11,even even request
+178,STANDARD BRUSHED NICKEL,22,Brand#41,cornsilk lime hot almond frosted,LG BOX,Manufacturer#4,1078.17,bold orbits
+323,STANDARD BRUSHED STEEL,40,Brand#52,deep puff rose dodger coral,WRAP PACK,Manufacturer#5,1223.32,requests wit
+407,ECONOMY ANODIZED BRASS,12,Brand#43,orange black papaya antique midnight,WRAP PACK,Manufacturer#4,1307.4,carefully pen
+185,PROMO ANODIZED NICKEL,1,Brand#22,khaki misty violet forest antique,WRAP BOX,Manufacturer#2,1085.18,slyly even cour
+550,MEDIUM BRUSHED BRASS,16,Brand#11,powder floral moccasin violet lawn,LG CASE,Manufacturer#1,1450.55,blithely eve
+376,PROMO BURNISHED STEEL,46,Brand#12,seashell cyan deep snow tan,SM DRUM,Manufacturer#1,1276.37,blithely even
+67771,MEDIUM PLATED TIN,4,Brand#42,frosted papaya cream navy rose,WRAP CASE,Manufacturer#4,1738.77,carefully fi
+316,LARGE PLATED NICKEL,1,Brand#11,orchid mint blush khaki metallic,WRAP CAN,Manufacturer#1,1216.31,ironic packages wa
+447,PROMO ANODIZED NICKEL,8,Brand#51,slate burlywood khaki ghost azure,MED CASE,Manufacturer#5,1347.44,slyly regular requ
+473,MEDIUM ANODIZED TIN,1,Brand#53,deep coral yellow blush grey,LG JAR,Manufacturer#5,1373.47,blithely regul
+567,LARGE PLATED NICKEL,20,Brand#14,grey light spring mint coral,SM DRUM,Manufacturer#1,1467.56,slyly iro
+27,MEDIUM PLATED NICKEL,13,Brand#53,green hot slate chartreuse dim,WRAP DRUM,Manufacturer#5,927.02,final regular platele
+532,PROMO BURNISHED STEEL,10,Brand#25,seashell purple burnished gainsboro rose,MED JAR,Manufacturer#2,1432.53,carefully regul
+224,MEDIUM BRUSHED TIN,45,Brand#43,bisque smoke burlywood chartreuse powder,WRAP PACK,Manufacturer#4,1124.22,express pinto
+608,SMALL POLISHED NICKEL,1,Brand#41,snow tan midnight chartreuse spring,LG DRUM,Manufacturer#4,1508.6,carefully ironic
+237,SMALL BRUSHED STEEL,1,Brand#24,burnished aquamarine cream papaya gainsboro,SM CASE,Manufacturer#2,1137.23,even foxes 
+123,SMALL POLISHED COPPER,42,Brand#51,ivory rose seashell khaki cornsilk,LG CAN,Manufacturer#5,1023.12,fluffily bold asympto
+574,SMALL POLISHED NICKEL,4,Brand#33,yellow dim olive brown thistle,MED PACK,Manufacturer#3,1474.57,even platelets are
+514,PROMO BRUSHED BRASS,18,Brand#43,peru lawn peru forest tan,SM PKG,Manufacturer#4,1414.51,fluffily final account
+128,ECONOMY PLATED COPPER,50,Brand#11,peru grey ghost frosted tomato,LG BAG,Manufacturer#1,1028.12,quickly ironic i
+320,STANDARD BRUSHED STEEL,7,Brand#34,purple frosted beige midnight burlywood,WRAP JAR,Manufacturer#3,1220.32,idle deposits according
+25078,MEDIUM BRUSHED NICKEL,28,Brand#32,lemon violet sky powder dodger,WRAP BOX,Manufacturer#3,1003.07,finally pendi
+315,MEDIUM BRUSHED TIN,31,Brand#42,sandy spring chocolate midnight tan,SM JAR,Manufacturer#4,1215.31,blithely 
+342,SMALL POLISHED BRASS,9,Brand#53,almond puff burnished black goldenrod,JUMBO DRUM,Manufacturer#5,1242.34,bold regul
+477,STANDARD POLISHED BRASS,11,Brand#13,steel burnished firebrick peru burlywood,LG PKG,Manufacturer#1,1377.47,blithely even packag
+382,SMALL BURNISHED NICKEL,23,Brand#34,metallic sky floral ivory metallic,MED DRUM,Manufacturer#3,1282.38,ironic depende
+404,PROMO BURNISHED TIN,43,Brand#43,steel green turquoise sandy purple,SM PKG,Manufacturer#4,1304.4,unusual accounts are a
+645,MEDIUM ANODIZED STEEL,34,Brand#31,navajo pink purple rosy lace,JUMBO CASE,Manufacturer#3,1545.64,even even inst
+60,LARGE ANODIZED COPPER,6,Brand#51,indian ghost gainsboro bisque lavender,JUMBO CAN,Manufacturer#5,960.06,quickly re
+103,MEDIUM BRUSHED TIN,23,Brand#14,salmon misty azure red puff,LG CASE,Manufacturer#1,1003.1,furiously regular r
+202,LARGE BURNISHED TIN,21,Brand#13,lemon tan slate olive burnished,LG BAG,Manufacturer#1,1102.2,requests use stealt
+486,ECONOMY BURNISHED NICKEL,38,Brand#35,wheat hot linen ivory cornsilk,LG BAG,Manufacturer#3,1386.48,regular pinto be
+131,PROMO BRUSHED TIN,11,Brand#33,cyan turquoise dodger pink lavender,WRAP BAG,Manufacturer#3,1031.13,unusual foxe
+373,PROMO BURNISHED STEEL,36,Brand#51,honeydew olive cornsilk yellow yellow,MED DRUM,Manufacturer#5,1273.37,furiously silent du
+587,ECONOMY BURNISHED NICKEL,40,Brand#54,spring olive dim blanched violet,WRAP BAG,Manufacturer#5,1487.58,quickly fin
+454,PROMO BRUSHED TIN,42,Brand#14,violet white blanched snow peru,SM BAG,Manufacturer#1,1354.45,blithely silent pea
+642,ECONOMY BRUSHED TIN,40,Brand#14,thistle lace azure navajo moccasin,LG PKG,Manufacturer#1,1542.64,slyly regular deposits
+356,MEDIUM PLATED NICKEL,42,Brand#25,goldenrod antique wheat honeydew almond,MED PACK,Manufacturer#2,1256.35,accounts
+40,SMALL POLISHED TIN,29,Brand#44,purple white misty aquamarine salmon,MED PACK,Manufacturer#4,940.04,quickly ironic requests
+122,SMALL PLATED TIN,20,Brand#51,saddle khaki goldenrod medium orchid,MED PKG,Manufacturer#5,1022.12,furiously fina
+20,SMALL POLISHED COPPER,11,Brand#35,maroon moccasin orchid frosted lavender,SM CAN,Manufacturer#3,920.02,blithely re
+560,MEDIUM BRUSHED NICKEL,17,Brand#15,seashell violet seashell rosy aquamarine,MED CAN,Manufacturer#1,1460.56,quietly ironic 
+580,LARGE PLATED TIN,34,Brand#51,yellow floral cornflower floral snow,MED DRUM,Manufacturer#5,1480.58,furiously iron
+206,ECONOMY BURNISHED BRASS,12,Brand#33,papaya forest black blanched dodger,SM PKG,Manufacturer#3,1106.2,evenly ste
+236,SMALL PLATED COPPER,7,Brand#41,indian metallic lime sienna slate,SM PKG,Manufacturer#4,1136.23,special i
+614,ECONOMY ANODIZED TIN,3,Brand#21,burnished pink black rose sky,JUMBO DRUM,Manufacturer#2,1514.61,deposits gr
+271,STANDARD PLATED STEEL,13,Brand#45,violet drab metallic medium magenta,JUMBO CASE,Manufacturer#4,1171.27,regular 
+401,SMALL ANODIZED NICKEL,3,Brand#12,rose grey plum forest burlywood,JUMBO BAG,Manufacturer#1,1301.4,slyly bold 
+389,STANDARD POLISHED TIN,40,Brand#11,mint medium green almond cornflower,LG PACK,Manufacturer#1,1289.38,boldly bold pac
+46,LARGE POLISHED TIN,49,Brand#25,royal medium forest puff dark,SM CASE,Manufacturer#2,946.04,package
+98,STANDARD ANODIZED TIN,12,Brand#35,royal peach mint wheat burlywood,MED CAN,Manufacturer#3,998.09,pinto beans sleep q
+448,ECONOMY ANODIZED NICKEL,49,Brand#42,navajo saddle dark chartreuse deep,LG CASE,Manufacturer#4,1348.44,ironic regular foxes 
+2,LARGE POLISHED STEEL,4,Brand#55,hot spring dodger dim light,LG CASE,Manufacturer#5,902.0,even ironic requests s
+418,MEDIUM ANODIZED COPPER,37,Brand#54,grey peru pale navy firebrick,MED PACK,Manufacturer#5,1318.41,final requests h
+143004,LARGE BURNISHED STEEL,6,Brand#55,peru chocolate pink orange antique,WRAP BOX,Manufacturer#5,1047.0,furiously pe
+111,LARGE BURNISHED BRASS,14,Brand#53,floral chartreuse indian honeydew orchid,MED DRUM,Manufacturer#5,1011.11,carefully fin
+166,ECONOMY PLATED NICKEL,28,Brand#11,rosy goldenrod cream cornflower red,JUMBO CAN,Manufacturer#1,1066.16,ironic deposits agains
+71,LARGE ANODIZED NICKEL,43,Brand#13,frosted honeydew yellow smoke turquoise,LG BOX,Manufacturer#1,971.07,theodol
+534,STANDARD POLISHED STEEL,34,Brand#44,cornflower floral sky navy turquoise,MED JAR,Manufacturer#4,1434.53,final final 
+552,PROMO PLATED TIN,37,Brand#24,maroon bisque papaya royal black,SM CAN,Manufacturer#2,1452.55,blithely even e
+603,SMALL ANODIZED COPPER,14,Brand#25,cornflower saddle salmon papaya coral,SM BOX,Manufacturer#2,1503.6,silent requ
+452,ECONOMY PLATED COPPER,26,Brand#13,beige smoke metallic mint burlywood,WRAP DRUM,Manufacturer#1,1352.45,blithely final
+307,SMALL BURNISHED COPPER,31,Brand#33,metallic peru deep lemon peach,SM JAR,Manufacturer#3,1207.3,furiousl
+526,PROMO POLISHED COPPER,39,Brand#15,brown azure firebrick blue khaki,JUMBO CAN,Manufacturer#1,1426.52,final request
+82760,ECONOMY PLATED COPPER,38,Brand#11,green antique green linen snow,MED DRUM,Manufacturer#1,1742.76,bold ideas are. fur
+14,PROMO BURNISHED COPPER,26,Brand#22,medium metallic grey dodger linen,WRAP DRUM,Manufacturer#2,914.01,ruthlessly unusual p
+523,SMALL BRUSHED NICKEL,33,Brand#24,pale deep midnight metallic powder,SM BOX,Manufacturer#2,1423.52,ironic regular
+651,LARGE BURNISHED TIN,20,Brand#13,spring medium chocolate puff misty,WRAP CASE,Manufacturer#1,1551.65,blithely final
+53,MEDIUM PLATED BRASS,47,Brand#33,brown chocolate smoke lawn peru,JUMBO JAR,Manufacturer#3,953.05,always silent asympt
+57,STANDARD BRUSHED COPPER,42,Brand#21,red tomato blanched wheat puff,WRAP PKG,Manufacturer#2,957.05,blithely even pinto 
+520,SMALL POLISHED TIN,35,Brand#21,cream turquoise linen puff blanched,LG PKG,Manufacturer#2,1420.52,furiously sil
+288,LARGE ANODIZED BRASS,19,Brand#11,lace lace linen green puff,WRAP CASE,Manufacturer#1,1188.28,thinly pending requests
+17,STANDARD ANODIZED STEEL,48,Brand#35,powder hot metallic cornflower snow,SM BOX,Manufacturer#3,917.01,regularly ex
+561,PROMO BRUSHED NICKEL,30,Brand#52,chocolate cornflower blanched burlywood light,SM BAG,Manufacturer#5,1461.56,ironic depos
+522,MEDIUM POLISHED NICKEL,5,Brand#31,tan aquamarine cornsilk magenta papaya,WRAP DRUM,Manufacturer#3,1422.52,carefully bold idea
+78,PROMO BRUSHED NICKEL,38,Brand#15,medium powder turquoise mint light,LG BOX,Manufacturer#1,978.07,fluffily 
+495,PROMO BRUSHED COPPER,20,Brand#55,frosted peru spring lime white,WRAP JAR,Manufacturer#5,1395.49,regular accounts wak
+154759,SMALL POLISHED NICKEL,44,Brand#24,goldenrod black misty maroon cornflower,JUMBO BAG,Manufacturer#2,1813.75,regular requests beli
+302,PROMO BRUSHED STEEL,23,Brand#22,slate ghost medium frosted red,WRAP PACK,Manufacturer#2,1202.3,packages play a
+335,ECONOMY BRUSHED NICKEL,32,Brand#15,burnished mint azure honeydew honeydew,WRAP PKG,Manufacturer#1,1235.33,regular bol
+405,LARGE BRUSHED STEEL,29,Brand#32,plum seashell sky light lawn,LG PKG,Manufacturer#3,1305.4,regular Tiresia
+308,ECONOMY BRUSHED NICKEL,14,Brand#42,linen tomato forest red lace,SM CAN,Manufacturer#4,1208.3,blithely ex
+96,LARGE BURNISHED STEEL,24,Brand#23,ivory white sandy yellow tomato,MED BAG,Manufacturer#2,996.09,slyly unusual ideas ar
+135763,STANDARD PLATED BRASS,46,Brand#53,lime green indian spring orange,JUMBO JAR,Manufacturer#5,1798.76,slyly even d
+439,ECONOMY BURNISHED STEEL,28,Brand#52,ivory pale thistle medium black,MED BAG,Manufacturer#5,1339.43,quickly quiet pinto be
+16,PROMO BRUSHED STEEL,39,Brand#23,magenta burnished peach sienna lawn,LG BOX,Manufacturer#2,916.01,slyly regular
+343,MEDIUM PLATED COPPER,42,Brand#31,forest metallic sienna burlywood khaki,SM BAG,Manufacturer#3,1243.34,quickly f
+416,SMALL BURNISHED TIN,27,Brand#14,maroon goldenrod goldenrod magenta papaya,MED JAR,Manufacturer#1,1316.41,special instr
+504,ECONOMY POLISHED COPPER,18,Brand#24,snow seashell tan sienna powder,MED CAN,Manufacturer#2,1404.5,blithely 
+83,MEDIUM PLATED COPPER,49,Brand#54,goldenrod black lace antique blue,MED PKG,Manufacturer#5,983.08,ideas a
+94,MEDIUM POLISHED STEEL,9,Brand#24,beige firebrick olive chartreuse burlywood,JUMBO BOX,Manufacturer#2,994.09,sometime
+519,MEDIUM PLATED TIN,31,Brand#23,ghost cream snow frosted goldenrod,SM BOX,Manufacturer#2,1419.51,fluffily bold hockey 
+571,ECONOMY PLATED BRASS,18,Brand#51,plum sandy lavender gainsboro lavender,LG DRUM,Manufacturer#5,1471.57,even as
+649,MEDIUM BURNISHED NICKEL,7,Brand#45,light bisque wheat cornsilk beige,LG BAG,Manufacturer#4,1549.64,even ironic ideas wa
+466,ECONOMY BRUSHED TIN,2,Brand#22,linen smoke medium ghost mint,JUMBO JAR,Manufacturer#2,1366.46,carefully 
+457,STANDARD POLISHED COPPER,46,Brand#25,powder red bisque almond lime,JUMBO BAG,Manufacturer#2,1357.45,fluffily
+421,MEDIUM ANODIZED STEEL,20,Brand#14,peach navy frosted dark lace,SM DRUM,Manufacturer#1,1321.42,furiously pend
+93,SMALL BURNISHED BRASS,31,Brand#45,orange lace blush dark firebrick,MED BOX,Manufacturer#4,993.09,fluffily ironic cou
+15687,STANDARD ANODIZED TIN,34,Brand#25,chocolate coral gainsboro brown spring,JUMBO BOX,Manufacturer#2,1602.68,slyly pending reque
+641,STANDARD BRUSHED BRASS,5,Brand#21,drab medium beige blush olive,JUMBO BAG,Manufacturer#2,1541.64,regular final excuses x
+214,LARGE ANODIZED NICKEL,48,Brand#31,orchid turquoise purple indian puff,SM JAR,Manufacturer#3,1114.21,dolphin
+15201,LARGE BRUSHED BRASS,43,Brand#15,turquoise pale gainsboro aquamarine maroon,MED PACK,Manufacturer#1,1116.2,close requests b
+60376,STANDARD POLISHED NICKEL,14,Brand#15,lime chocolate orchid lace bisque,JUMBO DRUM,Manufacturer#1,1336.37,slyly final dep
+341,ECONOMY BURNISHED TIN,27,Brand#34,chartreuse almond rose pink papaya,SM DRUM,Manufacturer#3,1241.34,deposits sle
+599,PROMO ANODIZED BRASS,29,Brand#45,firebrick puff pink blue spring,SM DRUM,Manufacturer#4,1499.59,requests boo
+97,STANDARD BRUSHED NICKEL,4,Brand#13,hot coral ghost rosy white,MED JAR,Manufacturer#1,997.09,blithely regular packa
+255,MEDIUM PLATED BRASS,22,Brand#24,khaki burlywood chocolate pale blanched,JUMBO DRUM,Manufacturer#2,1155.25,carefull
+575,LARGE POLISHED NICKEL,4,Brand#45,bisque grey gainsboro chiffon lawn,MED DRUM,Manufacturer#4,1475.57,ironic regular 
+585,LARGE BURNISHED TIN,13,Brand#52,turquoise gainsboro rose drab blush,LG JAR,Manufacturer#5,1485.58,furiously bold
+193,PROMO PLATED COPPER,25,Brand#51,plum sky smoke tan metallic,MED BAG,Manufacturer#5,1093.19,careful
+322,ECONOMY POLISHED BRASS,32,Brand#25,dodger royal coral saddle lemon,JUMBO PKG,Manufacturer#2,1222.32,furiously express pac
+59,PROMO POLISHED STEEL,12,Brand#31,aquamarine wheat snow white metallic,LG JAR,Manufacturer#3,959.05,fluffily
+289,SMALL BRUSHED NICKEL,10,Brand#21,powder blanched chartreuse spring forest,JUMBO CAN,Manufacturer#2,1189.28,ironic even idea
+578,ECONOMY BURNISHED TIN,12,Brand#32,bisque spring frosted blush sienna,MED CASE,Manufacturer#3,1478.57,deposits after th
+488,MEDIUM ANODIZED COPPER,30,Brand#25,almond white light saddle green,MED BOX,Manufacturer#2,1388.48,packages da
+469,STANDARD POLISHED COPPER,32,Brand#11,forest tomato aquamarine burnished gainsboro,WRAP DRUM,Manufacturer#1,1369.46,instructions affix 
+420,LARGE POLISHED BRASS,11,Brand#44,almond lavender wheat medium cream,LG CAN,Manufacturer#4,1320.42,even pinto beans abov
+233,SMALL BRUSHED NICKEL,9,Brand#42,rosy sandy navajo azure chocolate,LG BAG,Manufacturer#4,1133.23,deposits believe iro
+228,PROMO BURNISHED BRASS,46,Brand#43,seashell midnight ghost sky sandy,SM PKG,Manufacturer#4,1128.22,unusual dep
+353,LARGE ANODIZED STEEL,16,Brand#51,firebrick frosted bisque white khaki,JUMBO BOX,Manufacturer#5,1253.35,slyly final cour
+121747,ECONOMY BURNISHED BRASS,32,Brand#44,metallic floral cream midnight linen,WRAP PKG,Manufacturer#4,1768.74,express accounts us
+330,MEDIUM BRUSHED COPPER,21,Brand#35,black bisque forest indian drab,JUMBO CAN,Manufacturer#3,1230.33,even slow reque
+137,LARGE BRUSHED NICKEL,38,Brand#22,red dodger gainsboro salmon hot,LG BOX,Manufacturer#2,1037.13,slyly regu
+121,SMALL BRUSHED NICKEL,40,Brand#45,dark lemon burnished navajo rose,SM CASE,Manufacturer#4,1021.12,furious
+85,STANDARD POLISHED BRASS,16,Brand#24,goldenrod firebrick sienna navy frosted,SM PACK,Manufacturer#2,985.08,furiously expre
+133,MEDIUM POLISHED COPPER,44,Brand#21,black chartreuse sky beige red,WRAP CAN,Manufacturer#2,1033.13,final p
+619,PROMO PLATED NICKEL,11,Brand#21,sky light puff blush honeydew,LG CASE,Manufacturer#2,1519.61,pending pending reques
+431,PROMO ANODIZED TIN,7,Brand#51,floral spring papaya linen smoke,SM PKG,Manufacturer#5,1331.43,ironic pending d
+125,MEDIUM POLISHED COPPER,45,Brand#21,cyan rose seashell coral rose,MED PACK,Manufacturer#2,1025.12,slyly final ex
+346,LARGE BRUSHED TIN,28,Brand#15,burnished seashell ivory powder navy,LG JAR,Manufacturer#1,1246.34,daring regular theo
+611,SMALL POLISHED BRASS,41,Brand#15,black peru peru sky lawn,WRAP PKG,Manufacturer#1,1511.61,ironic pint
+259,PROMO POLISHED TIN,19,Brand#23,spring chartreuse snow pink almond,JUMBO BAG,Manufacturer#2,1159.25,regular even foxes cajo
+653,ECONOMY BRUSHED BRASS,36,Brand#41,honeydew white chartreuse mint sienna,JUMBO JAR,Manufacturer#4,1553.65,carefully
+165,ECONOMY BURNISHED NICKEL,26,Brand#41,lace medium sky lime lavender,JUMBO JAR,Manufacturer#4,1065.16,blithely ironic 
+357,MEDIUM BRUSHED COPPER,22,Brand#34,magenta powder firebrick chocolate blue,SM PKG,Manufacturer#3,1257.35,slyly even requests b
+464,SMALL PLATED STEEL,4,Brand#25,magenta midnight sky light antique,WRAP DRUM,Manufacturer#2,1364.46,ironic instructions
+378,ECONOMY ANODIZED TIN,37,Brand#41,almond deep magenta olive slate,SM DRUM,Manufacturer#4,1278.37,slyly spec
+319,SMALL BURNISHED BRASS,32,Brand#13,yellow bisque bisque plum cornsilk,JUMBO CAN,Manufacturer#1,1219.31,regular ironic dep
+222,PROMO BURNISHED NICKEL,44,Brand#12,cornsilk seashell moccasin blanched lawn,JUMBO JAR,Manufacturer#1,1122.22,silent packages integ
+478,MEDIUM BRUSHED STEEL,2,Brand#33,blanched chocolate azure powder rosy,WRAP CAN,Manufacturer#3,1378.47,furiously
+331,MEDIUM BURNISHED TIN,40,Brand#14,navy navajo cornflower olive red,LG BOX,Manufacturer#1,1231.33,furiously regular packa
+592,MEDIUM POLISHED BRASS,24,Brand#43,navajo burnished almond maroon blush,WRAP PACK,Manufacturer#4,1492.59,slyly pen
+251,STANDARD BRUSHED COPPER,13,Brand#55,lawn drab seashell medium puff,MED PKG,Manufacturer#5,1151.25,final regular
+501,MEDIUM PLATED NICKEL,49,Brand#12,frosted coral antique sandy rosy,SM PACK,Manufacturer#1,1401.5,quickly ev
+199,ECONOMY PLATED COPPER,27,Brand#52,rosy gainsboro bisque dark chartreuse,SM BOX,Manufacturer#5,1099.19,finally unusual 
+179991,STANDARD BRUSHED TIN,2,Brand#22,puff maroon steel lemon antique,WRAP DRUM,Manufacturer#2,2070.99,fluffily expr
+74,ECONOMY BURNISHED COPPER,3,Brand#52,peru pink mint lawn violet,WRAP BAG,Manufacturer#5,974.07,unusual deposi
+216,MEDIUM ANODIZED NICKEL,37,Brand#55,snow peru honeydew mint peach,SM BAG,Manufacturer#5,1116.21,carefully unusual pack
+291,ECONOMY BURNISHED TIN,38,Brand#13,violet pale orange chiffon white,JUMBO CAN,Manufacturer#1,1191.29,slyly ironic 
+210,MEDIUM PLATED STEEL,48,Brand#44,dark peru hot frosted royal,WRAP PACK,Manufacturer#4,1110.21,furiously bold depos
+164,SMALL BRUSHED NICKEL,37,Brand#41,snow smoke lime violet steel,WRAP BAG,Manufacturer#4,1064.16,carefully ironic
+44,LARGE BURNISHED COPPER,45,Brand#33,cornsilk medium hot powder red,LG PACK,Manufacturer#3,944.04,express
+203,STANDARD PLATED TIN,35,Brand#34,blush peach ghost tan seashell,LG CAN,Manufacturer#3,1103.2,deposits across the sp
+496,STANDARD ANODIZED TIN,38,Brand#31,tan moccasin navajo drab violet,SM PACK,Manufacturer#3,1396.49,blithely final waters
+241,PROMO PLATED NICKEL,48,Brand#42,dim misty antique medium gainsboro,WRAP PKG,Manufacturer#4,1141.24,furiously ex
+362,PROMO PLATED STEEL,7,Brand#32,sky indian pink chartreuse lemon,SM JAR,Manufacturer#3,1262.36,furiously fi
+631,PROMO BRUSHED BRASS,8,Brand#12,bisque sienna rose goldenrod drab,JUMBO PACK,Manufacturer#1,1531.63,fluffily final foxes 
+347,LARGE BURNISHED NICKEL,34,Brand#13,peach chartreuse ghost gainsboro dim,JUMBO PACK,Manufacturer#1,1247.34,regular
+605,SMALL POLISHED TIN,42,Brand#41,chartreuse chiffon navajo frosted tomato,LG BAG,Manufacturer#4,1505.6,pending excuses sleep 
+110,PROMO BRUSHED COPPER,48,Brand#12,hot spring blanched maroon cyan,WRAP DRUM,Manufacturer#1,1010.11,final packages acros
+32,LARGE POLISHED COPPER,41,Brand#33,maroon maroon yellow sky peach,MED CASE,Manufacturer#3,932.03,unusual p
+91004,MEDIUM PLATED TIN,47,Brand#14,purple plum light misty blanched,SM BOX,Manufacturer#1,995.0,special 
+354,MEDIUM PLATED TIN,2,Brand#35,misty spring slate frosted burnished,MED BAG,Manufacturer#3,1254.35,slyly special pack
+349,LARGE PLATED TIN,15,Brand#23,light azure beige thistle firebrick,SM JAR,Manufacturer#2,1249.34,bold accounts 
+610,STANDARD BRUSHED TIN,15,Brand#54,rosy cornflower goldenrod goldenrod burnished,WRAP BAG,Manufacturer#5,1510.61,carefully
+260,LARGE BURNISHED COPPER,2,Brand#15,snow cyan floral navajo coral,SM BAG,Manufacturer#1,1160.26,special dep
+333,SMALL POLISHED STEEL,13,Brand#41,bisque beige ivory aquamarine floral,JUMBO BOX,Manufacturer#4,1233.33,ironic orbits use slyl
+528,SMALL BRUSHED TIN,25,Brand#42,deep light antique deep honeydew,LG CAN,Manufacturer#4,1428.52,silently silent p
+516,ECONOMY BURNISHED STEEL,28,Brand#35,lemon azure olive pale misty,JUMBO CAN,Manufacturer#3,1416.51,carefully unusua
+446,STANDARD BRUSHED TIN,7,Brand#32,midnight gainsboro navy hot green,WRAP CASE,Manufacturer#3,1346.44,even fox
+492,LARGE ANODIZED STEEL,11,Brand#35,azure grey pale brown steel,MED DRUM,Manufacturer#3,1392.49,special packages 
+3561,STANDARD BURNISHED STEEL,25,Brand#31,black papaya burlywood salmon gainsboro,SM BOX,Manufacturer#3,1464.56,foxes print s
+584,LARGE ANODIZED COPPER,20,Brand#53,firebrick chiffon peru powder chiffon,MED JAR,Manufacturer#5,1484.58,express packag
+3259,MEDIUM BURNISHED TIN,21,Brand#55,steel powder burlywood floral brown,MED DRUM,Manufacturer#5,1162.25,regular ideas na
+634,LARGE POLISHED COPPER,2,Brand#31,mint smoke moccasin honeydew plum,SM DRUM,Manufacturer#3,1534.63,pending patterns w
+188,PROMO PLATED BRASS,23,Brand#53,dim antique violet ghost rosy,MED CASE,Manufacturer#5,1088.18,furiously exp
+160,ECONOMY ANODIZED COPPER,13,Brand#52,ghost misty grey grey honeydew,LG CAN,Manufacturer#5,1060.16,blithely final pi
+485,ECONOMY POLISHED BRASS,1,Brand#12,chiffon khaki black sienna magenta,WRAP JAR,Manufacturer#1,1385.48,carefully blithe p
+633,LARGE POLISHED STEEL,4,Brand#43,peach lace olive navajo powder,MED JAR,Manufacturer#4,1533.63,carefully even court
+380,SMALL BURNISHED NICKEL,50,Brand#31,metallic white blue tomato dark,WRAP BAG,Manufacturer#3,1280.38,slyly ironic platelets
+86,LARGE POLISHED TIN,24,Brand#45,azure slate cornflower lavender purple,WRAP PKG,Manufacturer#4,986.08,bold instructions ar
+285,STANDARD BRUSHED STEEL,39,Brand#33,indian blanched drab indian seashell,LG CASE,Manufacturer#3,1185.28,carefully regular f
+175,STANDARD BURNISHED NICKEL,6,Brand#15,spring black orange cream forest,JUMBO JAR,Manufacturer#1,1075.17,furiously final pi
+221,PROMO PLATED COPPER,42,Brand#54,light indian honeydew firebrick rose,SM CASE,Manufacturer#5,1121.22,pinto bean
+189,LARGE BRUSHED BRASS,7,Brand#43,misty olive dark plum dim,WRAP JAR,Manufacturer#4,1089.18,blithel
+396,LARGE POLISHED STEEL,18,Brand#35,forest dodger burnished blush orange,MED DRUM,Manufacturer#3,1296.39,carefully special req
+196,LARGE POLISHED COPPER,26,Brand#54,hot ivory hot puff lime,JUMBO BAG,Manufacturer#5,1096.19,ideas nag fluffil
+226,PROMO ANODIZED NICKEL,14,Brand#33,blue beige maroon indian peru,LG BAG,Manufacturer#3,1126.22,bold epitaphs thra
+272,STANDARD ANODIZED TIN,25,Brand#32,light sandy chocolate rosy beige,WRAP PKG,Manufacturer#3,1172.27,quickly regular deposi
+352,STANDARD PLATED BRASS,32,Brand#24,navajo orchid honeydew navy chocolate,SM JAR,Manufacturer#2,1252.35,furiously express pack
+47,PROMO POLISHED COPPER,45,Brand#34,blue pink goldenrod puff powder,WRAP PKG,Manufacturer#3,947.04,final unusu
+58301,SMALL POLISHED BRASS,7,Brand#22,ivory magenta azure violet brown,SM BAG,Manufacturer#2,1259.3,furiously ironi
+612,SMALL BURNISHED NICKEL,29,Brand#35,orange blush green peach peach,JUMBO BAG,Manufacturer#3,1512.61,carefully final theodol
+177,SMALL BRUSHED BRASS,12,Brand#31,wheat medium frosted deep seashell,MED CAN,Manufacturer#3,1077.17,quickly express de
+247,STANDARD POLISHED STEEL,43,Brand#12,lime cornflower cyan seashell powder,MED JAR,Manufacturer#1,1147.24,theodolite
+10,SMALL BRUSHED COPPER,49,Brand#51,slate black medium azure medium,WRAP BOX,Manufacturer#5,910.01,carefully ir
+586,LARGE POLISHED STEEL,10,Brand#24,lawn orchid lemon dodger burlywood,MED PACK,Manufacturer#2,1486.58,blithely unus
+589,LARGE BURNISHED COPPER,40,Brand#43,antique pink coral light pink,SM PACK,Manufacturer#4,1489.58,ironic i
+274,LARGE BRUSHED COPPER,34,Brand#33,steel azure purple bisque blue,JUMBO PACK,Manufacturer#3,1174.27,quickly regula
+268,PROMO BRUSHED NICKEL,29,Brand#22,seashell bisque light olive turquoise,MED CAN,Manufacturer#2,1168.26,slyly even
+23,ECONOMY PLATED TIN,2,Brand#23,chiffon magenta seashell grey indian,LG CASE,Manufacturer#2,923.02,ideas aft
+46422,STANDARD BURNISHED NICKEL,33,Brand#51,sandy cream ivory tan goldenrod,LG CASE,Manufacturer#5,1368.42,careful
+601,PROMO BURNISHED TIN,20,Brand#41,pale papaya powder saddle smoke,MED DRUM,Manufacturer#4,1501.6,final ironic ideas inte
+351,ECONOMY PLATED STEEL,46,Brand#54,bisque lavender lawn saddle tan,MED PKG,Manufacturer#5,1251.35,regularly iron
+156428,PROMO POLISHED NICKEL,12,Brand#14,lime smoke mint deep linen,MED BAG,Manufacturer#1,1484.42,ironic foxes are
+524,SMALL POLISHED TIN,32,Brand#54,honeydew chartreuse cornflower floral bisque,WRAP BOX,Manufacturer#5,1424.52,idly even requests boos
+639,PROMO BRUSHED STEEL,34,Brand#15,turquoise navajo papaya chiffon grey,MED JAR,Manufacturer#1,1539.63,deposits i
+442,LARGE POLISHED STEEL,39,Brand#44,frosted khaki blue plum yellow,WRAP PACK,Manufacturer#4,1342.44,quickly ironic d
+132,SMALL BRUSHED COPPER,17,Brand#13,cream almond azure lavender lace,LG CASE,Manufacturer#1,1032.13,final asy
+616,ECONOMY BURNISHED COPPER,33,Brand#52,deep green white dodger beige,SM CAN,Manufacturer#5,1516.61,final ideas ca
+499,ECONOMY BURNISHED NICKEL,28,Brand#34,dim indian sandy slate peru,LG PKG,Manufacturer#3,1399.49,ironic silent realm
+497,STANDARD ANODIZED NICKEL,33,Brand#45,saddle powder linen misty yellow,WRAP CAN,Manufacturer#4,1397.49,slyly ironic deposi
+479,MEDIUM BRUSHED BRASS,10,Brand#11,steel wheat sienna magenta almond,WRAP PKG,Manufacturer#1,1379.47,regularly regular
+68,ECONOMY BRUSHED NICKEL,47,Brand#34,light royal chiffon thistle lemon,SM DRUM,Manufacturer#3,968.06,fluffily dogged 
+261,LARGE BRUSHED STEEL,8,Brand#11,ghost cornflower smoke burnished khaki,SM CASE,Manufacturer#1,1161.26,regular deposits are sl
+441,LARGE ANODIZED TIN,29,Brand#14,turquoise puff metallic sky yellow,LG PKG,Manufacturer#1,1341.44,ironically even 
+568,STANDARD ANODIZED COPPER,45,Brand#55,chartreuse peru violet bisque royal,LG PKG,Manufacturer#5,1468.56,bold pinto beans nod fl
+296,MEDIUM ANODIZED BRASS,26,Brand#25,chocolate blush lavender red goldenrod,WRAP JAR,Manufacturer#2,1196.29,slyly ironic inst
+548,ECONOMY PLATED NICKEL,13,Brand#22,slate snow gainsboro pale peru,JUMBO DRUM,Manufacturer#2,1448.54,blithely even accou
+361,SMALL POLISHED BRASS,39,Brand#21,yellow puff midnight lemon azure,WRAP BAG,Manufacturer#2,1261.36,blithely
+602,MEDIUM PLATED STEEL,2,Brand#14,salmon tan antique dodger blanched,LG PACK,Manufacturer#1,1502.6,slyly expre
+444,ECONOMY BRUSHED NICKEL,50,Brand#23,drab violet chartreuse white cream,JUMBO DRUM,Manufacturer#2,1344.44,silent accou
+475,ECONOMY PLATED STEEL,22,Brand#53,forest cyan sky peru pink,SM PACK,Manufacturer#5,1375.47,carefully eve
+638,LARGE BRUSHED COPPER,19,Brand#31,chiffon saddle rose chartreuse puff,WRAP DRUM,Manufacturer#3,1538.63,final r
+56,STANDARD ANODIZED NICKEL,30,Brand#42,navajo powder tomato moccasin azure,LG JAR,Manufacturer#4,956.05,fluffily iro
+581,PROMO BURNISHED TIN,43,Brand#23,firebrick light sienna plum antique,LG BAG,Manufacturer#2,1481.58,slyly ironic
+367,PROMO PLATED NICKEL,50,Brand#53,midnight dim bisque lace puff,JUMBO DRUM,Manufacturer#5,1267.36,furiously even accounts
+593,PROMO PLATED COPPER,4,Brand#33,aquamarine black red lime floral,LG PACK,Manufacturer#3,1493.59,fluffily regul
+104,STANDARD PLATED STEEL,46,Brand#21,deep burlywood floral midnight blue,WRAP BAG,Manufacturer#2,1004.1,slyly even requests w
+507,STANDARD POLISHED TIN,6,Brand#34,red royal cream tomato cornsilk,MED BAG,Manufacturer#3,1407.5,carefull
+594,STANDARD BURNISHED COPPER,40,Brand#55,wheat cornflower linen tan yellow,JUMBO JAR,Manufacturer#5,1494.59,bold fin
+305,PROMO BURNISHED COPPER,19,Brand#42,grey antique forest blanched pink,JUMBO PACK,Manufacturer#4,1205.3,blithely even account
+465,PROMO BURNISHED NICKEL,34,Brand#42,burlywood peru mint lemon forest,LG PKG,Manufacturer#4,1365.46,final ironic
+31,ECONOMY PLATED BRASS,20,Brand#51,gainsboro ivory lemon gainsboro light,JUMBO PKG,Manufacturer#5,931.03,boldly silent
+387,MEDIUM BRUSHED COPPER,20,Brand#13,beige ghost navajo burlywood almond,JUMBO JAR,Manufacturer#1,1287.38,quickly ironic p
+313,SMALL PLATED COPPER,2,Brand#42,salmon snow khaki antique lace,LG JAR,Manufacturer#4,1213.31,regular th
+22,SMALL BURNISHED BRASS,36,Brand#54,firebrick chiffon misty blush sienna,JUMBO BAG,Manufacturer#5,922.02,ironic final in
+28,LARGE ANODIZED NICKEL,16,Brand#23,orchid khaki green ivory ivory,MED PKG,Manufacturer#2,928.02,furiously i
+640,LARGE BURNISHED BRASS,10,Brand#53,seashell lime cornsilk saddle sandy,JUMBO DRUM,Manufacturer#5,1540.64,regular ideas 
+644,ECONOMY PLATED NICKEL,4,Brand#22,peach misty blush salmon orange,WRAP CAN,Manufacturer#2,1544.64,slyly ironic accounts d
+48,STANDARD PLATED TIN,1,Brand#45,black lemon dim steel yellow,LG BAG,Manufacturer#4,948.04,blithely spe
+172941,PROMO POLISHED COPPER,26,Brand#11,cream rose medium peru spring,JUMBO DRUM,Manufacturer#1,2013.94,ideas are about the fu
+65809,ECONOMY POLISHED STEEL,47,Brand#21,goldenrod lavender olive green blue,JUMBO CASE,Manufacturer#2,1774.8,quickly expre
+582,STANDARD PLATED BRASS,47,Brand#45,dim wheat peach almond honeydew,LG PACK,Manufacturer#4,1482.58,packages
+244,ECONOMY ANODIZED COPPER,10,Brand#25,wheat hot cornflower misty orchid,JUMBO JAR,Manufacturer#2,1144.24,express Tiresias are f
+620,MEDIUM BRUSHED TIN,25,Brand#55,lemon powder snow lace steel,WRAP BOX,Manufacturer#5,1520.62,special re
+394,ECONOMY ANODIZED NICKEL,8,Brand#25,sienna coral black yellow goldenrod,JUMBO BOX,Manufacturer#2,1294.39,slyly ironic packages 
+325,ECONOMY ANODIZED BRASS,12,Brand#52,tan powder blush cream blush,SM PKG,Manufacturer#5,1225.32,final depende
+30,STANDARD POLISHED BRASS,9,Brand#33,indian smoke floral orchid olive,SM CASE,Manufacturer#3,930.03,blithely f
+42,MEDIUM BURNISHED NICKEL,32,Brand#21,forest blue midnight turquoise medium,JUMBO PKG,Manufacturer#2,942.04,furiously even ac
+284,SMALL ANODIZED STEEL,42,Brand#24,purple plum coral red royal,LG BAG,Manufacturer#2,1184.28,express 
+4526,ECONOMY ANODIZED COPPER,47,Brand#14,peru firebrick puff firebrick magenta,SM BOX,Manufacturer#1,1430.52,pinto beans wake ca
+248,PROMO ANODIZED NICKEL,3,Brand#32,spring tomato magenta red sienna,MED CASE,Manufacturer#3,1148.24,final depe
+105,PROMO BRUSHED COPPER,34,Brand#52,royal antique moccasin red puff,MED PACK,Manufacturer#5,1005.1,furiously silent packa
+409,PROMO ANODIZED STEEL,10,Brand#41,maroon lawn chocolate seashell almond,LG BAG,Manufacturer#4,1309.4,slyly special exc
+626,PROMO BRUSHED COPPER,1,Brand#25,coral cyan snow almond linen,LG CAN,Manufacturer#2,1526.62,pinto beans nag
+156,PROMO BRUSHED STEEL,22,Brand#41,powder misty snow navy dodger,LG BOX,Manufacturer#4,1056.15,quickly c
+597,MEDIUM BRUSHED STEEL,4,Brand#12,burlywood floral burlywood tomato midnight,MED BAG,Manufacturer#1,1497.59,unusual packages a
+489,PROMO POLISHED STEEL,3,Brand#53,burnished peru misty salmon peru,LG JAR,Manufacturer#5,1389.48,packages accor
+51,LARGE BRUSHED TIN,38,Brand#32,peach grey drab gainsboro plum,JUMBO JAR,Manufacturer#3,951.05,express deposits haggle
+570,MEDIUM BURNISHED BRASS,3,Brand#21,pink cyan hot navajo lace,SM PKG,Manufacturer#2,1470.57,requests wake furiou
+434,MEDIUM POLISHED NICKEL,20,Brand#25,ivory cream lace steel saddle,JUMBO CASE,Manufacturer#2,1334.43,regular pinto 
+445,PROMO BURNISHED TIN,25,Brand#21,royal pale green lavender dim,LG CASE,Manufacturer#2,1345.44,blithely s
+67,ECONOMY POLISHED TIN,14,Brand#43,coral lavender midnight peru brown,LG BOX,Manufacturer#4,967.06,fluffy pl
+386,SMALL POLISHED COPPER,39,Brand#24,hot navajo light sandy cornsilk,JUMBO BOX,Manufacturer#2,1286.38,carefully ironic ide
+506,STANDARD ANODIZED COPPER,10,Brand#44,cornsilk wheat chartreuse puff cream,MED PACK,Manufacturer#4,1406.5,quickly unusual asym
+88,LARGE PLATED STEEL,47,Brand#41,yellow snow coral cornsilk pale,MED JAR,Manufacturer#4,988.08,carefully reg
+398,STANDARD PLATED STEEL,8,Brand#13,dark forest azure misty ivory,MED CAN,Manufacturer#1,1298.39,theodolites 
+314,STANDARD POLISHED STEEL,46,Brand#53,pale almond red moccasin grey,MED CASE,Manufacturer#5,1214.31,blithely expres
+39,ECONOMY BRUSHED NICKEL,19,Brand#11,sky magenta almond navy cyan,SM BAG,Manufacturer#1,939.03,unusual theodoli
+498,LARGE POLISHED TIN,39,Brand#34,linen burnished snow powder thistle,JUMBO BAG,Manufacturer#3,1398.49,blithely pend
+424,MEDIUM BURNISHED COPPER,6,Brand#24,spring magenta olive smoke burlywood,LG PKG,Manufacturer#2,1324.42,bold final depos
+230,LARGE ANODIZED NICKEL,45,Brand#13,moccasin floral rose deep khaki,JUMBO BAG,Manufacturer#1,1130.23,final warhorses thr
+533,LARGE PLATED BRASS,27,Brand#52,lace tan seashell forest light,SM CASE,Manufacturer#5,1433.53,slyly unu
+629,LARGE BURNISHED NICKEL,24,Brand#15,indian coral salmon burlywood frosted,JUMBO JAR,Manufacturer#1,1529.62,requests inte
+41419,LARGE BURNISHED NICKEL,11,Brand#23,magenta violet violet puff forest,JUMBO JAR,Manufacturer#2,1360.41,slyly unusual request
+327,MEDIUM ANODIZED NICKEL,32,Brand#54,ghost steel powder indian mint,JUMBO JAR,Manufacturer#5,1227.32,blithely s

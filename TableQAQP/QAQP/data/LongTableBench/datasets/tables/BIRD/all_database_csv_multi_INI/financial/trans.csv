@@ -1,0 +1,21 @@
+trans_id,account_id,date,type,operation,amount,balance,k_symbol,bank,account
+"three million, five hundred and fifty-one thousand, three hundred and eighty",6.32×10^+02,"one thousand, nine hundred and ninety-seven.five.thirty-one",PRIJEM,zero,74,1.74×10^+04,UROK,,
+"three million, two hundred and fifty-three thousand, five hundred and thirty-nine",1.08×10^+04,"one thousand, nine hundred and ninety-eight.eight.fourteen",VYDAJ,VYBER,6500,8.55×10^+04,,,0.00×10^+00
+"one hundred and eighty-six thousand, six hundred and fifty-seven",6.32×10^+02,"one thousand, nine hundred and ninety-seven.nine.ten",VYDAJ,PREVOD NA UCET,1092,2.00×10^+04,,ST,9.53×10^+07
+"three million, two hundred and fifty-three thousand, six hundred and fifty-six",1.08×10^+04,"one thousand, nine hundred and ninety-seven.twelve.three",VYDAJ,VYBER,18800,3.81×10^+04,,,
+"one hundred and eighty-six thousand, six hundred and seventy-eight",6.32×10^+02,"one thousand, nine hundred and ninety-eight.one.twenty-four",VYDAJ,VYBER,1170,1.85×10^+04,,,
+"one hundred and eighty-six thousand, five hundred and eighty",6.32×10^+02,"one thousand, nine hundred and ninety-seven.four.six",VYDAJ,PREVOD NA UCET,842,1.43×10^+04,,OP,3.12×10^+07
+"one hundred and eighty-six thousand, five hundred and ninety-two",6.32×10^+02,"one thousand, nine hundred and ninety-eight.four.six",VYDAJ,PREVOD NA UCET,842,1.84×10^+04,,OP,3.12×10^+07
+"three million, two hundred and fifty-three thousand, five hundred and fifty-nine",1.08×10^+04,"one thousand, nine hundred and ninety-seven.eleven.thirty",VYBER,VYBER,6031,5.69×10^+04,,,
+"forty-nine thousand, nine hundred and sixty",1.67×10^+02,"one thousand, nine hundred and ninety-eight.four.thirty",VYDAJ,VYBER,30,3.62×10^+04,SLUZBY,,
+"forty-nine thousand, nine hundred and eighty-five",1.67×10^+02,"one thousand, nine hundred and ninety-seven.six.twenty-seven",VYDAJ,VYBER,28700,8.35×10^+04,,,
+"three million, two hundred and fifty-three thousand, six hundred and forty-seven",1.08×10^+04,"one thousand, nine hundred and ninety-seven.three.eight",VYDAJ,VYBER,21400,4.31×10^+04,,,
+"one hundred and eighty-six thousand, five hundred and ninety-seven",6.32×10^+02,"one thousand, nine hundred and ninety-eight.nine.six",VYDAJ,PREVOD NA UCET,842,1.80×10^+04,,OP,3.12×10^+07
+"forty-nine thousand, nine hundred and fifty-two",1.67×10^+02,"one thousand, nine hundred and ninety-seven.eight.thirty-one",VYDAJ,VYBER,30,5.57×10^+04,SLUZBY,,
+"three million, two hundred and fifty-three thousand, five hundred and thirty-seven",1.08×10^+04,"one thousand, nine hundred and ninety-eight.six.sixteen",VYDAJ,VYBER,5200,9.28×10^+04,,,0.00×10^+00
+"three million, five hundred and fifty-one thousand, three hundred and seventy-five",6.32×10^+02,"one thousand, nine hundred and ninety-six.twelve.thirty-one",PRIJEM,zero,66,1.50×10^+04,UROK,,
+"three million, five hundred and fifty-one thousand, three hundred and eighty-five",6.32×10^+02,"one thousand, nine hundred and ninety-seven.ten.thirty-one",PRIJEM,zero,84,2.00×10^+04,UROK,,
+"three million, two hundred and fifty-three thousand, six hundred and twenty-five",1.08×10^+04,"one thousand, nine hundred and ninety-eight.one.thirty-one",VYDAJ,VYBER,15,5.88×10^+04,SLUZBY,,
+"three million, two hundred and fifty-three thousand, six hundred and twenty-two",1.08×10^+04,"one thousand, nine hundred and ninety-seven.ten.thirty-one",VYDAJ,VYBER,15,5.05×10^+04,SLUZBY,,
+"three million, five hundred and twenty-four thousand, six hundred and twenty-six",1.08×10^+04,"one thousand, nine hundred and ninety-seven.three.thirty-one",PRIJEM,zero,141,3.25×10^+04,UROK,,
+"forty-nine thousand, eight hundred and sixty",1.67×10^+02,"one thousand, nine hundred and ninety-eight.four.sixteen",PRIJEM,VKLAD,48287,9.13×10^+04,,,

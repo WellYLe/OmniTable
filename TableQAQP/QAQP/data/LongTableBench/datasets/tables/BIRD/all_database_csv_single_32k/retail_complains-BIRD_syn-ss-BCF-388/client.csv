@@ -1,0 +1,108 @@
+client_id,sex,day,month,year,age,social,first,middle,last,phone,email,address_1,address_2,city,state,zipcode,district_id,index
+C00000195,Male,18,11,1939,80,275-17-4480,Bentley,Gareth,Alexander,955-434-4507,bentley.alexander@gmail.com,7976 Indian Spring Lane,,Chicago,IL,45564,74,
+C00000096,Male,29,2,1992,27,848-45-1989,Christian,Monte,Rogers,708-773-3715,christian.rogers@gmail.com,12 Selby Street,,Chicago,IL,44520,74,90.0
+C00000063,Male,4,6,1979,40,486-07-3316,Andrew,Deven,Evans,853-813-3217,andrew.evans@gmail.com,9 Iroquois St.,,Charlotte,NC,46324,4,59.0
+C00000450,Male,27,11,1973,46,144-40-4152,Jax,Michelangelo,Munoz,185-595-8511,jax.munoz4@outlook.com,8199 Green Hill Street,,Wichita,KS,46812,25,
+C00001912,Male,26,2,1992,27,607-15-6473,Carver,Carlos,Mcgrath,508-435-4263,carver.mcgrath@gmail.com,659 Middle River St.,,New Bedford,MA,2742,57,
+C00003229,Male,18,4,1999,20,642-19-9733,Lionel,Emery,Chandler,716-559-1180,lionel.chandler@gmail.com,86 Arnold Road,,Buffalo,NY,14204,50,
+C00001580,Female,18,6,1988,31,161-27-2755,Janessa,Sloan,Whitehead,212-975-5876,janessa.whitehead229@gmail.com,33 Rosewood Street,Unit 1B,New York City,NY,10045,1,
+C00004322,Male,1,10,1990,29,279-43-0397,Gus,Antoine,Brandt,150-983-4891,gus.brandt@gmail.com,8912 S. Shipley St.,,Atlanta,GA,42203,19,
+C00000097,Male,28,11,1985,34,109-31-5533,Jaxon,Stephon,Morgan,348-250-2252,jaxon.morgan@gmail.com,9079 Bald Hill Drive,,Honolulu,HI,42423,26,91.0
+C00000061,Female,6,8,1968,51,890-87-8722,Layla,Emily,Hall,452-815-2646,layla.hall@gmail.com,8673 Wakehurst Court,,Baltimore,MD,47090,16,57.0
+C00002733,Female,11,11,1947,72,165-69-2146,Millicent,Estefania,Saldana,932-638-7709,millicent.saldana2@hotmail.com,3 George Drive,,Columbus,OH,40783,3,
+C00000062,Male,8,12,1952,67,721-99-5393,Henry,Chayce,Phillips,315-775-0721,henry.phillips@gmail.com,279 Mechanic Lane,,Syracuse,NY,13201,77,58.0
+C00001128,Male,16,7,1950,69,405-31-3120,Jimmy,Brandon,Horn,513-327-2032,jimmy.horn@outlook.com,315 Squaw Creek St.,,Denver,CO,43666,7,
+C00000058,Female,29,4,1947,72,810-95-8590,Aria,Abigail,Perez,212-621-0332,aria.perez@gmail.com,9122 South Fieldstone Dr.,,New York City,NY,10116,1,54.0
+C00000044,Female,11,1,1997,23,396-63-1548,Scarlett,Ann,Lee,184-418-5826,scarlett.lee@gmail.com,9461 Rockledge Street,,Bridgeport,CT,44504,38,41.0
+C00000043,Male,28,10,1940,79,445-32-4546,Jayden,Cedar,Baker,585-209-6726,jayden.baker4@gmail.com,38 Prairie Street,Unit 81,Rochester,NY,14602,75,40.0
+C00000055,Female,18,9,1968,51,167-61-1121,Natalie,Isabella,Robinson,352-888-5607,natalie.robinson@gmail.com,114 Spring Street,,Cheyenne,WY,44611,45,51.0
+C00002086,Female,29,10,1974,45,693-22-7468,Heavenly,Veda,Branch,614-882-1397,heavenly.branch@gmail.com,9 San Juan Dr.,,Sioux Falls,SD,48121,35,
+C00000091,Male,7,8,1960,59,530-30-1461,Jack,Kaius,Murphy,831-379-6638,jack.murphy@gmail.com,556 South Schoolhouse St.,,Norwalk,CT,40947,63,85.0
+C00000050,Female,30,7,1998,21,874-41-6125,Lily,Sophia,Clark,874-304-7236,lily.clark@gmail.com,44 Fordham Ave.,,Charleston,SC,48339,39,47.0
+C00000076,Female,1,10,1987,32,297-77-5386,Audrey,Evelyn,Green,293-545-7588,audrey.green@gmail.com,8109 Lake View Road,,Providence,RI,47819,36,71.0
+C00000078,Female,13,6,1964,55,309-65-8189,Allison,Chloe,Adams,206-534-4919,allison.adams@gmail.com,63 Bald Hill Street,,Baltimore,MD,42644,16,73.0
+C00000083,Female,25,12,1998,21,470-19-9896,Camila,Aubrey,Campbell,212-031-4727,camila.campbell@gmail.com,619 Whitemarsh Rd.,,New York City,NY,10278,1,78.0
+C00000049,Female,11,5,1979,40,918-27-5875,Addison,Olivia,Harris,492-103-4485,addison.harris@hotmail.com,7715 Prince Dr.,,Philadelphia,PA,43443,72,46.0
+C00000077,Female,18,2,1976,43,381-22-7472,Savannah,Avery,Baker,212-996-3299,savannah.baker@gmail.com,24 Leatherwood St.,,New York City,NY,10114,1,72.0
+C00004778,Male,7,3,1942,77,503-74-8434,Tobin,Carmine,Holley,679-640-2220,tobin.holley@yahoo.com,8757 West Pierce Dr.,,Phoenix,AZ,45941,64,
+C00000089,Female,5,5,1971,48,802-29-4364,Ariana,Addison,Carter,212-320-0620,ariana.carter@gmail.com,94 Chestnut Rd.,,New York City,NY,10175,1,83.0
+C00003976,Male,13,9,1987,32,153-10-4889,Ayan,Emmet,Buck,502-698-6629,ayan.buck43@outlook.com,45 Albany Street,,Wilmington,DE,49930,43,
+C00000653,Female,21,11,1950,69,260-87-3931,Joanna,Talia,Nunez,212-317-8765,joanna.nunez4@gmail.com,94 Prince Rd.,,New York City,NY,10002,1,
+C00000100,Female,11,8,1962,57,744-16-6873,Violet,Hannah,Torres,912-067-2706,violet.torres@gmail.com,626 Arlington Rd.,Unit 77,Portland,ME,47410,44,94.0
+C00000052,Male,12,12,1944,75,599-20-6019,Carter,Markel,Ramirez,594-267-8218,carter.ramirez@gmail.com,89 Henry Smith St.,,Birmingham,AL,45430,32,49.0
+C00000080,Female,25,2,1999,20,132-47-0825,Nora,Grace,Hill,914-011-1365,nora.hill@gmail.com,366 Purple Finch Road,,Phoenix,AZ,44952,64,75.0
+C00000084,Male,5,5,1999,20,495-13-7873,Caleb,Floyd,Flores,212-946-7532,caleb.flores@gmail.com,7100 Wintergreen Street,,New York City,NY,10019,1,79.0
+C00000047,Male,14,7,1954,65,247-03-1392,Gabriel,Jahlil,Nelson,914-406-1227,gabriel.jahlil.nelson@gmail.com,8953 Jones Street,,Yonkers,NY,10704,76,44.0
+C00000056,Male,31,3,1980,39,986-31-0393,John,Rigoberto,Mitchell,943-306-4745,john.mitchell@gmail.com,174 Halifax Ave.,,Omaha,NE,40089,21,52.0
+C00000570,Female,31,1,1961,59,595-69-3126,Paris,Maggie,Reid,508-309-4284,paris.reid@outlook.com,328 King Lane,,Fall River,MA,2724,61,
+C00000114,Female,24,6,1989,30,741-67-2549,Lucy,Zoe,Flores,624-232-3244,lucy.flores3@gmail.com,39 Buttonwood St.,,Chicago,IL,40296,74,105.0
+C00003871,Male,25,3,1999,20,616-33-5561,Sutton,Trace,Vance,653-773-3729,sutton.vance@outlook.com,207 Dunbar Dr.,,Charlotte,NC,42110,4,
+C00000359,Male,16,2,1990,29,912-90-2970,Alan,Micaiah,Dunn,431-433-6867,alan.dunn@gmail.com,64 Nicolls Ave.,,Warwick,RI,49265,66,
+C00002142,Female,20,12,1961,58,151-75-0335,Libby,Lilyanna,Murillo,412-862-2735,libby.murillo@outlook.com,72 West Fremont Ave.,,Omaha,NE,46117,21,
+C00000079,Female,10,3,1989,30,869-81-2271,Samantha,Ella,Nelson,192-898-8157,samantha.nelson@outlook.com,808 Glenwood Street,,Jackson,MS,42623,37,74.0
+C00001321,Female,9,11,1997,22,229-00-8164,Myra,Kadence,Christian,411-620-3904,myra.christian@gmail.com,13 Woodsman Ave.,Apt. 5B,Sioux Falls,SD,41781,35,
+C00000113,Female,15,8,1960,59,759-36-2321,Gabriella,Alexa,Stewart,212-540-6403,gabriella.stewart@outlook.com,258 Lexington Ave.,,New York City,NY,10022,1,104.0
+C00000115,Male,24,12,1989,30,888-01-0488,Aaron,Matheo,Howard,731-959-1602,aaron.howard567@gmail.com,9174 Hall Ave.,,Chicago,IL,47307,74,106.0
+C00001096,Female,3,3,1946,73,735-65-5900,Sylvia,Karina,Bauer,212-310-1636,sylvia.bauer@gmail.com,52 SE. Arch Road,,New York City,NY,10162,1,
+C00000070,Male,22,12,1945,74,618-58-1887,Joshua,Carsyn,Parker,956-519-0084,joshua.parker@gmail.com,70 Oak Ave.,,Los Angeles,CA,40489,70,65.0
+C00000106,Female,30,12,1988,31,138-45-7585,Sadie,Layla,Collins,735-784-3483,sadie.collins6@gmail.com,28 Cypress St.,,Cranston,RI,48179,68,99.0
+C00000085,Male,27,8,1981,38,751-50-9916,Nathan,Fynn,Morris,212-601-6414,nathan.fynn.morris@gmail.com,6 East Young Circle,,New York City,NY,10168,1,80.0
+C00000092,Female,12,6,1986,33,790-98-9800,Ellie,Lily,Phillips,485-505-9594,ellie.phillips@outlook.com,40 Myers Lane,,Chicago,IL,47075,74,86.0
+C00000068,Male,14,12,1966,53,854-39-7488,Christopher,Lloyd,Torres,798-103-7589,christopher.torres@hotmail.com,9855 Riverview Lane,,Wilmington,DE,45109,43,64.0
+C00004377,Male,31,1,1998,22,894-27-0369,Ledger,Braylin,Mcpherson,508-273-7035,ledger.mcpherson@outlook.com,1 Manor Avenue,,Worcester,MA,1654,48,
+C00000103,Male,11,7,1975,44,851-42-9875,Grayson,Johnnie,Reed,440-368-5820,grayson.reed45@gmail.com,745 Bellevue Lane,,Chicago,IL,42641,74,97.0
+C00002805,Male,13,7,1984,35,546-80-8736,Juanpablo,Hayes,Warren,422-392-9843,juanpablo.warren@gmail.com,62 Race Road,,New Britain,CT,46532,73,
+C00012943,Male,12,10,1990,29,638-26-5730,Ethan,Adrian,Contreras,978-214-8744,ethan.contreras4@outlook.com,31 South Avenue,,Lowell,MA,1850,55,
+C00005313,Female,16,1,1967,53,611-05-9978,Ainsley,Luna,Pearson,617-418-2865,ainsley.pearson@gmail.com,2 Tower Dr.,,Somerville,MA,2144,71,
+C00011379,Male,28,5,1972,47,605-88-4049,Lincoln,Damian,Lynch,172-314-8681,lincoln.lynch@outlook.com,7355 Green Rd.,,Chicago,IL,47111,74,
+C00000086,Female,20,7,1989,30,414-33-2516,Anna,Scarlett,Mitchell,212-302-5046,anna.mitchell@gmail.com,9360 Bayport Ave.,,New York City,NY,10111,1,81.0
+C00000099,Male,26,1,1993,27,378-12-6869,Julian,Britton,Peterson,805-269-0051,julian.peterson@gmail.com,478 High Ridge Street,,Salt Lake City,UT,40996,33,93.0
+C00003403,Male,18,10,1977,42,254-73-6968,Jadiel,Junior,Osborne,605-246-5348,jadiel.osborne@gmail.com,8292 Lake Forest Avenue,,Chicago,IL,47034,74,
+C00000059,Male,18,2,1977,42,305-32-3513,Dylan,Tiberius,Roberts,212-616-4139,dylan.roberts@gmail.com,188 1st Road,,New York City,NY,10199,1,55.0
+C00000112,Male,25,1,1955,65,301-84-8451,Thomas,Marcelino,Kelly,212-121-5550,thomas.kelly2@gmail.com,169 Lyme Street,,New York City,NY,10104,1,103.0
+C00000075,Female,19,9,1997,22,659-99-6511,Leah,Sofia,Scott,617-030-2759,leah.scott@gmail.com,35 Walnutwood Ave.,,Phoenix,AZ,41921,64,70.0
+C00012810,Male,14,10,1984,35,117-05-3495,Braxton,Landon,Bates,839-062-8974,braxton.bates@outlook.com,8072 Grove Street,,Charleston,SC,42168,39,
+C00000095,Female,3,8,1972,47,744-82-5035,Aaliyah,Lillian,Evans,208-186-5708,aaliyah.evansw@gmail.com,6 Alderwood Ave.,,Wilmington,DE,43812,43,89.0
+C00000065,Female,27,5,1963,56,380-98-0077,Brooklyn,Charlotte,Young,716-102-4229,brooklyn.young@gmail.com,682 Linden Dr.,,Buffalo,NY,14267,50,61.0
+C00005358,Male,31,8,1962,57,785-76-8859,Akeem,Jakari,Womack,290-606-3833,akeem.womack@gmail.com,21 Greenrose Ave.,,Houston,TX,42354,54,
+C00001999,Female,10,2,2002,17,973-15-7727,Belen,Emmaline,Cherry,739-604-3913,belen.cherry8@hotmail.com,275 6th St.,,Chicago,IL,42255,74,
+C00000046,Female,30,1,1960,60,883-63-2770,Zoey,Emma,Gonzalez,129-567-0397,zoey.gonzalez@gmail.com,9437 Greystone Drive,,Atlanta,GA,42729,19,43.0
+C00000067,Female,11,11,1952,67,400-72-8738,Zoe,Madison,Sanchez,254-359-7450,zoe.sanchez@gmail.com,388 Fawn Dr.,,Newark,NJ,45151,29,63.0
+C00000090,Male,17,8,1995,24,141-54-7729,Ryan,Jaron,Nguyen,917-017-6595,ryan.nguyen@gmail.com,921 Lake Forest Dr.,,New Haven,CT,42164,52,
+C00000160,Female,26,4,1962,57,361-60-9017,Aurora,Kennedy,Gray,708-775-5257,aurora.gray@gmail.com,651 High Ridge Road,,Phoenix,AZ,46913,64,
+C00000074,Female,26,7,1945,74,921-32-4873,Riley,Elizabeth,King,966-857-3250,riley.king@gmail.com,7 Ridgeview Street,,Virginia Beach,VA,42021,22,69.0
+C00000268,Female,2,5,2002,17,980-36-3058,Adalyn,Luna,Alvarez,707-796-6541,adalyn.alvarez@gmail.com,9800 E. George Ave.,,Charleston,SC,43442,39,
+C00000045,Male,26,8,1972,47,665-55-8941,Joseph,Ely,Adams,786-924-4329,joseph.adams@gmail.com,421 Vermont Drive,,Kansas City,MO,42666,20,42.0
+C00000108,Male,13,9,1983,36,596-89-3904,Charles,Kyrin,Gomez,505-026-3653,charles.gomez2@gmail.com,9731 Coffee Court,,Milwaukee,WI,44663,17,101.0
+C00000098,Female,4,5,1993,26,951-79-2346,Claire,Natalie,Turner,194-309-8767,claire.turner@outlook.com,86 Manchester Street,,Salt Lake City,UT,44715,33,92.0
+C00000072,Male,13,1,1943,77,613-29-1524,Wyatt,Devyn,Collins,542-643-2130,wyatt.collins@gmail.com,547 Marconi Court,,Charleston,WV,43117,47,67.0
+C00000093,Male,16,2,1945,74,350-92-7187,Hunter,Kyran,Rivera,388-389-6102,hunter.rivera@gmail.com,6 Theatre Street,,Columbus,OH,43964,3,87.0
+C00000048,Male,9,2,1960,59,392-60-6346,Samuel,Koby,Hill,627-964-4534,samuel.hill@gmail.com,14 Hanover Ave.,Unit 1B,Baltimore,MD,41466,16,45.0
+C00000105,Male,26,5,2000,19,407-34-0962,Jonathan,Jones,Bailey,255-585-1034,jonathan.jones.bailey66@gmail.com,50 Wild Rose Court,,Des Moines,IA,43442,31,98.0
+C00000094,Male,9,9,1967,52,766-62-4458,Levi,Laken,Cook,933-101-0725,levi.cook@gmail.com,353 Birchpond Court,Unit 7,Wilmington,DE,44476,43,88.0
+C00000051,Female,2,12,1999,20,605-79-6843,Lillian,Ava,Lewis,193-754-1578,lillian.lewis@gmail.com,948 Annadale St.,,Providence,RI,48078,36,48.0
+C00000060,Male,19,2,2000,19,534-35-1562,Luke,Wolfgang,Carter,694-391-2679,luke.carter@outlook.com,8604 Miller Rd.,,Danbury,CT,42452,67,56.0
+C00004361,Male,4,5,1975,44,550-14-3896,Broderick,Yaakov,Booker,782-889-7859,broderick.booker@outlook.com,20 South Morris Ave.,,San Diego,CA,41192,46,
+C00005563,Male,1,1,1996,24,887-82-6933,Liam,Francesco,Harris,212-531-9558,liam.harris@outlook.com,498 Lincoln Ave.,,New York City,NY,10163,1,
+C00000087,Female,17,11,1966,53,145-42-2241,Paisley,Zoey,Roberts,112-422-3285,paisley.roberts@hotmail.com,673 East Ramblewood Street,,Philadelphia,PA,45190,72,82.0
+C00000053,Male,5,5,1997,22,749-94-5094,Anthony,Oskar,Campbell,123-412-3909,anthony.campbell@outlook.com,8661 Dogwood Lane,,Phoenix,AZ,40915,64,50.0
+C00000334,Male,31,10,1989,30,121-67-6461,Richard,Zachery,Ferguson,603-250-9108,richard.ferguson7@outlook.com,3 Charles St.,,Birmingham,AL,47801,32,
+C00000057,Female,17,12,1981,38,767-26-4726,Hannah,Mia,Walker,410-131-4320,hannah.walker@gmail.com,62 South Manor Station Drive,,Omaha,NE,40846,21,53.0
+C00000081,Male,29,4,1996,23,867-44-1568,Owen,Drayden,Stewart,427-771-2986,owen.stewart@gmail.com,874 Riverside Drive,,Washington,DC,48427,8,76.0
+C00003086,Male,14,9,1968,51,771-26-7572,Carmello,Callum,Rhodes,777-420-6189,carmello.rhodes@gmail.com,19 Valley St.,,Nashua,NH,48639,62,
+C00000064,Male,22,4,1946,73,538-17-0630,Isaac,Levon,Turner,750-089-7210,isaac.turner@gmail.com,9314 Lees Creek Rd.,,Kansas City,MO,40005,20,60.0
+C00000110,Female,13,4,1987,32,860-40-3259,Mila,Brooklyn,Edwards,634-013-0057,mila.edwards2@gmail.com,9638 Carson Rd.,,Jacksonville,FL,40966,2,102.0
+C00001182,Female,16,10,1966,53,515-11-8354,Gloria,Lauryn,Cardenas,849-673-9339,gloria.cardenas@gmail.com,54 Shirley St.,,Warwick,RI,45751,66,
+C00011860,Female,30,8,1945,74,543-28-7952,Teagan,Leslie,Lopez,246-977-9277,teagan.lopez@gmail.com,7741 Heather Circle,,Los Angeles,CA,40083,70,
+C00000073,Male,20,2,1944,75,818-46-2099,Sebastian,Dov,Edwards,916-123-8829,sebastian.edwards@outlook.com,9187 Hillcrest Rd.,,Virginia Beach,VA,42612,22,68.0
+C00000066,Female,10,11,1971,48,269-51-2282,Alexa,Harper,Allen,212-875-6847,alexa.harper.allen@gmail.com,18 Rockville Dr.,,New York City,NY,10087,1,62.0
+C00000101,Male,23,1,1963,57,110-19-8110,Landon,Estevan,Cooper,294-252-5352,landon.cooper3@gmail.com,221 Ashley Rd.,,Cranston,RI,47959,68,95.0
+C00001224,Male,12,5,1958,61,190-70-0576,Orlando,Brantley,Parrish,617-864-5824,orlando.parrish9@outlook.com,82 Sunnyslope Ave.,,Cambridge,MA,2138,56,
+C00000116,Male,28,1,1962,58,981-57-2148,Eli,Olin,Ward,778-761-9826,eli.ward8@gmail.com,441 Dunbar Drive,,Chicago,IL,41687,74,107.0
+C00000071,Female,6,2,1947,72,861-61-1685,Penelope,Amelia,Wright,365-143-7361,penelope.wright@gmail.com,9886 Ridgeview Street,,Los Angeles,CA,41039,70,66.0
+C00002871,Female,23,11,1987,32,756-22-2445,Evelyn,Yesenia,Greenwood,617-541-0202,evelyn.yesenia.greenwood@gmail.com,98 Pumpkin Hill Street,,Somerville,MA,2143,71,
+C00000102,Female,10,9,1978,41,710-90-1424,Stella,Aria,Parker,181-988-1584,stella.parker@gmail.com,238 Foxrun St.,,Chicago,IL,48791,74,96.0
+C00000082,Female,25,12,1999,20,100-94-2798,Skylar,Victoria,Ramirez,963-716-6263,skylar.ramirez@gmail.com,772 Sunnyslope Ave.,,Washington,DC,45679,8,77.0
+C00002461,Male,2,4,1987,32,231-51-3928,Jaron,Kamden,Ventura,219-604-8183,jaron.ventura@gmail.com,9231 Olive Lane,,Phoenix,AZ,47847,64,
+C00000107,Male,23,6,1992,27,611-47-0052,Isaiah,Khari,Bell,212-795-3118,isaiah.bell2@hotmail.com,9847 Fairway Street,,New York City,NY,10153,1,100.0
+C00003963,Male,7,2,1994,25,298-13-8527,Camren,Bode,Stout,914-981-4806,camren.stout@gmail.com,9059 Addison Street,,Yonkers,NY,10705,76,

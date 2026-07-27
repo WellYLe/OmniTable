@@ -1,1 +1,0 @@
-{"question_type": "min", "relevant_columns": ["Ranking"], "aggregation_column": "Ranking", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a MIN aggregation on a very small dataset (62 rows). Full scan is trivial and exact. No sampling or AQP needed."}

@@ -1,0 +1,83 @@
+quantity_id,recipe_id,ingredient_id,max_qty,min_qty,unit,preparation,optional
+4124,1064.0,2282.0,0.5,0.5,cup(s),chopped,False
+3742,1024.0,1690.0,0.5,0.5,teaspoon(s),,False
+1713,528.0,219.0,0.5,0.5,teaspoon(s),,False
+2012,554.0,175.0,1.0,1.0,pound(s),,False
+4766,818.0,3649.0,1.5,1.5,cup(s),,False
+6139,1385.0,1098.0,0.75,0.5,teaspoon(s),crushed,False
+3300,697.0,1292.0,1.0,1.0,tablespoon(s),chopped,False
+2561,608.0,1173.0,1.0,1.0,pound(s),uncooked,False
+4126,1064.0,3531.0,2.0,2.0,cup(s),or low sodium chicken bouillon,False
+902,424.0,219.0,1.0,1.0,dash(es),,False
+2102,563.0,446.0,10.5,10.5,fl. ounce(s),divided,False
+3025,658.0,428.0,1.0,1.0,cup(s),"or pinto beans, rinsed, drained",False
+4708,773.0,2514.0,2.0,2.0,pound(s),,False
+4674,739.0,2282.0,1.0,1.0,pound(s),,False
+4726,787.0,3021.0,1.0,1.0,teaspoon(s),,False
+6363,,,,,,,
+4750,812.0,347.0,1.0,1.0,cup(s),,False
+4870,908.0,1278.0,4.0,4.0,tablespoon(s),,False
+76,224.0,2915.0,0.5,0.5,cup(s),,False
+3357,654.0,718.0,1.0,1.0,tablespoon(s),chopped,False
+1774,533.0,249.0,2.0,2.0,cup(s),,False
+4402,1094.0,718.0,1.0,1.0,tablespoon(s),minced,False
+2262,578.0,1798.0,1.0,1.0,teaspoon(s),,False
+510,272.0,3334.0,2.0,2.0,tablespoon(s),,False
+3901,1040.0,3538.0,1.0,1.0,cup(s),"diced, fully-cooked",False
+2963,640.0,1360.0,0.75,0.75,cup(s),sliced,False
+953,430.0,3813.0,1.0,1.0,cup(s),,False
+1378,487.0,617.0,1.0,1.0,cup(s),halved,False
+261,245.0,3595.0,0.25,0.25,teaspoon(s),,False
+4635,1118.0,2260.0,2.0,2.0,cup(s),diagonally sliced,False
+1273,472.0,2454.0,0.25,0.25,cup(s),,False
+757,302.0,3657.0,4.0,4.0,cup(s),diced,False
+6272,1415.0,236.0,1.0,1.0,cup(s),crumbled,False
+3171,703.0,1650.0,0.25,0.25,cup(s),sliced,False
+4865,903.0,2560.0,4.0,4.0,tablespoon(s),,False
+3031,661.0,4229.0,3.0,3.0,cup(s),,False
+482,269.0,351.0,0.33,0.33,cup(s),packed,False
+6061,1372.0,3649.0,1.0,1.0,cup(s),,False
+818,310.0,3618.0,0.25,0.25,cup(s),,False
+1675,525.0,3021.0,0.25,0.25,teaspoon(s),,False
+5744,1205.0,2282.0,1.0,1.0,tablespoon(s),minced,False
+4437,1097.0,718.0,3.0,3.0,tablespoon(s),minced,False
+1733,530.0,267.0,1.0,1.0,pound(s),cut in 1/8-inch strips,False
+586,281.0,1685.0,0.25,0.25,teaspoon(s),,False
+6059,1372.0,126.0,1.0,1.0,teaspoon(s),,False
+2943,635.0,1292.0,0.5,0.5,cup(s),chopped,False
+4891,929.0,4252.0,4.0,4.0,ounce(s),,False
+219,240.0,889.0,1.5,1.5,tablespoon(s),,False
+6101,1379.0,1350.0,0.25,0.25,cup(s),,False
+2492,602.0,3225.0,3.0,3.0,cup(s),"or boiled ham, cooked and diced",False
+2635,619.0,2295.0,8.0,8.0,ounce(s),uncooked,False
+5409,1169.0,2260.0,0.5,0.5,cup(s),thinly sliced,False
+2246,577.0,802.0,4.0,4.0,cup(s),,False
+2401,592.0,351.0,2.0,2.0,tablespoon(s),,False
+912,426.0,1086.0,0.5,0.5,teaspoon(s),crumbled,False
+3105,682.0,3701.0,0.25,0.25,cup(s),,False
+2682,640.0,2260.0,0.75,0.75,cup(s),shredded,False
+5688,1199.0,574.0,2.0,2.0,pound(s),diced,False
+1780,534.0,3484.0,0.5,0.5,cup(s),,False
+2723,662.0,3701.0,18.0,18.0,ounce(s),"soaked, cooked",False
+2241,576.0,841.0,2.0,2.0,cup(s),hot,False
+6174,1394.0,2435.0,0.33,0.33,cup(s),,False
+185,236.0,3649.0,0.5,0.5,cup(s),,False
+3172,703.0,718.0,1.0,1.0,tablespoon(s),snipped,False
+6214,1401.0,2073.0,0.13,0.13,teaspoon(s),grated,False
+2202,573.0,1714.0,0.13,0.13,teaspoon(s),,False
+5905,1209.0,1798.0,0.25,0.25,teaspoon(s),,False
+4529,1107.0,2171.0,3.0,3.0,tablespoon(s),,False
+645,289.0,3595.0,1.0,1.0,teaspoon(s),,False
+2188,572.0,1684.0,0.25,0.25,teaspoon(s),,False
+5909,293.0,35.0,0.5,0.5,cup(s),chopped,False
+2961,639.0,2237.0,2.0,2.0,cup(s),,False
+1284,475.0,3334.0,2.0,2.0,tablespoon(s),,True
+5139,1143.0,2523.0,2.0,2.0,tablespoon(s),grated,False
+2243,577.0,374.0,2.0,2.0,tablespoon(s),,False
+5525,1183.0,3484.0,1.0,1.0,cup(s),,False
+1402,489.0,499.0,16.0,16.0,ounce(s),chilled,False
+4369,1091.0,390.0,3.0,3.0,cup(s),cut in 1/2-inch slices,False
+721,298.0,1810.0,7.0,7.0,pound(s),small,False
+4484,1102.0,420.0,1.0,1.0,14 oz. can(s),drained,False
+1999,552.0,580.0,0.13,0.13,teaspoon(s),,False
+3721,1022.0,718.0,2.0,2.0,tablespoon(s),chopped,False

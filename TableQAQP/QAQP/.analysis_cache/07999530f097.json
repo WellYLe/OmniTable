@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["Education"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a frequency count question to find the top 2 education levels. With only 2240 rows, a full scan is efficient and exact. No sampling or AQP needed."}

@@ -1,0 +1,2431 @@
+[
+  {
+    "question_id": "Multi-0",
+    "db_id": "toxicology_32k",
+    "evidence": "with iodine element refer to element = 'i'; with sulfur element refers to element = 's'; single type bond refers to bond_type = '-';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all molecule_ids that contain sulfur (element = 's').",
+        "answer": [
+          "TR138",
+          "TR129",
+          "TR045",
+          "TR102"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the molecule_ids containing sulfur, which ones have a single type bond (bond_type = '-')?",
+        "answer": [
+          "TR138",
+          "TR129",
+          "TR045",
+          "TR102"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the above molecule_ids, which ones have a label of '-'?",
+        "answer": [
+          "TR138",
+          "TR129",
+          "TR045",
+          "TR102"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-1",
+    "db_id": "toxicology_32k",
+    "evidence": "TR006 is the molecule id",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which elements are associated with the molecule ID 'TR494'?",
+        "answer": [
+          "h",
+          "o",
+          "c"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the elements associated with the molecule ID 'TR494', which ones belong to molecules labeled with '+'?",
+        "answer": [
+          "h",
+          "o",
+          "c"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Provide the elements associated with the molecule ID 'TR494' that are labeled '+' and are connected to bond types '-'.",
+        "answer": [
+          "h",
+          "c"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-2",
+    "db_id": "toxicology_32k",
+    "evidence": "label = '+' mean molecules are carcinogenic",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the molecule IDs of all carcinogenic molecules that contain at least one 'h' atom.",
+        "answer": [
+          "TR494",
+          "TR466",
+          "TR089",
+          "TR153",
+          "TR225",
+          "TR095",
+          "TR483",
+          "TR369",
+          "TR496"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the carcinogenic molecules containing 'h' atoms, list those that have at least one bond of type '='.",
+        "answer": [
+          "TR225",
+          "TR369",
+          "TR095",
+          "TR483"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the carcinogenic molecules with 'h' atoms and at least one '=' bond, list those where the connected bond involves two atoms of type 'c'.",
+        "answer": [
+          "TR225",
+          "TR369"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-3",
+    "db_id": "toxicology_32k",
+    "evidence": "iodine refers to element = 'i'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which molecules have the label '+' and contain atoms with the element 'h'?",
+        "answer": [
+          "TR494",
+          "TR466",
+          "TR225",
+          "TR153",
+          "TR089",
+          "TR391",
+          "TR095",
+          "TR369",
+          "TR298",
+          "TR055",
+          "TR099",
+          "TR496"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the molecules identified in round 1, which ones have at least one bond of type '='?",
+        "answer": [
+          "TR225",
+          "TR153",
+          "TR089",
+          "TR369",
+          "TR099",
+          "TR496"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Of the molecules identified in round 2, which ones have atoms connected by the bond_id 'TR496_7_56'?",
+        "answer": [
+          "TR496"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-4",
+    "db_id": "toxicology_32k",
+    "evidence": "chlorine refers to element = 'cl'; carbon refers to element = 'c'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which molecule IDs have atoms with the element 'cl'?",
+        "answer": [
+          "TR401",
+          "TR155",
+          "TR095"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the molecule IDs with atoms of element 'cl', which ones have a label of '+'?",
+        "answer": [
+          "TR155",
+          "TR095"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the molecule IDs with atoms of element 'cl' and a label of '+', which one has the highest alphabetical order?",
+        "answer": [
+          "TR155"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-5",
+    "db_id": "toxicology_32k",
+    "evidence": "chlorine refers to element = 'cl'; label = '+' mean molecules are carcinogenic; percentage = DIVIDE(SUM(element = 'pb'); COUNT(molecule_id)) as percentage where label = '+'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which molecule IDs contain the element 'cl'?",
+        "answer": [
+          "TR401",
+          "TR155",
+          "TR095",
+          "TR275",
+          "TR483",
+          "TR060"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the molecule IDs containing the element 'cl', which ones have a label of '+'?",
+        "answer": [
+          "TR155",
+          "TR095",
+          "TR483",
+          "TR060"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Provide the molecule IDs with a label of '+' that contain the element 'cl', and also include their corresponding bond types from the 'bond' table.",
+        "answer": [
+          "TR155",
+          "TR095",
+          "TR483",
+          "TR060"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-5_INI",
+    "db_id": "toxicology_32k",
+    "evidence": "chlorine refers to element = 'cl'; label = '+' mean molecules are carcinogenic; percentage = DIVIDE(SUM(element = 'pb'); COUNT(molecule_id)) as percentage where label = '+'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which molecule IDs contain the element 'cl'?",
+        "answer": [
+          "TR401",
+          "TR155",
+          "TR095",
+          "TR275",
+          "TR483",
+          "TR060"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the molecule IDs containing the element 'cl', which ones have a label of '+'?",
+        "answer": [
+          "TR155",
+          "TR095",
+          "TR483",
+          "TR060"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Provide the molecule IDs with a label of '+' that contain the element 'cl', and also include their corresponding bond types from the 'bond' table.",
+        "answer": [
+          "TR155",
+          "TR095",
+          "TR483",
+          "TR060"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_32k_INI"
+  },
+  {
+    "question_id": "Multi-6",
+    "db_id": "toxicology_32k",
+    "evidence": "label = '+' mean molecules are carcinogenic; label = '-' means molecules are non-carcinogenic",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which molecule IDs contain the element 'o' and are labeled as carcinogenic?",
+        "answer": [
+          "TR494",
+          "TR496"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the carcinogenic molecules containing the element 'o', which ones have at least one bond of type '='?",
+        "answer": [
+          "TR496"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the carcinogenic molecule TR496 containing the element 'o' and having at least one '=' bond, list the atom IDs of the connected atoms involved in the bond TR496_5_26.",
+        "answer": [
+          "TR496_5",
+          "TR496_26"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-7",
+    "db_id": "toxicology_32k",
+    "evidence": "Tellurium refers to element = 'te'; double bond refers to bond_type = ' = '; single bond refers to bond_type = '-'; triple bond refers to bond_type = '#';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the molecule_ids from the 'molecule' table that have a positive label and contain at least one atom with the element 'h' as per the 'atom' table.",
+        "answer": [
+          "TR494",
+          "TR225",
+          "TR089",
+          "TR496",
+          "TR383",
+          "TR369",
+          "TR391",
+          "TR153",
+          "TR081",
+          "TR095",
+          "TR055",
+          "TR298",
+          "TR483",
+          "TR100",
+          "TR267"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the molecules identified in round 1, list the molecule_ids that have at least one single bond ('-') as per the 'bond' table.",
+        "answer": [
+          "TR494",
+          "TR225",
+          "TR089",
+          "TR496",
+          "TR383",
+          "TR369",
+          "TR391",
+          "TR153",
+          "TR081",
+          "TR095",
+          "TR055",
+          "TR298",
+          "TR483",
+          "TR100",
+          "TR267"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the molecule_ids identified in round 2, list those that have at least one double bond ('=') as per the 'bond' table.",
+        "answer": [
+          "TR225",
+          "TR369",
+          "TR153",
+          "TR095",
+          "TR483"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-8",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the molecule IDs of molecules with the label '+'?",
+        "answer": [
+          "TR222",
+          "TR466",
+          "TR362",
+          "TR153",
+          "TR339",
+          "TR267",
+          "TR155",
+          "TR081",
+          "TR363",
+          "TR089",
+          "TR100",
+          "TR316",
+          "TR216",
+          "TR391",
+          "TR095",
+          "TR494",
+          "TR225",
+          "TR369",
+          "TR483",
+          "TR298",
+          "TR383",
+          "TR055",
+          "TR099",
+          "TR496"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What are the molecule IDs of molecules with the label '+' and contain atoms of element 'h'?",
+        "answer": [
+          "TR362",
+          "TR153",
+          "TR267",
+          "TR155",
+          "TR081",
+          "TR089",
+          "TR100",
+          "TR216",
+          "TR391",
+          "TR494",
+          "TR225",
+          "TR369",
+          "TR483",
+          "TR383",
+          "TR055",
+          "TR099",
+          "TR496"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What are the molecule IDs of molecules with the label '+' and contain atoms of element 'h' but do not contain atoms of element 'c'?",
+        "answer": [
+          "TR362",
+          "TR081",
+          "TR494"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-9",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the ID 'TR496' that contains an atom labeled as 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR496_24",
+          "molecule_id": "TR496",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the bond type for any bond in the molecule 'TR496'?",
+        "answer": [
+          "-"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the label of the molecule with the ID 'TR496'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-10",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a molecule with the ID 'TR494' that contains an atom with the element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_16",
+          "molecule_id": "TR494",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label of the molecule with the ID 'TR494'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-11",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the ID 'TR494' that contains an atom of element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_16",
+          "molecule_id": "TR494",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label associated with the molecule 'TR494'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-12",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the ID 'TR496' that contains an atom of type 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR496_24",
+          "molecule_id": "TR496",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the bond type for any bond involving the molecule 'TR496'?",
+        "answer": [
+          "-"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the label of the molecule 'TR496'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-13",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the molecule_id 'TR222' labeled as '+'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "molecule_id": "TR222",
+          "label": "+"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What are the atom_ids associated with the molecule_id 'TR222'?",
+        "answer": [
+          "TR222_8",
+          "TR222_9",
+          "TR222_12",
+          "TR222_17"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which of these atoms associated with 'TR222' have the element 'n'?",
+        "answer": [
+          "TR222_8",
+          "TR222_9"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-13_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the molecule_id 'TR222' labeled as '+'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "molecule_id": "TR222",
+          "label": "+"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What are the atom_ids associated with the molecule_id 'TR222'?",
+        "answer": [
+          "TR222_8",
+          "TR222_9",
+          "TR222_12",
+          "TR222_17"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which of these atoms associated with 'TR222' have the element 'n'?",
+        "answer": [
+          "TR222_8",
+          "TR222_9"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_32k_INI"
+  },
+  {
+    "question_id": "Multi-14",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any atom in the molecule TR496 with the element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR496_24",
+          "molecule_id": "TR496",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the bond type associated with the molecule TR496?",
+        "answer": [
+          "-"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the label of the molecule TR496?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-15",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any atom with the element 'o' in the molecule 'TR192'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR192_9",
+          "molecule_id": "TR192",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label of the molecule 'TR192'?",
+        "answer": [
+          "-"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-16",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the label '+' that contains an atom with the element 'h'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_20",
+          "molecule_id": "TR494",
+          "element": "h"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the molecule ID of the molecule containing the atom TR494_20?",
+        "answer": [
+          "TR494"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the label of the molecule with ID TR494?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-16_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with the label '+' that contains an atom with the element 'h'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_20",
+          "molecule_id": "TR494",
+          "element": "h"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the molecule ID of the molecule containing the atom TR494_20?",
+        "answer": [
+          "TR494"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the label of the molecule with ID TR494?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_32k_INI"
+  },
+  {
+    "question_id": "Multi-17",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule with molecule_id 'TR494' that contains an atom with element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_16",
+          "molecule_id": "TR494",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label of the molecule with molecule_id 'TR494'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-18",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a molecule with the ID 'TR494' that contains an atom with the element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_16",
+          "molecule_id": "TR494",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label of the molecule with ID 'TR494'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-18_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a molecule with the ID 'TR494' that contains an atom with the element 'o'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR494_16",
+          "molecule_id": "TR494",
+          "element": "o"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the label of the molecule with ID 'TR494'?",
+        "answer": [
+          "+"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_32k_INI"
+  },
+  {
+    "question_id": "Multi-19",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any molecule in the dataset labeled as '+' that contains an atom with element 'cl'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "molecule_id": "TR155",
+          "label": "+"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the atom_id of the atom with element 'cl' in molecule 'TR155'?",
+        "answer": [
+          "TR155_10"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Does the atom with atom_id 'TR155_10' have any associated bond? If yes, provide the bond_id.",
+        "answer": [
+          "TR155_6_9"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-20",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the molecule IDs of all molecules with a '+' label that contain at least one carbon (c) atom.",
+        "answer": [
+          "TR466",
+          "TR362",
+          "TR153",
+          "TR339",
+          "TR155",
+          "TR081",
+          "TR363",
+          "TR089",
+          "TR391",
+          "TR095",
+          "TR494",
+          "TR225",
+          "TR369",
+          "TR483",
+          "TR298",
+          "TR055",
+          "TR099"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the molecules identified in the previous round, which ones have at least one double bond ('=')?",
+        "answer": [
+          "TR225",
+          "TR369",
+          "TR095",
+          "TR483",
+          "TR153"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the molecules identified in the previous round, list the molecule IDs where the double bond connects two carbon (c) atoms.",
+        "answer": [
+          "TR225",
+          "TR369",
+          "TR095",
+          "TR483"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom",
+      "bond",
+      "molecule"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-21",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Charade Circuit",
+          "AVUS",
+          "Circuit Mont-Tremblant"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with latitude greater than 40, which ones hosted races in 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the location of the circuit that hosted the Italian Grand Prix in 2005?",
+        "answer": [
+          "Monza"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-22",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with a latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits in countries with a latitude greater than 40, which ones hosted a race in 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the name of the race held at the circuit that hosted a race in 2005 and is located in a country with a latitude greater than 40?",
+        "answer": [
+          "Italian Grand Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-23",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "AVUS",
+          "Charade Circuit"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits identified in the previous round, which ones hosted a race in 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which constructor scored points in the race held at the circuit identified in the previous round?",
+        "answer": [
+          "Ferrari"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the nationality of the constructor identified in the previous round?",
+        "answer": [
+          "Italian"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorResults",
+      "constructors"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-24",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with a latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Circuit Mont-Tremblant",
+          "AVUS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with a latitude greater than 40, which ones hosted races in the year 2005 or later?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the circuits that hosted races in 2005 or later, which one is located in Italy?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-25",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits identified earlier, which ones were used in races held after the year 2000?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit identified in the previous step, what is the name of the race associated with it?",
+        "answer": [
+          "Italian Grand Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-26",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Charade Circuit",
+          "AVUS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with latitude greater than 40, which ones were used in races held in or after the year 2000?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit 'Autodromo Nazionale di Monza', which constructor had a position of 2 in any race held there?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorStandings"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-27",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits with a latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Charade Circuit"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits with a latitude greater than 40, which ones are located in countries starting with the letter 'I'?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit 'Autodromo Nazionale di Monza', list the names of races held there.",
+        "answer": [
+          "Italian Grand Prix"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "For the race 'Italian Grand Prix' held at 'Autodromo Nazionale di Monza', what is the constructor with the highest points in the constructor standings?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorStandings"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-28",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with a latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Charade Circuit",
+          "AVUS",
+          "Circuit Mont-Tremblant"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits listed above, which ones hosted a race in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the constructor that achieved position 2 in the constructor standings for the race held at the Autodromo Nazionale di Monza in 2005?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorStandings"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-29",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Charade Circuit",
+          "AVUS",
+          "Circuit Mont-Tremblant"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits identified earlier, which ones hosted races in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit hosting a race in 2005, which constructor had a position of 2 in the constructor standings for that race?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorStandings"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-29_INI",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Charade Circuit",
+          "AVUS",
+          "Circuit Mont-Tremblant"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits identified earlier, which ones hosted races in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit hosting a race in 2005, which constructor had a position of 2 in the constructor standings for that race?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorStandings"
+    ],
+    "is_multi_table": true,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_multi_32k_INI"
+  },
+  {
+    "question_id": "Multi-30",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which circuits are located in countries with latitude greater than 40?",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among those circuits, which ones hosted races in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the name of the race hosted at the Autodromo Nazionale di Monza in 2005?",
+        "answer": [
+          "Italian Grand Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-31",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Charade Circuit"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits with latitude greater than 40, which ones are located in countries with longitude less than 10?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Charade Circuit"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the remaining circuits, which ones hosted a race in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-32",
+    "db_id": "formula_1_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "AVUS",
+          "Charade Circuit"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits listed above, which ones are associated with races that occurred in 2005 or later?",
+        "answer": [
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuit 'Autodromo Nazionale di Monza', which constructor scored points greater than 5 in any race?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorResults"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_32k"
+  },
+  {
+    "question_id": "Multi-33",
+    "db_id": "european_football_2_32k",
+    "evidence": "highest overall rating refers to MAX(overall_rating);",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which players have the highest overall rating?",
+        "answer": [
+          "111968",
+          "144731",
+          "179451"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the players with the highest overall rating, which ones are right-footed?",
+        "answer": [
+          "111968",
+          "179451"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the right-footed players with the highest overall rating, which one has the highest sprint speed?",
+        "answer": [
+          "111968"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "player_attributes"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-34",
+    "db_id": "european_football_2_32k",
+    "evidence": "long name for the team refers to team_long_name; team_short_name = 'GEN';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the long names of the teams with the short name 'GEN'?",
+        "answer": [
+          "KRC Genk",
+          "KAA Gent"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the teams with the short name 'GEN', what are the corresponding team_api_ids?",
+        "answer": [
+          "9987",
+          "9991"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What are the team_fifa_api_ids of the teams with the short name 'GEN'?",
+        "answer": [
+          "673",
+          "674"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "team"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-35",
+    "db_id": "student_club_32k",
+    "evidence": "zip codes that have post office boxes refers to type = 'PO Box'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the cities in California that have zip codes with type 'PO Box'.",
+        "answer": [
+          "Ventura",
+          "Wolcott",
+          "Sacramento",
+          "San Jose",
+          "Torrance",
+          "Anaheim"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the cities in California with zip codes of type 'PO Box', which ones are located in counties starting with the letter 'V'?",
+        "answer": [
+          "Ventura"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the short state abbreviation for the state containing the city 'Ventura' with a zip code of type 'PO Box'?",
+        "answer": [
+          "CA"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "zip_code"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-35_INI",
+    "db_id": "student_club_32k",
+    "evidence": "zip codes that have post office boxes refers to type = 'PO Box'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the cities in California that have zip codes with type 'PO Box'.",
+        "answer": [
+          "Ventura",
+          "Wolcott",
+          "Sacramento",
+          "San Jose",
+          "Torrance",
+          "Anaheim"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the cities in California with zip codes of type 'PO Box', which ones are located in counties starting with the letter 'V'?",
+        "answer": [
+          "Ventura"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the short state abbreviation for the state containing the city 'Ventura' with a zip code of type 'PO Box'?",
+        "answer": [
+          "CA"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "zip_code"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_32k_INI"
+  },
+  {
+    "question_id": "Multi-36",
+    "db_id": "toxicology_32k",
+    "evidence": "triple bond refers to bond_type = '#';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all bond IDs where the bond type is '='.",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the bonds with bond type '=', which ones belong to molecule 'TR425'?",
+        "answer": [
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For molecule 'TR425', list all bond IDs regardless of bond type.",
+        "answer": [
+          "TR425_6_10",
+          "TR425_2_23",
+          "TR425_16_19",
+          "TR425_20_40",
+          "TR425_11_16"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "From the bond IDs of molecule 'TR425', which ones have bond type '='?",
+        "answer": [
+          "TR425_6_10",
+          "TR425_11_16"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-37",
+    "db_id": "toxicology_32k",
+    "evidence": "TR001 is the molecule id",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all atom_ids where the molecule_id is TR001.",
+        "answer": [
+          "TR001_14"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the atom_ids where the molecule_id is TR001, list those whose element is 'cl'.",
+        "answer": [
+          "TR001_14"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-38",
+    "db_id": "toxicology_32k",
+    "evidence": "triple bond refers to bond_type = '#';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which bond_id(s) have a bond_type of '='?",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the bond_id(s) with a bond_type of '=', which belong to the molecule_id 'TR067'?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the molecule_id 'TR067', list all bond_id(s) regardless of bond_type.",
+        "answer": [
+          "TR067_32_33",
+          "TR067_26_27",
+          "TR067_5_6"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-38_INI",
+    "db_id": "toxicology_32k",
+    "evidence": "triple bond refers to bond_type = '#';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which bond_id(s) have a bond_type of '='?",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the bond_id(s) with a bond_type of '=', which belong to the molecule_id 'TR067'?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the molecule_id 'TR067', list all bond_id(s) regardless of bond_type.",
+        "answer": [
+          "TR067_32_33",
+          "TR067_26_27",
+          "TR067_5_6"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_32k_INI"
+  },
+  {
+    "question_id": "Multi-39",
+    "db_id": "card_games_32k",
+    "evidence": "set \"From the Vault refers to name which contains 'From the Vault: Lore'; expansion type refers to type",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which sets have a type of 'from_the_vault' and contain 'From the Vault' in their name?",
+        "answer": [
+          "From the Vault: Angels",
+          "From the Vault: Legends",
+          "From the Vault: Transform"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the 'From the Vault' sets, which ones were released after 2015?",
+        "answer": [
+          "From the Vault: Transform"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the total set size of 'From the Vault' sets released after 2015?",
+        "answer": [
+          "16"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "sets"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-40",
+    "db_id": "card_games_32k",
+    "evidence": "expansion type refers to type where type = 'commander'; totalSetSize: The total number of cards in the set, including promotional and related supplemental products but excluding Alchemy modifications; highest total number of cards refers to MAX(totalSetSize)",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which 'commander' type set has the highest totalSetSize?",
+        "answer": [
+          "Commander 2013"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the release date of the 'commander' type set with the highest totalSetSize?",
+        "answer": [
+          "2013-11-01"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the keyruneCode of the 'commander' type set with the highest totalSetSize?",
+        "answer": [
+          "C13"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "Is the 'commander' type set with the highest totalSetSize online-only?",
+        "answer": [
+          "No"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "sets"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-41",
+    "db_id": "codebase_community_32k",
+    "evidence": "tag specified as 'careers' refers to TagName = 'careers';",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the Count value for the tag specified as 'careers'?",
+        "answer": [
+          "22"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the WikiPostId associated with the tag 'careers'?",
+        "answer": [
+          "113469"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Provide the ExcerptPostId and WikiPostId for the tag with the same Count value as 'careers'.",
+        "answer": [
+          "113470",
+          "113469"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "tags"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-42",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the atom_ids of all atoms with the element 'o'?",
+        "answer": [
+          "TR193_36",
+          "TR268_15",
+          "TR125_3",
+          "TR345_3",
+          "TR010_3"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the atoms with the element 'o', which ones belong to the molecule_id 'TR193'?",
+        "answer": [
+          "TR193_36"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the atom with atom_id 'TR193_36', what is the corresponding molecule_id?",
+        "answer": [
+          "TR193"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-43",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the bond_ids for bonds with bond_type '='?",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the bonds with bond_type '=', which ones have molecule_id 'TR067'?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the bond_id for the bond with bond_type '=' and molecule_id 'TR067' that involves atoms 32 and 33?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-43_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the bond_ids for bonds with bond_type '='?",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the bonds with bond_type '=', which ones have molecule_id 'TR067'?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the bond_id for the bond with bond_type '=' and molecule_id 'TR067' that involves atoms 32 and 33?",
+        "answer": [
+          "TR067_32_33"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_32k_INI"
+  },
+  {
+    "question_id": "Multi-44",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the atom_id values for elements with the symbol 'o'?",
+        "answer": [
+          "TR193_36",
+          "TR268_15",
+          "TR125_3",
+          "TR345_3",
+          "TR010_3"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the previous list, which atom_id values correspond to the molecule_id 'TR193'?",
+        "answer": [
+          "TR193_36"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the atom_id 'TR193_36', what is the corresponding element?",
+        "answer": [
+          "o"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-44_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the atom_id values for elements with the symbol 'o'?",
+        "answer": [
+          "TR193_36",
+          "TR268_15",
+          "TR125_3",
+          "TR345_3",
+          "TR010_3"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the previous list, which atom_id values correspond to the molecule_id 'TR193'?",
+        "answer": [
+          "TR193_36"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the atom_id 'TR193_36', what is the corresponding element?",
+        "answer": [
+          "o"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "atom"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_32k_INI"
+  },
+  {
+    "question_id": "Multi-45",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a bond with bond_type '='? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "bond_id": "TR473_3_5",
+          "molecule_id": "TR473",
+          "bond_type": "="
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the molecule_id of the bond with bond_id 'TR473_3_5'?",
+        "answer": [
+          "TR473"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "How many bonds exist for the molecule_id 'TR473'?",
+        "answer": [
+          "1"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-45_INI",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a bond with bond_type '='? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "bond_id": "TR473_3_5",
+          "molecule_id": "TR473",
+          "bond_type": "="
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the molecule_id of the bond with bond_id 'TR473_3_5'?",
+        "answer": [
+          "TR473"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "How many bonds exist for the molecule_id 'TR473'?",
+        "answer": [
+          "1"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_32k_INI"
+  },
+  {
+    "question_id": "Multi-46",
+    "db_id": "debit_card_specializing_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the CustomerIDs of customers who belong to the LAM segment and use the EUR currency.",
+        "answer": [
+          "193",
+          "872",
+          "4358",
+          "4284",
+          "3654"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the LAM customers using EUR currency, which CustomerIDs are less than 1000?",
+        "answer": [
+          "872"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the LAM customer using EUR currency with a CustomerID less than 1000, what is the Segment and Currency?",
+        "answer": [
+          "LAM",
+          "EUR"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "customers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-47",
+    "db_id": "toxicology_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the bond_id of all bonds with bond_type '='.",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33",
+          "TR179_5_7",
+          "TR285_18_19",
+          "TR425_6_10"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the bonds with bond_type '=', list the bond_id of those where the molecule_id ends with the digit '3'.",
+        "answer": [
+          "TR473_3_5",
+          "TR067_32_33"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the bonds with bond_type '=' and molecule_id ending with the digit '3', list the bond_id of those where the bond_id contains the substring '_3_'.",
+        "answer": [
+          "TR473_3_5"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "bond"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-48",
+    "db_id": "european_football_2_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all players with an 'overall_rating' greater than 75.",
+        "answer": [
+          "119542",
+          "144731",
+          "111968",
+          "40167",
+          "170987",
+          "29177",
+          "78558",
+          "114573",
+          "20840",
+          "122536",
+          "152044",
+          "65513"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the players with an 'overall_rating' greater than 75, list those with 'potential' greater than or equal to 80.",
+        "answer": [
+          "111968",
+          "114573",
+          "20840",
+          "122536",
+          "152044",
+          "65513"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the players with an 'overall_rating' greater than 75 and 'potential' greater than or equal to 80, list those who are 'right-footed'.",
+        "answer": [
+          "111968",
+          "122536"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "From the players with an 'overall_rating' greater than 75, 'potential' greater than or equal to 80, and who are 'right-footed', list those with a 'sprint_speed' greater than 75.",
+        "answer": [
+          "111968"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "player_attributes"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-49",
+    "db_id": "student_club_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all cities in the table where the state is Georgia and the zip code is greater than 30000.",
+        "answer": [
+          "Statesboro",
+          "Climax",
+          "Fortson",
+          "Monroe",
+          "Rentz",
+          "Warrenton",
+          "Mitchell"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the cities in Georgia with a zip code greater than 30000, which ones are located in counties that start with the letter 'B'?",
+        "answer": [
+          "Statesboro"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the city in Georgia with a zip code greater than 30000, located in a county starting with 'B', and with a zip code less than 31000?",
+        "answer": [
+          "Statesboro"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "zip_code"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  },
+  {
+    "question_id": "Multi-50",
+    "db_id": "california_schools_32k",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools that are located in Los Angeles County and have a 'Charter' value greater than 0.",
+        "answer": [
+          "Rhythms of the Village Charter High",
+          "TEACH Tech Charter High",
+          "Alfred B. Nobel Charter Middle"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the previously listed schools, which ones have a 'StatusType' of 'Active'?",
+        "answer": [
+          "TEACH Tech Charter High",
+          "Alfred B. Nobel Charter Middle"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the remaining schools, which ones offer grades that include '6-8' in the 'GSoffered' column?",
+        "answer": [
+          "Alfred B. Nobel Charter Middle"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single_32k"
+  }
+]

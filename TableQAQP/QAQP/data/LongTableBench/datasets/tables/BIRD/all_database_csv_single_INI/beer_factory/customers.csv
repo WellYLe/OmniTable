@@ -1,0 +1,55 @@
+CustomerID,First,Last,StreetAddress,City,State,ZipCode,Email,PhoneNumber,FirstPurchaseDate,SubscribedToEmailList,Gender
+3.59×10^+05,Michelle,Carpenter,6724 Gallop Ct,Sacramento,CA,9.43×10^+04,c_michelle@yahoo.com,(916) 194-6390,two thousand and thirteen.one.fourteen,0.00×10^+00,F
+6.94×10^+05,Sarah,Colangelo,2231 Vichy Cir,Sacramento,CA,9.42×10^+04,s.colangelo@outlook.com,(916) 425-4981,two thousand and twelve.twelve.twenty-two,0.00×10^+00,F
+9.25×10^+05,Manny,Parra,5695 Chapeau Ct,Sacramento,CA,9.43×10^+04,m.parra@yahoo.com,(916) 158-2271,two thousand and twelve.eight.three,0.00×10^+00,M
+4.03×10^+05,Teresa,Wilber,5557 Old Kent Ln,Sacramento,CA,9.42×10^+04,teresaw@outlook.com,(916) 253-2759,two thousand and thirteen.six.twenty-eight,1.00×10^+00,F
+1.09×10^+05,Anna,Himes,5507 Chimango Way,Sacramento,CA,9.42×10^+04,h_anna@fastmail.com,(916) 198-9609,two thousand and twelve.ten.twenty-six,1.00×10^+00,F
+3.06×10^+05,Kris,Ryan,6768 Oaken Bucket Ct,Sacramento,CA,9.43×10^+04,ryan_k@icloud.com,(916) 419-0740,two thousand and twelve.seven.three,1.00×10^+00,F
+1.23×10^+05,Beatrice,Abramson,716 Durness Way,Sacramento,CA,9.43×10^+04,beatrice.a@yahoo.com,(916) 324-4893,two thousand and twelve.nine.fourteen,0.00×10^+00,F
+2.36×10^+05,Loreto,Garza,6290 Sandpointe Ct,Sacramento,CA,9.43×10^+04,loreto_g@mail.com,(916) 619-2434,two thousand and thirteen.eight.sixteen,0.00×10^+00,M
+1.69×10^+05,Angela,Metzger,4482 Stillwater Way,Sacramento,CA,9.42×10^+04,angela.m@icloud.com,(916) 718-6376,two thousand and thirteen.three.twenty-three,0.00×10^+00,F
+7.25×10^+05,Bill,Munson,3591 Barbara St,Sacramento,CA,9.42×10^+04,b.munson@fastmail.com,(916) 340-6319,two thousand and twelve.eight.thirteen,1.00×10^+00,M
+6.65×10^+05,Constance,Wheat,3321 Southampton Way,Sacramento,CA,9.58×10^+04,cwheat41@mail.com,(916) 511-2041,two thousand and twelve.nine.four,1.00×10^+00,F
+9.78×10^+05,Natalie,Dorris,318 Pelligrini Ct,Sacramento,CA,9.58×10^+04,ndorris@gmail.com,(916) 505-7381,two thousand and thirteen.eight.twenty,1.00×10^+00,F
+4.48×10^+05,Anthony,Kennedy,2023 Tiogawoods Dr,Rancho Murieta,CA,9.57×10^+04,a_kennedy17@mail.com,(916) 947-9551,two thousand and twelve.eight.twenty-four,1.00×10^+00,M
+1.12×10^+05,Marc,Newfield,6887 Conklin Ct,Sacramento,CA,9.58×10^+04,mnewfield@icloud.com,(916) 418-2002,two thousand and thirteen.one.six,1.00×10^+00,M
+7.77×10^+05,Anne,Leibowitz,9316 Earlcort Cir,Rancho Cordova,CA,9.57×10^+04,a_leibowitz@outlook.com,(916) 475-7203,two thousand and thirteen.five.thirty-one,1.00×10^+00,F
+7.47×10^+05,Lance,Briggs,2794 California Loop,Sacramento,CA,9.58×10^+04,lanceb@outlook.com,(916) 719-9413,two thousand and twelve.ten.five,1.00×10^+00,M
+2.27×10^+05,Sandie,Reed,8291 Munson Way,Sacramento,CA,9.58×10^+04,s.reed@aol.com,(916) 616-1159,two thousand and thirteen.nine.ten,0.00×10^+00,F
+7.24×10^+05,Casey,Weathers,552 Stewart Rd,Sacramento,CA,9.59×10^+04,c_weathers@fastmail.com,(916) 526-7080,two thousand and twelve.twelve.eight,0.00×10^+00,M
+3.28×10^+05,Ethel,Atherton,9102 Peridot Ct,Sacramento,CA,9.43×10^+04,eatherton@icloud.com,(916) 850-0067,two thousand and thirteen.nine.eighteen,0.00×10^+00,F
+3.90×10^+05,Sab,Shimono,2316 Akins Ct,Sacramento,CA,9.59×10^+04,sshimono@hotmail.com,(916) 428-0825,two thousand and thirteen.four.one,1.00×10^+00,M
+7.03×10^+05,Derrek,Lee,5253 Longboat Key Way,Sacramento,CA,9.58×10^+04,derrekl@aol.com,(916) 722-0407,two thousand and twelve.twelve.seventeen,1.00×10^+00,M
+2.38×10^+05,Candace,Askins,1014 Viking Dr,Sacramento,CA,9.42×10^+04,candace.a@mail.com,(916) 609-8271,two thousand and twelve.ten.twenty-four,1.00×10^+00,F
+7.41×10^+05,Nora,Rhea,8373 Sitton Way,Sacramento,CA,9.58×10^+04,r_nora@zoho.com,(916) 490-1857,two thousand and thirteen.five.thirty-one,1.00×10^+00,F
+2.56×10^+05,William,Everson,1952 Husch Way,Sacramento,CA,9.59×10^+04,williame@icloud.com,(916) 341-5255,two thousand and twelve.nine.thirteen,0.00×10^+00,M
+7.17×10^+05,Dale,Brown,8322 Esquire Dr,Sacramento,CA,9.42×10^+04,dale_b@gmail.com,(916) 874-2319,two thousand and thirteen.eight.twenty-eight,1.00×10^+00,M
+3.05×10^+05,Spencer,Levin,3474 Breanna Ct,Sacramento,CA,9.58×10^+04,spencerl@zoho.com,(916) 207-5325,two thousand and thirteen.three.twenty-three,0.00×10^+00,M
+5.49×10^+05,Katherine,Kayes,8961 Prudhoe Ct,Sacramento,CA,9.58×10^+04,katherine.k18@zoho.com,(916) 383-5139,two thousand and thirteen.three.nine,1.00×10^+00,F
+4.91×10^+05,Eric,Lynch,99 Rushden Dr,Rancho Murieta,CA,9.57×10^+04,lynche@aol.com,(916) 192-3665,two thousand and twelve.eleven.sixteen,0.00×10^+00,M
+4.88×10^+05,Johnny,Colla,7550 Homeland Ct,Sacramento,CA,9.43×10^+04,colla_j@hotmail.com,(916) 346-3985,two thousand and twelve.twelve.twenty,0.00×10^+00,M
+8.04×10^+05,Michael,Stewart,4527 Helsinki Way,Sacramento,CA,9.42×10^+04,michaels@hotmail.com,(916) 468-7739,two thousand and thirteen.three.thirty,0.00×10^+00,M
+4.65×10^+05,Jill,Hollenbeck,5720 Ada Ln,Sacramento,CA,9.58×10^+04,jill_h3@gmail.com,(916) 158-3380,two thousand and twelve.eight.twenty-two,0.00×10^+00,F
+2.31×10^+05,May,Tapp,1672 Olympic Way,Sacramento,CA,9.58×10^+04,t_may@yahoo.com,(916) 404-1739,two thousand and twelve.eleven.twenty-three,1.00×10^+00,F
+4.54×10^+05,Joey,Hand,4235 Blues Aly,Antelope,CA,9.58×10^+04,j_hand@icloud.com,(916) 820-8532,two thousand and thirteen.seven.fifteen,1.00×10^+00,M
+9.26×10^+05,Cindy,Ramirez,3827 Durfee Way,Sacramento,CA,9.42×10^+04,c_ramirez83@mail.com,(916) 443-7206,two thousand and twelve.nine.three,1.00×10^+00,F
+1.17×10^+05,Christian,Wellisch,8725 Capistrano Way,Sacramento,CA,9.42×10^+04,wellisch.c@mail.com,(916) 811-7804,two thousand and thirteen.two.twenty-seven,0.00×10^+00,M
+3.18×10^+05,Joel,Jones,3463 Durney Ct,Sacramento,CA,9.43×10^+04,j.jones13@mail.com,(916) 261-0393,two thousand and thirteen.one.thirty,1.00×10^+00,M
+5.59×10^+05,Eric,Thomas,7885 W Vista Way,Sacramento,CA,9.43×10^+04,e_thomas27@icloud.com,(916) 304-8521,two thousand and thirteen.eight.three,0.00×10^+00,M
+7.21×10^+05,Lori,Tucker,8335 Deeble St,Sacramento,CA,9.43×10^+04,lori_t46@aol.com,(916) 489-5893,two thousand and twelve.ten.nine,0.00×10^+00,F
+1.13×10^+05,Tom,Hanks,9375 Ahart Way,Ryde,CA,9.57×10^+04,hanks_t5@mail.com,(916) 165-9126,two thousand and twelve.nine.two,0.00×10^+00,M
+8.18×10^+05,Ramona,Mullins,1291 Chesterton Way,Carmichael,CA,9.56×10^+04,ramona.m@outlook.com,(916) 298-7042,two thousand and thirteen.five.twenty-seven,1.00×10^+00,F
+6.16×10^+05,Jarrett,Bush,5748 Scotty Way,Sacramento,CA,9.58×10^+04,jbush@fastmail.com,(916) 112-5635,two thousand and thirteen.seven.eleven,1.00×10^+00,M
+4.27×10^+05,Dale,Maharidge,6027 Derby Park Ct,McClellan,CA,9.57×10^+04,m.dale@outlook.com,(916) 967-2079,two thousand and thirteen.seven.fifteen,1.00×10^+00,M
+4.70×10^+05,Elsie,Slone,1970 Salt Ct,Rio Linda,CA,9.57×10^+04,e_slone@gmail.com,(916) 453-9270,two thousand and thirteen.seven.one,1.00×10^+00,F
+8.89×10^+05,Jerry,Royster,2329 Yuma Cir,Herald,CA,9.56×10^+04,r.jerry@aol.com,(209) 811-6793,two thousand and thirteen.four.eight,1.00×10^+00,M
+6.50×10^+05,Steve,Holm,9489 Lori Ct,Sacramento,CA,9.58×10^+04,hsteve@hotmail.com,(916) 826-9471,two thousand and twelve.eleven.seventeen,1.00×10^+00,M
+5.16×10^+05,Cornel,West,6210 Maple Crest St,Sacramento,CA,9.43×10^+04,west.c@mail.com,(916) 228-0630,two thousand and thirteen.one.fifteen,1.00×10^+00,M
+8.41×10^+05,Trevor,Matich,2305 Red Wolf Dr,Sacramento,CA,9.58×10^+04,trevorm@outlook.com,(916) 517-8756,two thousand and twelve.eight.thirty-one,0.00×10^+00,M
+1.34×10^+05,Alice,Novak,1573 Layton Dr,Sacramento,CA,9.43×10^+04,n.alice@outlook.com,(916) 725-1543,two thousand and thirteen.one.thirteen,0.00×10^+00,F
+7.92×10^+05,Priscilla,Wald,9315 Reichmuth Way,Sacramento,CA,9.43×10^+04,waldp@yahoo.com,(916) 826-2306,two thousand and twelve.ten.ten,1.00×10^+00,F
+1.32×10^+05,Dawn,Childress,4237 Rock House Cir N,Sacramento,CA,9.58×10^+04,dawnc@mail.com,(916) 622-7783,two thousand and twelve.eight.fifteen,0.00×10^+00,F
+8.16×10^+05,Dan,Boitano,212 Rushden Dr,Sacramento,CA,9.43×10^+04,boitanod@mail.com,(916) 895-7304,two thousand and twelve.eleven.twenty,0.00×10^+00,M
+4.42×10^+05,Sheri,Asberry,5648 Alturas Way,Sacramento,CA,9.59×10^+04,a.sheri@mail.com,(916) 652-4062,two thousand and twelve.twelve.twenty-six,1.00×10^+00,F
+9.94×10^+05,Ruby,Bastian,4967 Clairidge Oak Ct,Sacramento,CA,9.43×10^+04,ruby.b@fastmail.com,(916) 726-3245,two thousand and twelve.twelve.one,1.00×10^+00,F
+3.48×10^+05,Isabel,Kerr,3904 Faldo Ct,Sacramento,CA,9.58×10^+04,k_isabel@icloud.com,(916) 938-7595,two thousand and thirteen.six.sixteen,0.00×10^+00,F

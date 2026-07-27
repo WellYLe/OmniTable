@@ -1,0 +1,78 @@
+district_id,city,state_abbrev,division
+1,New York City,NY,Middle Atlantic
+2,Jacksonville,FL,South Atlantic
+3,Columbus,OH,East North Central
+4,Charlotte,NC,South Atlantic
+5,Indianapolis,IN,East North Central
+6,Seattle,WA,Pacific
+7,Denver,CO,Mountain
+8,Washington,DC,South Atlantic
+9,Boston,MA,New England
+10,Detroit,MI,East North Central
+11,Nashville,TN,East South Central
+12,Portland,OR,Pacific
+13,Oklahoma City,OK,West South Central
+14,Las Vegas,NV,Mountain
+15,Louisville,KY,East South Central
+16,Baltimore,MD,South Atlantic
+17,Milwaukee,WI,East North Central
+18,Albuquerque,NM,Mountain
+19,Atlanta,GA,South Atlantic
+20,Kansas City,MO,West North Central
+21,Omaha,NE,West North Central
+22,Virginia Beach,VA,South Atlantic
+23,Minneapolis,MN,West North Central
+24,New Orleans,LA,West South Central
+25,Wichita,KS,West North Central
+26,Honolulu,HI,Pacific
+27,San Antonio,TX,West South Central
+28,Anchorage,AK,Pacific
+29,Newark,NJ,Middle Atlantic
+30,Boise,ID,Mountain
+31,Des Moines,IA,West North Central
+32,Birmingham,AL,East South Central
+33,Salt Lake City,UT,Mountain
+34,Little Rock,AR,West South Central
+35,Sioux Falls,SD,West North Central
+36,Providence,RI,New England
+37,Jackson,MS,East South Central
+38,Bridgeport,CT,New England
+39,Charleston,SC,South Atlantic
+40,Fargo,ND,West North Central
+41,Manchester,NH,New England
+42,Billings,MT,Mountain
+43,Wilmington,DE,South Atlantic
+44,Portland,ME,New England
+45,Cheyenne,WY,Mountain
+46,San Diego,CA,Pacific
+47,Charleston,WV,South Atlantic
+48,Worcester,MA,New England
+49,Burlington,VT,New England
+50,Buffalo,NY,Middle Atlantic
+51,Springfield,MA,New England
+52,New Haven,CT,New England
+53,Hartford,CT,New England
+54,Houston,TX,West South Central
+55,Lowell,MA,New England
+56,Cambridge,MA,New England
+57,New Bedford,MA,New England
+58,Brockton,MA,New England
+59,Quincy,MA,New England
+60,Lynn,MA,New England
+61,Fall River,MA,New England
+62,Nashua,NH,New England
+63,Norwalk,CT,New England
+64,Phoenix,AZ,Mountain
+65,Newton,MA,New England
+66,Warwick,RI,New England
+67,Danbury,CT,New England
+68,Cranston,RI,New England
+69,Lawrence,MA,New England
+70,Los Angeles,CA,Pacific
+71,Somerville,MA,New England
+72,Philadelphia,PA,Middle Atlantic
+73,New Britain,CT,New England
+74,Chicago,IL,East North Central
+75,Rochester,NY,Middle Atlantic
+76,Yonkers,NY,Middle Atlantic
+77,Syracuse,NY,Middle Atlantic

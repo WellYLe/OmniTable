@@ -1,0 +1,527 @@
+zip_code,type,city,county,state,short_state
+90844,Unique,Long Beach,Los Angeles County,California,CA
+49747,Standard,Hubbard Lake,Alpena County,Michigan,MI
+53962,PO Box,Union Center,Juneau County,Wisconsin,WI
+27262,Standard,High Point,Guilford County,North Carolina,NC
+30461,Standard,Statesboro,Bulloch County,Georgia,GA
+80751,Standard,Sterling,Logan County,Colorado,CO
+69161,Standard,Seneca,Thomas County,Nebraska,NE
+66045,Unique,Lawrence,Douglas County,Kansas,KS
+76031,Standard,Cleburne,Johnson County,Texas,TX
+31808,Standard,Fortson,Harris County,Georgia,GA
+46854,PO Box,Fort Wayne,Allen County,Indiana,IN
+6262,Standard,Quinebaug,Windham County,Connecticut,CT
+78236,Standard,Lackland A F B,Bexar County,Texas,TX
+81655,PO Box,Wolcott,Eagle County,Colorado,CO
+46176,Standard,Shelbyville,Shelby County,Indiana,IN
+21852,PO Box,Powellville,Wicomico County,Maryland,MD
+14569,Standard,Warsaw,Wyoming County,New York,NY
+80477,PO Box,Steamboat Springs,Routt County,Colorado,CO
+48101,Standard,Allen Park,Wayne County,Michigan,MI
+63123,Standard,Saint Louis,St. Louis County,Missouri,MO
+34778,PO Box,Winter Garden,Orange County,Florida,FL
+63662,Standard,Patton,Bollinger County,Missouri,MO
+83443,Standard,Ririe,Jefferson County,Idaho,ID
+66838,Standard,Burdick,Morris County,Kansas,KS
+85117,Standard,Apache Junction,Pinal County,Arizona,AZ
+45739,PO Box,Hockingport,Athens County,Ohio,OH
+53222,Standard,Milwaukee,Milwaukee County,Wisconsin,WI
+77617,PO Box,Gilchrist,Galveston County,Texas,TX
+56072,Standard,New Richland,Waseca County,Minnesota,MN
+10025,Standard,New York,New York County,New York,NY
+72153,Standard,Shirley,Van Buren County,Arkansas,AR
+19545,PO Box,New Berlinville,Berks County,Pennsylvania,PA
+87375,PO Box,Yatahey,McKinley County,New Mexico,NM
+59001,Standard,Absarokee,Stillwater County,Montana,MT
+39834,Standard,Climax,Decatur County,Georgia,GA
+21154,Standard,Street,Harford County,Maryland,MD
+27938,Standard,Gatesville,Gates County,North Carolina,NC
+85346,PO Box,Quartzsite,La Paz County,Arizona,AZ
+29058,Standard,Heath Springs,Lancaster County,South Carolina,SC
+50208,Standard,Newton,Jasper County,Iowa,IA
+93002,PO Box,Ventura,Ventura County,California,CA
+84090,PO Box,Sandy,Salt Lake County,Utah,UT
+41554,Standard,Phyllis,Pike County,Kentucky,KY
+65654,PO Box,Freistatt,Lawrence County,Missouri,MO
+39827,Standard,Cairo,Grady County,Georgia,GA
+50265,Standard,West Des Moines,Polk County,Iowa,IA
+57359,Standard,Letcher,Sanborn County,South Dakota,SD
+16725,PO Box,Custer City,McKean County,Pennsylvania,PA
+77399,Unique,Livingston,Polk County,Texas,TX
+68666,Standard,Stromsburg,Polk County,Nebraska,NE
+42286,Standard,Trenton,Todd County,Kentucky,KY
+76197,Unique,Fort Worth,Tarrant County,Texas,TX
+17057,Standard,Middletown,Dauphin County,Pennsylvania,PA
+26133,Standard,Belleville,Wood County,West Virginia,WV
+1242,PO Box,Lenox Dale,Berkshire County,Massachusetts,MA
+53948,Standard,Mauston,Juneau County,Wisconsin,WI
+97024,Standard,Fairview,Multnomah County,Oregon,OR
+23503,Standard,Norfolk,Norfolk city,Virginia,VA
+93021,Standard,Moorpark,Ventura County,California,CA
+43793,Standard,Woodsfield,Monroe County,Ohio,OH
+38047,Standard,Lenox,Dyer County,Tennessee,TN
+77077,Standard,Houston,Harris County,Texas,TX
+10275,Unique,New York,New York County,New York,NY
+35185,PO Box,Westover,Shelby County,Alabama,AL
+68628,Standard,Clarks,Merrick County,Nebraska,NE
+85005,PO Box,Phoenix,Maricopa County,Arizona,AZ
+95155,PO Box,San Jose,Santa Clara County,California,CA
+2861,Standard,Pawtucket,Providence County,Rhode Island,RI
+36374,Standard,Skipperville,Dale County,Alabama,AL
+36727,Standard,Campbell,Clarke County,Alabama,AL
+96039,Standard,Happy Camp,Siskiyou County,California,CA
+16101,Standard,New Castle,Lawrence County,Pennsylvania,PA
+68069,Standard,Waterloo,Douglas County,Nebraska,NE
+4662,PO Box,Northeast Harbor,Hancock County,Maine,ME
+89122,Standard,Las Vegas,Clark County,Nevada,NV
+28682,Standard,Terrell,Catawba County,North Carolina,NC
+35150,Standard,Sylacauga,Talladega County,Alabama,AL
+29646,Standard,Greenwood,Greenwood County,South Carolina,SC
+83705,Standard,Boise,Ada County,Idaho,ID
+1610,Standard,Worcester,Worcester County,Massachusetts,MA
+77486,Standard,West Columbia,Brazoria County,Texas,TX
+12582,Standard,Stormville,Dutchess County,New York,NY
+32321,Standard,Bristol,Liberty County,Florida,FL
+41653,Standard,Prestonsburg,Floyd County,Kentucky,KY
+49461,Standard,Whitehall,Muskegon County,Michigan,MI
+30250,PO Box,Lovejoy,Clayton County,Georgia,GA
+48193,Standard,Riverview,Wayne County,Michigan,MI
+15127,PO Box,Ingomar,Allegheny County,Pennsylvania,PA
+61070,Standard,Rock City,Stephenson County,Illinois,IL
+73197,Unique,Oklahoma City,Oklahoma County,Oklahoma,OK
+94285,PO Box,Sacramento,Sacramento County,California,CA
+17235,PO Box,Marion,Franklin County,Pennsylvania,PA
+31063,Standard,Montezuma,Macon County,Georgia,GA
+80261,Unique,Denver,Denver County,Colorado,CO
+49351,Unique,Rockford,Kent County,Michigan,MI
+61091,PO Box,Woosung,Ogle County,Illinois,IL
+24482,Standard,Verona,Augusta County,Virginia,VA
+84001,Standard,Altamont,Duchesne County,Utah,UT
+35983,Standard,Leesburg,Cherokee County,Alabama,AL
+56575,Standard,Ponsford,Becker County,Minnesota,MN
+22119,Unique,Merrifield,Fairfax County,Virginia,VA
+68789,Standard,Winnetoon,Knox County,Nebraska,NE
+16941,Standard,Genesee,Potter County,Pennsylvania,PA
+48012,PO Box,Birmingham,Oakland County,Michigan,MI
+49005,PO Box,Kalamazoo,Kalamazoo County,Michigan,MI
+20056,PO Box,Washington,District of Columbia,District of Columbia,DC
+21919,Standard,Earleville,Cecil County,Maryland,MD
+75246,Standard,Dallas,Dallas County,Texas,TX
+76117,Standard,Haltom City,Tarrant County,Texas,TX
+75862,Standard,Trinity,Trinity County,Texas,TX
+83656,PO Box,Notus,Canyon County,Idaho,ID
+76534,Standard,Holland,Bell County,Texas,TX
+21042,Standard,Ellicott City,Howard County,Maryland,MD
+15423,Standard,Coal Center,Washington County,Pennsylvania,PA
+4015,Standard,Casco,Cumberland County,Maine,ME
+93023,Standard,Ojai,Ventura County,California,CA
+90028,Standard,Los Angeles,Los Angeles County,California,CA
+20035,PO Box,Washington,District of Columbia,District of Columbia,DC
+39062,PO Box,D Lo,Simpson County,Mississippi,MS
+5819,Standard,Saint Johnsbury,Caledonia County,Vermont,VT
+41083,Standard,Sanders,Carroll County,Kentucky,KY
+8247,Standard,Stone Harbor,Cape May County,New Jersey,NJ
+25535,Standard,Lavalette,Wayne County,West Virginia,WV
+15425,Standard,Connellsville,Fayette County,Pennsylvania,PA
+8871,PO Box,Sayreville,Middlesex County,New Jersey,NJ
+58722,Standard,Burlington,Ward County,North Dakota,ND
+75670,Standard,Marshall,Harrison County,Texas,TX
+20781,Standard,Hyattsville,Prince George's County,Maryland,MD
+25060,Standard,Dorothy,Raleigh County,West Virginia,WV
+11790,Standard,Stony Brook,Suffolk County,New York,NY
+15546,Standard,Jenners,Somerset County,Pennsylvania,PA
+44471,Standard,Struthers,Mahoning County,Ohio,OH
+72578,Standard,Sturkie,Fulton County,Arkansas,AR
+98579,Standard,Rochester,Thurston County,Washington,WA
+70507,Standard,Lafayette,Lafayette Parish,Louisiana,LA
+52574,Standard,Mystic,Appanoose County,Iowa,IA
+67016,PO Box,Bentley,Sedgwick County,Kansas,KS
+27519,Standard,Cary,Wake County,North Carolina,NC
+99330,Standard,Eltopia,Franklin County,Washington,WA
+16664,Standard,New Enterprise,Bedford County,Pennsylvania,PA
+2748,Standard,South Dartmouth,Bristol County,Massachusetts,MA
+56165,Standard,Reading,Nobles County,Minnesota,MN
+30655,Standard,Monroe,Walton County,Georgia,GA
+33325,Standard,Fort Lauderdale,Broward County,Florida,FL
+62345,Standard,Kinderhook,Pike County,Illinois,IL
+99402,Standard,Asotin,Asotin County,Washington,WA
+10576,Standard,Pound Ridge,Westchester County,New York,NY
+74640,Standard,Hunter,Garfield County,Oklahoma,OK
+13808,Standard,Morris,Otsego County,New York,NY
+75680,PO Box,Minden,Rusk County,Texas,TX
+75840,Standard,Fairfield,Freestone County,Texas,TX
+15242,PO Box,Pittsburgh,Allegheny County,Pennsylvania,PA
+48313,Standard,Sterling Heights,Macomb County,Michigan,MI
+95335,Standard,Long Barn,Tuolumne County,California,CA
+20763,Standard,Savage,Howard County,Maryland,MD
+37717,PO Box,Clinton,Anderson County,Tennessee,TN
+18924,PO Box,Franconia,Montgomery County,Pennsylvania,PA
+55917,Standard,Blooming Prairie,Steele County,Minnesota,MN
+15137,Standard,North Versailles,Allegheny County,Pennsylvania,PA
+85077,Unique,Phoenix,Maricopa County,Arizona,AZ
+95630,Standard,Folsom,Sacramento County,California,CA
+70639,Standard,Evans,Vernon Parish,Louisiana,LA
+3861,Standard,Lee,Strafford County,New Hampshire,NH
+99749,PO Box,Kiana,Northwest Arctic Borough,Alaska,AK
+37186,Standard,Westmoreland,Sumner County,Tennessee,TN
+64722,Standard,Amoret,Bates County,Missouri,MO
+62550,Standard,Moweaqua,Shelby County,Illinois,IL
+14111,Standard,North Collins,Erie County,New York,NY
+58224,Standard,Dahlen,Nelson County,North Dakota,ND
+75052,Standard,Grand Prairie,Dallas County,Texas,TX
+98148,Standard,Seattle,King County,Washington,WA
+78641,Standard,Leander,Williamson County,Texas,TX
+38485,Standard,Waynesboro,Wayne County,Tennessee,TN
+19162,Unique,Philadelphia,Philadelphia County,Pennsylvania,PA
+57601,Standard,Mobridge,Walworth County,South Dakota,SD
+20252,Unique,Washington,,District of Columbia,DC
+19365,Standard,Parkesburg,Chester County,Pennsylvania,PA
+45650,Standard,Lynx,Adams County,Ohio,OH
+24218,PO Box,Ben Hur,Lee County,Virginia,VA
+65652,Standard,Fordland,Webster County,Missouri,MO
+23424,PO Box,Rescue,Isle of Wight County,Virginia,VA
+90745,Standard,Carson,Los Angeles County,California,CA
+79705,Standard,Midland,Midland County,Texas,TX
+43758,Standard,Malta,Morgan County,Ohio,OH
+4979,Standard,Solon,Somerset County,Maine,ME
+35807,PO Box,Huntsville,Madison County,Alabama,AL
+82524,PO Box,Saint Stephens,Fremont County,Wyoming,WY
+61336,Standard,Magnolia,Putnam County,Illinois,IL
+40472,Standard,Ravenna,Estill County,Kentucky,KY
+13646,Standard,Hammond,St. Lawrence County,New York,NY
+47711,Standard,Evansville,Vanderburgh County,Indiana,IN
+75102,Standard,Barry,Navarro County,Texas,TX
+6417,Standard,Deep River,Middlesex County,Connecticut,CT
+48363,Standard,Oakland,Oakland County,Michigan,MI
+79739,Standard,Garden City,Glasscock County,Texas,TX
+28601,Standard,Hickory,Catawba County,North Carolina,NC
+76561,Standard,Oglesby,Coryell County,Texas,TX
+19012,Standard,Cheltenham,Montgomery County,Pennsylvania,PA
+61353,Standard,Paw Paw,Lee County,Illinois,IL
+48027,Standard,Goodells,St. Clair County,Michigan,MI
+12409,Standard,Bearsville,Ulster County,New York,NY
+79111,Standard,Amarillo,Potter County,Texas,TX
+95824,Standard,Sacramento,Sacramento County,California,CA
+92124,Standard,San Diego,San Diego County,California,CA
+7035,Standard,Lincoln Park,Morris County,New Jersey,NJ
+70647,Standard,Iowa,Calcasieu Parish,Louisiana,LA
+31075,Standard,Rentz,Laurens County,Georgia,GA
+35260,PO Box,Birmingham,Jefferson County,Alabama,AL
+34117,Standard,Naples,Collier County,Florida,FL
+82935,Standard,Green River,Sweetwater County,Wyoming,WY
+12956,Standard,Mineville,Essex County,New York,NY
+98282,Standard,Camano Island,Island County,Washington,WA
+94582,Standard,San Ramon,Contra Costa County,California,CA
+11099,Unique,New Hyde Park,Nassau County,New York,NY
+39109,PO Box,Madden,Leake County,Mississippi,MS
+11746,Standard,Huntington Station,Suffolk County,New York,NY
+24020,PO Box,Roanoke,Roanoke County,Virginia,VA
+78403,PO Box,Corpus Christi,Nueces County,Texas,TX
+31136,Unique,Atlanta,Fulton County,Georgia,GA
+21263,Unique,Baltimore,Baltimore City,Maryland,MD
+99299,Unique,Spokane,Spokane County,Washington,WA
+76133,Standard,Fort Worth,Tarrant County,Texas,TX
+50123,Standard,Humeston,Wayne County,Iowa,IA
+46917,Standard,Camden,Carroll County,Indiana,IN
+66054,Standard,Mc Louth,Jefferson County,Kansas,KS
+94592,Standard,Vallejo,Solano County,California,CA
+72631,Standard,Eureka Springs,Carroll County,Arkansas,AR
+19534,Standard,Lenhartsville,Berks County,Pennsylvania,PA
+13138,PO Box,Pompey,Onondaga County,New York,NY
+86312,PO Box,Prescott Valley,Yavapai County,Arizona,AZ
+52537,Standard,Bloomfield,Davis County,Iowa,IA
+90018,Standard,Los Angeles,Los Angeles County,California,CA
+8317,Standard,Dorothy,Atlantic County,New Jersey,NJ
+87583,PO Box,Villanueva,San Miguel County,New Mexico,NM
+49706,Standard,Alanson,Emmet County,Michigan,MI
+75605,Standard,Longview,Gregg County,Texas,TX
+97301,Standard,Salem,Marion County,Oregon,OR
+48152,Standard,Livonia,Wayne County,Michigan,MI
+73549,Standard,Headrick,Jackson County,Oklahoma,OK
+13649,PO Box,Helena,St. Lawrence County,New York,NY
+70031,Standard,Ama,St. Charles Parish,Louisiana,LA
+68380,Standard,Lewiston,Pawnee County,Nebraska,NE
+4017,Standard,Chebeague Island,Cumberland County,Maine,ME
+1373,Standard,South Deerfield,Franklin County,Massachusetts,MA
+33181,Standard,Miami,Miami-Dade County,Florida,FL
+67844,Standard,Fowler,Meade County,Kansas,KS
+23081,PO Box,Jamestown,James City County,Virginia,VA
+99720,PO Box,Allakaket,Yukon-Koyukuk Census Area,Alaska,AK
+61944,Standard,Paris,Edgar County,Illinois,IL
+88527,PO Box,El Paso,El Paso County,Texas,TX
+60004,Standard,Arlington Heights,Cook County,Illinois,IL
+88585,PO Box,El Paso,El Paso County,Texas,TX
+23851,Standard,Franklin,Franklin city,Virginia,VA
+46769,PO Box,Linn Grove,Adams County,Indiana,IN
+75937,Standard,Chireno,Nacogdoches County,Texas,TX
+8230,Standard,Ocean View,Cape May County,New Jersey,NJ
+51571,Standard,Silver City,Mills County,Iowa,IA
+53702,Unique,Madison,Waukesha County,Wisconsin,WI
+99149,PO Box,Malden,Whitman County,Washington,WA
+70153,PO Box,New Orleans,Orleans Parish,Louisiana,LA
+2140,Standard,Cambridge,Middlesex County,Massachusetts,MA
+47434,PO Box,Harrodsburg,Monroe County,Indiana,IN
+81021,Standard,Arlington,Kiowa County,Colorado,CO
+17375,Standard,Peach Glen,Adams County,Pennsylvania,PA
+14263,Unique,Buffalo,Erie County,New York,NY
+99164,Unique,Pullman,Whitman County,Washington,WA
+41022,PO Box,Florence,Boone County,Kentucky,KY
+40448,PO Box,Mc Kinney,Lincoln County,Kentucky,KY
+78576,Standard,Penitas,Hidalgo County,Texas,TX
+56592,Standard,Winger,Polk County,Minnesota,MN
+27321,Unique,Reidsville,Rockingham County,North Carolina,NC
+97540,Standard,Talent,Jackson County,Oregon,OR
+32902,PO Box,Melbourne,Brevard County,Florida,FL
+30820,Standard,Mitchell,Glascock County,Georgia,GA
+95157,PO Box,San Jose,Santa Clara County,California,CA
+21111,Standard,Monkton,Baltimore County,Maryland,MD
+30327,Standard,Atlanta,Fulton County,Georgia,GA
+85017,Standard,Phoenix,Maricopa County,Arizona,AZ
+29577,Standard,Myrtle Beach,Horry County,South Carolina,SC
+62238,Standard,Cutler,Perry County,Illinois,IL
+90508,PO Box,Torrance,Los Angeles County,California,CA
+2891,Standard,Westerly,Washington County,Rhode Island,RI
+15214,Standard,Pittsburgh,Allegheny County,Pennsylvania,PA
+38305,Standard,Jackson,Madison County,Tennessee,TN
+20764,Standard,Shady Side,Anne Arundel County,Maryland,MD
+8859,Standard,Parlin,Middlesex County,New Jersey,NJ
+59912,Standard,Columbia Falls,Flathead County,Montana,MT
+15730,Standard,Coolspring,Jefferson County,Pennsylvania,PA
+27305,Standard,Milton,Caswell County,North Carolina,NC
+45344,Standard,New Carlisle,Clark County,Ohio,OH
+34235,Standard,Sarasota,Sarasota County,Florida,FL
+28801,Standard,Asheville,Buncombe County,North Carolina,NC
+23666,Standard,Hampton,Hampton city,Virginia,VA
+76873,Standard,Rockwood,Coleman County,Texas,TX
+61870,Standard,Ridge Farm,Vermilion County,Illinois,IL
+12722,PO Box,Burlingham,Sullivan County,New York,NY
+98388,Standard,Steilacoom,Pierce County,Washington,WA
+11217,Standard,Brooklyn,Kings County,New York,NY
+3753,Standard,Grantham,Sullivan County,New Hampshire,NH
+10098,Standard,New York,New York County,New York,NY
+49852,Standard,Loretto,Dickinson County,Michigan,MI
+71642,Standard,Fountain Hill,Ashley County,Arkansas,AR
+95620,Standard,Dixon,Solano County,California,CA
+29138,Standard,Saluda,Saluda County,South Carolina,SC
+22156,Unique,Springfield,Fairfax County,Virginia,VA
+40583,PO Box,Lexington,Fayette County,Kentucky,KY
+31829,Standard,Upatoi,Muscogee County,Georgia,GA
+49878,Standard,Rapid River,Delta County,Michigan,MI
+46234,Standard,Indianapolis,Marion County,Indiana,IN
+29225,Unique,Columbia,Richland County,South Carolina,SC
+67151,Standard,Walton,Harvey County,Kansas,KS
+33594,Standard,Valrico,Hillsborough County,Florida,FL
+39060,PO Box,Clinton,Hinds County,Mississippi,MS
+48380,Standard,Milford,Oakland County,Michigan,MI
+93794,PO Box,Fresno,Fresno County,California,CA
+32831,Standard,Orlando,Orange County,Florida,FL
+61940,Standard,Metcalf,Edgar County,Illinois,IL
+71270,Standard,Ruston,Lincoln Parish,Louisiana,LA
+29205,Standard,Columbia,Richland County,South Carolina,SC
+65746,Standard,Seymour,Webster County,Missouri,MO
+14784,Standard,Stockton,Chautauqua County,New York,NY
+17954,Standard,Minersville,Schuylkill County,Pennsylvania,PA
+95242,Standard,Lodi,San Joaquin County,California,CA
+17814,Standard,Benton,Columbia County,Pennsylvania,PA
+33189,Standard,Miami,Miami-Dade County,Florida,FL
+99578,PO Box,Eek,Bethel Census Area,Alaska,AK
+52656,Standard,West Point,Lee County,Iowa,IA
+3101,Standard,Manchester,Hillsborough County,New Hampshire,NH
+48831,Standard,Elsie,Clinton County,Michigan,MI
+7950,Standard,Morris Plains,Morris County,New Jersey,NJ
+87581,Standard,Vallecitos,Rio Arriba County,New Mexico,NM
+11222,Standard,Brooklyn,Kings County,New York,NY
+12205,Standard,Albany,Albany County,New York,NY
+96797,Standard,Waipahu,Honolulu County,Hawaii,HI
+29728,Standard,Pageland,Chesterfield County,South Carolina,SC
+24022,PO Box,Roanoke,Roanoke City,Virginia,VA
+35004,Standard,Moody,St. Clair County,Alabama,AL
+36065,PO Box,Pine Level,Montgomery County,Alabama,AL
+86324,Standard,Clarkdale,Yavapai County,Arizona,AZ
+59746,Standard,Polaris,Beaverhead County,Montana,MT
+32245,PO Box,Jacksonville,Duval County,Florida,FL
+63013,Standard,Beaufort,Franklin County,Missouri,MO
+17820,Standard,Catawissa,Columbia County,Pennsylvania,PA
+75376,PO Box,Dallas,Dallas County,Texas,TX
+58074,PO Box,Wahpeton,Richland County,North Dakota,ND
+49841,Standard,Gwinn,Marquette County,Michigan,MI
+29437,Standard,Dorchester,Dorchester County,South Carolina,SC
+73719,Standard,Amorita,Alfalfa County,Oklahoma,OK
+47977,Standard,Remington,Jasper County,Indiana,IN
+28280,Standard,Charlotte,Mecklenburg County,North Carolina,NC
+1089,Standard,West Springfield,Hampden County,Massachusetts,MA
+19043,Standard,Holmes,Delaware County,Pennsylvania,PA
+2135,Standard,Brighton,Suffolk County,Massachusetts,MA
+97233,Standard,Portland,Multnomah County,Oregon,OR
+33503,PO Box,Balm,Hillsborough County,Florida,FL
+62974,Standard,Pittsburg,Williamson County,Illinois,IL
+72401,Standard,Jonesboro,Craighead County,Arkansas,AR
+97062,Standard,Tualatin,Washington County,Oregon,OR
+26366,PO Box,Haywood,Harrison County,West Virginia,WV
+67882,Standard,Wright,Ford County,Kansas,KS
+79226,Standard,Clarendon,Donley County,Texas,TX
+92363,Standard,Needles,San Bernardino County,California,CA
+23223,Standard,Richmond,Henrico County,Virginia,VA
+36135,Unique,Montgomery,Montgomery County,Alabama,AL
+33827,Standard,Babson Park,Polk County,Florida,FL
+43547,PO Box,Neapolis,Lucas County,Ohio,OH
+17055,Standard,Mechanicsburg,Cumberland County,Pennsylvania,PA
+17077,PO Box,Ono,Lebanon County,Pennsylvania,PA
+70529,Standard,Duson,Lafayette Parish,Louisiana,LA
+18660,Standard,Wapwallopen,Luzerne County,Pennsylvania,PA
+24035,PO Box,Roanoke,Roanoke City,Virginia,VA
+66955,Standard,Mahaska,Washington County,Kansas,KS
+60501,Standard,Summit Argo,Cook County,Illinois,IL
+79415,Standard,Lubbock,Lubbock County,Texas,TX
+61607,Standard,Peoria,Peoria County,Illinois,IL
+62540,PO Box,Kincaid,Christian County,Illinois,IL
+44612,Standard,Bolivar,Tuscarawas County,Ohio,OH
+97107,Standard,Bay City,Tillamook County,Oregon,OR
+21503,PO Box,Cumberland,Allegany County,Maryland,MD
+90012,Standard,Los Angeles,Los Angeles County,California,CA
+55968,Standard,Reads Landing,Wabasha County,Minnesota,MN
+2912,Unique,Providence,Providence County,Rhode Island,RI
+59854,Standard,Ovando,Powell County,Montana,MT
+3105,PO Box,Manchester,Hillsborough County,New Hampshire,NH
+28435,Standard,Currie,Pender County,North Carolina,NC
+28206,Standard,Charlotte,Mecklenburg County,North Carolina,NC
+922,PO Box,San Juan,,Puerto Rico,PR
+72577,Standard,Sidney,Izard County,Arkansas,AR
+7044,Standard,Verona,Essex County,New Jersey,NJ
+20511,Unique,Washington,District of Columbia,District of Columbia,DC
+75336,PO Box,Dallas,Dallas County,Texas,TX
+80487,Standard,Steamboat Springs,Routt County,Colorado,CO
+68730,Standard,Crofton,Knox County,Nebraska,NE
+17017,Standard,Dalmatia,Northumberland County,Pennsylvania,PA
+29829,Standard,Graniteville,Aiken County,South Carolina,SC
+12480,Standard,Shandaken,Ulster County,New York,NY
+33305,Standard,Fort Lauderdale,Broward County,Florida,FL
+86302,PO Box,Prescott,Yavapai County,Arizona,AZ
+93554,PO Box,Randsburg,Kern County,California,CA
+61110,PO Box,Rockford,Winnebago County,Illinois,IL
+98221,Standard,Anacortes,Skagit County,Washington,WA
+33407,Standard,West Palm Beach,Palm Beach County,Florida,FL
+94978,PO Box,Fairfax,Marin County,California,CA
+63179,PO Box,Saint Louis,St. Louis City,Missouri,MO
+24402,PO Box,Staunton,Staunton City,Virginia,VA
+47010,Standard,Bath,Franklin County,Indiana,IN
+77587,Standard,South Houston,Harris County,Texas,TX
+22245,Unique,Arlington,Arlington County,Virginia,VA
+21133,Standard,Randallstown,Baltimore County,Maryland,MD
+34984,Standard,Port Saint Lucie,St. Lucie County,Florida,FL
+26582,Standard,Mannington,Marion County,West Virginia,WV
+61431,Standard,Ellisville,Fulton County,Illinois,IL
+33388,Standard,Plantation,Broward County,Florida,FL
+47724,PO Box,Evansville,Vanderburgh County,Indiana,IN
+8755,Standard,Toms River,Ocean County,New Jersey,NJ
+14269,Unique,Buffalo,Erie County,New York,NY
+84184,Unique,Salt Lake City,Salt Lake County,Utah,UT
+93117,Standard,Goleta,Santa Barbara County,California,CA
+32007,PO Box,Bostwick,Putnam County,Florida,FL
+2726,Standard,Somerset,Bristol County,Massachusetts,MA
+56579,Standard,Rothsay,Wilkin County,Minnesota,MN
+97522,Standard,Butte Falls,Jackson County,Oregon,OR
+30434,Standard,Louisville,Jefferson County,Georgia,GA
+55733,Standard,Esko,Carlton County,Minnesota,MN
+91915,Standard,Chula Vista,San Diego County,California,CA
+84533,Standard,Lake Powell,Kane County,Utah,UT
+30316,Standard,Atlanta,DeKalb County,Georgia,GA
+77231,PO Box,Houston,Harris County,Texas,TX
+56619,PO Box,Bemidji,Beltrami County,Minnesota,MN
+92609,PO Box,El Toro,Orange County,California,CA
+72431,PO Box,Grubbs,Jackson County,Arkansas,AR
+12084,Standard,Guilderland,Albany County,New York,NY
+59038,Standard,Hysham,Treasure County,Montana,MT
+72919,Unique,Fort Smith,Sebastian County,Arkansas,AR
+29677,PO Box,Sandy Springs,Anderson County,South Carolina,SC
+56083,Standard,Sanborn,Redwood County,Minnesota,MN
+1431,Standard,Ashby,Middlesex County,Massachusetts,MA
+44129,Standard,Cleveland,Cuyahoga County,Ohio,OH
+1366,Standard,Petersham,Worcester County,Massachusetts,MA
+63450,Standard,Lentner,Shelby County,Missouri,MO
+49052,Standard,Fulton,Kalamazoo County,Michigan,MI
+97428,PO Box,Curtin,Douglas County,Oregon,OR
+62428,Standard,Greenup,Cumberland County,Illinois,IL
+19468,Standard,Royersford,Montgomery County,Pennsylvania,PA
+10109,Unique,New York,New York County,New York,NY
+32507,Standard,Pensacola,Escambia County,Florida,FL
+32137,Standard,Palm Coast,Flagler County,Florida,FL
+20507,Unique,Washington,District of Columbia,District of Columbia,DC
+25442,Standard,Shenandoah Junction,Jefferson County,West Virginia,WV
+92803,PO Box,Anaheim,Orange County,California,CA
+17960,Standard,New Ringgold,Schuylkill County,Pennsylvania,PA
+20447,Unique,Washington,District of Columbia,District of Columbia,DC
+30828,Standard,Warrenton,Warren County,Georgia,GA
+69038,Standard,Maywood,Frontier County,Nebraska,NE
+27156,Unique,Winston-salem,Forsyth County,North Carolina,NC
+20156,PO Box,Gainesville,Prince William County,Virginia,VA
+62976,Standard,Pulaski,Pulaski County,Illinois,IL
+46282,Standard,Indianapolis,Marion County,Indiana,IN
+59904,PO Box,Kalispell,Flathead County,Montana,MT
+65074,Standard,Russellville,Cole County,Missouri,MO
+77507,Standard,Pasadena,Harris County,Texas,TX
+95762,Standard,El Dorado Hills,El Dorado County,California,CA
+17575,PO Box,Silver Spring,Lancaster County,Pennsylvania,PA
+68510,Standard,Lincoln,Lancaster County,Nebraska,NE
+97230,Standard,Portland,Multnomah County,Oregon,OR
+74843,Standard,Fitzhugh,Pontotoc County,Oklahoma,OK
+37011,PO Box,Antioch,Davidson County,Tennessee,TN
+16550,Standard,Erie,Erie County,Pennsylvania,PA
+46376,PO Box,Schneider,Lake County,Indiana,IN
+80233,Standard,Denver,Adams County,Colorado,CO
+10003,Standard,New York,New York County,New York,NY
+83611,Standard,Cascade,Valley County,Idaho,ID
+42058,Standard,Ledbetter,Livingston County,Kentucky,KY
+28312,Standard,Fayetteville,Cumberland County,North Carolina,NC
+57767,Standard,Owanka,Pennington County,South Dakota,SD
+60666,PO Box,Chicago,Cook County,Illinois,IL
+66283,PO Box,Overland Park,Johnson County,Kansas,KS
+52349,Standard,Vinton,Benton County,Iowa,IA
+79051,PO Box,Kerrick,Dallam County,Texas,TX
+27872,Standard,Roxobel,Bertie County,North Carolina,NC
+93531,Standard,Keene,Kern County,California,CA
+87193,PO Box,Albuquerque,Bernalillo County,New Mexico,NM
+67635,Standard,Dresden,Decatur County,Kansas,KS
+43910,Standard,Bloomingdale,Jefferson County,Ohio,OH
+75555,Standard,Bivins,Cass County,Texas,TX
+49311,PO Box,Bradley,Allegan County,Michigan,MI
+71342,Standard,Jena,La Salle Parish,Louisiana,LA
+54182,PO Box,Zachow,Shawano County,Wisconsin,WI
+62933,Standard,Energy,Williamson County,Illinois,IL
+41230,Standard,Louisa,Lawrence County,Kentucky,KY
+34638,Standard,Land O Lakes,Pasco County,Florida,FL
+59424,Standard,Coffee Creek,Fergus County,Montana,MT
+81640,Standard,Maybell,Moffat County,Colorado,CO
+35139,PO Box,Sayre,Jefferson County,Alabama,AL
+74337,Standard,Chouteau,Mayes County,Oklahoma,OK
+47750,Unique,Evansville,Vanderburgh County,Indiana,IN
+57756,PO Box,Manderson,Shannon County,South Dakota,SD
+13020,PO Box,Apulia Station,Onondaga County,New York,NY
+55796,PO Box,Winton,St Louis County,Minnesota,MN
+45692,Standard,Wellston,Jackson County,Ohio,OH
+38638,PO Box,Independence,Tate County,Mississippi,MS
+12767,PO Box,Obernburg,Sullivan County,New York,NY
+63047,PO Box,Hematite,Jefferson County,Missouri,MO
+4476,Standard,Penobscot,Hancock County,Maine,ME
+59716,PO Box,Big Sky,Gallatin County,Montana,MT
+97116,Standard,Forest Grove,Washington County,Oregon,OR
+46301,PO Box,Beverly Shores,Porter County,Indiana,IN
+4255,Standard,Greenwood,Oxford County,Maine,ME
+46055,Standard,Mc Cordsville,Hancock County,Indiana,IN
+60504,Standard,Aurora,DuPage County,Illinois,IL
+84771,PO Box,Saint George,Washington County,Utah,UT
+91210,Standard,Glendale,Los Angeles County,California,CA
+82054,Standard,Carpenter,Laramie County,Wyoming,WY
+61252,Standard,Fulton,Whiteside County,Illinois,IL
+98365,Standard,Port Ludlow,Jefferson County,Washington,WA
+5260,Standard,North Pownal,Bennington County,Vermont,VT
+13071,Standard,Genoa,Cayuga County,New York,NY
+20853,Standard,Rockville,Montgomery County,Maryland,MD
+79839,Standard,Fort Hancock,Hudspeth County,Texas,TX
+59739,Standard,Lima,Beaverhead County,Montana,MT
+80917,Standard,Colorado Springs,El Paso County,Colorado,CO
+6461,Standard,Milford,New Haven County,Connecticut,CT
+20306,Unique,Washington,District of Columbia,District of Columbia,DC
+28525,Standard,Deep Run,Lenoir County,North Carolina,NC
+21850,Standard,Pittsville,Wicomico County,Maryland,MD
+63556,Standard,Milan,Sullivan County,Missouri,MO

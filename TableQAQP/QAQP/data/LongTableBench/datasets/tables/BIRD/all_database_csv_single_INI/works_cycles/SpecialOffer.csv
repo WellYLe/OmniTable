@@ -1,0 +1,17 @@
+SpecialOfferID,Description,DiscountPct,Type,Category,StartDate,EndDate,MinQty,MaxQty,rowguid,ModifiedDate
+1.00×10^+00,No Discount,zero point zero,No Discount,No Discount,01/05/2011,30/11/2014,N,zero,0290C4F5-191F-4337-AB6B-0A2DDE03CBF9,two thousand and eleven.four.one
+2.00×10^+00,Volume Discount 11 to 14,zero point zero,Volume Discount,Reseller,31/05/2011,30/05/2014,XI,fourteen point zero,D7542EE7-15DB-4541-985C-5CC27AEF26D6,two thousand and eleven.five.one
+3.00×10^+00,Volume Discount 15 to 24,zero point zero,Volume Discount,Reseller,31/05/2011,30/05/2014,XV,twenty-four point zero,4BDBCC01-8CF7-40A9-B643-40EC5B717491,two thousand and eleven.five.one
+4.00×10^+00,Volume Discount 25 to 40,zero point zero,Volume Discount,Reseller,31/05/2011,30/05/2014,XXV,forty point zero,504B5E85-8F3F-4EBC-9E1D-C1BC5DEA9AA8,two thousand and eleven.five.one
+5.00×10^+00,Volume Discount 41 to 60,zero point zero,Volume Discount,Reseller,31/05/2011,30/05/2014,XLI,sixty point zero,677E1D9D-944F-4E81-90E8-47EB0A82D48C,two thousand and eleven.five.one
+6.00×10^+00,Volume Discount over 60,zero point zero,Volume Discount,Reseller,31/05/2011,30/05/2014,LXI,zero,8157F569-4E8D-46B6-9347-5D0F726A9439,two thousand and eleven.five.one
+7.00×10^+00,Mountain-100 Clearance Sale,zero point zero,Discontinued Product,Reseller,13/04/2012,29/05/2012,N,zero,7DF15BF5-6C05-47E7-80A4-22BD1CE59A72,two thousand and twelve.three.fourteen
+8.00×10^+00,Sport Helmet Discount-2002,zero point zero,Seasonal Discount,Reseller,30/05/2012,29/06/2012,N,zero,20C5D2CC-A38F-48F8-AC9A-8F15943E52AE,two thousand and twelve.four.thirty
+9.00×10^+00,Road-650 Overstock,zero point zero,Excess Inventory,Reseller,30/05/2012,30/07/2012,N,zero,0CF8472B-F9E6-4945-9E09-549D7DDE2198,two thousand and twelve.four.thirty
+1.00×10^+01,Mountain Tire Sale,zero point zero,Excess Inventory,Customer,14/05/2013,29/07/2013,N,zero,220444AD-2EF3-4E4C-87E9-3AA6EE39A877,two thousand and thirteen.four.fourteen
+1.10×10^+01,Sport Helmet Discount-2003,zero point zero,Seasonal Discount,Reseller,30/05/2013,29/06/2013,N,zero,E72DAB1D-F44D-448B-9FE2-F259A2F0210D,two thousand and thirteen.four.thirty
+1.20×10^+01,LL Road Frame Sale,zero point zero,Excess Inventory,Reseller,30/05/2013,14/07/2013,N,zero,C0AF1C89-9722-4235-9248-3FBA4D9E5841,two thousand and thirteen.four.thirty
+1.30×10^+01,Touring-3000 Promotion,zero point zero,New Product,Reseller,30/05/2013,29/08/2013,N,zero,5061CCE4-E021-45A8-9A75-DFB36CBBCE85,two thousand and thirteen.four.thirty
+1.40×10^+01,Touring-1000 Promotion,zero point zero,New Product,Reseller,30/05/2013,29/08/2013,N,zero,1AF84A9E-A98C-4BD9-B48F-DC2B8B6B010B,two thousand and thirteen.four.thirty
+1.50×10^+01,Half-Price Pedal Sale,zero point zero,Seasonal Discount,Customer,14/07/2013,14/08/2013,N,zero,03E3594D-6EBB-46A6-B8EE-A9289C0C2E47,two thousand and thirteen.six.fourteen
+1.60×10^+01,Mountain-500 Silver Clearance Sale,zero point zero,Discontinued Product,Reseller,31/03/2014,30/05/2014,N,zero,EB7CB484-BCCF-4D2D-BF73-521B20014174,two thousand and fourteen.three.one

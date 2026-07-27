@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["low"], "aggregation_column": null, "filter_columns": ["low"], "filter_hint": "low = 'T'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple COUNT with a filter on the 'low' column. The table has only 192 rows, which is small enough for a full scan. No sampling or AQP is needed."}

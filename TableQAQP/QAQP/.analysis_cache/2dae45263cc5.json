@@ -1,1 +1,0 @@
-{"question_type": "boolean", "relevant_columns": ["shift"], "aggregation_column": null, "filter_columns": ["shift"], "filter_hint": "shift = 'Manual'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple existence check. Filter by shift = 'Manual' via SQL. If any row is returned, the answer is yes. No sampling or AQP needed."}

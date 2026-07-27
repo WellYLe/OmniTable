@@ -1,0 +1,11 @@
+SalesReasonID,Name,ReasonType,ModifiedDate
+1,Price,Other,2008-04-30 00:00:00.0
+2,On Promotion,Promotion,2008-04-30 00:00:00.0
+3,Magazine Advertisement,Marketing,2008-04-30 00:00:00.0
+4,Television  Advertisement,Marketing,2008-04-30 00:00:00.0
+5,Manufacturer,Other,2008-04-30 00:00:00.0
+6,Review,Other,2008-04-30 00:00:00.0
+7,Demo Event,Marketing,2008-04-30 00:00:00.0
+8,Sponsorship,Marketing,2008-04-30 00:00:00.0
+9,Quality,Other,2008-04-30 00:00:00.0
+10,Other,Other,2008-04-30 00:00:00.0

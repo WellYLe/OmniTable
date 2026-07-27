@@ -1,0 +1,233 @@
+country_id,country_name
+one,Afghanistan
+two,Netherlands Antilles
+three,Albania
+four,Algeria
+five,Andorra
+six,Angola
+seven,Antigua and Barbuda
+eight,Australasia
+nine,Argentina
+ten,Armenia
+eleven,Aruba
+twelve,American Samoa
+thirteen,Australia
+fourteen,Austria
+fifteen,Azerbaijan
+sixteen,Bahamas
+seventeen,Bangladesh
+eighteen,Barbados
+nineteen,Burundi
+twenty,Belgium
+twenty-one,Benin
+twenty-two,Bermuda
+twenty-three,Bhutan
+twenty-four,Bosnia and Herzegovina
+twenty-five,Belize
+twenty-six,Belarus
+twenty-seven,Bohemia
+twenty-eight,Boliva
+twenty-nine,Botswana
+thirty,Brazil
+thirty-one,Bahrain
+thirty-two,Brunei
+thirty-three,Bulgaria
+thirty-four,Burkina Faso
+thirty-five,Central African Republic
+thirty-six,Cambodia
+thirty-seven,Canada
+thirty-eight,Cayman Islands
+thirty-nine,Republic of Congo
+forty,Chad
+forty-one,Chile
+forty-two,China
+forty-three,Ivory Coast
+forty-four,Cameroon
+forty-five,Democratic Republic of the Congo
+forty-six,Cook Islands
+forty-seven,Colombia
+forty-eight,Comoros
+forty-nine,Cape Verde
+fifty,Costa Rica
+fifty-one,Croatia
+fifty-two,Crete
+fifty-three,Cuba
+fifty-four,Cyprus
+fifty-five,Czech Republic
+fifty-six,Denmark
+fifty-seven,Djibouti
+fifty-eight,Dominica
+fifty-nine,Dominican Republic
+sixty,Ecuador
+sixty-one,Egypt
+sixty-two,Eritrea
+sixty-three,El Salvador
+sixty-four,Spain
+sixty-five,Estonia
+sixty-six,Ethiopia
+sixty-seven,Unified Team
+sixty-eight,Fiji
+sixty-nine,Finland
+seventy,France
+seventy-one,West Germany
+seventy-two,Micronesia
+seventy-three,Gabon
+seventy-four,Gambia
+seventy-five,United Kingdom
+seventy-six,Guinea-Bissau
+seventy-seven,East Germany
+seventy-eight,Georgia
+seventy-nine,Equatorial Guinea
+eighty,Germany
+eighty-one,Ghana
+eighty-two,Greece
+eighty-three,Grenada
+eighty-four,Guatemala
+eighty-five,Guinea
+eighty-six,Guam
+eighty-seven,Guyana
+eighty-eight,Haiti
+eighty-nine,Hong Kong
+ninety,Honduras
+ninety-one,Hungary
+ninety-two,Indonesia
+ninety-three,India
+ninety-four,Individual Olympic Athletes
+ninety-five,Iran
+ninety-six,Ireland
+ninety-seven,Iraq
+ninety-eight,Iceland
+ninety-nine,Israel
+one hundred,Virgin Islands
+one hundred and one,Italy
+one hundred and two,"Virgin Islands, British"
+one hundred and three,Jamaica
+one hundred and four,Jordan
+one hundred and five,Japan
+one hundred and six,Kazakhstan
+one hundred and seven,Kenya
+one hundred and eight,Kyrgyzstan
+one hundred and nine,Kiribati
+one hundred and ten,South Korea
+one hundred and eleven,Kosovo
+one hundred and twelve,Saudi Arabia
+one hundred and thirteen,Kuwait
+one hundred and fourteen,Laos
+one hundred and fifteen,Latvia
+one hundred and sixteen,Libya
+one hundred and seventeen,Liberia
+one hundred and eighteen,Saint Lucia
+one hundred and nineteen,Lesotho
+one hundred and twenty,Lebanon
+one hundred and twenty-one,Liechtenstein
+one hundred and twenty-two,Lithuania
+one hundred and twenty-three,Luxembourg
+one hundred and twenty-four,Madagascar
+one hundred and twenty-five,Malaya
+one hundred and twenty-six,Morocco
+one hundred and twenty-seven,Malaysia
+one hundred and twenty-eight,Malawi
+one hundred and twenty-nine,Moldova
+one hundred and thirty,Maldives
+one hundred and thirty-one,Mexico
+one hundred and thirty-two,Mongolia
+one hundred and thirty-three,Marshall Islands
+one hundred and thirty-four,Macedonia
+one hundred and thirty-five,Mali
+one hundred and thirty-six,Malta
+one hundred and thirty-seven,Montenegro
+one hundred and thirty-eight,Monaco
+one hundred and thirty-nine,Mozambique
+one hundred and forty,Mauritius
+one hundred and forty-one,Mauritania
+one hundred and forty-two,Myanmar
+one hundred and forty-three,Namibia
+one hundred and forty-four,North Borneo
+one hundred and forty-five,Nicaragua
+one hundred and forty-six,Netherlands
+one hundred and forty-seven,Nepal
+one hundred and forty-eight,Newfoundland
+one hundred and forty-nine,Nigeria
+one hundred and fifty,Niger
+one hundred and fifty-one,Norway
+one hundred and fifty-two,Nauru
+one hundred and fifty-three,New Zealand
+one hundred and fifty-four,Oman
+one hundred and fifty-five,Pakistan
+one hundred and fifty-six,Panama
+one hundred and fifty-seven,Paraguay
+one hundred and fifty-eight,Peru
+one hundred and fifty-nine,Philippines
+one hundred and sixty,Palestine
+one hundred and sixty-one,Palau
+one hundred and sixty-two,Papua New Guinea
+one hundred and sixty-three,Poland
+one hundred and sixty-four,Portugal
+one hundred and sixty-five,North Korea
+one hundred and sixty-six,Puerto Rico
+one hundred and sixty-seven,Qatar
+one hundred and sixty-eight,Zimbabwe (Rhodesia)
+one hundred and sixty-nine,Refugee Olympic Team
+one hundred and seventy,Romania
+one hundred and seventy-one,South Africa
+one hundred and seventy-two,Russia
+one hundred and seventy-three,Rwanda
+one hundred and seventy-four,Saar
+one hundred and seventy-five,Samoa
+one hundred and seventy-six,Serbia and Montenegro
+one hundred and seventy-seven,Senegal
+one hundred and seventy-eight,Seychelles
+one hundred and seventy-nine,Singapore
+one hundred and eighty,Turks and Caicos Islands
+one hundred and eighty-one,Sierra Leone
+one hundred and eighty-two,Slovenia
+one hundred and eighty-three,San Marino
+one hundred and eighty-four,Solomon Islands
+one hundred and eighty-five,Somalia
+one hundred and eighty-six,Serbia
+one hundred and eighty-seven,Sri Lanka
+one hundred and eighty-eight,South Sudan
+one hundred and eighty-nine,Sao Tome and Principe
+one hundred and ninety,Sudan
+one hundred and ninety-one,Switzerland
+one hundred and ninety-two,Suriname
+one hundred and ninety-three,Slovakia
+one hundred and ninety-four,Sweden
+one hundred and ninety-five,Swaziland
+one hundred and ninety-six,Syria
+one hundred and ninety-seven,Tanzania
+one hundred and ninety-eight,Czechoslovakia
+one hundred and ninety-nine,Tonga
+two hundred,Thailand
+two hundred and one,Tajikistan
+two hundred and two,Turkmenistan
+two hundred and three,Timor-Leste
+two hundred and four,Togo
+two hundred and five,Taiwan
+two hundred and six,Trinidad and Tobago
+two hundred and seven,Tunisia
+two hundred and eight,Turkey
+two hundred and nine,Tuvalu
+two hundred and ten,United Arab Emirates
+two hundred and eleven,United Arab Republic
+two hundred and twelve,Uganda
+two hundred and thirteen,Ukraine
+two hundred and fourteen,Unknown
+two hundred and fifteen,Soviet Union
+two hundred and sixteen,Uruguay
+two hundred and seventeen,United States of America
+two hundred and eighteen,Uzbekistan
+two hundred and nineteen,Vanuatu
+two hundred and twenty,Venezuela
+two hundred and twenty-one,Vietnam
+two hundred and twenty-two,Saint Vincent
+two hundred and twenty-three,Vietnam (pre)
+two hundred and twenty-four,West Indies Federation
+two hundred and twenty-five,North Yemen
+two hundred and twenty-six,Yemen
+two hundred and twenty-seven,South Yemen
+two hundred and twenty-eight,Yugoslavia
+two hundred and twenty-nine,Zambia
+two hundred and thirty,Zimbabwe
+two hundred and thirty-one,Singapore
+two hundred and thirty-two,French Polynesia

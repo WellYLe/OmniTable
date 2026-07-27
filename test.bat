@@ -1,1 +1,0 @@
-python run_benchmark.py --mode baseline --samples 1

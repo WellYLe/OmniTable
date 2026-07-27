@@ -1,0 +1,441 @@
+zip_code,type,city,county,state,short_state,index
+1032,Standard,Goshen,Hampshire County,Massachusetts,MA,200.0
+1613,PO Box,Worcester,Worcester County,Massachusetts,MA,433.0
+1010,Standard,Brimfield,Hampden County,Massachusetts,MA,186.0
+1040,Standard,Holyoke,Hampden County,Massachusetts,MA,208.0
+34265,PO Box,Arcadia,Desoto County,Florida,FL,
+1106,Standard,Longmeadow,Hampden County,Massachusetts,MA,253.0
+71407,Standard,Bentley,Grant Parish,Louisiana,LA,
+1082,Standard,Ware,Hampshire County,Massachusetts,MA,233.0
+1370,Standard,Shelburne Falls,Franklin County,Massachusetts,MA,333.0
+1504,Standard,Blackstone,Worcester County,Massachusetts,MA,369.0
+960,PO Box,Bayamon,Bayamon Municipio,Puerto Rico,PR,155.0
+1104,Standard,Springfield,Hampden County,Massachusetts,MA,251.0
+72149,Unique,Searcy,White County,Arkansas,AR,
+89105,PO Box,Las Vegas,Clark County,Nevada,NV,
+1560,Standard,South Grafton,Worcester County,Massachusetts,MA,404.0
+985,Standard,Carolina,Carolina Municipio,Puerto Rico,PR,174.0
+1062,Standard,Florence,Hampshire County,Massachusetts,MA,218.0
+1516,Standard,Douglas,Worcester County,Massachusetts,MA,377.0
+1054,Standard,Leverett,Franklin County,Massachusetts,MA,212.0
+75013,Standard,Allen,Collin County,Texas,TX,
+64072,PO Box,Missouri City,Clay County,Missouri,MO,
+1026,Standard,Cummington,Hampshire County,Massachusetts,MA,194.0
+1240,Standard,Lenox,Berkshire County,Massachusetts,MA,288.0
+1094,PO Box,Wheelwright,Worcester County,Massachusetts,MA,
+1588,Standard,Whitinsville,Worcester County,Massachusetts,MA,419.0
+1004,PO Box,Amherst,Hampshire County,Massachusetts,MA,181.0
+926,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,131.0
+1242,PO Box,Lenox Dale,Berkshire County,Massachusetts,MA,289.0
+1008,Standard,Blandford,Hampden County,Massachusetts,MA,184.0
+1080,Standard,Three Rivers,Hampden County,Massachusetts,MA,231.0
+62525,PO Box,Decatur,Macon County,Illinois,IL,
+1509,PO Box,Charlton Depot,Worcester County,Massachusetts,MA,374.0
+62320,Standard,Camp Point,Adams County,Illinois,IL,
+1354,Standard,Gill,Franklin County,Massachusetts,MA,326.0
+1349,Standard,Millers Falls,Franklin County,Massachusetts,MA,323.0
+84189,Unique,Salt Lake City,Salt Lake County,Utah,UT,
+1453,Standard,Leominster,Worcester County,Massachusetts,MA,352.0
+1468,Standard,Templeton,Worcester County,Massachusetts,MA,358.0
+94978,PO Box,Fairfax,Marin County,California,CA,
+1151,Standard,Indian Orchard,Hampden County,Massachusetts,MA,268.0
+1252,PO Box,North Egremont,Berkshire County,Massachusetts,MA,294.0
+20880,PO Box,Washington Grove,Montgomery County,Maryland,MD,
+1331,Standard,Athol,Worcester County,Massachusetts,MA,312.0
+63104,Standard,Saint Louis,St. Louis city,Missouri,MO,
+1541,Standard,Princeton,Worcester County,Massachusetts,MA,398.0
+1057,Standard,Monson,Hampden County,Massachusetts,MA,214.0
+96741,Standard,Kalaheo,Kauai County,Hawaii,HI,
+1368,Standard,Royalston,Worcester County,Massachusetts,MA,332.0
+1550,Standard,Southbridge,Worcester County,Massachusetts,MA,403.0
+1337,Standard,Bernardston,Franklin County,Massachusetts,MA,313.0
+962,Standard,Catano,Catano Municipio,Puerto Rico,PR,157.0
+56536,Standard,Felton,Clay County,Minnesota,MN,
+1267,Standard,Williamstown,Berkshire County,Massachusetts,MA,307.0
+1258,Standard,South Egremont,Berkshire County,Massachusetts,MA,300.0
+25535,Standard,Lavalette,Wayne County,West Virginia,WV,
+1606,Standard,Worcester,Worcester County,Massachusetts,MA,426.0
+1378,Standard,Warwick,Franklin County,Massachusetts,MA,337.0
+1093,PO Box,Whately,Franklin County,Massachusetts,MA,242.0
+79752,Standard,Mc Camey,Upton County,Texas,TX,
+52645,Standard,New London,Henry County,Iowa,IA,
+1199,Unique,Springfield,Hampden County,Massachusetts,MA,271.0
+1608,Standard,Worcester,Worcester County,Massachusetts,MA,428.0
+984,PO Box,Carolina,Carolina,Puerto Rico,PR,173.0
+1477,PO Box,Winchendon Springs,Worcester County,Massachusetts,MA,366.0
+1601,PO Box,Worcester,Worcester County,Massachusetts,MA,421.0
+1244,PO Box,Mill River,Berkshire County,Massachusetts,MA,291.0
+1037,PO Box,Hardwick,Worcester County,Massachusetts,MA,205.0
+641,Standard,Utuado,Utuado Municipio,Puerto Rico,PR,
+1527,Standard,Millbury,Worcester County,Massachusetts,MA,388.0
+1036,Standard,Hampden,Hampden County,Massachusetts,MA,204.0
+1346,Standard,Heath,Franklin County,Massachusetts,MA,321.0
+1061,PO Box,Northampton,Hampshire County,Massachusetts,MA,217.0
+1529,Standard,Millville,Worcester County,Massachusetts,MA,389.0
+1338,Standard,Buckland,Franklin County,Massachusetts,MA,314.0
+35139,PO Box,Sayre,Jefferson County,Alabama,AL,
+975,Unique,San Juan,San Juan,Puerto Rico,PR,165.0
+61344,Standard,Mineral,Bureau County,Illinois,IL,
+1263,Unique,Stockbridge,Berkshire County,Massachusetts,MA,304.0
+922,PO Box,San Juan,,Puerto Rico,PR,127.0
+1111,Unique,Springfield,Hampden County,Massachusetts,MA,257.0
+1139,PO Box,Springfield,Hampden County,Massachusetts,MA,266.0
+1073,Standard,Southampton,Hampshire County,Massachusetts,MA,226.0
+20762,Standard,Andrews Air Force Base,Prince George's County,Maryland,MD,
+965,Standard,Guaynabo,Guaynabo Municipio,Puerto Rico,PR,159.0
+48278,Unique,Detroit,Wayne County,Michigan,MI,
+977,PO Box,Trujillo Alto,,Puerto Rico,PR,167.0
+1604,Standard,Worcester,Worcester County,Massachusetts,MA,424.0
+35983,Standard,Leesburg,Cherokee County,Alabama,AL,
+979,Standard,Carolina,Carolina Municipio,Puerto Rico,PR,169.0
+1224,Standard,Berkshire,Berkshire County,Massachusetts,MA,278.0
+1033,Standard,Granby,Hampshire County,Massachusetts,MA,201.0
+1472,PO Box,West Groton,Middlesex County,Massachusetts,MA,362.0
+63556,Standard,Milan,Sullivan County,Missouri,MO,
+95567,Standard,Smith River,Del Norte County,California,CA,
+1519,Standard,Grafton,Worcester County,Massachusetts,MA,380.0
+1109,Standard,Springfield,Hampden County,Massachusetts,MA,256.0
+1364,Standard,Orange,Franklin County,Massachusetts,MA,329.0
+1340,Standard,Colrain,Franklin County,Massachusetts,MA,316.0
+1535,Standard,North Brookfield,Worcester County,Massachusetts,MA,393.0
+45690,Standard,Waverly,Pike County,Ohio,OH,
+918,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,123.0
+76573,PO Box,Schwertner,Williamson County,Texas,TX,
+98430,Unique,Camp Murray,Pierce County,Washington,WA,
+1225,Standard,Cheshire,Berkshire County,Massachusetts,MA,279.0
+1473,Standard,Westminster,Worcester County,Massachusetts,MA,363.0
+1022,Standard,Chicopee,Hampden County,Massachusetts,MA,193.0
+1028,Standard,East Longmeadow,Hampden County,Massachusetts,MA,196.0
+1607,Standard,Worcester,Worcester County,Massachusetts,MA,427.0
+1434,Standard,Devens,Worcester County,Massachusetts,MA,344.0
+1545,Standard,Shrewsbury,Worcester County,Massachusetts,MA,401.0
+1257,Standard,Sheffield,Berkshire County,Massachusetts,MA,299.0
+1222,Standard,Ashley Falls,Berkshire County,Massachusetts,MA,276.0
+1581,Standard,Westborough,Worcester County,Massachusetts,MA,414.0
+65790,Standard,Pottersville,Howell County,Missouri,MO,
+1379,Standard,Wendell,Franklin County,Massachusetts,MA,338.0
+1083,PO Box,Warren,Worcester County,Massachusetts,MA,234.0
+927,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,132.0
+1223,Standard,Becket,Berkshire County,Massachusetts,MA,277.0
+98248,Standard,Ferndale,Whatcom County,Washington,WA,
+976,Standard,Trujillo Alto,Trujillo Alto Municipio,Puerto Rico,PR,166.0
+1070,Standard,Plainfield,Hampshire County,Massachusetts,MA,223.0
+915,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,120.0
+85147,Standard,Sacaton,Pinal County,Arizona,AZ,
+1090,PO Box,West Springfield,Hampden County,Massachusetts,MA,240.0
+1523,Standard,Lancaster,Worcester County,Massachusetts,MA,384.0
+1102,PO Box,Springfield,Hampden County,Massachusetts,MA,249.0
+1614,PO Box,Worcester,Worcester County,Massachusetts,MA,434.0
+66857,Standard,Le Roy,Coffey County,Kansas,KS,
+1506,Standard,Brookfield,Worcester County,Massachusetts,MA,371.0
+25109,PO Box,Hometown,Putnam County,West Virginia,WV,
+935,Unique,San Juan,San Juan,Puerto Rico,PR,139.0
+937,PO Box,San Juan,San Juan,Puerto Rico,PR,141.0
+24354,Standard,Marion,Smyth County,Virginia,VA,
+929,PO Box,San Juan,San Juan,Puerto Rico,PR,134.0
+955,PO Box,San Juan,San Juan,Puerto Rico,PR,150.0
+27499,Unique,Greensboro,Guilford County,North Carolina,NC,
+5479,Unique,Saint Albans,Franklin County,Vermont,VT,
+1056,Standard,Ludlow,Hampden County,Massachusetts,MA,213.0
+1569,Standard,Uxbridge,Worcester County,Massachusetts,MA,410.0
+916,PO Box,San Juan,,Puerto Rico,PR,121.0
+1508,PO Box,Charlton City,Worcester County,Massachusetts,MA,373.0
+1467,PO Box,Still River,Worcester County,Massachusetts,MA,357.0
+27872,Standard,Roxobel,Bertie County,North Carolina,NC,
+983,Standard,Carolina,Carolina Municipio,Puerto Rico,PR,172.0
+1202,PO Box,Pittsfield,Berkshire County,Massachusetts,MA,273.0
+66601,PO Box,Topeka,Shawnee County,Kansas,KS,
+1360,Standard,Northfield,Franklin County,Massachusetts,MA,328.0
+1615,PO Box,Worcester,Worcester County,Massachusetts,MA,435.0
+14767,Standard,Panama,Chautauqua County,New York,NY,
+1069,Standard,Palmer,Hampden County,Massachusetts,MA,222.0
+22119,Unique,Merrifield,Fairfax County,Virginia,VA,
+981,PO Box,Carolina,Carolina,Puerto Rico,PR,170.0
+2155,Standard,Medford,Middlesex County,Massachusetts,MA,
+1366,Standard,Petersham,Worcester County,Massachusetts,MA,330.0
+74463,PO Box,Taft,Muskogee County,Oklahoma,OK,
+950,PO Box,Toa Baja,Dorado Municipio,Puerto Rico,PR,145.0
+1071,Standard,Russell,Hampden County,Massachusetts,MA,224.0
+1543,Standard,Rutland,Worcester County,Massachusetts,MA,400.0
+1602,Standard,Worcester,Worcester County,Massachusetts,MA,422.0
+60525,Standard,La Grange,Cook County,Illinois,IL,
+1038,Standard,Hatfield,Hampshire County,Massachusetts,MA,206.0
+1566,Standard,Sturbridge,Worcester County,Massachusetts,MA,408.0
+1072,Standard,Shutesbury,Franklin County,Massachusetts,MA,225.0
+34432,Standard,Dunnellon,Marion County,Florida,FL,
+968,Standard,Guaynabo,Guaynabo Municipio,Puerto Rico,PR,161.0
+1583,Standard,West Boylston,Worcester County,Massachusetts,MA,416.0
+1266,Standard,West Stockbridge,Berkshire County,Massachusetts,MA,306.0
+68303,Standard,Alexandria,Thayer County,Nebraska,NE,
+1532,Standard,Northborough,Worcester County,Massachusetts,MA,391.0
+1098,Standard,Worthington,Hampshire County,Massachusetts,MA,247.0
+1243,PO Box,Middlefield,Hampshire County,Massachusetts,MA,290.0
+43158,PO Box,Union Furnace,Hocking County,Ohio,OH,
+1440,Standard,Gardner,Worcester County,Massachusetts,MA,347.0
+1430,Standard,Ashburnham,Worcester County,Massachusetts,MA,341.0
+1585,Standard,West Brookfield,Worcester County,Massachusetts,MA,417.0
+1097,PO Box,Woronoco,Hampden County,Massachusetts,MA,246.0
+1256,Standard,Savoy,Berkshire County,Massachusetts,MA,298.0
+87581,Standard,Vallecitos,Rio Arriba County,New Mexico,NM,
+1152,Standard,Springfield,Hampden County,Massachusetts,MA,269.0
+924,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,129.0
+923,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,128.0
+1029,PO Box,East Otis,Berkshire County,Massachusetts,MA,197.0
+39062,PO Box,D Lo,Simpson County,Mississippi,MS,
+1021,PO Box,Chicopee,Hampden County,Massachusetts,MA,192.0
+1066,PO Box,North Hatfield,Hampshire County,Massachusetts,MA,220.0
+933,PO Box,San Juan,San Juan,Puerto Rico,PR,137.0
+1259,Standard,Southfield,Berkshire County,Massachusetts,MA,301.0
+47579,Standard,Santa Claus,Spencer County,Indiana,IN,
+1341,Standard,Conway,Franklin County,Massachusetts,MA,317.0
+952,Standard,Sabana Seca,Toa Baja Municipio,Puerto Rico,PR,147.0
+1568,Standard,Upton,Worcester County,Massachusetts,MA,409.0
+988,PO Box,Carolina,Carolina,Puerto Rico,PR,177.0
+1235,Standard,Hinsdale,Berkshire County,Massachusetts,MA,284.0
+1373,Standard,South Deerfield,Franklin County,Massachusetts,MA,334.0
+1270,Standard,Windsor,Berkshire County,Massachusetts,MA,308.0
+1521,Standard,Holland,Hampden County,Massachusetts,MA,382.0
+1220,Standard,Adams,Berkshire County,Massachusetts,MA,275.0
+1007,Standard,Belchertown,Hampshire County,Massachusetts,MA,183.0
+46933,Standard,Gas City,Grant County,Indiana,IN,
+1079,PO Box,Thorndike,Hampden County,Massachusetts,MA,230.0
+37212,Standard,Nashville,Davidson County,Tennessee,TN,
+1115,PO Box,Springfield,Hampden County,Massachusetts,MA,258.0
+96771,Standard,Mountain View,Hawaii County,Hawaii,HI,
+982,Standard,Carolina,Carolina Municipio,Puerto Rico,PR,171.0
+67206,Standard,Wichita,Sedgwick County,Kansas,KS,
+24572,Standard,Madison Heights,Amherst County,Virginia,VA,
+1229,PO Box,Glendale,Berkshire County,Massachusetts,MA,282.0
+1507,Standard,Charlton,Worcester County,Massachusetts,MA,372.0
+1503,Standard,Berlin,Worcester County,Massachusetts,MA,368.0
+1096,Standard,Williamsburg,Hampshire County,Massachusetts,MA,245.0
+1075,Standard,South Hadley,Hampshire County,Massachusetts,MA,228.0
+1050,Standard,Huntington,Hampshire County,Massachusetts,MA,210.0
+1035,Standard,Hadley,Hampshire County,Massachusetts,MA,203.0
+1562,Standard,Spencer,Worcester County,Massachusetts,MA,406.0
+1367,Standard,Rowe,Franklin County,Massachusetts,MA,331.0
+987,Standard,Carolina,Carolina Municipio,Puerto Rico,PR,176.0
+7881,Standard,Wallpack Center,Sussex County,New Jersey,NJ,
+930,PO Box,San Juan,,Puerto Rico,PR,135.0
+97914,Standard,Ontario,Malheur County,Oregon,OR,
+28601,Standard,Hickory,Catawba County,North Carolina,NC,
+1074,PO Box,South Barre,Worcester County,Massachusetts,MA,227.0
+1580,Unique,Westborough,Worcester County,Massachusetts,MA,413.0
+1515,Standard,East Brookfield,Worcester County,Massachusetts,MA,376.0
+1450,Standard,Groton,Middlesex County,Massachusetts,MA,349.0
+928,PO Box,San Juan,,Puerto Rico,PR,133.0
+1534,Standard,Northbridge,Worcester County,Massachusetts,MA,392.0
+1540,Standard,Oxford,Worcester County,Massachusetts,MA,397.0
+1060,Standard,Northampton,Hampshire County,Massachusetts,MA,216.0
+1586,PO Box,West Millbury,Worcester County,Massachusetts,MA,
+1355,Standard,New Salem,Franklin County,Massachusetts,MA,327.0
+1088,Standard,West Hatfield,Hampshire County,Massachusetts,MA,238.0
+40943,Standard,Girdler,Knox County,Kentucky,KY,
+1517,PO Box,East Princeton,Worcester County,Massachusetts,MA,378.0
+940,PO Box,San Juan,,Puerto Rico,PR,143.0
+970,PO Box,Guaynabo,,Puerto Rico,PR,163.0
+1260,PO Box,South Lee,Berkshire County,Massachusetts,MA,302.0
+1538,PO Box,North Uxbridge,Worcester County,Massachusetts,MA,396.0
+77015,Standard,Houston,Harris County,Texas,TX,
+56458,Standard,Lake George,Hubbard County,Minnesota,MN,
+45775,Standard,Rutland,Meigs County,Ohio,OH,
+78145,PO Box,Pawnee,Bee County,Texas,TX,
+1380,Standard,Wendell Depot,Franklin County,Massachusetts,MA,339.0
+969,Standard,Guaynabo,Guaynabo Municipio,Puerto Rico,PR,162.0
+88527,PO Box,El Paso,El Paso County,Texas,TX,
+1542,Standard,Rochdale,Worcester County,Massachusetts,MA,399.0
+1701,Standard,Framingham,Middlesex County,Massachusetts,MA,439.0
+966,Standard,Guaynabo,Guaynabo Municipio,Puerto Rico,PR,160.0
+1350,PO Box,Monroe Bridge,Franklin County,Massachusetts,MA,324.0
+46769,PO Box,Linn Grove,Adams County,Indiana,IN,
+1059,PO Box,North Amherst,Hampshire County,Massachusetts,MA,215.0
+55318,Standard,Chaska,Carver County,Minnesota,MN,
+1524,Standard,Leicester,Worcester County,Massachusetts,MA,385.0
+35201,PO Box,Birmingham,Jefferson County,Alabama,AL,
+1376,Standard,Turners Falls,Franklin County,Massachusetts,MA,336.0
+1612,Standard,Paxton,Worcester County,Massachusetts,MA,432.0
+1011,Standard,Chester,Hampden County,Massachusetts,MA,187.0
+1013,Standard,Chicopee,Hampden County,Massachusetts,MA,189.0
+60474,PO Box,South Wilmington,Grundy County,Illinois,IL,
+1005,Standard,Barre,Worcester County,Massachusetts,MA,182.0
+50258,Standard,Union,Hardin County,Iowa,IA,
+1605,Standard,Worcester,Worcester County,Massachusetts,MA,425.0
+1053,Standard,Leeds,Hampshire County,Massachusetts,MA,211.0
+1432,Standard,Ayer,Middlesex County,Massachusetts,MA,343.0
+1020,Standard,Chicopee,Hampden County,Massachusetts,MA,191.0
+1264,PO Box,Tyringham,Berkshire County,Massachusetts,MA,305.0
+1128,Standard,Springfield,Hampden County,Massachusetts,MA,262.0
+99149,PO Box,Malden,Whitman County,Washington,WA,
+1520,Standard,Holden,Worcester County,Massachusetts,MA,381.0
+47434,PO Box,Harrodsburg,Monroe County,Indiana,IN,
+1012,Standard,Chesterfield,Hampshire County,Massachusetts,MA,188.0
+1230,Standard,Great Barrington,Berkshire County,Massachusetts,MA,283.0
+1089,Standard,West Springfield,Hampden County,Massachusetts,MA,239.0
+58074,PO Box,Wahpeton,Richland County,North Dakota,ND,
+52004,PO Box,Dubuque,Dubuque County,Iowa,IA,
+919,PO Box,San Juan,,Puerto Rico,PR,124.0
+1330,Standard,Ashfield,Franklin County,Massachusetts,MA,311.0
+1441,Unique,Westminster,Worcester County,Massachusetts,MA,348.0
+1342,Standard,Deerfield,Franklin County,Massachusetts,MA,318.0
+1254,Standard,Richmond,Berkshire County,Massachusetts,MA,296.0
+1702,Standard,Framingham,Middlesex County,Massachusetts,MA,440.0
+951,PO Box,Toa Baja,Toa Baja Municipio,Puerto Rico,PR,146.0
+1462,Standard,Lunenburg,Worcester County,Massachusetts,MA,354.0
+1092,PO Box,West Warren,Worcester County,Massachusetts,MA,241.0
+1501,Standard,Auburn,Worcester County,Massachusetts,MA,367.0
+27357,Standard,Stokesdale,Rockingham County,North Carolina,NC,
+1030,Standard,Feeding Hills,Hampden County,Massachusetts,MA,198.0
+1262,PO Box,Stockbridge,Berkshire County,Massachusetts,MA,303.0
+958,PO Box,Bayamon,Bayamon,Puerto Rico,PR,153.0
+1034,Standard,Granville,Hampden County,Massachusetts,MA,202.0
+959,Standard,Bayamon,Bayamon Municipio,Puerto Rico,PR,154.0
+1438,PO Box,East Templeton,Worcester County,Massachusetts,MA,346.0
+1084,Standard,West Chesterfield,Hampshire County,Massachusetts,MA,235.0
+75063,Standard,Irving,Dallas County,Texas,TX,
+1236,Standard,Housatonic,Berkshire County,Massachusetts,MA,285.0
+54153,Standard,Oconto,Oconto County,Wisconsin,WI,
+1522,Standard,Jefferson,Worcester County,Massachusetts,MA,383.0
+1603,Standard,Worcester,Worcester County,Massachusetts,MA,423.0
+21916,PO Box,Childs,Cecil County,Maryland,MD,
+17077,PO Box,Ono,Lebanon County,Pennsylvania,PA,
+1247,Standard,North Adams,Berkshire County,Massachusetts,MA,293.0
+1470,Unique,Groton,Middlesex County,Massachusetts,MA,360.0
+971,Standard,Guaynabo,Guaynabo Municipio,Puerto Rico,PR,164.0
+23065,Standard,Gum Spring,Goochland County,Virginia,VA,
+67485,Standard,Tipton,Mitchell County,Kansas,KS,
+1201,Standard,Pittsfield,Berkshire County,Massachusetts,MA,272.0
+1463,Standard,Pepperell,Middlesex County,Massachusetts,MA,355.0
+1351,Standard,Montague,Franklin County,Massachusetts,MA,325.0
+1610,Standard,Worcester,Worcester County,Massachusetts,MA,430.0
+1452,Standard,Hubbardston,Worcester County,Massachusetts,MA,351.0
+1027,Standard,Easthampton,Hampshire County,Massachusetts,MA,195.0
+1525,PO Box,Linwood,Worcester County,Massachusetts,MA,386.0
+1431,Standard,Ashby,Middlesex County,Massachusetts,MA,342.0
+1518,Standard,Fiskdale,Worcester County,Massachusetts,MA,379.0
+1561,PO Box,South Lancaster,Worcester County,Massachusetts,MA,405.0
+1009,PO Box,Bondsville,Hampden County,Massachusetts,MA,185.0
+1302,PO Box,Greenfield,Franklin County,Massachusetts,MA,310.0
+963,PO Box,Catano,Catano,Puerto Rico,PR,158.0
+1105,Standard,Springfield,Hampden County,Massachusetts,MA,252.0
+60183,PO Box,Wasco,Kane County,Illinois,IL,
+1014,PO Box,Chicopee,Hampden County,Massachusetts,MA,190.0
+1063,Unique,Northampton,Hampshire County,Massachusetts,MA,219.0
+92651,Standard,Laguna Beach,Orange County,California,CA,
+1654,Unique,Worcester,Worcester County,Massachusetts,MA,437.0
+925,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,130.0
+91750,Standard,La Verne,Los Angeles County,California,CA,
+1590,Standard,Sutton,Worcester County,Massachusetts,MA,420.0
+23011,Standard,Barhamsville,New Kent County,Virginia,VA,
+39834,Standard,Climax,Decatur County,Georgia,GA,
+1085,Standard,Westfield,Hampden County,Massachusetts,MA,236.0
+1103,Standard,Springfield,Hampden County,Massachusetts,MA,250.0
+44799,Unique,Canton,Stark County,Ohio,OH,
+917,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,122.0
+1609,Standard,Worcester,Worcester County,Massachusetts,MA,429.0
+931,PO Box,San Juan,San Juan,Puerto Rico,PR,136.0
+978,PO Box,Saint Just,San Juan,Puerto Rico,PR,168.0
+62894,Standard,Waltonville,Jefferson County,Illinois,IL,
+986,PO Box,Carolina,Carolina,Puerto Rico,PR,175.0
+1031,Standard,Gilbertville,Worcester County,Massachusetts,MA,199.0
+1537,Standard,North Oxford,Worcester County,Massachusetts,MA,395.0
+1003,PO Box,Amherst,Hampshire County,Massachusetts,MA,180.0
+949,Standard,Toa Baja,Toa Baja Municipio,Puerto Rico,PR,144.0
+2911,Standard,North Providence,Providence County,Rhode Island,RI,
+1203,PO Box,Pittsfield,Berkshire County,Massachusetts,MA,274.0
+1464,Standard,Shirley,Middlesex County,Massachusetts,MA,356.0
+1237,Standard,Lanesboro,Berkshire County,Massachusetts,MA,286.0
+1474,Standard,West Townsend,Middlesex County,Massachusetts,MA,364.0
+49878,Standard,Rapid River,Delta County,Michigan,MI,
+1571,Standard,Dudley,Worcester County,Massachusetts,MA,412.0
+1611,Standard,Cherry Valley,Worcester County,Massachusetts,MA,431.0
+1253,Standard,Otis,Berkshire County,Massachusetts,MA,295.0
+1546,Unique,Shrewsbury,Worcester County,Massachusetts,MA,402.0
+1451,Standard,Harvard,Worcester County,Massachusetts,MA,350.0
+12205,Standard,Albany,Albany County,New York,NY,
+939,Unique,San Juan,San Juan,Puerto Rico,PR,142.0
+920,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,125.0
+1570,Standard,Webster,Worcester County,Massachusetts,MA,411.0
+1001,Standard,Agawam,Hampden County,Massachusetts,MA,178.0
+1582,Unique,Westborough,Worcester County,Massachusetts,MA,415.0
+75671,PO Box,Marshall,Harrison County,Texas,TX,
+1108,Standard,Springfield,Hampden County,Massachusetts,MA,255.0
+1536,Standard,North Grafton,Worcester County,Massachusetts,MA,394.0
+961,Standard,Bayamon,Bayamon Municipio,Puerto Rico,PR,156.0
+1301,Standard,Greenfield,Franklin County,Massachusetts,MA,309.0
+1116,PO Box,Longmeadow,Hampden County,Massachusetts,MA,259.0
+1564,Standard,Sterling,Worcester County,Massachusetts,MA,407.0
+10976,Standard,Sparkill,Rockland County,New York,NY,
+80233,Standard,Denver,Adams County,Colorado,CO,
+1039,Standard,Haydenville,Hampshire County,Massachusetts,MA,207.0
+42273,Standard,Rochester,Butler County,Kentucky,KY,
+1068,Standard,Oakham,Worcester County,Massachusetts,MA,221.0
+1144,Standard,Springfield,Hampden County,Massachusetts,MA,267.0
+1704,PO Box,Framingham,Middlesex County,Massachusetts,MA,442.0
+1460,Standard,Littleton,Middlesex County,Massachusetts,MA,353.0
+1195,Standard,Springfield,Hampden County,Massachusetts,MA,270.0
+1101,PO Box,Springfield,Hampden County,Massachusetts,MA,248.0
+1118,Standard,Springfield,Hampden County,Massachusetts,MA,260.0
+953,Standard,Toa Alta,Toa Alta Municipio,Puerto Rico,PR,148.0
+1119,Standard,Springfield,Hampden County,Massachusetts,MA,261.0
+934,Standard,Fort Buchanan,Guaynabo Municipio,Puerto Rico,PR,138.0
+1238,Standard,Lee,Berkshire County,Massachusetts,MA,287.0
+1077,Standard,Southwick,Hampden County,Massachusetts,MA,229.0
+78480,PO Box,Corpus Christi,Nueces County,Texas,TX,
+95335,Standard,Long Barn,Tuolumne County,California,CA,
+1655,Standard,Worcester,Worcester County,Massachusetts,MA,438.0
+36065,PO Box,Pine Level,Montgomery County,Alabama,AL,
+914,PO Box,San Juan,,Puerto Rico,PR,119.0
+1227,PO Box,Dalton,Berkshire County,Massachusetts,MA,281.0
+70632,Standard,Creole,Cameron Parish,Louisiana,LA,
+1475,Standard,Winchendon,Worcester County,Massachusetts,MA,365.0
+47724,PO Box,Evansville,Vanderburgh County,Indiana,IN,
+1510,Standard,Clinton,Worcester County,Massachusetts,MA,375.0
+1526,PO Box,Manchaug,Worcester County,Massachusetts,MA,387.0
+1226,Standard,Dalton,Berkshire County,Massachusetts,MA,280.0
+10025,Standard,New York,New York County,New York,NY,
+1245,Standard,Monterey,Berkshire County,Massachusetts,MA,292.0
+66045,Unique,Lawrence,Douglas County,Kansas,KS,
+68069,Standard,Waterloo,Douglas County,Nebraska,NE,
+1505,Standard,Boylston,Worcester County,Massachusetts,MA,370.0
+1436,Standard,Baldwinville,Worcester County,Massachusetts,MA,345.0
+5081,Standard,Wells River,Orange County,Vermont,VT,
+55473,PO Box,Minneapolis,Hennepin County,Minnesota,MN,
+1041,PO Box,Holyoke,Hampden County,Massachusetts,MA,209.0
+67840,PO Box,Englewood,Clark County,Kansas,KS,
+23295,Unique,Richmond,Richmond City,Virginia,VA,
+1653,Unique,Worcester,Worcester County,Massachusetts,MA,436.0
+38184,PO Box,Memphis,Shelby County,Tennessee,TN,
+1138,PO Box,Springfield,Hampden County,Massachusetts,MA,265.0
+1255,Standard,Sandisfield,Berkshire County,Massachusetts,MA,297.0
+1347,PO Box,Lake Pleasant,Franklin County,Massachusetts,MA,322.0
+1086,PO Box,Westfield,Hampden County,Massachusetts,MA,237.0
+1471,Unique,Groton,Middlesex County,Massachusetts,MA,361.0
+1469,Standard,Townsend,Middlesex County,Massachusetts,MA,359.0
+1107,Standard,Springfield,Hampden County,Massachusetts,MA,254.0
+954,PO Box,Toa Alta,Toa Alta,Puerto Rico,PR,149.0
+1129,Standard,Springfield,Hampden County,Massachusetts,MA,263.0
+42040,Standard,Farmington,Graves County,Kentucky,KY,
+1344,Standard,Erving,Franklin County,Massachusetts,MA,320.0
+1339,Standard,Charlemont,Franklin County,Massachusetts,MA,315.0
+1375,Standard,Sunderland,Franklin County,Massachusetts,MA,335.0
+44612,Standard,Bolivar,Tuscarawas County,Ohio,OH,
+26133,Standard,Belleville,Wood County,West Virginia,WV,
+1002,Standard,Amherst,Hampshire County,Massachusetts,MA,179.0
+1531,Standard,New Braintree,Worcester County,Massachusetts,MA,390.0
+1420,Standard,Fitchburg,Worcester County,Massachusetts,MA,340.0
+14784,Standard,Stockton,Chautauqua County,New York,NY,
+1343,Standard,Drury,Berkshire County,Massachusetts,MA,319.0
+1081,Standard,Wales,Hampden County,Massachusetts,MA,232.0
+921,Standard,San Juan,San Juan Municipio,Puerto Rico,PR,126.0
+957,Standard,Bayamon,Bayamon Municipio,Puerto Rico,PR,152.0
+21263,Unique,Baltimore,Baltimore City,Maryland,MD,
+956,Standard,Bayamon,Bayamon Municipio,Puerto Rico,PR,151.0
+1133,Unique,Springfield,Hampden County,Massachusetts,MA,264.0
+12719,Standard,Barryville,Sullivan County,New York,NY,
+34778,PO Box,Winter Garden,Orange County,Florida,FL,
+1095,Standard,Wilbraham,Hampden County,Massachusetts,MA,244.0
+5048,Standard,Hartland,Windsor County,Vermont,VT,
+64761,Standard,Leeton,Johnson County,Missouri,MO,
+77077,Standard,Houston,Harris County,Texas,TX,
+1703,PO Box,Framingham,Middlesex County,Massachusetts,MA,441.0
+17235,PO Box,Marion,Franklin County,Pennsylvania,PA,

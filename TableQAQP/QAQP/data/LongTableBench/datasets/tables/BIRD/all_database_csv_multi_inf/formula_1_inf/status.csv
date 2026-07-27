@@ -1,0 +1,40 @@
+statusId,status
+100,Driver unwell
+86,Halfshaft
+32,Fuel pressure
+46,Wheel rim
+43,Exhaust
+28,Driver Seat
+59,Tyre puncture
+12,+2 Laps
+127,+20 Laps
+13,+3 Laps
+113,+25 Laps
+104,Fatal accident
+48,Fuel pump
+128,+42 Laps
+70,Oil line
+103,Water pump
+5,Engine
+11,+1 Lap
+130,Collision damage
+1,Finished
+63,Pneumatics
+41,Broken wing
+69,Fuel system
+96,Excluded
+27,Tyre
+107,Eye injury
+125,+46 Laps
+25,Overheating
+20,Spun off
+58,+26 Laps
+19,+9 Laps
+37,Throttle
+45,+11 Laps
+17,+7 Laps
+67,Wheel bearing
+87,Crankshaft
+112,+15 Laps
+76,Vibrations
+53,+13 Laps

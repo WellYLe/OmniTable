@@ -1,0 +1,95 @@
+id,brewery_id,abv,ibu,name,style,ounces
+1544,383,0.042,20.0,Starr Pils,German Pilsener,12.0
+1670,346,0.066,44.0,Manzanita Pale Ale,American Pale Ale (APA),12.0
+138,131,0.047,9.0,Point Special Lager,American Adjunct Lager,12.0
+1377,185,0.068,,Blue Gold,Cider,16.0
+2690,0,0.048,19.0,Wall's End,English Brown Ale,16.0
+1038,295,0.047,,Wachusett Summer,American Pale Wheat Ale,12.0
+1096,467,,,Tampa Pale Ale,American Pale Ale (APA),12.0
+1590,369,0.05,,Pumpkin Patch Ale,Pumpkin Ale,16.0
+1483,235,0.06,,Back East Porter,American Porter,12.0
+969,482,0.048,22.0,Capital Gold Golden Lager,German Pilsener,16.0
+813,499,0.05,,Ambitious Lager,Munich Helles Lager,16.0
+1969,257,0.05,22.0,Kol' Beer,Kölsch,16.0
+989,479,0.06,30.0,AARGHtoberfest!,Märzen / Oktoberfest,12.0
+1392,419,0.058,20.0,Sanitas Saison Ale,Saison / Farmhouse Ale,12.0
+2309,160,0.052,17.0,Sunbru Kölsch,Kölsch,12.0
+1034,240,0.05,,Cabrillo Kölsch,Kölsch,16.0
+361,449,0.049,28.0,TailGate Hefeweizen,Hefeweizen,12.0
+1326,171,0.058,15.0,Boont Amber Ale,American Amber / Red Ale,12.0
+2064,230,0.055,30.0,Fisherman's Brew,American Amber / Red Ale,12.0
+856,118,0.05,20.0,Bombshell Blonde,American Blonde Ale,16.0
+611,380,0.046,35.0,834 Happy As Ale,American Pale Ale (APA),12.0
+2057,236,0.07,,Stickin' In My Rye,Rye Beer,24.0
+1444,166,0.065,65.0,Dale's Pale Ale,American Pale Ale (APA),12.0
+1729,322,0.092,25.0,Gran Met,Belgian Strong Pale Ale,12.0
+62,192,0.05,,U.S. Pale Ale,American Pale Ale (APA),12.0
+1167,166,0.053,35.0,Mama's Little Yella Pils,Czech Pilsener,19.2
+74,534,0.042,,Golden Trout Pilsner,German Pilsener,12.0
+2125,214,0.06,40.0,1836,American Blonde Ale,12.0
+603,471,0.06,29.0,Midwest Charm Farmhouse Ale,Saison / Farmhouse Ale,16.0
+66,437,0.052,,Brooklyn Lager (16 oz.),American Amber / Red Lager,16.0
+1121,74,0.051,36.0,Sidekick Extra Pale Ale,American Pale Ale (APA),12.0
+1425,309,0.099,,Barrel Aged Seven Devils Imperial Stout,American Double / Imperial Stout,12.0
+877,338,0.065,,Draught Hard Apple Cider,Cider,16.0
+682,201,0.069,,Mjolnir Imperial IPA,American Double / Imperial IPA,16.0
+1907,276,0.056,28.0,Montauk Summer Ale,American Blonde Ale,12.0
+2097,177,0.069,,Garce Selé,Saison / Farmhouse Ale,12.0
+619,295,0.045,10.0,Wachusett Blueberry Ale,Fruit / Vegetable Beer,12.0
+1075,386,0.064,,Stout Ol' Friend (2012),American Stout,16.0
+468,233,0.093,90.0,Hop Box Imperial IPA,American Double / Imperial IPA,12.0
+103,45,0.044,22.0,Tallgrass Ale,American Brown Ale,16.0
+1540,314,0.07,,Masked Bandit IPA,American Black Ale,16.0
+348,458,0.058,,Skilak Scottish Ale (2011),Scottish Ale,12.0
+2131,177,0.086,,Cone Crusher,American Double / Imperial IPA,12.0
+1411,407,0.054,,Sawtooth Ale,American Blonde Ale,12.0
+704,360,0.092,5.0,Devils Tramping Ground Tripel,Tripel,12.0
+539,365,0.059,25.0,Oktoberfest,Märzen / Oktoberfest,16.0
+1260,433,0.07,24.0,Wee-Heavy-Er Scotch Ale,Scotch Ale / Wee Heavy,12.0
+1885,283,0.05,16.0,Gutch English Style Mild Ale,English Pale Mild Ale,12.0
+1874,287,0.076,73.0,El Chingon IPA,American IPA,12.0
+1928,267,0.055,35.0,Cape Cod Red,American Amber / Red Ale,16.0
+1346,423,0.08,86.0,Habitus IPA,American IPA,16.0
+463,125,0.066,70.0,Hopadillo India Pale Ale,American IPA,12.0
+1001,477,0.06,,413 Farmhouse Ale,Saison / Farmhouse Ale,12.0
+2146,211,0.048,38.0,#004 Session I.P.A.,American IPA,12.0
+1990,165,0.057,18.0,Cherry Ale,Fruit / Vegetable Beer,16.0
+1791,314,0.06,20.0,Hot Date Ale,Chile Beer,16.0
+87,510,0.055,50.0,Eddy Out Pale Ale,American Pale Ale (APA),16.0
+1576,376,0.07,80.0,RoughTail IPA,American IPA,16.0
+751,101,0.052,24.0,Hurricane Amber Ale (2004),American Amber / Red Ale,12.0
+2049,43,0.08,,Headless Wylie,Pumpkin Ale,12.0
+2377,122,0.05,40.0,Main St. Virginia Ale,Altbier,12.0
+478,165,0.051,13.0,Great Crescent Belgian Style Wit,Witbier,16.0
+530,179,0.057,,Flagship IPA,English India Pale Ale (IPA),12.0
+2009,141,0.045,,Happening Now,American IPA,12.0
+874,25,0.055,23.0,Sun King Oktoberfest,Märzen / Oktoberfest,16.0
+933,166,0.07,,The Deuce,American Brown Ale,16.0
+927,341,0.053,,Dirty Hippie Dark Wheat,American Dark Wheat Ale,12.0
+1021,475,0.072,55.0,Watership Brown Ale,American Brown Ale,12.0
+1277,438,0.059,,CEO Stout,American Stout,16.0
+1852,93,0.072,75.0,Truth,American IPA,12.0
+59,84,,,Lift Bridge Brown Ale,American Brown Ale,12.0
+2401,117,0.082,103.0,Yellow Wolf Imperial IPA,American Double / Imperial IPA,12.0
+1337,139,0.057,,Core Oatmeal Stout,Oatmeal Stout,12.0
+1142,141,0.075,70.0,Humidor Series India Pale Ale,American IPA,12.0
+528,72,0.05,62.0,Grand Circus IPA,American IPA,12.0
+1257,444,0.053,43.0,Jack Pine Savage,American Pale Ale (APA),16.0
+1017,45,0.068,110.0,Ethos IPA,American IPA,16.0
+1535,388,0.043,,Kentucky Kölsch,Kölsch,16.0
+1307,431,0.06,,Paleo IPA,English India Pale Ale (IPA),12.0
+1918,83,0.06,,CANfusion Rye Bock,Rye Beer,12.0
+1705,337,0.061,11.0,Wick For Brains,Pumpkin Ale,12.0
+1532,389,0.099,98.0,Ten Fidy,Russian Imperial Stout,12.0
+212,551,0.042,,Bear Ass Brown,American Brown Ale,12.0
+1654,321,0.055,60.0,Hop Bomber Rye Pale Ale,American Pale Ale (APA),16.0
+1108,464,0.06,18.0,Sweet As Pacific Ale,American Pale Wheat Ale,12.0
+796,368,0.07,70.0,Brew Free! or Die IPA (2009),American IPA,12.0
+1318,181,0.057,20.0,Wild Wolf Wee Heavy Scottish Style Ale,Scotch Ale / Wee Heavy,12.0
+1567,379,0.058,,Autumn Winds,Märzen / Oktoberfest,16.0
+445,498,0.05,22.0,Special Amber,Vienna Lager,12.0
+1057,472,0.06,31.0,South Ridge Amber Ale,American Amber / Red Ale,16.0
+1524,32,0.055,,A Capella Gluten Free Pale Ale,American Pale Ale (APA),12.0
+1180,459,0.05,,River North White Ale,Witbier,16.0
+2037,243,0.045,,The Gilded Age,Munich Helles Lager,12.0
+2308,161,0.05,20.0,River House,Saison / Farmhouse Ale,16.0

@@ -1,0 +1,465 @@
+business_id,active,city,state,stars,review_count,index
+374,True,Chandler,AZ,3.50×10^+00,Low,three hundred and seventy-three point zero
+443,True,Chandler,AZ,4.00×10^+00,Low,four hundred and forty-two point zero
+15372,True,Scottsdale,AZ,4.00×10^+00,Low,zero
+346,True,Mesa,AZ,4.50×10^+00,Low,three hundred and forty-five point zero
+429,True,Phoenix,AZ,3.50×10^+00,Medium,four hundred and twenty-eight point zero
+474,True,Phoenix,AZ,3.00×10^+00,Low,zero
+212,False,Scottsdale,AZ,4.00×10^+00,Low,two hundred and eleven point zero
+306,False,Phoenix,AZ,3.50×10^+00,Low,three hundred and five point zero
+579,True,Mesa,AZ,2.50×10^+00,Low,zero
+209,True,Phoenix,AZ,4.00×10^+00,Medium,two hundred and eight point zero
+251,False,Glendale,AZ,4.50×10^+00,Low,two hundred and fifty point zero
+326,True,Chandler,AZ,3.00×10^+00,Low,three hundred and twenty-five point zero
+459,True,Chandler,AZ,3.00×10^+00,Low,four hundred and fifty-eight point zero
+211,True,Chandler,AZ,3.50×10^+00,High,two hundred and ten point zero
+402,False,Phoenix,AZ,4.50×10^+00,Low,four hundred and one point zero
+9510,True,Phoenix,AZ,5.00×10^+00,Low,zero
+373,True,Mesa,AZ,3.50×10^+00,Low,three hundred and seventy-two point zero
+329,True,Phoenix,AZ,3.00×10^+00,Low,three hundred and twenty-eight point zero
+221,True,Phoenix,AZ,3.50×10^+00,Low,two hundred and twenty point zero
+140,True,Phoenix,AZ,3.00×10^+00,Medium,one hundred and thirty-nine point zero
+6089,True,Sun City West,AZ,2.50×10^+00,Low,zero
+224,True,Phoenix,AZ,4.00×10^+00,Medium,two hundred and twenty-three point zero
+216,True,Tempe,AZ,3.50×10^+00,Low,two hundred and fifteen point zero
+146,True,Phoenix,AZ,3.50×10^+00,Low,one hundred and forty-five point zero
+161,True,Phoenix,AZ,4.00×10^+00,Medium,one hundred and sixty point zero
+254,True,Tempe,AZ,4.00×10^+00,Low,two hundred and fifty-three point zero
+387,True,Phoenix,AZ,3.50×10^+00,Medium,three hundred and eighty-six point zero
+400,True,Scottsdale,AZ,4.00×10^+00,Low,three hundred and ninety-nine point zero
+7918,True,Chandler,AZ,4.00×10^+00,Low,zero
+436,True,Chandler,AZ,4.50×10^+00,Low,four hundred and thirty-five point zero
+151,True,Phoenix,AZ,4.50×10^+00,Low,one hundred and fifty point zero
+405,True,Glendale,AZ,4.00×10^+00,Medium,four hundred and four point zero
+13316,True,Scottsdale,AZ,3.50×10^+00,High,zero
+332,False,Phoenix,AZ,4.50×10^+00,Low,three hundred and thirty-one point zero
+1237,True,Mesa,AZ,1.00×10^+00,Low,zero
+276,False,Phoenix,AZ,2.00×10^+00,Low,two hundred and seventy-five point zero
+7972,True,Scottsdale,AZ,3.00×10^+00,Low,zero
+762,True,Phoenix,AZ,3.50×10^+00,Low,zero
+247,True,Phoenix,AZ,4.50×10^+00,Medium,two hundred and forty-six point zero
+193,True,Phoenix,AZ,1.50×10^+00,Low,one hundred and ninety-two point zero
+183,True,Scottsdale,AZ,3.50×10^+00,High,one hundred and eighty-two point zero
+413,False,Glendale,AZ,3.00×10^+00,Low,four hundred and twelve point zero
+460,True,Scottsdale,AZ,5.00×10^+00,Low,four hundred and fifty-nine point zero
+282,True,Glendale,AZ,1.50×10^+00,Low,two hundred and eighty-one point zero
+4188,True,Scottsdale,AZ,5.00×10^+00,Low,zero
+6271,True,Phoenix,AZ,4.00×10^+00,High,zero
+152,True,Phoenix,AZ,2.50×10^+00,Medium,one hundred and fifty-one point zero
+6563,True,Paradise Valley,AZ,5.00×10^+00,Low,zero
+134,False,Scottsdale,AZ,4.00×10^+00,Low,one hundred and thirty-three point zero
+5387,True,Tempe,AZ,2.50×10^+00,High,zero
+302,True,Phoenix,AZ,4.00×10^+00,Low,three hundred and one point zero
+453,True,Phoenix,AZ,5.00×10^+00,Low,four hundred and fifty-two point zero
+419,True,Scottsdale,AZ,5.00×10^+00,Low,four hundred and eighteen point zero
+416,True,Phoenix,AZ,4.50×10^+00,Low,four hundred and fifteen point zero
+244,True,Phoenix,AZ,3.50×10^+00,Low,two hundred and forty-three point zero
+9354,True,Scottsdale,AZ,3.50×10^+00,Low,zero
+13803,True,Gilbert,AZ,5.00×10^+00,Low,zero
+378,True,Phoenix,AZ,3.00×10^+00,Low,three hundred and seventy-seven point zero
+205,True,Tempe,AZ,4.00×10^+00,Low,two hundred and four point zero
+312,True,Mesa,AZ,3.50×10^+00,Low,three hundred and eleven point zero
+14376,True,Phoenix,AZ,3.50×10^+00,Uber,zero
+435,True,Mesa,AZ,4.00×10^+00,Medium,four hundred and thirty-four point zero
+14035,True,Phoenix,AZ,3.50×10^+00,Low,zero
+289,False,Phoenix,AZ,4.00×10^+00,Low,two hundred and eighty-eight point zero
+430,False,Phoenix,AZ,2.00×10^+00,Low,four hundred and twenty-nine point zero
+206,False,Phoenix,AZ,4.00×10^+00,Medium,two hundred and five point zero
+8337,True,Tempe,AZ,5.00×10^+00,Low,zero
+9051,True,Phoenix,AZ,4.50×10^+00,Low,zero
+469,True,Phoenix,AZ,2.50×10^+00,Medium,four hundred and sixty-eight point zero
+452,True,Tempe,AZ,4.50×10^+00,Low,four hundred and fifty-one point zero
+155,True,Phoenix,AZ,4.50×10^+00,Low,one hundred and fifty-four point zero
+309,True,Tempe,AZ,4.00×10^+00,Low,three hundred and eight point zero
+237,True,Phoenix,AZ,2.50×10^+00,Medium,two hundred and thirty-six point zero
+380,True,Phoenix,AZ,3.00×10^+00,Medium,three hundred and seventy-nine point zero
+3214,True,Phoenix,AZ,5.00×10^+00,Low,zero
+295,False,Mesa,AZ,3.50×10^+00,Low,two hundred and ninety-four point zero
+426,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and twenty-five point zero
+103,True,Phoenix,AZ,4.00×10^+00,High,zero
+439,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and thirty-eight point zero
+5435,True,Phoenix,AZ,4.00×10^+00,Medium,zero
+133,True,Tempe,AZ,4.00×10^+00,Medium,one hundred and thirty-two point zero
+7761,True,Phoenix,AZ,3.00×10^+00,Medium,zero
+317,True,Phoenix,AZ,4.50×10^+00,Low,three hundred and sixteen point zero
+1122,True,Phoenix,AZ,3.50×10^+00,High,zero
+407,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and six point zero
+208,True,Chandler,AZ,2.00×10^+00,Low,two hundred and seven point zero
+14870,True,Tolleson,AZ,2.50×10^+00,Low,zero
+204,True,Scottsdale,AZ,4.00×10^+00,High,two hundred and three point zero
+376,True,Phoenix,AZ,4.50×10^+00,Medium,three hundred and seventy-five point zero
+214,True,Phoenix,AZ,5.00×10^+00,Medium,two hundred and thirteen point zero
+11132,True,Queen Creek,AZ,5.00×10^+00,Low,zero
+389,True,Chandler,AZ,3.50×10^+00,Low,three hundred and eighty-eight point zero
+11478,True,Chandler,AZ,4.00×10^+00,Low,zero
+175,True,Phoenix,AZ,5.00×10^+00,Low,one hundred and seventy-four point zero
+291,True,Chandler,AZ,4.50×10^+00,Low,two hundred and ninety point zero
+444,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and forty-three point zero
+15305,True,Scottsdale,AZ,2.00×10^+00,Low,zero
+184,True,Phoenix,AZ,4.00×10^+00,Uber,one hundred and eighty-three point zero
+438,True,Phoenix,AZ,3.50×10^+00,Medium,four hundred and thirty-seven point zero
+9566,True,Scottsdale,AZ,3.00×10^+00,Low,zero
+9397,False,Surprise,AZ,5.00×10^+00,Low,zero
+280,True,Phoenix,AZ,4.50×10^+00,Low,two hundred and seventy-nine point zero
+269,True,Gilbert,AZ,4.50×10^+00,Low,two hundred and sixty-eight point zero
+279,True,Surprise,AZ,3.50×10^+00,Low,two hundred and seventy-eight point zero
+395,True,Queen Creek,AZ,5.00×10^+00,Low,three hundred and ninety-four point zero
+145,True,Scottsdale,AZ,2.50×10^+00,Low,one hundred and forty-four point zero
+12138,True,Gilbert,AZ,4.00×10^+00,Low,zero
+5181,True,Scottsdale,AZ,4.00×10^+00,High,zero
+217,True,Mesa,AZ,2.50×10^+00,Low,two hundred and sixteen point zero
+456,True,Chandler,AZ,5.00×10^+00,Low,four hundred and fifty-five point zero
+5423,True,Tempe,AZ,4.50×10^+00,Low,zero
+13740,False,Chandler,AZ,3.50×10^+00,Low,zero
+377,True,Phoenix,AZ,3.00×10^+00,Low,three hundred and seventy-six point zero
+196,True,Ahwatukee,AZ,4.50×10^+00,Low,one hundred and ninety-five point zero
+278,True,Gilbert,AZ,4.50×10^+00,Medium,two hundred and seventy-seven point zero
+154,True,Chandler,AZ,4.00×10^+00,Low,one hundred and fifty-three point zero
+364,True,Mesa,AZ,4.00×10^+00,Medium,three hundred and sixty-three point zero
+257,True,Mesa,AZ,4.00×10^+00,Medium,two hundred and fifty-six point zero
+3822,True,Phoenix,AZ,2.00×10^+00,Low,zero
+1871,True,Phoenix,AZ,2.50×10^+00,Low,zero
+314,True,Phoenix,AZ,3.50×10^+00,Low,three hundred and thirteen point zero
+11742,True,Glendale,AZ,3.00×10^+00,Low,zero
+446,True,Mesa,AZ,3.00×10^+00,Low,four hundred and forty-five point zero
+3342,True,Gilbert,AZ,3.00×10^+00,Low,zero
+358,False,Peoria,AZ,3.00×10^+00,Low,three hundred and fifty-seven point zero
+275,True,Phoenix,AZ,4.50×10^+00,Low,two hundred and seventy-four point zero
+414,True,Phoenix,AZ,3.00×10^+00,Medium,four hundred and thirteen point zero
+363,True,Tempe,AZ,4.00×10^+00,Medium,three hundred and sixty-two point zero
+1348,True,Phoenix,AZ,4.00×10^+00,Low,zero
+4504,True,Phoenix,AZ,2.50×10^+00,Medium,zero
+304,False,Phoenix,AZ,2.00×10^+00,Low,three hundred and three point zero
+399,True,Tempe,AZ,3.50×10^+00,Medium,three hundred and ninety-eight point zero
+13172,True,Scottsdale,AZ,3.00×10^+00,Low,zero
+348,True,Phoenix,AZ,4.00×10^+00,Medium,three hundred and forty-seven point zero
+6181,True,Phoenix,AZ,4.50×10^+00,Low,zero
+355,True,Tempe,AZ,4.00×10^+00,Medium,three hundred and fifty-four point zero
+143,True,Phoenix,AZ,4.00×10^+00,Low,one hundred and forty-two point zero
+249,True,Goodyear,AZ,3.00×10^+00,Low,two hundred and forty-eight point zero
+191,True,Phoenix,AZ,5.00×10^+00,Low,one hundred and ninety point zero
+150,True,Maricopa,AZ,2.50×10^+00,Medium,one hundred and forty-nine point zero
+448,True,Phoenix,AZ,3.50×10^+00,Low,four hundred and forty-seven point zero
+5904,True,Chandler,AZ,3.50×10^+00,Low,zero
+10385,False,Phoenix,AZ,2.50×10^+00,Low,zero
+162,True,Gilbert,AZ,2.00×10^+00,Low,one hundred and sixty-one point zero
+195,True,Cave Creek,AZ,2.00×10^+00,Low,one hundred and ninety-four point zero
+305,True,Phoenix,AZ,4.00×10^+00,Medium,three hundred and four point zero
+287,True,Tempe,AZ,2.50×10^+00,Low,two hundred and eighty-six point zero
+186,False,Phoenix,AZ,3.00×10^+00,Medium,zero
+284,True,Fountain Hills,AZ,3.50×10^+00,Low,two hundred and eighty-three point zero
+7946,True,Phoenix,AZ,1.50×10^+00,Low,zero
+449,False,Tempe,AZ,1.50×10^+00,Low,four hundred and forty-eight point zero
+331,True,Gilbert,AZ,3.50×10^+00,Low,three hundred and thirty point zero
+231,True,Scottsdale,AZ,3.50×10^+00,Low,two hundred and thirty point zero
+360,True,Scottsdale,AZ,2.50×10^+00,Low,three hundred and fifty-nine point zero
+308,False,Surprise,AZ,3.00×10^+00,Low,three hundred and seven point zero
+218,True,Phoenix,AZ,4.00×10^+00,Medium,two hundred and seventeen point zero
+334,True,Scottsdale,AZ,3.50×10^+00,Low,three hundred and thirty-three point zero
+365,True,Scottsdale,AZ,4.50×10^+00,Low,three hundred and sixty-four point zero
+226,True,Gilbert,AZ,4.00×10^+00,Medium,two hundred and twenty-five point zero
+271,True,Phoenix,AZ,3.00×10^+00,Low,two hundred and seventy point zero
+451,True,Tempe,AZ,2.50×10^+00,Medium,four hundred and fifty point zero
+4581,True,Wickenburg,AZ,4.00×10^+00,Low,zero
+12643,True,Peoria,AZ,3.50×10^+00,Low,zero
+6803,True,Mesa,AZ,3.00×10^+00,Low,zero
+340,True,Phoenix,AZ,3.50×10^+00,Low,three hundred and thirty-nine point zero
+6581,True,Tempe,AZ,3.50×10^+00,Low,zero
+1531,True,Phoenix,AZ,3.00×10^+00,Medium,zero
+5779,True,El Mirage,AZ,5.00×10^+00,Low,zero
+418,False,Chandler,AZ,4.00×10^+00,Low,four hundred and seventeen point zero
+281,True,Tempe,AZ,5.00×10^+00,Low,two hundred and eighty point zero
+137,True,Phoenix,AZ,4.00×10^+00,Low,one hundred and thirty-six point zero
+12559,True,Gilbert,AZ,5.00×10^+00,Low,zero
+277,False,Glendale,AZ,4.00×10^+00,Low,two hundred and seventy-six point zero
+323,True,Phoenix,AZ,3.50×10^+00,High,three hundred and twenty-two point zero
+464,True,Phoenix,AZ,3.50×10^+00,Low,four hundred and sixty-three point zero
+229,True,Casa Grande,AZ,4.00×10^+00,Low,two hundred and twenty-eight point zero
+316,True,Scottsdale,AZ,4.50×10^+00,Low,three hundred and fifteen point zero
+404,True,Scottsdale,AZ,4.50×10^+00,Low,four hundred and three point zero
+353,True,Glendale,AZ,2.00×10^+00,Low,three hundred and fifty-two point zero
+177,False,Phoenix,AZ,3.50×10^+00,Low,one hundred and seventy-six point zero
+11514,True,Gilbert,AZ,4.00×10^+00,Low,zero
+8046,False,Glendale,AZ,4.00×10^+00,Medium,zero
+410,True,Tempe,AZ,3.00×10^+00,Medium,four hundred and nine point zero
+160,True,Scottsdale,AZ,3.00×10^+00,Low,one hundred and fifty-nine point zero
+148,True,Chandler,AZ,2.50×10^+00,Low,one hundred and forty-seven point zero
+361,True,Gold Canyon,AZ,4.00×10^+00,Low,three hundred and sixty point zero
+144,True,Scottsdale,AZ,4.00×10^+00,Low,one hundred and forty-three point zero
+10296,True,Phoenix,AZ,3.50×10^+00,Low,zero
+342,True,Mesa,AZ,3.50×10^+00,Low,three hundred and forty-one point zero
+13707,False,Phoenix,AZ,3.00×10^+00,Medium,zero
+240,True,Chandler,AZ,2.50×10^+00,Low,two hundred and thirty-nine point zero
+179,True,Scottsdale,AZ,3.50×10^+00,Low,one hundred and seventy-eight point zero
+246,True,Phoenix,AZ,3.00×10^+00,Medium,two hundred and forty-five point zero
+12291,True,Chandler,AZ,4.50×10^+00,Low,zero
+14361,True,Mesa,AZ,4.50×10^+00,Low,zero
+433,True,Scottsdale,AZ,4.00×10^+00,Low,four hundred and thirty-two point zero
+168,True,Phoenix,AZ,4.00×10^+00,Low,one hundred and sixty-seven point zero
+299,True,Mesa,AZ,3.50×10^+00,Medium,two hundred and ninety-eight point zero
+14489,False,Scottsdale,AZ,4.00×10^+00,High,zero
+397,True,Phoenix,AZ,3.50×10^+00,Low,zero
+15008,True,Tempe,AZ,3.00×10^+00,Medium,zero
+219,True,Phoenix,AZ,3.00×10^+00,Medium,two hundred and eighteen point zero
+171,True,Chandler,AZ,4.00×10^+00,Medium,one hundred and seventy point zero
+357,True,Mesa,AZ,4.50×10^+00,Low,three hundred and fifty-six point zero
+300,True,Paradise Valley,AZ,1.00×10^+00,Low,two hundred and ninety-nine point zero
+392,True,Fountain Hills,AZ,4.50×10^+00,Low,three hundred and ninety-one point zero
+228,True,Gilbert,AZ,4.00×10^+00,Medium,two hundred and twenty-seven point zero
+367,True,Mesa,AZ,4.00×10^+00,Low,three hundred and sixty-six point zero
+190,True,Peoria,AZ,3.00×10^+00,Low,one hundred and eighty-nine point zero
+185,True,Surprise,AZ,4.50×10^+00,Low,one hundred and eighty-four point zero
+315,True,Tempe,AZ,5.00×10^+00,Low,three hundred and fourteen point zero
+472,True,Phoenix,AZ,3.00×10^+00,Low,four hundred and seventy-one point zero
+203,True,Scottsdale,AZ,3.00×10^+00,Low,two hundred and two point zero
+336,True,Chandler,AZ,2.50×10^+00,Low,three hundred and thirty-five point zero
+398,True,Peoria,AZ,4.00×10^+00,Low,three hundred and ninety-seven point zero
+199,True,Goodyear,AZ,4.00×10^+00,Low,one hundred and ninety-eight point zero
+425,True,Phoenix,AZ,2.50×10^+00,Low,four hundred and twenty-four point zero
+227,True,Chandler,AZ,4.50×10^+00,Low,two hundred and twenty-six point zero
+427,True,Phoenix,AZ,5.00×10^+00,Low,four hundred and twenty-six point zero
+200,True,Phoenix,AZ,4.00×10^+00,Low,one hundred and ninety-nine point zero
+13866,False,Chandler,AZ,4.00×10^+00,Low,zero
+263,True,Glendale,AZ,3.50×10^+00,Low,two hundred and sixty-two point zero
+5509,True,Tempe,AZ,3.00×10^+00,Low,zero
+335,True,Phoenix,AZ,5.00×10^+00,Low,three hundred and thirty-four point zero
+7794,True,Phoenix,AZ,2.50×10^+00,Medium,zero
+341,True,Phoenix,AZ,3.50×10^+00,Low,three hundred and forty point zero
+415,True,Phoenix,AZ,2.50×10^+00,Low,four hundred and fourteen point zero
+1942,True,Casa Grande,AZ,3.50×10^+00,Low,zero
+9569,True,Phoenix,AZ,4.00×10^+00,Medium,zero
+173,True,Fountain Hills,AZ,2.50×10^+00,Low,one hundred and seventy-two point zero
+13090,True,Tempe,AZ,3.50×10^+00,Low,zero
+15428,True,Phoenix,AZ,4.00×10^+00,Low,zero
+273,False,Tempe,AZ,3.00×10^+00,Low,two hundred and seventy-two point zero
+238,True,Phoenix,AZ,5.00×10^+00,Low,two hundred and thirty-seven point zero
+324,True,Phoenix,AZ,3.50×10^+00,Low,three hundred and twenty-three point zero
+294,True,Scottsdale,AZ,3.50×10^+00,Low,two hundred and ninety-three point zero
+2373,True,Glendale,AZ,2.50×10^+00,Low,zero
+11299,True,Desert Ridge,AZ,3.50×10^+00,Low,zero
+7504,True,Scottsdale,AZ,4.00×10^+00,Low,zero
+210,True,Phoenix,AZ,5.00×10^+00,Low,two hundred and nine point zero
+286,True,Phoenix,AZ,3.00×10^+00,Low,two hundred and eighty-five point zero
+379,True,Glendale,AZ,4.00×10^+00,Low,three hundred and seventy-eight point zero
+258,True,Chandler,AZ,4.50×10^+00,Low,two hundred and fifty-seven point zero
+166,True,Glendale,AZ,3.50×10^+00,Medium,one hundred and sixty-five point zero
+9691,True,Phoenix,AZ,3.00×10^+00,Low,zero
+14994,True,Mesa,AZ,1.00×10^+00,Low,zero
+411,False,Phoenix,AZ,3.00×10^+00,Low,four hundred and ten point zero
+441,False,Peoria,AZ,4.50×10^+00,Low,four hundred and forty point zero
+4979,True,Phoenix,AZ,5.00×10^+00,Low,zero
+270,True,Tempe,AZ,3.00×10^+00,Low,two hundred and sixty-nine point zero
+157,True,Gilbert,AZ,4.50×10^+00,Low,one hundred and fifty-six point zero
+255,True,Mesa,AZ,5.00×10^+00,Low,two hundred and fifty-four point zero
+325,True,Tempe,AZ,4.00×10^+00,Low,three hundred and twenty-four point zero
+164,True,Phoenix,AZ,4.50×10^+00,Low,one hundred and sixty-three point zero
+3222,False,Scottsdale,AZ,3.50×10^+00,Low,zero
+8266,True,Phoenix,AZ,3.50×10^+00,Low,zero
+466,True,Mesa,AZ,3.00×10^+00,Low,four hundred and sixty-five point zero
+354,True,Mesa,AZ,5.00×10^+00,Low,three hundred and fifty-three point zero
+450,True,Mesa,AZ,4.50×10^+00,Low,four hundred and forty-nine point zero
+167,True,Phoenix,AZ,3.50×10^+00,Medium,one hundred and sixty-six point zero
+296,True,Litchfield Park,AZ,2.00×10^+00,Low,two hundred and ninety-five point zero
+318,True,Goodyear,AZ,4.00×10^+00,Medium,three hundred and seventeen point zero
+350,True,Mesa,AZ,4.00×10^+00,Medium,three hundred and forty-nine point zero
+197,True,Fountain Hills,AZ,2.50×10^+00,Low,one hundred and ninety-six point zero
+141,True,Phoenix,AZ,4.00×10^+00,Low,one hundred and forty point zero
+356,True,Scottsdale,AZ,2.50×10^+00,Low,three hundred and fifty-five point zero
+313,True,Scottsdale,AZ,4.50×10^+00,Low,three hundred and twelve point zero
+394,True,Phoenix,AZ,4.00×10^+00,High,three hundred and ninety-three point zero
+223,False,Phoenix,AZ,3.50×10^+00,Low,two hundred and twenty-two point zero
+445,True,Tempe,AZ,4.50×10^+00,Low,four hundred and forty-four point zero
+142,True,Glendale,AZ,4.00×10^+00,Low,one hundred and forty-one point zero
+339,True,Scottsdale,AZ,3.00×10^+00,Low,three hundred and thirty-eight point zero
+182,True,Phoenix,AZ,3.50×10^+00,Low,one hundred and eighty-one point zero
+272,True,Mesa,AZ,3.50×10^+00,Low,two hundred and seventy-one point zero
+6511,True,Chandler,AZ,4.00×10^+00,Medium,zero
+10187,True,Phoenix,AZ,3.00×10^+00,Low,zero
+235,True,Phoenix,AZ,1.00×10^+00,Low,two hundred and thirty-four point zero
+409,True,Phoenix,AZ,3.50×10^+00,High,four hundred and eight point zero
+4246,True,San Tan Valley,AZ,4.00×10^+00,Low,zero
+383,True,Phoenix,AZ,2.00×10^+00,Low,three hundred and eighty-two point zero
+375,True,Mesa,AZ,4.50×10^+00,Low,three hundred and seventy-four point zero
+297,True,Mesa,AZ,3.00×10^+00,Low,two hundred and ninety-six point zero
+8853,True,Phoenix,AZ,1.50×10^+00,Low,zero
+457,True,Sun Lakes,AZ,2.50×10^+00,Low,four hundred and fifty-six point zero
+6052,True,Gilbert,AZ,5.00×10^+00,Low,zero
+420,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and nineteen point zero
+393,True,Mesa,AZ,2.00×10^+00,Low,three hundred and ninety-two point zero
+159,True,Phoenix,AZ,2.50×10^+00,Low,one hundred and fifty-eight point zero
+11417,True,Chandler,AZ,5.00×10^+00,Low,zero
+359,True,Scottsdale,AZ,5.00×10^+00,Low,three hundred and fifty-eight point zero
+417,False,Phoenix,AZ,3.00×10^+00,Low,four hundred and sixteen point zero
+3598,True,Peoria,AZ,5.00×10^+00,Low,zero
+2207,True,Queen Creek,AZ,3.00×10^+00,Low,zero
+351,True,Scottsdale,AZ,4.00×10^+00,Low,three hundred and fifty point zero
+242,True,Phoenix,AZ,4.50×10^+00,Low,two hundred and forty-one point zero
+268,True,Goodyear,AZ,5.00×10^+00,Low,two hundred and sixty-seven point zero
+3823,True,Tempe,AZ,3.50×10^+00,Low,zero
+3895,True,Phoenix,AZ,4.50×10^+00,Low,zero
+274,True,Phoenix,AZ,2.50×10^+00,Low,two hundred and seventy-three point zero
+293,True,Chandler,AZ,3.50×10^+00,Low,two hundred and ninety-two point zero
+9189,True,Chandler,AZ,5.00×10^+00,Low,zero
+403,True,Tempe,AZ,4.00×10^+00,Low,four hundred and two point zero
+476,True,Phoenix,AZ,4.50×10^+00,Low,four hundred and seventy-five point zero
+253,True,Phoenix,AZ,3.00×10^+00,Low,two hundred and fifty-two point zero
+265,True,Surprise,AZ,3.50×10^+00,Low,two hundred and sixty-four point zero
+321,True,Scottsdale,AZ,4.00×10^+00,Low,three hundred and twenty point zero
+13537,True,Scottsdale,AZ,4.00×10^+00,Low,zero
+149,True,Phoenix,AZ,2.50×10^+00,Low,one hundred and forty-eight point zero
+8599,True,Glendale,AZ,3.00×10^+00,Low,zero
+447,True,Tempe,AZ,5.00×10^+00,Low,four hundred and forty-six point zero
+288,True,Glendale,AZ,2.50×10^+00,Low,two hundred and eighty-seven point zero
+9206,True,Peoria,AZ,3.50×10^+00,Medium,zero
+248,True,Scottsdale,AZ,3.00×10^+00,Low,two hundred and forty-seven point zero
+431,False,Cave Creek,AZ,4.50×10^+00,Low,four hundred and thirty point zero
+4221,True,Chandler,AZ,4.00×10^+00,Medium,zero
+147,False,Scottsdale,AZ,3.50×10^+00,Low,one hundred and forty-six point zero
+225,True,Scottsdale,AZ,3.50×10^+00,Low,two hundred and twenty-four point zero
+320,True,Phoenix,AZ,2.00×10^+00,Low,three hundred and nineteen point zero
+440,True,Scottsdale,AZ,4.50×10^+00,Low,four hundred and thirty-nine point zero
+8521,True,Gilbert,AZ,3.00×10^+00,Low,zero
+366,True,Phoenix,AZ,3.50×10^+00,Medium,three hundred and sixty-five point zero
+362,True,Phoenix,AZ,4.50×10^+00,Low,three hundred and sixty-one point zero
+172,True,Mesa,AZ,4.00×10^+00,Medium,one hundred and seventy-one point zero
+455,True,Tempe,AZ,4.00×10^+00,High,four hundred and fifty-four point zero
+261,True,Phoenix,AZ,4.50×10^+00,Low,two hundred and sixty point zero
+290,True,Carefree,AZ,5.00×10^+00,Low,two hundred and eighty-nine point zero
+239,True,Gilbert,AZ,5.00×10^+00,Low,two hundred and thirty-eight point zero
+163,True,Phoenix,AZ,3.00×10^+00,Medium,one hundred and sixty-two point zero
+484,True,Phoenix,AZ,2.00×10^+00,Low,zero
+15220,True,Mesa,AZ,5.00×10^+00,Low,zero
+14341,True,Goodyear,AZ,2.50×10^+00,Low,zero
+158,True,Phoenix,AZ,4.00×10^+00,Medium,one hundred and fifty-seven point zero
+303,True,Peoria,AZ,3.50×10^+00,Low,three hundred and two point zero
+12542,True,Tempe,AZ,3.00×10^+00,Medium,zero
+252,True,Tempe,AZ,4.50×10^+00,Low,two hundred and fifty-one point zero
+461,True,Phoenix,AZ,2.00×10^+00,Low,four hundred and sixty point zero
+10540,True,Avondale,AZ,4.50×10^+00,Low,zero
+178,True,Goodyear,AZ,3.00×10^+00,Low,one hundred and seventy-seven point zero
+396,True,Phoenix,AZ,4.00×10^+00,Low,three hundred and ninety-five point zero
+391,True,Phoenix,AZ,4.50×10^+00,Low,three hundred and ninety point zero
+169,False,Scottsdale,AZ,5.00×10^+00,Low,one hundred and sixty-eight point zero
+2728,True,Scottsdale,AZ,5.00×10^+00,Low,zero
+181,True,Chandler,AZ,3.50×10^+00,Medium,one hundred and eighty point zero
+11958,True,Mesa,AZ,3.50×10^+00,Low,zero
+344,True,Phoenix,AZ,5.00×10^+00,Low,three hundred and forty-three point zero
+424,True,Phoenix,AZ,2.50×10^+00,Low,four hundred and twenty-three point zero
+327,True,Glendale,AZ,4.50×10^+00,Low,three hundred and twenty-six point zero
+213,True,Chandler,AZ,3.50×10^+00,Low,two hundred and twelve point zero
+401,False,Queen Creek,AZ,4.00×10^+00,Low,four hundred point zero
+298,True,Tempe,AZ,4.00×10^+00,Low,two hundred and ninety-seven point zero
+338,False,Queen Creek,AZ,4.00×10^+00,Low,three hundred and thirty-seven point zero
+5529,True,Phoenix,AZ,2.50×10^+00,Low,zero
+89,True,Phoenix,AZ,4.00×10^+00,Low,zero
+381,True,Tempe,AZ,3.50×10^+00,High,three hundred and eighty point zero
+423,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and twenty-two point zero
+215,True,Avondale,AZ,3.50×10^+00,Low,two hundred and fourteen point zero
+180,True,Gilbert,AZ,3.00×10^+00,Low,one hundred and seventy-nine point zero
+2679,True,Chandler,AZ,4.00×10^+00,Low,zero
+201,True,Scottsdale,AZ,1.00×10^+00,Low,two hundred point zero
+9976,True,Peoria,AZ,3.50×10^+00,Low,zero
+14579,False,Tempe,AZ,3.00×10^+00,Medium,zero
+10722,True,Phoenix,AZ,3.50×10^+00,Medium,zero
+369,True,Chandler,AZ,2.50×10^+00,Low,three hundred and sixty-eight point zero
+475,False,Phoenix,AZ,3.50×10^+00,Low,four hundred and seventy-four point zero
+3112,True,Phoenix,AZ,5.00×10^+00,Low,zero
+285,True,Scottsdale,AZ,4.00×10^+00,Low,two hundred and eighty-four point zero
+437,True,Mesa,AZ,5.00×10^+00,Low,four hundred and thirty-six point zero
+220,True,Phoenix,AZ,3.00×10^+00,Low,two hundred and nineteen point zero
+5827,True,Glendale,AZ,4.00×10^+00,Low,zero
+230,False,Phoenix,AZ,4.00×10^+00,Low,two hundred and twenty-nine point zero
+14195,True,Chandler,AZ,5.00×10^+00,Low,zero
+422,True,Phoenix,AZ,1.00×10^+00,Low,four hundred and twenty-one point zero
+307,True,Scottsdale,AZ,3.00×10^+00,Low,three hundred and six point zero
+322,True,Chandler,AZ,1.00×10^+00,Low,three hundred and twenty-one point zero
+170,True,Phoenix,AZ,3.00×10^+00,Low,one hundred and sixty-nine point zero
+372,False,Phoenix,AZ,2.50×10^+00,Low,three hundred and seventy-one point zero
+12971,True,Phoenix,AZ,3.00×10^+00,Low,zero
+384,True,Glendale,AZ,5.00×10^+00,Low,three hundred and eighty-three point zero
+198,True,Glendale,AZ,3.00×10^+00,Medium,one hundred and ninety-seven point zero
+259,True,Mesa,AZ,3.00×10^+00,Medium,two hundred and fifty-eight point zero
+135,True,Scottsdale,AZ,3.00×10^+00,Low,zero
+386,True,Phoenix,AZ,4.50×10^+00,Low,three hundred and eighty-five point zero
+370,True,Scottsdale,AZ,5.00×10^+00,Low,three hundred and sixty-nine point zero
+241,True,Phoenix,AZ,3.50×10^+00,Medium,two hundred and forty point zero
+458,True,Phoenix,AZ,4.00×10^+00,High,four hundred and fifty-seven point zero
+7690,True,Phoenix,AZ,4.00×10^+00,Low,zero
+406,True,Chandler,AZ,2.50×10^+00,Low,four hundred and five point zero
+1032,True,Cave Creek,AZ,5.00×10^+00,Low,zero
+4094,False,Tempe,AZ,4.50×10^+00,Low,zero
+434,True,Scottsdale,AZ,2.50×10^+00,Low,four hundred and thirty-three point zero
+6780,True,Chandler,AZ,2.50×10^+00,Low,zero
+5113,True,Tempe,AZ,3.50×10^+00,Low,zero
+138,True,Phoenix,AZ,2.50×10^+00,Low,one hundred and thirty-seven point zero
+165,True,Tempe,AZ,3.00×10^+00,Medium,one hundred and sixty-four point zero
+2555,True,Scottsdale,AZ,4.00×10^+00,Medium,zero
+390,False,Phoenix,AZ,3.50×10^+00,Low,three hundred and eighty-nine point zero
+136,True,Tempe,AZ,5.00×10^+00,Low,one hundred and thirty-five point zero
+1403,True,Phoenix,AZ,3.50×10^+00,High,zero
+292,True,Paradise Valley,AZ,3.00×10^+00,Low,two hundred and ninety-one point zero
+412,True,Surprise,AZ,3.00×10^+00,Low,four hundred and eleven point zero
+468,True,Youngtown,AZ,3.00×10^+00,Low,four hundred and sixty-seven point zero
+347,True,Phoenix,AZ,4.50×10^+00,Low,three hundred and forty-six point zero
+337,True,Avondale,AZ,4.00×10^+00,Low,three hundred and thirty-six point zero
+345,True,Scottsdale,AZ,5.00×10^+00,Low,three hundred and forty-four point zero
+454,True,Phoenix,AZ,3.50×10^+00,Low,four hundred and fifty-three point zero
+1019,True,Peoria,AZ,5.00×10^+00,Low,zero
+371,True,Tempe,AZ,3.00×10^+00,Low,three hundred and seventy point zero
+236,True,Phoenix,AZ,3.00×10^+00,Medium,two hundred and thirty-five point zero
+471,True,Mesa,AZ,3.00×10^+00,Medium,four hundred and seventy point zero
+260,True,Surprise,AZ,4.50×10^+00,Low,two hundred and fifty-nine point zero
+207,False,Phoenix,AZ,3.50×10^+00,Medium,two hundred and six point zero
+189,True,Chandler,AZ,4.00×10^+00,Low,zero
+5272,True,Goodyear,AZ,4.50×10^+00,Low,zero
+319,False,Mesa,AZ,2.50×10^+00,Low,three hundred and eighteen point zero
+174,True,Tempe,AZ,4.00×10^+00,Low,one hundred and seventy-three point zero
+328,True,Phoenix,AZ,4.50×10^+00,High,three hundred and twenty-seven point zero
+256,True,Cave Creek,AZ,4.50×10^+00,Low,two hundred and fifty-five point zero
+349,True,Phoenix,AZ,4.00×10^+00,Low,three hundred and forty-eight point zero
+343,False,Phoenix,AZ,3.50×10^+00,Medium,three hundred and forty-two point zero
+15265,True,Phoenix,AZ,3.50×10^+00,Low,zero
+156,True,Mesa,AZ,4.00×10^+00,Medium,one hundred and fifty-five point zero
+368,True,Tempe,AZ,4.00×10^+00,Low,three hundred and sixty-seven point zero
+473,True,Phoenix,AZ,4.00×10^+00,High,four hundred and seventy-two point zero
+352,True,Phoenix,AZ,5.00×10^+00,Low,three hundred and fifty-one point zero
+382,True,Mesa,AZ,5.00×10^+00,Low,three hundred and eighty-one point zero
+243,True,Scottsdale,AZ,4.00×10^+00,Low,two hundred and forty-two point zero
+2219,True,Mesa,AZ,5.00×10^+00,Low,zero
+385,True,Mesa,AZ,3.00×10^+00,Low,three hundred and eighty-four point zero
+8102,True,Phoenix,AZ,2.50×10^+00,Low,zero
+333,False,Scottsdale,AZ,4.00×10^+00,Low,three hundred and thirty-two point zero
+311,True,Gold Canyon,AZ,4.50×10^+00,Low,three hundred and ten point zero
+6500,True,Glendale,AZ,3.50×10^+00,Low,zero
+264,True,Mesa,AZ,2.50×10^+00,Low,two hundred and sixty-three point zero
+408,True,Gilbert,AZ,5.00×10^+00,Low,four hundred and seven point zero
+467,True,Phoenix,AZ,3.50×10^+00,Low,four hundred and sixty-six point zero
+462,True,Phoenix,AZ,2.00×10^+00,Low,four hundred and sixty-one point zero
+442,True,Chandler,AZ,2.00×10^+00,Low,four hundred and forty-one point zero
+432,True,Glendale,AZ,4.00×10^+00,Medium,four hundred and thirty-one point zero
+465,True,Phoenix,AZ,4.00×10^+00,Low,four hundred and sixty-four point zero
+463,True,Surprise,AZ,2.50×10^+00,Low,four hundred and sixty-two point zero
+232,True,Phoenix,AZ,3.50×10^+00,High,two hundred and thirty-one point zero
+187,False,Phoenix,AZ,3.50×10^+00,Low,one hundred and eighty-six point zero
+283,False,Mesa,AZ,4.00×10^+00,Medium,two hundred and eighty-two point zero
+13319,True,Phoenix,AZ,4.00×10^+00,Low,zero
+301,True,Litchfield Park,AZ,4.00×10^+00,Low,three hundred point zero
+4955,True,Phoenix,AZ,2.50×10^+00,Low,zero
+14081,True,Goodyear,AZ,4.50×10^+00,Low,zero
+470,True,Phoenix,AZ,2.50×10^+00,Low,four hundred and sixty-nine point zero
+250,True,Apache Junction,AZ,5.00×10^+00,Low,two hundred and forty-nine point zero
+7443,True,Sun City,AZ,2.00×10^+00,Low,zero
+188,True,Glendale,AZ,5.00×10^+00,Low,one hundred and eighty-seven point zero
+310,True,Peoria,AZ,4.00×10^+00,Medium,three hundred and nine point zero
+421,True,Chandler,AZ,4.00×10^+00,High,four hundred and twenty point zero
+176,True,Tempe,AZ,4.50×10^+00,Medium,one hundred and seventy-five point zero
+388,True,Glendale,AZ,4.00×10^+00,Low,three hundred and eighty-seven point zero
+267,True,Phoenix,AZ,2.00×10^+00,Low,two hundred and sixty-six point zero
+245,True,Anthem,AZ,3.50×10^+00,Low,two hundred and forty-four point zero
+234,True,Gilbert,AZ,4.50×10^+00,Low,two hundred and thirty-three point zero
+202,True,Peoria,AZ,3.00×10^+00,Medium,two hundred and one point zero
+15327,True,Tempe,AZ,3.50×10^+00,Medium,zero
+153,True,Phoenix,AZ,4.00×10^+00,Medium,one hundred and fifty-two point zero
+192,True,Gilbert,AZ,3.50×10^+00,Medium,one hundred and ninety-one point zero
+194,True,Mesa,AZ,5.00×10^+00,Low,one hundred and ninety-three point zero
+132,True,Phoenix,AZ,4.50×10^+00,Low,one hundred and thirty-one point zero

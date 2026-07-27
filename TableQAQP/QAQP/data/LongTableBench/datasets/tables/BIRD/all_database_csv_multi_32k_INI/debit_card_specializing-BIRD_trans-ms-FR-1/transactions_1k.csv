@@ -1,0 +1,72 @@
+TransactionID,Date,Time,CustomerID,CardID,GasStationID,ProductID,Amount,Price
+fifty-one,2012-08-24,05:50:00,5.98×10^+03,4.54×10^+05,forty-eight,2,37,8.48×10^+02
+sixty-one,2012-08-24,16:39:00,4.19×10^+04,6.89×10^+05,forty-eight,2,32,7.43×10^+02
+twenty-two,2012-08-24,16:31:00,2.81×10^+04,6.33×10^+05,six hundred and thirty-six,5,6,1.47×10^+02
+two hundred and eleven,2012-08-24,11:16:00,7.17×10^+03,7.16×10^+05,"three thousand, four hundred and ninety",2,15,3.40×10^+02
+thirty-eight,2012-08-24,17:05:00,4.73×10^+04,5.49×10^+05,"one thousand, two hundred and sixteen",2,23,4.96×10^+02
+forty-five,2012-08-24,16:03:00,2.03×10^+04,6.68×10^+05,"three thousand, two hundred and fifty",22,18,1.62×10^+02
+sixty-four,2012-08-24,17:59:00,1.92×10^+04,4.24×10^+05,"three thousand, one hundred and fifty-two",2,26,6.12×10^+02
+thirty,2012-08-24,06:27:00,3.36×10^+04,6.69×10^+05,nine hundred and ten,9,28,7.08×10^+02
+twenty-seven,2012-08-23,20:19:00,4.98×10^+04,7.54×10^+05,nine hundred and ten,23,1,1.24×10^+02
+sixty,2012-08-24,11:31:00,1.92×10^+04,4.76×10^+05,forty-eight,9,34,8.37×10^+02
+seven,2012-08-24,14:20:00,1.72×10^+04,5.71×10^+05,"one thousand, one hundred and fifty-two",5,4,8.19×10^+01
+twenty-six,2012-08-23,20:19:00,4.98×10^+04,7.54×10^+05,nine hundred and ten,2,22,5.21×10^+02
+forty-two,2012-08-24,10:43:00,4.00×10^+04,5.38×10^+05,"three thousand, two hundred and fifty",2,22,4.76×10^+02
+nine hundred and sixty-four,2012-08-25,22:20:00,1.08×10^+04,7.52×10^+05,two hundred and sixty,2,34,8.37×10^+02
+fifty-three,2012-08-24,03:53:00,5.38×10^+03,5.41×10^+05,"one thousand, two hundred and ninety-eight",2,30,7.10×10^+02
+forty-one,2012-08-24,08:16:00,1.25×10^+04,6.40×10^+05,"three thousand, two hundred and fifty-two",2,27,6.06×10^+02
+two hundred and ninety-five,2012-08-24,08:05:00,4.52×10^+04,5.49×10^+05,"three thousand, six hundred and twenty-one",15,0,2.41×10^+01
+five hundred and thirty-five,2012-08-24,14:40:00,2.09×10^+04,5.09×10^+05,"one thousand, four hundred and ninety-one",9,41,9.89×10^+02
+forty-six,2012-08-24,18:15:00,5.40×10^+03,5.29×10^+05,"one thousand, two hundred and forty-nine",2,30,6.82×10^+02
+fifty-four,2012-08-24,10:38:00,8.31×10^+03,6.66×10^+05,"one thousand, two hundred and ninety-eight",2,31,7.22×10^+02
+thirty-seven,2012-08-24,05:39:00,1.37×10^+04,6.89×10^+05,"three thousand, one hundred and fourteen",2,28,6.39×10^+02
+thirty-two,2012-08-24,14:48:00,5.80×10^+03,6.29×10^+05,nine hundred and ten,2,23,5.44×10^+02
+twenty,2012-08-24,16:25:00,1.84×10^+04,7.02×10^+05,six hundred and thirty-six,2,25,5.66×10^+02
+fifty-two,2012-08-24,06:18:00,2.98×10^+04,4.68×10^+05,forty-eight,2,27,6.26×10^+02
+eight,2012-08-24,14:01:00,1.73×10^+04,7.29×10^+05,six hundred and thirty-six,11,0,2.18×10^+01
+forty-nine,2012-08-24,04:43:00,2.18×10^+03,6.64×10^+05,"one thousand, two hundred and sixty-two",15,0,3.63×10^+01
+thirty-three,2012-08-24,14:54:00,3.24×10^+04,6.48×10^+05,nine hundred and ten,5,6,1.56×10^+02
+sixty-three,2012-08-24,17:25:00,4.60×10^+04,6.78×10^+05,forty-eight,2,26,6.04×10^+02
+twenty-one,2012-08-24,16:27:00,4.71×10^+04,5.36×10^+05,six hundred and thirty-six,2,24,5.42×10^+02
+twelve,2012-08-24,04:19:00,3.09×10^+04,7.27×10^+05,nine hundred and sixty-seven,2,20,4.56×10^+02
+eighteen,2012-08-24,16:32:00,3.09×10^+04,5.71×10^+05,nine hundred and sixty-seven,2,27,6.15×10^+02
+thirty-one,2012-08-24,13:19:00,4.59×10^+04,6.67×10^+05,nine hundred and ten,2,22,5.12×10^+02
+fifty-eight,2012-08-24,10:06:00,9.18×10^+03,4.93×10^+05,forty-eight,2,23,5.30×10^+02
+twenty-three,2012-08-24,16:55:00,3.31×10^+04,4.65×10^+05,six hundred and thirty-six,5,4,8.40×10^+01
+sixteen,2012-08-24,11:47:00,3.09×10^+04,7.27×10^+05,nine hundred and sixty-seven,2,30,6.84×10^+02
+forty-four,2012-08-24,14:52:00,9.88×10^+03,5.92×10^+05,"three thousand, two hundred and fifty",2,16,3.44×10^+02
+seventy-one,2012-08-24,10:25:00,3.08×10^+04,7.19×10^+05,"one thousand, four hundred and twenty-six",2,28,6.28×10^+02
+forty-three,2012-08-24,12:42:00,1.37×10^+04,4.79×10^+05,"three thousand, two hundred and fifty",2,264,5.76×10^+03
+ten,2012-08-24,14:38:00,1.91×10^+04,7.27×10^+05,six hundred and thirty-six,2,21,4.78×10^+02
+sixty-six,2012-08-24,00:34:00,1.80×10^+04,5.21×10^+05,one hundred and twenty-eight,2,29,6.44×10^+02
+eleven,2012-08-24,16:46:00,1.99×10^+04,5.46×10^+05,"three thousand, eight hundred and sixty-nine",2,27,6.11×10^+02
+forty,2012-08-24,07:23:00,1.10×10^+04,5.52×10^+05,"three thousand, two hundred and fifty-two",2,27,6.21×10^+02
+fifteen,2012-08-24,09:36:00,1.47×10^+04,5.70×10^+05,nine hundred and sixty-seven,7,0,6.05×10^+01
+fifty-nine,2012-08-24,11:19:00,2.74×10^+04,5.03×10^+05,forty-eight,2,48,1.10×10^+03
+fourteen,2012-08-24,06:42:00,7.63×10^+03,7.35×10^+05,nine hundred and sixty-seven,5,4,1.01×10^+02
+seventeen,2012-08-24,12:56:00,1.27×10^+04,7.15×10^+05,nine hundred and sixty-seven,2,26,5.79×10^+02
+six,2012-08-24,08:53:00,7.88×10^+03,9.97×10^+04,seven hundred and forty-one,5,4,9.68×10^+01
+thirty-four,2012-08-24,10:51:00,1.27×10^+04,5.43×10^+05,"one thousand, one hundred and sixty-three",2,30,7.38×10^+02
+fifty-five,2012-08-24,09:16:00,4.62×10^+04,6.88×10^+05,forty-eight,2,29,6.57×10^+02
+seventy,2012-08-24,19:21:00,7.88×10^+03,6.52×10^+05,three thousand and seventeen,2,32,7.24×10^+02
+sixty-five,2012-08-23,22:59:00,1.80×10^+04,6.20×10^+05,one hundred and twenty-eight,2,33,7.18×10^+02
+nineteen,2012-08-24,16:18:00,3.74×10^+04,4.56×10^+05,six hundred and thirty-six,2,23,5.12×10^+02
+thirty-nine,2012-08-24,18:34:00,4.03×10^+04,3.56×10^+05,"one thousand, two hundred and sixteen",5,6,1.24×10^+02
+forty-eight,2012-08-24,04:43:00,2.18×10^+03,6.64×10^+05,"one thousand, two hundred and sixty-two",2,12,2.58×10^+02
+seventy-two,2012-08-24,12:08:00,3.74×10^+04,3.41×10^+05,"one thousand, four hundred and twenty-six",2,22,5.08×10^+02
+twenty-four,2012-08-24,18:03:00,1.97×10^+04,5.59×10^+05,six hundred and thirty-six,2,31,7.10×10^+02
+twenty-nine,2012-08-24,06:19:00,9.64×10^+03,6.00×10^+05,nine hundred and ten,2,26,6.11×10^+02
+twenty-eight,2012-08-24,05:02:00,6.99×10^+03,8.07×10^+04,nine hundred and ten,2,22,5.19×10^+02
+twenty-five,2012-08-24,18:50:00,4.59×10^+04,7.26×10^+05,six hundred and sixty-two,5,3,7.28×10^+01
+sixty-nine,2012-08-24,06:11:00,4.74×10^+04,5.82×10^+05,"one thousand, one hundred and fifty-five",5,2,5.51×10^+01
+forty-seven,2012-08-23,21:20:00,9.63×10^+03,5.87×10^+05,"one thousand, two hundred and sixty-two",2,91,1.99×10^+03
+fifty-seven,2012-08-24,09:47:00,2.01×10^+04,5.58×10^+05,forty-eight,2,24,5.57×10^+02
+sixty-eight,2012-08-24,15:53:00,1.54×10^+04,6.86×10^+05,"three thousand, six hundred and eleven",5,7,1.56×10^+02
+thirteen,2012-08-24,06:23:00,7.63×10^+03,7.35×10^+05,nine hundred and sixty-seven,5,4,1.01×10^+02
+thirty-five,2012-08-24,14:59:00,2.05×10^+04,5.15×10^+05,"one thousand, one hundred and sixty-three",2,26,6.20×10^+02
+sixty-two,2012-08-24,17:24:00,9.63×10^+03,4.83×10^+05,forty-eight,2,15,3.48×10^+02
+fifty,2012-08-24,05:09:00,3.05×10^+04,5.63×10^+05,"three thousand, two hundred and fifty-nine",5,7,1.52×10^+02
+sixty-seven,2012-08-24,15:45:00,1.94×10^+04,4.43×10^+05,"three thousand, six hundred and eleven",2,20,4.47×10^+02
+thirty-six,2012-08-23,20:12:00,2.33×10^+04,6.29×10^+05,"three thousand, one hundred and fourteen",5,3,7.64×10^+01
+nine,2012-08-24,14:01:00,1.73×10^+04,7.29×10^+05,six hundred and thirty-six,2,34,7.71×10^+02
+fifty-six,2012-08-24,09:16:00,4.62×10^+04,6.88×10^+05,forty-eight,24,0,1.54×10^+01

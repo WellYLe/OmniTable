@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["Size"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a ranking question requiring exact counts per category. With only 742 rows, a full scan is feasible and ensures accurate results. No sampling or AQP needed."}

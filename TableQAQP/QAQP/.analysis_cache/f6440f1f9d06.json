@@ -1,1 +1,0 @@
-{"question_type": "distinct_values", "relevant_columns": ["store_location"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "exact_query", "explanation": "This question asks for distinct store locations. Since store_location has only 3 categories, an exact query is trivial and fast. No sampling or AQP is needed."}

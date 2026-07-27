@@ -1,0 +1,73 @@
+TransactionID,CreditCardNumber,CustomerID,TransactionDate,CreditCardType,LocationID,RootBeerID,PurchasePrice
+1.03×10^+05,4042798993596577,"seven hundred and thirty-one thousand, three hundred and forty-six",08.05.2015,Visa,II,101417,3.0
+1.04×10^+05,343751120836204,"six hundred and seventy-one thousand, three hundred and sixty-three",11.19.2015,American Express,II,101661,3.0
+1.00×10^+05,4716340682134991,"seven hundred and thirty-nine thousand, six hundred and sixty-nine",12.28.2014,Visa,II,102706,3.0
+1.05×10^+05,5267611288026298,"nine hundred and twenty-six thousand, one hundred and forty-four",05.05.2016,MasterCard,I,101516,3.0
+1.01×10^+05,4929943878501387,"nine hundred and ninety-four thousand, one hundred and eighty-five",03.24.2015,Visa,I,105534,3.0
+1.04×10^+05,5487443089509478,"one hundred and sixty-six thousand, six hundred and twelve",09.26.2015,MasterCard,I,103267,3.0
+1.02×10^+05,6011846943797829,"nine hundred and twenty-one thousand, nine hundred and one",07.29.2015,Discover,I,105825,3.0
+1.05×10^+05,5371762302788620,"one hundred and one thousand, eight hundred and eleven",04.30.2016,MasterCard,II,104295,3.0
+1.03×10^+05,4556839565782647,"six hundred and eighty thousand, one hundred and four",08.19.2015,Visa,II,103628,3.0
+1.03×10^+05,5382326017557907,"six hundred and sixteen thousand, three hundred and ninety-two",08.06.2015,MasterCard,I,104403,3.0
+1.06×10^+05,348736872406749,"four hundred and seventy-nine thousand, four hundred and ninety-seven",07.17.2016,American Express,I,105169,3.0
+1.02×10^+05,4485706907457517,"two hundred thousand, two hundred and seventy-two",05.28.2015,Visa,I,101003,3.0
+1.01×10^+05,4929943878501387,"nine hundred and ninety-four thousand, one hundred and eighty-five",05.06.2015,Visa,I,100322,1.0
+1.02×10^+05,4716616205282908,"seven hundred and seventy-seven thousand, one hundred and forty-five",07.23.2015,Visa,II,102041,3.0
+1.02×10^+05,5581880313516792,"eight hundred and seventeen thousand, five hundred",06.09.2015,MasterCard,I,100515,3.0
+1.00×10^+05,5221230583753798,"seven hundred and seven thousand, four hundred and fifty-eight",01.17.2015,MasterCard,II,100658,3.0
+1.01×10^+05,6011531464956232,"five hundred and seventy-eight thousand, two hundred and seventy-five",03.04.2015,Discover,II,101941,3.0
+1.06×10^+05,5377371181684597,"three hundred and seventy-one thousand, seven hundred and thirty-one",07.25.2016,MasterCard,I,101631,3.0
+1.01×10^+05,4929974596475505,"nine hundred and fifty-one thousand, seven hundred and two",03.05.2015,Visa,I,101298,3.0
+1.02×10^+05,4318416984841582,four hundred and twenty-one thousand and seventy-four,07.15.2015,Visa,I,103095,3.0
+1.03×10^+05,4916887698245284,"nine hundred and fifty-four thousand, eight hundred and twelve",08.27.2015,Visa,I,106023,3.0
+1.05×10^+05,4485057250483043,"nine hundred and thirty-eight thousand, four hundred and seventeen",12.17.2015,Visa,II,103274,3.0
+1.06×10^+05,5433839862415673,"one hundred and seventy-five thousand, nine hundred and forty",07.11.2016,MasterCard,II,102519,3.0
+1.06×10^+05,4024007116221549,"one hundred and sixteen thousand, nine hundred and thirty-four",08.23.2016,Visa,I,102176,3.0
+1.00×10^+05,5326074048692983,"nine hundred and five thousand, six hundred and seventy",12.06.2014,MasterCard,I,104230,3.0
+1.01×10^+05,4716581734705284,"one hundred and eighty-nine thousand, nine hundred and fifty-three",05.01.2015,Visa,I,104095,3.0
+1.03×10^+05,4716701810464594,"one hundred and thirty-four thousand, four hundred and fifty-seven",08.20.2015,Visa,II,103421,3.0
+1.02×10^+05,4716440350225921,"five hundred thousand, eight hundred and twenty-eight",08.01.2015,Visa,II,105200,3.0
+1.02×10^+05,4751321338098901,"four hundred and eighteen thousand, five hundred and six",06.04.2015,Visa,I,103528,3.0
+1.02×10^+05,5403387680037770,"five hundred and sixty-one thousand, three hundred and five",07.13.2015,MasterCard,I,103766,3.0
+1.02×10^+05,348083998907957,"seven hundred and ninety-one thousand, eight hundred and fifty",06.19.2015,American Express,I,102227,3.0
+1.04×10^+05,372600687716933,"two hundred and three thousand, seven hundred and eighty-seven",09.16.2015,American Express,II,101019,3.0
+1.04×10^+05,4556346405083681,"four hundred and twenty-seven thousand, three hundred and ninety-one",11.04.2015,Visa,II,101797,3.0
+1.00×10^+05,4929520693486323,"seven hundred and twenty thousand, six hundred and two",12.23.2014,Visa,II,103848,3.0
+1.02×10^+05,342781333348557,"four hundred and eighty-four thousand, nine hundred and nine",07.14.2015,American Express,I,103779,3.0
+1.01×10^+05,349605583685728,"one hundred and eleven thousand, nine hundred and ninety-one",03.08.2015,American Express,II,102769,3.0
+1.05×10^+05,5130850697002632,"nine hundred and fifty-five thousand, five hundred and ninety-one",12.30.2015,MasterCard,I,100427,3.0
+1.06×10^+05,373717714490693,"eight hundred and twenty-two thousand, eight hundred and twenty-three",07.18.2016,American Express,II,103415,3.0
+1.04×10^+05,4024007180683202,"nine hundred and seventy-six thousand, seven hundred and seventy-eight",09.16.2015,Visa,II,105134,3.0
+1.02×10^+05,5488922110879991,"four hundred and seventy-eight thousand, two hundred and seventy-four",06.18.2015,MasterCard,I,102148,3.0
+1.02×10^+05,5535551527821321,"six hundred and six thousand, one hundred and fifty-five",07.03.2015,MasterCard,II,105320,3.0
+1.06×10^+05,5397730427591666,"eight hundred and eighty-eight thousand, seven hundred and fifty-nine",05.27.2016,MasterCard,I,101423,3.0
+1.00×10^+05,5209881047194916,"one hundred and eighty-three thousand, seven hundred and ninety-seven",01.04.2015,MasterCard,I,105750,3.0
+1.02×10^+05,4485489027436360,"four hundred and ninety-eight thousand, nine hundred and seventy",07.17.2015,Visa,II,102916,3.0
+1.04×10^+05,6011519426158708,"one hundred and forty-seven thousand, two hundred and eighteen",09.29.2015,Discover,II,100802,3.0
+1.00×10^+05,5282222479280628,four hundred and fifty-four thousand and fifteen,12.22.2014,MasterCard,II,101288,3.0
+1.00×10^+05,6011885710714690,"two hundred and sixty-nine thousand, six hundred and eighty-seven",01.27.2015,Discover,II,101831,3.0
+1.00×10^+05,4219531687686181,"nine hundred and fifty thousand, two hundred and ninety-nine",10.06.2014,Visa,I,104781,3.0
+1.03×10^+05,5427688082081155,"two hundred and thirty-five thousand, seven hundred and twenty",08.29.2015,MasterCard,II,103507,3.0
+1.05×10^+05,5579043072809452,"eight hundred and ten thousand, three hundred and sixty-nine",05.09.2016,MasterCard,II,104365,3.0
+1.05×10^+05,4916283745355468,"two hundred and twenty thousand, two hundred and six",01.19.2016,Visa,II,101165,3.0
+1.01×10^+05,5323157377914228,"five hundred and eighty-five thousand, nine hundred and seventy-two",04.07.2015,MasterCard,II,103014,3.0
+1.04×10^+05,5141591849523235,"two hundred and ninety-six thousand, two hundred and eight",10.14.2015,MasterCard,I,102553,3.0
+1.02×10^+05,373840276116405,"five hundred and twenty-four thousand, six hundred and sixty-seven",07.23.2015,American Express,II,104517,3.0
+1.05×10^+05,371009703397242,"four hundred and ninety-eight thousand, one hundred and fifty-three",12.11.2015,American Express,II,101375,3.0
+1.04×10^+05,6011456976358711,"one hundred and fifty-seven thousand, three hundred and eighty-eight",10.08.2015,Discover,II,105018,3.0
+1.05×10^+05,5568523950800395,"one hundred and ninety-four thousand, six hundred and eighty",05.03.2016,MasterCard,I,100731,3.0
+1.03×10^+05,6011672517227278,"four hundred and eighty-five thousand, seven hundred and sixty-nine",08.05.2015,Discover,II,103165,1.0
+1.05×10^+05,4532262424412224,"four hundred and eighty-two thousand, two hundred and seventy-four",04.30.2016,Visa,I,104146,3.0
+1.05×10^+05,4716440350225921,"five hundred thousand, eight hundred and twenty-eight",03.26.2016,Visa,I,101769,3.0
+1.00×10^+05,6011157975885585,"seven hundred and thirty-seven thousand, seven hundred and seven",01.20.2015,Discover,I,102384,3.0
+1.03×10^+05,6011735171589653,"seven hundred and forty-five thousand, five hundred and forty-three",08.15.2015,Discover,I,102618,3.0
+1.04×10^+05,4556346405083681,"four hundred and twenty-seven thousand, three hundred and ninety-one",10.11.2015,Visa,I,104090,3.0
+1.01×10^+05,4929094644201488,"nine hundred and sixty-four thousand, four hundred and three",05.20.2015,Visa,I,103214,3.0
+1.00×10^+05,376533644349389,"three hundred and seventy-eight thousand, three hundred and seventy-four",12.09.2014,American Express,I,101448,3.0
+1.03×10^+05,347734916642719,"one hundred and ten thousand, three hundred and sixty-three",09.05.2015,American Express,II,104580,3.0
+1.03×10^+05,5508248158706797,"nine hundred and forty-one thousand, eight hundred and seventy-six",08.10.2015,MasterCard,I,103322,3.0
+1.03×10^+05,342759627792243,"one hundred and fifty-seven thousand, six hundred and ninety-five",09.09.2015,American Express,II,100181,3.0
+1.01×10^+05,4532189368578720,"two hundred and forty-nine thousand, one hundred and eighty-eight",04.11.2015,Visa,II,103041,3.0
+1.01×10^+05,4539276616962757,"two hundred and seventy-five thousand, one hundred and fifty-two",04.02.2015,Visa,I,104722,3.0
+1.05×10^+05,4024007138373658,"four hundred and eighty-seven thousand, three hundred and forty-six",02.01.2016,Visa,I,105203,3.0
+1.03×10^+05,4556247050336855,"five hundred and eighty-six thousand, two hundred and one",08.07.2015,Visa,II,105603,3.0

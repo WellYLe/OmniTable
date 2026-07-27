@@ -1,0 +1,541 @@
+ingredient_id,category,name,plural,index
+295,fresh vegetables,Boston lettuce,s,221.0
+523,canned/bottled vegetables,canned sweet potatoes,,389.0
+2849,dried fruit,red currants,,
+424,canned beans,canned baked beans w/ pork,,322.0
+1270,cheese,Fontina cheese,,
+526,tomato products,tomato paste,,392.0
+1090,dried fruit,dried pear halves,,
+4341,alcoholic beverages,Shaoxing wine,,
+436,canned beans,canned cannellini beans,,330.0
+665,meat/poultry,chicken thigh,s,479.0
+377,oils and fats,butter-flavored nonstick cooking spray,,285.0
+371,fresh vegetables,butter lettuce,,282.0
+1731,fresh seafood,halibut or other white fish steaks,,
+529,tomato products,canned tomatoes and green chilies,,395.0
+633,meat/poultry,chicken breast half,#NAME?,466.0
+239,fresh seafood,blue crabmeat,,177.0
+672,canned/bottled vegetables,chile chipotle adobados,,482.0
+3208,fresh fruit,small ripe apricots,,
+2880,alcoholic beverages,red wine,,
+396,fresh vegetables,California artichoke,s,298.0
+495,canned/bottled juice,canned orange juice,,366.0
+583,spices and seasonings,cayenne powder,,425.0
+565,fresh seafood,carp,,413.0
+509,canned beans,canned pinto beans,,378.0
+274,meat/poultry,boneless pork,,206.0
+305,salad dressings,bottled no-fat creamy salad dressing,,229.0
+4097,soups,cond. chicken gumbo soup,,
+558,spices and seasonings,caraway,,409.0
+2691,salad dressings,poppyseed dressing,,
+536,canned/bottled vegetables,canned vacuum packed corn,,397.0
+254,dried vegetables,boletus mushroom,s,190.0
+3631,fresh vegetables,vidalia onion,s,
+571,alcoholic beverages,cassis liqueur,,417.0
+298,canned/bottled juice,bottled clam juice,,224.0
+358,grains,bulgur or cracked wheat,,271.0
+418,canned/bottled fruit,canned apricots,,317.0
+266,meat/poultry,boneless chicken breast,s,199.0
+3925,imported products,rose water,,
+584,fresh vegetables,celeriac,,426.0
+443,canned/bottled vegetables,canned chopped hot peppers,,335.0
+603,cheese,cheddar cheese,,441.0
+470,canned beans,canned Great Northern beans,,351.0
+338,fresh vegetables,broccoli flowerettes,,258.0
+406,fresh fruit,fresh California plum,s,306.0
+3697,spices and seasonings,white pepper,,
+3453,pasta/noodles,thin or medium egg noodles,,
+696,Oriental products,Chinese mustard,,501.0
+3686,frozen fruit,white grapefruit juice,,
+594,Oriental vegetables,cha gwa,,434.0
+725,fresh seafood,chunk-style surimi seafood,,527.0
+972,spices and seasonings,cumin seeds,,
+2768,fresh fruit,purple plum,s,
+597,dried vegetables,chanterelle mushroom,s,436.0
+1845,fresh herbs,Italian flat-leaf parsley,,
+3881,grains,wild and long grain rice,,
+433,canned beans,canned butter beans,,328.0
+3979,canned/bottled vegetables,canned tomatillos,,
+606,pasta/noodles,cheese-filled tortellini,s,444.0
+647,deli meats,chicken frankfurter,s,470.0
+282,meat/poultry,skinless boneless chicken breast,s,212.0
+728,nuts and seeds,chunky salted peanut butter,,530.0
+1204,dairy,extra light corn oil spread,,
+675,canned beans,chili beans,,485.0
+2086,condiments/sauces,liquid hot pepper sauce,,
+761,beverages,club soda,,556.0
+4319,powdered dairy,non-instant nonfat dry milk,,
+4631,fresh vegetables,Napa cabbage,,
+244,meat/poultry,boar,,182.0
+1020,fresh vegetables,diced chili peppers,,
+681,fresh vegetables,Chinese bitter melon,s,491.0
+508,canned beans,canned pink beans,,377.0
+541,canned meat,canned white chicken,,400.0
+765,condiments/sauces,coarse-grained mustard,,560.0
+397,fresh vegetables,California avocado,s,
+285,meat/poultry,skinless boneless turkey roast,s,214.0
+388,fresh vegetables,butternut squash,,
+326,breads,bread,,248.0
+420,canned/bottled vegetables,canned artichoke hearts,,318.0
+718,fresh herbs,fresh parsley,,520.0
+574,fresh seafood,catfish fillet,s,419.0
+421,canned/bottled vegetables,canned artichoke hearts packed in water,,319.0
+706,candy,chocolate candy,#NAME?,510.0
+343,meat/poultry,broiler-fryer chicken,s,259.0
+2249,dairy,Mazola margarine,,
+2902,grains,rice,,
+446,soups,canned condensed beef broth,,336.0
+490,tomato products,"canned tomatoes, no-salt-added",,361.0
+673,condiments/sauces,chile paste,,483.0
+570,nuts and seeds,cashews,,416.0
+4533,meat/poultry,chicken drumstick,s,
+2203,sweeteners,MACDONALD'S PURE MAPLE SYRUP,,
+33,spices and seasonings,allspice berry,#NAME?,
+2786,fresh vegetables,radish,es,
+627,meat/poultry,whole chicken,s,461.0
+579,spices and seasonings,cayenne,,423.0
+2362,deli meats,mortadella,,
+484,canned/bottled vegetables,canned low sodium peas,,357.0
+273,meat/poultry,boneless leg of lamb,,205.0
+323,cereals,bran flakes cereal,,
+498,canned/bottled fruit,canned peaches with own juice,,369.0
+245,fresh vegetables,boiled carrots,,
+349,sweeteners,brown rice syrup,,264.0
+608,fresh fruit,cherry,#NAME?,446.0
+506,canned/bottled fruit,canned pineapple chunks in juice,,376.0
+518,canned beans,canned small white beans,,385.0
+701,spices and seasonings,Chinese star anise,,505.0
+820,Oriental noodles,cooked Japanese soba noodles,,
+299,condiments/sauces,bottled hot pepper sauce,,225.0
+707,baking products,chocolate chip,s,511.0
+413,Mexican products,canned green chiles,,312.0
+712,dessert sauces,chocolate sauce,,516.0
+389,fresh vegetables,button mushrooms,,292.0
+556,meat/poultry,capon,s,407.0
+704,spices and seasonings,chives,,508.0
+392,canned/bottled vegetables,"cactus, tender",s,
+4381,nuts and seeds,blanched cashews,,
+414,deli meats,Canadian bacon,,313.0
+505,canned/bottled fruit,canned pineapple chunks,,375.0
+580,spices and seasonings,cayenne pepper,,424.0
+723,Oriental products,chrysanthemum,s,525.0
+658,meat/poultry,chicken sausage,s,476.0
+268,meat/poultry,boneless ham,,201.0
+724,meat/poultry,chuck roast,,526.0
+4225,salad dressings,no fat Thousand Island dressing,,
+366,spices and seasonings,Butter Buds Mix,,277.0
+1312,fresh herbs,fresh chives,,
+378,fresh vegetables,buttercup squash,,286.0
+504,canned/bottled fruit,canned pineapple,,374.0
+277,meat/poultry,boneless pork shoulder,,209.0
+253,fresh vegetables,bok choy leaves and stems,,189.0
+710,dessert sauces,chocolate fudge syrup,,514.0
+236,cheese,blue cheese,,
+2368,pasta/noodles,Mueller's rigatoni,,
+4485,dairy,cube of margarine,,
+318,frozen fruit,boysenberries,,241.0
+751,canned/bottled juice,clam juice,,547.0
+4444,fresh fruit,rind of 1 lemon,,
+4452,fresh seafood,whole salmon,,
+454,canned/bottled fruit,canned Dole Crushed Pineapple,,342.0
+348,baking products,brown rice flour,,263.0
+2432,cereals,oatmeal,,
+611,gelatin,cherry gelatin,,448.0
+4013,cereals,Wheaties cereal,,
+346,soups,broth or low-sodium bouillon,,261.0
+1255,condiments/sauces,fish sauce,,
+360,breads,bun,s,272.0
+294,fresh fruit,bosc pear,s,220.0
+302,miscellaneous,bottled liquid pectin,,
+442,canned fish,canned chopped clams,,334.0
+316,baking products,powdered sugar,,239.0
+310,tomato products,bottled spaghetti sauce,,233.0
+610,canned/bottled fruit,cherry filling,,447.0
+399,dried fruit,California date,s,301.0
+896,condiments/sauces,country-style Dijon mustard,,
+269,meat/poultry,boneless lamb,,202.0
+660,soups,chicken stock,,477.0
+719,condiments/sauces,chopped pimientos,,521.0
+757,canned/bottled fruit,cling peaches,,552.0
+500,canned/bottled vegetables,canned peas,,371.0
+519,canned fish,canned solid white tuna in water,,386.0
+703,Mexican products,chipotle or jalapeno chiles,,507.0
+758,spices and seasonings,cloves,,553.0
+450,canned beans,canned cranberry beans,,339.0
+315,frozen meat/poultry/seafood,frozen rabbit,s,
+2907,Oriental noodles,rice sheet,s,
+491,canned/bottled vegetables,canned onions,,362.0
+417,sweeteners,cane syrup,,316.0
+3021,spices and seasonings,salt,,
+423,canned beans,canned baked beans w/ franks,,321.0
+264,meat/poultry,beef top round,,197.0
+4269,deli meats,canned ham,,
+304,condiments/sauces,bottled microwave browning sauce,,228.0
+691,Oriental products,Chinese five-spice,,497.0
+715,Mexican products,chopped green chilies,,519.0
+592,fresh vegetables,celery with leaves,,432.0
+314,pasta/noodles,bowtie or farfalle pasta,,237.0
+494,canned/bottled fruit,pitted cherries,,365.0
+240,fresh vegetables,blue potato,es,178.0
+3511,alcoholic beverages,Triple Sec liqueur,,
+727,Mexican products,chunky salsa,,529.0
+708,cookies/crackers,chocolate cookies,,512.0
+496,canned/bottled fruit,canned peaches in syrup,,367.0
+684,Oriental vegetables,Chinese cabbage,,494.0
+763,condiments/sauces,coarse Dijon-style mustard,,558.0
+357,grains,bulgur wheat,,270.0
+1892,condiments/sauces,Kalamata olive,s,
+487,canned/bottled fruit,canned mandarin oranges,,359.0
+96,fresh fruit,Asian pear,s,
+702,fresh vegetables,chipotle chile,s,506.0
+347,grains,brown rice,,262.0
+562,fresh vegetables,cardoon,,412.0
+4387,meat/poultry,boneless chuck roast,,
+410,alcoholic beverages,Calvados,,309.0
+514,canned/bottled vegetables,canned pumpkin,,381.0
+748,fruit juices,citrus juice,,
+568,dairy,Land O'Lakes light sour cream,,414.0
+196,alcoholic beverages,beer,,
+404,fresh fruit,California peach,es,305.0
+467,canned beans,canned garbanzo beans,,349.0
+333,breads,soft breadstick,s,253.0
+676,fresh vegetables,chili pepper,s,486.0
+720,nuts and seeds,chopped walnuts,,522.0
+4118,soups,chicken mushroom soup,,
+243,fresh seafood,bluefish,,181.0
+619,fresh herbs,chervil,,454.0
+550,oils and fats,canola oil,,405.0
+2686,deli meats,Polish sausage,s,
+363,dairy,butter,,275.0
+604,cheese,cheese,,442.0
+355,baking products,barley flour,,268.0
+276,meat/poultry,boneless pork loin roast,s,208.0
+741,spices and seasonings,cinnamon or nutmeg,,539.0
+682,Oriental products,Chinese black vinegar,,492.0
+3684,fruit juices,white grape juice,,
+309,condiments/sauces,bottled seafood sauce,,232.0
+521,tomato products,"canned stewed tomatoes, low salt",,388.0
+700,alcoholic beverages,Chinese rice wine,,504.0
+729,condiments/sauces,chutney,,531.0
+307,salad dressings,bottled red wine vinegar dressing,,230.0
+531,canned fish,canned tuna in oil,,396.0
+320,meat/poultry,brain,,243.0
+312,soups,boullion,,235.0
+617,fresh vegetables,cherry tomatoes,,452.0
+402,fresh fruit,California grapes,,303.0
+2463,alcoholic beverages,orange-flavored liqueur,,
+3774,spices and seasonings,winter savory,,
+1833,powdered dairy,instant nonfat dry milk,,
+1559,vinegars,fruit vinegar,,
+784,fresh vegetables,collard greens,,
+602,fresh vegetables,chayote,s,440.0
+330,bread products,bread stuffing crumbs,,251.0
+322,cereals,bran,,245.0
+3357,dairy,sweet butter,,
+272,meat/poultry,boneless lean pork,,204.0
+483,soups,canned low sodium chicken broth,,356.0
+4067,deli meats,cotechino sausage,,
+733,fresh herbs,cilantro,,533.0
+747,fresh fruit,citrus fruit,s,
+886,frozen meat/poultry/seafood,Rock Cornish game hen,s,
+354,grains,buckwheat,,267.0
+257,meat/poultry,boneless American lamb shoulder,s,192.0
+3966,beverages,root beer,,
+415,cheese,Canadian cheddar cheese,,314.0
+493,canned/bottled juice,vegetable juice,,364.0
+569,fresh fruit,casaba melon,s,415.0
+492,Mexican products,picante sauce,,363.0
+520,canned/bottled vegetables,canned solid-pack pumpkin,,387.0
+481,canned beans,canned kidney beans,,354.0
+524,canned/bottled vegetables,canned sweet potatoes in syrup,,390.0
+2888,dairy,reduced calorie creamed cheese spread,,
+374,dairy,butter or margarine,,284.0
+759,sweeteners,clover honey,,554.0
+279,meat/poultry,boneless pork tenderloin,,210.0
+1316,fresh herbs,fresh coriander,,
+621,nuts and seeds,chestnuts,,456.0
+480,Mexican products,canned jalapeno peppers,,353.0
+632,meat/poultry,chicken breast,s,465.0
+560,spices and seasonings,cardamom,,
+4192,cereals,bran cereal shreds,,
+89,canned/bottled vegetables,artichoke hearts,,
+249,beverages,boiling water,,187.0
+1457,cheese,freshly grated parmesan cheese,,
+452,canned/bottled vegetables,canned cream-style corn,,341.0
+1221,fresh vegetables,fennel leaves,,
+3174,fresh vegetables,small fresh jalapeno pepper,s,
+351,baking products,brown sugar,,265.0
+4556,condiments/sauces,oil-cured olive,s,
+753,sweeteners,clear honey,,549.0
+709,baking products,chocolate crumb crust,s,513.0
+544,canned/bottled fruit,canned whole berry cranberry sauce,,402.0
+2234,alcoholic beverages,marsala,,
+411,cheese,camembert,,310.0
+2238,cheese,mascarpone cheese,,
+3286,oils and fats,soybean oil,,
+690,Oriental products,Chinese chili paste,,496.0
+431,canned/bottled vegetables,canned black-eyed peas,,326.0
+740,cereals,cinnamon granola,,538.0
+242,jams and jellies,blueberry preserves,,180.0
+364,canned/bottled vegetables,butter bean,s,276.0
+2500,frozen vegetables,frozen snow peas,,
+275,meat/poultry,boneless pork butt,,207.0
+527,tomato sauces,canned tomato sauce,,
+356,fresh vegetables,fennel bulb,s,269.0
+516,soups,canned reduced sodium beef broth,,383.0
+457,canned/bottled fruit,canned Dole Pineapple Tidbits,,345.0
+674,fresh vegetables,chiles serranos,,484.0
+408,fresh fruit,California seedless grapes,,308.0
+600,alcoholic beverages,chardonnay wine,,438.0
+3227,cheese,smoked mozzarella cheese,,
+499,canned/bottled fruit,canned pears,,370.0
+390,fresh vegetables,cabbage,,293.0
+4350,vinegars,tarragon vinegar,,
+678,spices and seasonings,chili powder,,488.0
+451,soups,canned cream of celery soup,,340.0
+373,dairy,butter margarine blend spread,,283.0
+3779,salad dressings,Wish-Bone Healthy Sensation! Thousand Is,,
+2435,oils and fats,oil,,
+1519,frozen vegetables,frozen or fresh peas,,
+288,meat/poultry,boneless top round steak or flank steak,s,216.0
+616,jams and jellies,cherry preserves,,451.0
+466,canned/bottled fruit,canned fruit packed in juice,,348.0
+259,meat/poultry,boneless beef brisket,s,194.0
+752,alcoholic beverages,claret wine,,548.0
+679,condiments/sauces,chili sauce,,489.0
+3199,pasta/noodles,small pasta such as stars,,
+311,soups,bouillon cube,s,234.0
+735,fresh herbs,cilantro leaves,,534.0
+645,meat/poultry,chicken feet,,469.0
+648,meat/poultry,chicken giblet,s,471.0
+369,spices and seasonings,butter flavoring,,280.0
+3930,imported products,white truffle,,
+667,meat/poultry,chicken wing,s,480.0
+515,canned/bottled vegetables,canned pumpkin-pie mix,,382.0
+4148,prepared foods,fried breaded shrimp,,
+664,meat/poultry,chicken tenderloin,s,478.0
+714,cookies/crackers,chocolate wafer cookies,,518.0
+287,meat/poultry,boneless smoked ham,,215.0
+403,fresh fruit,California nectarine,s,304.0
+434,canned/bottled fruit,canned California cling peach slices,,329.0
+2624,fresh vegetables,pickling cucumber,s,
+3555,fresh vegetables,turnip,s,
+324,alcoholic beverages,brandy,,247.0
+755,canned/bottled fruit,cling peach halves in juice,,550.0
+1055,spices and seasonings,dried chives,,
+1517,frozen vegetables,frozen okra,,
+327,bread products,bread crumbs,,249.0
+732,vinegars,cider vinegar,,532.0
+469,Oriental products,canned ginkgo nuts,,
+554,condiments/sauces,capers,,406.0
+548,canned/bottled vegetables,canned yams,,404.0
+1512,frozen fruit,frozen lemonade concentrate,,
+367,spices and seasonings,Butter Buds Sprinkles,,278.0
+2063,Oriental products,light soy sauce,,
+370,spices and seasonings,butter flavoring granules,,281.0
+319,jams and jellies,boysenberry preserves,,242.0
+2936,canned/bottled vegetables,roasted red peppers,,
+2935,nuts and seeds,roasted peanuts,,
+1023,dairy,reduced calorie margarine,,
+3478,vegetarian products,tofu or bean curd,,
+262,meat/poultry,boneless beef sirloin,,196.0
+585,fresh vegetables,celery,,427.0
+4205,meat/poultry,veal for stew,,
+432,canned fish,canned blue crab,,327.0
+513,canned/bottled fruit,canned prickly pear,,380.0
+289,meat/poultry,whole boneless turkey,,217.0
+437,canned/bottled fruit,canned cherries,,
+726,nuts and seeds,chunky no salt peanut butter,,528.0
+394,baking products,cake flour,,296.0
+503,condiments/sauces,canned pimientos,,373.0
+401,canned/bottled fruit,California fruit cocktail,,302.0
+2705,deli meats,pork sausage,s,
+591,fresh vegetables,celery stalk,s,431.0
+737,fresh herbs,cilantro sprigs,,536.0
+692,spices and seasonings,Chinese five-spice powder,,498.0
+251,fresh vegetables,bok choy,,188.0
+449,canned/bottled vegetables,canned corn w red and green pepper,,338.0
+2180,dairy,lowfat flavored yogurt,,
+913,dried beans,cranberry beans,,
+368,fresh seafood,butter fish,,
+308,Mexican products,bottled salsa,,
+745,spices and seasonings,cinnamon sugar,,542.0
+290,meat/poultry,boneless turkey breast,s,
+601,meat/poultry,Chateaubriand,,439.0
+4199,breads,low-sodium white bread,,
+455,canned/bottled fruit,canned Dole Pineapple Chunks,,343.0
+1932,fresh vegetables,large baking potato,es,
+537,canned/bottled vegetables,canned water chestnuts,,398.0
+512,canned/bottled fruit,canned plums,,379.0
+3258,fresh seafood,sole,,
+1097,spices and seasonings,dried red hot pepper,s,
+699,fresh fruit,Chinese pear,s,503.0
+1801,Oriental products,hot sesame oil,,
+398,fresh fruit,California bartlett pear,s,300.0
+362,breads,hamburger bun,s,274.0
+337,fresh vegetables,broccoli,,257.0
+2866,fresh vegetables,red or yellow onion,s,
+4325,fresh fruit,pippin apple,s,
+711,candy,chocolate leaves,#NAME?,515.0
+27,fresh vegetables,"alfalfa, radish or clover sprouts",,
+329,baking products,bread flour,,250.0
+248,fresh vegetables,boiling potato,es,186.0
+595,alcoholic beverages,Champagne,,435.0
+542,canned beans,canned white kidney beans,,401.0
+3567,gelatin,unflavored gelatin,,
+805,meat/poultry,cooked chicken breast,,
+238,fresh vegetables,blue corn,,176.0
+650,meat/poultry,chicken leg,,473.0
+292,dairy,Borden Buttermilk,,219.0
+461,Mexican products,canned enchilada sauce,,346.0
+630,soups,chicken bouillon cube,s,464.0
+151,miscellaneous,bay scallop shell,s,
+353,fresh vegetables,Brussels sprouts,,266.0
+578,fresh vegetables,cauliflower florets,,422.0
+651,meat/poultry,chicken liver,s,474.0
+2114,Oriental products,longan,s,
+332,breads,hard breadstick,s,252.0
+2789,breads,raisin bread,,
+4120,soups,Brown Veal Stock,,
+559,spices and seasonings,caraway seeds,,410.0
+624,cheese,chevre,,459.0
+1288,fresh vegetables,fresh asparagus,,
+612,fruit juices,cherry juice,,449.0
+463,canned/bottled fruit,canned fig in light syrup,,347.0
+407,condiments/sauces,ripe olives,,307.0
+395,meat/poultry,calf sweetbreads,,297.0
+705,baking products,chocolate,,509.0
+557,candy,caramel candy,#NAME?,408.0
+628,meat/poultry,chicken bones,,462.0
+760,meat/poultry,club or minute steak,s,555.0
+265,meat/poultry,boneless chicken,,198.0
+2281,fresh fruit,navel orange,s,
+482,canned/bottled vegetables,canned low sodium beets,,355.0
+3408,condiments/sauces,tandoori paste,,
+439,canned/bottled vegetables,canned chickpeas,,333.0
+267,meat/poultry,boneless fresh American leg of lamb,s,200.0
+1724,fresh seafood,haddock,,
+3959,beverages,thick chocolate shake,s,
+525,canned dairy,sweetened condensed milk,,391.0
+345,soups,broth,,260.0
+313,alcoholic beverages,bourbon whiskey,,236.0
+412,canned/bottled vegetables,canned bamboo shoots,,311.0
+321,grains,braised bulgur,,244.0
+589,fresh vegetables,celery root,s,429.0
+391,alcoholic beverages,Cabernet Sauvignon wine,,294.0
+4052,fresh seafood,pompano fillet,,
+620,cheese,Cheshire cheese,,455.0
+283,meat/poultry,skinless boneless chicken breast halves,,213.0
+4509,salad dressings,oil-based bottled Italian dressing,,
+4150,prepared foods,beef burrito,s,
+671,fresh vegetables,chicory,,481.0
+2092,cheese,lowfat ricotta cheese,,
+540,canned beans,canned white beans,,399.0
+695,Oriental products,Chinese mushroom,s,500.0
+2043,baking products,light brown sugar,,
+2850,jams and jellies,red currant jelly,,
+906,grains,cracked bulgur wheat,,
+644,oils and fats,chicken fat,,468.0
+4433,spices and seasonings,seasoning of choice,,
+546,canned/bottled fruit,canned whole apricots,,403.0
+685,Oriental vegetables,Chinese cabbage leaf,#NAME?,495.0
+3955,beverages,malted milk,,
+590,spices and seasonings,celery seed,s,430.0
+750,canned/bottled juice,clam broth,,546.0
+317,pasta/noodles,dry cheese tortellini,,240.0
+2229,canned/bottled vegetables,marinated artichoke bottoms or hearts,,
+258,meat/poultry,boneless beef bottom round,,193.0
+742,candy,cinnamon red hots,,540.0
+297,condiments/sauces,bottled chili sauce,,223.0
+281,meat/poultry,boneless round steak,,211.0
+756,canned/bottled fruit,cling peach halves in syrup,,551.0
+593,fresh vegetables,cepe or boletus mushrooms,,433.0
+683,fresh vegetables,Chinese broccoli,,493.0
+70,fresh fruit,apricot,s,
+605,snack foods,cheese flavored tortilla chips,,443.0
+255,deli meats,bologna,,191.0
+335,cheese,brick cheese,,255.0
+387,baking products,buttermilk baking mix,,290.0
+361,Oriental vegetables,burdock root,,273.0
+3777,salad dressings,Wish-Bone Healthy Sensation! French Dres,,
+2244,Kosher products,matzoh meal,,
+489,canned/bottled fruit,canned mixed fruit,,360.0
+572,sweeteners,castor sugar,,418.0
+501,canned/bottled vegetables,canned peas and onions,,372.0
+426,canned/bottled fruit,canned Bartlett pear halves,,323.0
+4137,prepared foods,scrambled egg,,
+428,canned beans,canned black beans,,325.0
+649,soups,chicken gumbo soup,,472.0
+827,fresh seafood,cooked medium shrimp,,
+2065,canned fish,light tuna in water,,
+380,meat/poultry,butterflied lamb leg,,287.0
+60,frozen fruit,apple juice,,
+694,oils and fats,Chinese hot oil,,499.0
+749,fresh seafood,clam,s,545.0
+629,soups,chicken bouillon,,
+241,fresh fruit,blueberry,#NAME?,179.0
+2474,Oriental products,Oriental Five Spice Powder,,
+743,spices and seasonings,cinnamon stick,s,541.0
+738,spices and seasonings,cinnamon,,537.0
+4206,meat/poultry,veal riblets,,
+1539,frozen vegetables,frozen summer squash,,
+626,dried beans,chickpeas,,460.0
+698,fresh herbs,Chinese parsley,,502.0
+623,meat/poultry,chevon/goat,,458.0
+386,dairy,buttermilk,,289.0
+4336,Oriental products,red miso,,
+528,tomato products,canned tomatoes,,394.0
+638,soups,chicken broth,,467.0
+456,canned/bottled fruit,canned Dole Pineapple Slices,,344.0
+448,canned/bottled vegetables,canned corn,,337.0
+427,soups,canned beef broth,,324.0
+677,spices and seasonings,chili pepper flakes,,487.0
+762,grains,coarse corn grits,,557.0
+3325,beverages,strawberry shake,s,
+764,spices and seasonings,coarse salt,,559.0
+722,deli meats,chorizo or hot Italian sausage,,524.0
+271,meat/poultry,boneless lamb stew meat,,203.0
+336,cheese,Brie cheese,,
+577,fresh vegetables,cauliflower,,421.0
+736,fresh herbs,fresh cilantro,,535.0
+618,fresh seafood,cherrystone clam,s,453.0
+2481,meat/poultry,oxtail,s,
+2294,fresh seafood,sea scallops,,
+4599,meat/poultry,skinless chicken drumstick,,
+607,fresh fruit,cherimoya,s,445.0
+622,sweeteners,chestnut honey,,457.0
+334,miscellaneous,brewer's yeast,,254.0
+517,canned fish,canned salmon,,384.0
+485,tomato sauces,"canned tomato sauce, low sodium",,358.0
+4637,meat/poultry,boneless lamb shoulder,,
+721,deli meats,chorizo,,523.0
+586,fresh vegetables,celery leaf,#NAME?,428.0
+2648,fresh fruit,pink grapefruit,s,
+497,canned/bottled fruit,canned peaches in water,,368.0
+261,meat/poultry,boneless beef round,,195.0
+4379,meat/poultry,beef round,,
+680,spices and seasonings,chili seasoning mix,,490.0
+1623,cereals,Grape Nuts cereal,,
+657,meat/poultry,chicken parts - necks and wings,,475.0
+246,fresh seafood,boiled/steamed shrimp,,184.0
+2810,Oriental products,raw kelp,,
+2380,fresh vegetables,mushroom stems and pieces,,
+575,condiments/sauces,catsup,,420.0
+813,pasta/noodles,cooked egg noodle,s,
+3606,dairy,vanilla yogurt,,
+475,canned/bottled vegetables,canned hot peppers,,352.0
+296,fresh vegetables,Boston lettuce leaves,,222.0
+438,canned/bottled fruit,canned cherry filling and topping,,
+4248,beverages,herb tea,,
+713,beverages,chocolate shake,s,517.0
+614,canned/bottled fruit,cherry pie filling,,
+863,deli meats,coppa salami,,
+301,canned/bottled juice,bottled lemon juice,,
+381,pasta/noodles,butterfly or bow-tie pasta,,288.0
+1193,gelatin,envelope Knox Unflavored Gelatine,,
+416,Oriental products,candied ginger,,315.0
+1894,sweeteners,Karo dark corn syrup,,
+3098,cheese,sharp cheddar cheese,,
+247,fresh vegetables,boiling onion,s,185.0
+599,fresh vegetables,chard,,437.0
+422,canned beans,canned baked beans,,320.0

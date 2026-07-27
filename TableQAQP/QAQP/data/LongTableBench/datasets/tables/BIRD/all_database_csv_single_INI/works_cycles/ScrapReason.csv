@@ -1,0 +1,17 @@
+ScrapReasonID,Name,ModifiedDate
+I,Brake assembly not as ordered,MMVIII-IV-XXX
+II,Color incorrect,MMVIII-IV-XXX
+III,Gouge in metal,MMVIII-IV-XXX
+IV,Drill pattern incorrect,MMVIII-IV-XXX
+V,Drill size too large,MMVIII-IV-XXX
+VI,Drill size too small,MMVIII-IV-XXX
+VII,Handling damage,MMVIII-IV-XXX
+VIII,Paint process failed,MMVIII-IV-XXX
+IX,Primer process failed,MMVIII-IV-XXX
+X,Seat assembly not as ordered,MMVIII-IV-XXX
+XI,Stress test failed,MMVIII-IV-XXX
+XII,Thermoform temperature too high,MMVIII-IV-XXX
+XIII,Thermoform temperature too low,MMVIII-IV-XXX
+XIV,Trim length too long,MMVIII-IV-XXX
+XV,Trim length too short,MMVIII-IV-XXX
+XVI,Wheel misaligned,MMVIII-IV-XXX

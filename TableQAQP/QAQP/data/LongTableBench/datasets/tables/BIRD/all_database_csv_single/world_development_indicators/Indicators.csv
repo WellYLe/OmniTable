@@ -1,0 +1,89 @@
+CountryName,CountryCode,IndicatorName,IndicatorCode,Year,Value
+Liechtenstein,LIE,Completeness of birth registration (%),SP.REG.BRTH.ZS,2011,100
+Somalia,SOM,"PPG, bilateral concessional (INT, current US$)",DT.INT.BLTC.CD,2003,0
+Botswana,BWA,Gross capital formation (constant LCU),NE.GDI.TOTL.KN,1992,7364988000
+Central Europe and the Baltics,CEB,"Population, female (% of total)",SP.POP.TOTL.FE.ZS,1967,51
+Cabo Verde,CPV,"Gross enrolment ratio, primary, gender parity index (GPI)",SE.ENR.PRIM.FM.ZS,1991,0
+Finland,FIN,"Foreign direct investment, net inflows (% of GDP)",BX.KLT.DINV.WD.GD.ZS,1998,8
+Tunisia,TUN,"Agriculture, value added (annual % growth)",NV.AGR.TOTL.KD.ZG,2005,-7
+Belize,BLZ,"IMF purchases (DIS, current US$)",DT.DIS.DIMF.CD,2011,0
+Philippines,PHL,"Services, etc., value added (constant 2005 US$)",NV.SRV.TETC.KD,1972,15080656195
+Sao Tome and Principe,STP,"Official exchange rate (LCU per US$, period average)",PA.NUS.FCRF,1991,201
+El Salvador,SLV,Military expenditure (% of GDP),MS.MIL.XPND.GD.ZS,2001,1
+Latin America & Caribbean (developing only),LAC,Agricultural land (% of land area),AG.LND.AGRI.ZS,1974,28
+India,IND,Unemployment with tertiary education (% of total unemployment),SL.UEM.TERT.ZS,1988,24
+Uganda,UGA,Prevalence of anemia among children (% of children under 5),SH.ANM.CHLD.ZS,2011,56
+Zimbabwe,ZWE,"Gross enrolment ratio, secondary, gender parity index (GPI)",SE.ENR.SECO.FM.ZS,1984,0
+Guyana,GUY,"Net financial flows, IMF nonconcessional (NFL, current US$)",DT.NFL.IMFN.CD,2013,0
+Nigeria,NGA,Net taxes on products (current US$),NY.TAX.NIND.CD,2007,2254173141
+Zambia,ZMB,"Net bilateral aid flows from DAC donors, New Zealand (current US$)",DC.DAC.NZLL.CD,2012,880000
+Europe & Central Asia (developing only),ECA,"IMF purchases (DIS, current US$)",DT.DIS.DIMF.CD,1983,1158900000
+Saudi Arabia,SAU,"Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)",SL.EMP.1524.SP.ZS,2002,13
+Euro area,EMU,Lifetime risk of maternal death (1 in: rate varies by country),SH.MMR.RISK,2014,10200
+Spain,ESP,Exports as a capacity to import (constant LCU),NY.EXP.CAPM.KN,1996,138836899887
+Lesotho,LSO,Gross capital formation (% of GDP),NE.GDI.TOTL.ZS,1999,55
+Jamaica,JAM,"Manufacturing, value added (annual % growth)",NV.IND.MANF.KD.ZG,1994,0
+Malta,MLT,Changes in inventories (current LCU),NE.GDI.STKB.CN,1975,14262319
+Honduras,HND,Exports of goods and services (current LCU),NE.EXP.GNFS.CN,1988,2432000000
+"Macedonia, FYR",MKD,"Net official flows from UN agencies, UNICEF (current US$)",DT.NFL.UNCF.CD,2003,630000
+Niger,NER,"Mortality rate, adult, female (per 1,000 female adults)",SP.DYN.AMRT.FE,2008,251
+Nigeria,NGA,"PPG, commercial banks (INT, current US$)",DT.INT.PCBK.CD,1986,220210000
+Uruguay,URY,"Foreign direct investment, net inflows (% of GDP)",BX.KLT.DINV.WD.GD.ZS,1995,0
+Lower middle income,LMC,"IMF repurchases (AMT, current US$)",DT.AMT.DIMF.CD,2008,953335000
+Morocco,MAR,"Net bilateral aid flows from DAC donors, Belgium (current US$)",DC.DAC.BELL.CD,2005,17160000
+Kyrgyz Republic,KGZ,"Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)",SL.TLF.ACTI.FE.ZS,2008,58
+Sudan,SDN,Gross capital formation (current LCU),NE.GDI.TOTL.CN,1992,130500000
+"Macedonia, FYR",MKD,Gross domestic savings (current US$),NY.GDS.TOTL.CD,2006,304599420
+Maldives,MDV,"Gross enrolment ratio, pre-primary, both sexes (%)",SE.PRE.ENRR,1970,10
+Zimbabwe,ZWE,Exports of goods and services (% of GDP),NE.EXP.GNFS.ZS,2008,41
+Bermuda,BMU,GDP growth (annual %),NY.GDP.MKTP.KD.ZG,2000,9
+Belgium,BEL,External balance on goods and services (current US$),NE.RSB.GNFS.CD,1994,7983256571
+Guatemala,GTM,Newborns protected against tetanus (%),SH.VAC.TTNS.ZS,2010,85
+Cyprus,CYP,Merchandise exports to developing economies in Sub-Saharan Africa (% of total merchandise exports),TX.VAL.MRCH.R6.ZS,1964,0
+"Congo, Dem. Rep.",ZAR,"External debt stocks, variable rate (DOD, current US$)",DT.DOD.VTOT.CD,1988,439938000
+Peru,PER,"Mortality rate, neonatal (per 1,000 live births)",SH.DYN.NMRT,1995,22
+Iceland,ISL,GDP per capita growth (annual %),NY.GDP.PCAP.KD.ZG,2012,0
+Nepal,NPL,Adjusted savings: net forest depletion (current US$),NY.ADJ.DFOR.CD,1970,65352220
+Jamaica,JAM,"PPG, multilateral concessional (AMT, current US$)",DT.AMT.MLTC.CD,2002,8864000
+Senegal,SEN,"PPG, bonds (NFL, current US$)",DT.NFL.PBND.CD,2005,0
+Argentina,ARG,CO2 emissions from manufacturing industries and construction (% of total fuel combustion),EN.CO2.MANF.ZS,1997,23
+Germany,DEU,Labor force with secondary education (% of total),SL.TLF.SECO.ZS,2011,58
+European Union,EUU,"Trademark applications, total",IP.TMK.TOTL,1975,144640
+Uzbekistan,UZB,"Interest payments on external debt, private nonguaranteed (PNG) (INT, current US$)",DT.INT.DPNG.CD,2005,23423000
+Lower middle income,LMC,Net official development assistance and official aid received (constant 2012 US$),DT.ODA.ALLD.KD,1960,13308370000
+Dominican Republic,DOM,"Adolescent fertility rate (births per 1,000 women ages 15-19)",SP.ADO.TFRT,2005,109
+Hungary,HUN,"Gross enrolment ratio, tertiary, male (%)",SE.TER.ENRR.MA,1979,12
+Sri Lanka,LKA,"Currency composition of PPG debt, U.S. dollars (%)",DT.CUR.USDL.ZS,1991,36
+Lebanon,LBN,Adjusted savings: carbon dioxide damage (current US$),NY.ADJ.DCO2.CD,1982,21230862
+Mexico,MEX,Merchandise imports from developing economies in Sub-Saharan Africa (% of total merchandise imports),TM.VAL.MRCH.R6.ZS,1965,0
+"Iran, Islamic Rep.",IRN,Livestock production index (2004-2006 = 100),AG.PRD.LVSK.XD,1991,55
+Kazakhstan,KAZ,GDP per unit of energy use (constant 2011 PPP $ per kg of oil equivalent),EG.GDP.PUSE.KO.PP.KD,2001,4
+Guyana,GUY,"Interest rate spread (lending rate minus deposit rate, %)",FR.INR.LNDP,2000,8
+Spain,ESP,"Incidence of tuberculosis (per 100,000 people)",SH.TBS.INCD,2006,19
+Montenegro,MNE,Transport services (% of commercial service exports),TX.VAL.TRAN.ZS.WT,2007,10
+Nepal,NPL,"Agriculture, value added (current US$)",NV.AGR.TOTL.CD,1971,590024701
+"Korea, Rep.",KOR,"Trademark applications, direct resident",IP.TMK.RESD,1992,33163
+Small states,SST,"Net bilateral aid flows from DAC donors, Total (current US$)",DC.DAC.TOTL.CD,1981,906300000
+Paraguay,PRY,"Adult literacy rate, population 15+ years, female (%)",SE.ADT.LITR.FE.ZS,2008,92
+Trinidad and Tobago,TTO,"Agriculture, value added (annual % growth)",NV.AGR.TOTL.KD.ZG,2010,76
+Somalia,SOM,"Improved sanitation facilities, urban (% of urban population with access)",SH.STA.ACSN.UR,2004,49
+Bosnia and Herzegovina,BIH,"PPG, other private creditors (TDS, current US$)",DT.TDS.PROP.CD,2013,0
+Cambodia,KHM,Fertilizer consumption (kilograms per hectare of arable land),AG.CON.FERT.ZS,2006,7
+Mozambique,MOZ,"Agriculture, value added (current LCU)",NV.AGR.TOTL.CN,1980,38733000
+Latin America & Caribbean (all income levels),LCN,"Net bilateral aid flows from DAC donors, Sweden (current US$)",DC.DAC.SWEL.CD,1992,164890000
+Mali,MLI,"Reserves and related items (BoP, current US$)",BN.RES.INCL.CD,2005,15520545
+Malawi,MWI,"Unemployment, male (% of male labor force)",SL.UEM.TOTL.MA.ZS,2013,6
+Other small states,OSS,"Energy imports, net (% of energy use)",EG.IMP.CONS.ZS,1975,-618
+Euro area,EMU,Percentage of teachers in secondary education who are female (%),SE.SEC.TCHR.FE.ZS,2006,60
+Mauritania,MRT,"PNG, bonds (DIS, current US$)",DT.DIS.PNGB.CD,1970,0
+Togo,TGO,"Disbursements on external debt, private nonguaranteed (PNG) (DIS, current US$)",DT.DIS.DPNG.CD,1996,0
+Japan,JPN,Merchandise exports to high-income economies (% of total merchandise exports),TX.VAL.MRCH.HI.ZS,1967,65
+Brazil,BRA,Fixed broadband subscriptions,IT.NET.BBND,2008,10016914
+Uganda,UGA,"PPG, private creditors (DIS, current US$)",DT.DIS.PRVT.CD,1970,7206000
+Moldova,MDA,Electricity production from oil sources (% of total),EG.ELC.PETR.ZS,2012,0
+OECD members,OED,CO2 emissions from transport (% of total fuel combustion),EN.CO2.TRAN.ZS,1996,25
+Uruguay,URY,"Teachers in primary education, both sexes (number)",SE.PRM.TCHR,1992,16378
+Lithuania,LTU,"Tariff rate, applied, simple mean, manufactured products (%)",TM.TAX.MANF.SM.AR.ZS,2005,1
+Belarus,BLR,"PPG, IDA (TDS, current US$)",DT.TDS.MIDA.CD,2012,0
+Low income,LIC,"Average interest on new external debt commitments, official (%)",DT.INR.OFFT,2008,1
+Brazil,BRA,"Health expenditure, public (% of government expenditure)",SH.XPD.PUBL.GX.ZS,2005,4

@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["date"], "aggregation_column": null, "filter_columns": ["date"], "filter_hint": "date = '2021-01-05'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple existence check for rows matching a specific date. Filter by date first via SQL, then check if any rows exist. No AQP needed."}

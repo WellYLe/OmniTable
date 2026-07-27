@@ -1,1 +1,0 @@
-{"question_type": "existence", "relevant_columns": ["SE"], "aggregation_column": null, "filter_columns": ["SE"], "filter_hint": "SE < 0.5", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is an existence check for rows where SE < 0.5. With only 400 rows, a full scan is trivial and provides exact results. No sampling or AQP is needed."}

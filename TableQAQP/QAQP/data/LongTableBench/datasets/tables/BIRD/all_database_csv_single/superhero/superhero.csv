@@ -1,0 +1,54 @@
+id,superhero_name,full_name,gender_id,eye_colour_id,hair_colour_id,skin_colour_id,race_id,publisher_id,alignment_id,height_cm,weight_kg
+31,Ant-Man,Henry Jonathan Pym,1,7,6,1,24.0,13.0,1.0,211.0,122.0
+111,Black Panther,T'Challa,1,9,4,1,24.0,13.0,1.0,183.0,90.0
+45,Ares,-,1,9,9,1,1.0,13.0,1.0,185.0,270.0
+57,Atom III,,1,1,23,1,1.0,4.0,1.0,,
+575,Rhino,Aleksei Mikhailovich Sytsevich,1,9,9,1,28.0,13.0,2.0,196.0,320.0
+331,Hela,-,2,14,4,1,7.0,13.0,2.0,213.0,225.0
+66,Bantam,Roberto Velasquez,1,9,4,1,1.0,13.0,1.0,165.0,54.0
+709,Valkyrie,Brunnhilde,2,7,6,1,1.0,13.0,1.0,191.0,214.0
+249,Energy,-,2,1,1,1,1.0,7.0,1.0,0.0,0.0
+212,Darkstar,Laynia Petrovna,2,9,6,1,42.0,13.0,1.0,168.0,56.0
+633,Solomon Grundy,Cyrus Gold,1,4,31,1,61.0,4.0,2.0,279.0,437.0
+160,Captain Marvel,,1,7,4,1,24.0,4.0,1.0,193.0,101.0
+691,Thundra,Thundra,2,14,23,1,1.0,13.0,1.0,218.0,158.0
+77,Batwoman V,,2,14,23,1,24.0,4.0,1.0,178.0,
+688,Thunderbird II,,1,1,1,1,1.0,13.0,1.0,,
+424,Living Tribunal,-,3,7,1,12,12.0,13.0,3.0,0.0,0.0
+499,Namorita,Namorita Prentiss,2,7,6,1,1.0,13.0,1.0,168.0,101.0
+183,Citizen Steel,Nathaniel Heywood,1,14,23,1,24.0,4.0,1.0,183.0,170.0
+702,Triton,-,1,14,1,14,34.0,13.0,1.0,188.0,86.0
+694,Tinkerer,Phineas Mason,1,9,31,1,1.0,13.0,2.0,163.0,54.0
+321,Hawk,Henry Hall,1,23,9,1,1.0,4.0,1.0,185.0,89.0
+396,Kick-Ass,Dave Lizewski,1,7,6,1,24.0,8.0,1.0,0.0,0.0
+184,Claire Bennet,Claire Bennet,2,7,6,1,1.0,15.0,1.0,0.0,0.0
+40,Arachne,Julia Carpenter,2,7,6,1,24.0,13.0,1.0,175.0,63.0
+61,Azrael,Michael Washington Lane,1,9,4,1,24.0,4.0,1.0,0.0,0.0
+71,Batgirl V,,2,1,1,1,1.0,4.0,1.0,,
+261,Fighting Spirit,,2,1,23,1,1.0,4.0,1.0,,
+229,Doctor Doom II,Kristoff Vernard,1,9,9,1,1.0,13.0,2.0,201.0,132.0
+545,Professor Zoom,Eobard Thawne,1,7,29,1,24.0,4.0,2.0,180.0,81.0
+206,Daphne Powell,Daphne Powell,2,1,1,1,1.0,2.0,1.0,0.0,0.0
+585,Robocop,Alexander James Murphy,1,1,1,1,13.0,1.0,1.0,188.0,0.0
+304,Green Goblin II,Harold Osborn,1,7,3,1,1.0,13.0,2.0,178.0,77.0
+650,Spock,-,1,9,4,1,31.0,20.0,1.0,185.0,81.0
+428,Loki,Loki Laufeyson,1,14,4,1,7.0,13.0,2.0,193.0,236.0
+516,Omniscient,,1,9,4,1,1.0,22.0,1.0,180.0,65.0
+74,Batman II,Richard John Grayson,1,7,4,1,24.0,4.0,1.0,178.0,79.0
+572,Redeemer III,,1,1,1,1,1.0,10.0,2.0,,
+119,Bling!,,2,1,1,1,1.0,13.0,1.0,168.0,68.0
+679,Thanos,Thanos,1,23,1,22,18.0,13.0,2.0,201.0,443.0
+24,Angel,Liam,1,1,1,1,56.0,3.0,1.0,0.0,0.0
+525,Paul Blart,-,1,1,1,1,24.0,18.0,1.0,170.0,117.0
+656,Stargirl,Courtney Whitmore,2,7,6,1,24.0,4.0,1.0,165.0,62.0
+392,Karate Kid,-,1,9,9,1,24.0,4.0,1.0,173.0,72.0
+647,Spider-Woman II,,2,1,1,1,1.0,13.0,1.0,,
+502,Nebula,-,2,7,1,7,38.0,13.0,2.0,185.0,83.0
+335,Hercules,Heracles,1,7,9,1,16.0,13.0,1.0,196.0,146.0
+67,Batgirl,Mary Elizabeth Kane,2,14,23,1,24.0,4.0,1.0,170.0,57.0
+194,Cottonmouth,Burchell Clemens,1,9,4,1,24.0,13.0,2.0,183.0,99.0
+534,Phoenix,Jean Grey-Summers,2,14,23,1,42.0,13.0,1.0,168.0,52.0
+541,Power Girl,Kara Zor-L,2,7,6,1,37.0,4.0,1.0,180.0,81.0
+233,Domino,Neena Thurman,2,7,4,31,24.0,13.0,1.0,173.0,54.0
+615,Shocker,Herman Schultz,1,9,9,1,24.0,13.0,2.0,175.0,79.0
+352,Indigo,-,2,1,22,1,2.0,4.0,3.0,0.0,0.0

@@ -1,0 +1,134 @@
+Countrycode,Seriescode,Description
+SDN,SE.PRM.ENRR.MA,Excludes South Sudan
+THA,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+SEN,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+THA,DT.DOD.DECT.CD,Long-term public and publicly guaranteed debt data for 2014 are based on reports provided by the country. Long-term private nonguaranteed debt data are World Bank staff estimates based on the market data. Short-term debt data for 2014 are sourced by the Q
+GNB,SH.XPD.OOPC.TO.ZS,"Some estimates should be viewed with caution as these are derived from scarce data. Government expenditures show fluctuations due to variations in capital investment. Private-sector fluctuations are due to the large share of NGOs, which are linked to exte"
+KSV,SP.POP.TOTL,"Data sources : Kosovo Agency of Statistics, U.S. Census Bureau"
+UGA,SM.POP.TOTL,Estimates are derived from data on foreign-born population. Number of refugees reported by the UN Refugee Agency (UNHCR) are added to the migrant stock estimates.
+TKM,SH.XPD.PUBL.GX.ZS,Some estimates should be viewed with caution as these are derived from scarce data. On 01 January 2009 Turkmenistan introduced the new manat ISO code TMT. The exchange rate between the old and the new currency is 1 TMT = 5000 TMM. The entire health expend
+CZE,SP.POP.GROW,Data sources : Eurostat
+GEO,SP.POP.GROW,Data sources: GeoStats. GeoStats. Adjusted to mid-year population using geometric mean for the years where mid-year population figures are not available. Excluding Abkhazia and South Ossetia.
+COG,DT.DOD.DECT.CD,Long-term public and publicly guaranteed debt data for 2014 are based on reports provided by the country. Long-term private nonguaranteed debt data are not available. Short-term debt for 2014 is based on data from the BIS. Data include the effects of Pari
+AFG,NY.GNP.MKTP.PP.CD,Estimates are based on regression.
+BHR,EG.ELC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+SEN,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+ZAF,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+SWZ,SM.POP.NETM,Data sources : United Nations World Population Prospects
+BGD,SP.DYN.CBRT.IN,Data sources : United Nations World Population Prospects
+BGR,TM.TAX.TCOM.WM.FN.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+BOL,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+PAK,SM.POP.NETM,Data sources : United Nations World Population Prospects
+SUR,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+CYP,SP.DYN.CDRT.IN,Data sources : United Nations World Population Prospects
+TON,SM.POP.NETM,Data sources : United Nations World Population Prospects
+DMA,SP.DYN.AMRT.MA,Data source : World Bank estimate
+ESP,SM.POP.TOTL,Estimates are derived from data on foreign-born population.
+SYC,SP.DYN.LE00.IN,Derived using male and female life expectancy
+SWE,TM.TAX.TCOM.WM.AR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+USA,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+LBY,SH.XPD.PUBL,Some estimates should be viewed with caution as these are derived from scarce data.
+IND,DT.DOD.DPNG.CD,Data prior to 2003 are mechanically adjusted from fiscal year to calendar year.
+DZA,SM.POP.TOTL,Estimates are derived from data on foreign population. Foreign population is people who are citizens of a country other the country in which they reside. Number of refugees reported by the UN Refugee Agency (UNHCR) are added to the migrant stock estimates
+PAN,SP.DYN.CBRT.IN,Data sources : United Nations World Population Prospects
+AUS,SP.DYN.TO65.MA.ZS,"Including Christmas Island, Cocos (Keeling) Islands and Norfolk Island."
+CIV,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+FRA,SP.DYN.AMRT.MA,"Data source : Human Mortality Database by University of California, Berkeley, and Max Planck Institute for Demographic Research."
+LTU,TM.TAX.TCOM.BR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+BRN,SP.DYN.LE00.IN,Derived using male and female life expectancy
+BRB,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+IRQ,SP.POP.GROW,"Data sources: United Nations World Population Prospects, UNHCR. Adjusted with Syrian refugees 2011 onwards."
+PRI,SP.DYN.TFRT.IN,"Data sources : U.S. Census Bureau, United Nations World Population Prospects"
+SVK,EG.FEC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+LUX,EG.ELC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+BDI,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+NER,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+RWA,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+TZA,DT.DOD.DECT.CD,Long-term public and publicly guaranteed and long-term private nonguaranteed debt data for 2014 are based on reports provided by the country. Short-term debt for 2014 is based on data from the BIS. Data include the effects of HIPC and MDRI debt relief.
+SSD,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+MDG,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+SSD,NY.GDP.PCAP.PP.KD,Estimates are based on regression.
+RWA,EG.EGY.PRIM.PP.KD,"Sources: Estimated based on UN Energy Statistics (2014); World Development Indicators, WDI (2014)"
+IRL,SP.DYN.AMRT.FE,"Data source : Human Mortality Database by University of California, Berkeley, and Max Planck Institute for Demographic Research."
+KGZ,FB.AST.NPER.ZS,Non FSI Reporter: Data for this indicator collected from IMF Area Department and may not follow the FSI Compilation Guide.
+BEN,SM.POP.NETM,Data sources : United Nations World Population Prospects
+FIN,TM.TAX.MRCH.SM.FN.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+CHL,SP.DYN.CDRT.IN,Data sources : United Nations World Population Prospects
+KGZ,SP.DYN.CBRT.IN,"Data sources : National Statistics Committee, United Nations World Population Prospects"
+AUS,SM.POP.TOTL,"Estimates are derived from data on foreign-born population. For purposes of estimation, Australia, the Christmas Island, the Cocos (Keeling) Islands and Norfolk Island are considered to be a single entity."
+MRT,FB.AST.NPER.ZS,Non FSI Reporter: Data for this indicator collected from IMF Area Department and may not follow the FSI Compilation Guide.
+KIR,SP.DYN.CDRT.IN,Data sources : United Nations World Population Prospects
+MLT,SP.DYN.LE00.IN,Derived using male and female life expectancy
+GUM,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+ETH,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+EGY,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+VNM,DT.DOD.DECT.CD,Long-term public and publicly guaranteed and long-term private nonguaranteed debt data for 2014 are based on reports provided by the country. Short-term debt for 2014 is based on data from the BIS.
+SLE,FB.BNK.CAPA.ZS,Non FSI Reporter: Data for this indicator collected from IMF Area Department and may not follow the FSI Compilation Guide.
+BLR,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+BIH,EG.ELC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+FRA,TM.TAX.TCOM.SR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+VNM,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+LTU,TM.TAX.MANF.BC.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+AUT,SP.DYN.LE00.FE.IN,"Data sources : Eurostat, Statistik Austria"
+JPN,SP.DYN.TFRT.IN,"Data sources : Ministry of Internal Affairs and Communications, Statistics Bureau"
+GEO,NY.GNP.PCAP.KN,Excludes Abkhazia and South Ossetia.
+SDN,EN.URB.LCTY,Excludes South Sudan.
+DEU,TM.TAX.TCOM.SR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+IRN,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+LVA,TM.TAX.TCOM.BC.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+RUS,SP.DYN.CBRT.IN,"Data sources : Russian Federation Federal State Statistics Service, United Nations World Population Prospects"
+ERI,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+PYF,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+NLD,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+GAB,SH.XPD.PCAP,Some estimates should be viewed with caution as these are derived from scarce data.
+GNB,SH.XPD.EXTR.ZS,"Some estimates should be viewed with caution as these are derived from scarce data. Government expenditures show fluctuations due to variations in capital investment. Private-sector fluctuations are due to the large share of NGOs, which are linked to exte"
+AFG,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+DZA,EG.ELC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+DEU,SP.DYN.LE00.IN,Derived using male and female life expectancy
+ARG,PA.NUS.PRVT.PP,Estimates are based on regression.
+DNK,SP.DYN.CDRT.IN,Data sources : Eurostat
+JPN,SM.POP.NETM,Data sources : United Nations World Population Prospects
+VIR,SP.POP.TOTL,"Data sources : U.S. Census Bureau, United Nations Population and Vital Statistics Report"
+JOR,EG.FEC.RNEW.ZS,"Sources: World Energy Statistics and Balances, IEA (2014)"
+MRT,SP.DYN.LE00.MA.IN,Data sources : United Nations World Population Prospects
+PRI,SP.DYN.CDRT.IN,"Data sources : U.S. Census Bureau, Centers for Disease Control and Prevention"
+ARG,NV.SRV.TETC.KD,"Based on data officially reported by the National Statistics and Censuses Institute of Argentina. On February 1, 2013, the International Monetary Fund (IMF) issued a declaration of censure, and in December 2013 called on Argentina to implement specified a"
+GTM,SP.DYN.CDRT.IN,Data sources : United Nations World Population Prospects
+POL,TM.TAX.MRCH.WM.FN.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+LVA,TM.TAX.MANF.BC.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+VIR,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+DJI,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+LBR,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+CIV,SM.POP.NETM,Data sources : United Nations World Population Prospects
+KHM,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+HRV,SH.XPD.PCAP,Changes for per capita values are due to fluctuations in the US$ exchange rates.
+TON,EG.ELC.RNEW.ZS,Sources: UN Energy Statistics (2014)
+TKM,SH.XPD.PCAP,Some estimates should be viewed with caution as these are derived from scarce data. On 01 January 2009 Turkmenistan introduced the new manat ISO code TMT. The exchange rate between the old and the new currency is 1 TMT = 5000 TMM. The entire health expend
+SLE,SP.DYN.LE00.IN,Derived using male and female life expectancy
+MYS,SP.POP.1564.TO.ZS,Including Sabah and Sarawak.
+NER,SP.DYN.LE00.IN,Derived using male and female life expectancy
+SLB,SM.POP.NETM,Data sources : United Nations World Population Prospects
+QAT,SP.DYN.CBRT.IN,Data sources : United Nations World Population Prospects
+BOL,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+ALB,SP.DYN.LE00.IN,Derived using male and female life expectancy
+DOM,SP.DYN.AMRT.MA,Data source : United Nations World Population Prospects
+GEO,NY.GNP.PCAP.PP.CD,Excludes Abkhazia and South Ossetia.
+SSD,NY.GDP.PCAP.PP.CD,Estimates are based on regression.
+IRQ,SP.DYN.LE00.FE.IN,Data sources : United Nations World Population Prospects
+NLD,TM.TAX.MRCH.WM.AR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+BRA,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+NAM,EG.EGY.PRIM.PP.KD,"Sources: World Energy Statistics and Balances, IEA (2014); World Development Indicators, WDI (2014)"
+FJI,SP.POP.TOTL,Data sources : United Nations World Population Prospects
+VIR,SP.DYN.LE00.MA.IN,"Data sources : U.S. Census Bureau, United Nations World Population Prospects"
+GAB,SH.XPD.PCAP.PP.KD,Some estimates should be viewed with caution as these are derived from scarce data.
+GBR,TM.TAX.MRCH.BR.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+KAZ,SH.XPD.PCAP,Changes for per capita values are due to fluctuations in the US$ exchange rates.
+GMB,SM.POP.NETM,Data sources : United Nations World Population Prospects
+GNB,SM.POP.NETM,Data sources : United Nations World Population Prospects
+DEU,TM.TAX.MRCH.BC.ZS,European Union (EU) member countries apply a common tariff schedule. Historical data for EU member countries refer to data for the EU as a whole regardless of when the country became a member of EU and do not represent tariff schedules that were applied b
+MNG,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+TMP,SP.DYN.AMRT.FE,Data source : United Nations World Population Prospects
+LCA,SP.DYN.TFRT.IN,Data sources : United Nations World Population Prospects
+MDA,SP.POP.TOTL.FE.ZS,Excluding Transnistria.
+CMR,DT.DOD.DECT.CD,Long-term public and publicly guaranteed and long-term private nonguaranteed debt data for 2014 are based on reports provided by the country. Short-term debt for 2014 is based on data from the BIS. Data include the effects of HIPC and MDRI debt relief.
+MDA,SP.DYN.LE00.MA.IN,Data sources and note : United Nations World Population Prospects. Including Transnistria.

@@ -2,18 +2,12 @@
 QAQPJudge: Evaluates sampling quality (pre-execution) and execution step quality (mid-execution).
 Combines rule-based checks with LLM assessment.
 """
-import sys
 import os
 import json
 from copy import deepcopy
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-if autoprep_path not in sys.path:
-    sys.path.insert(0, autoprep_path)
-
 from .base_agent import Agent
-from global_values import LLM_NAME, cut_log
+from ..global_values import LLM_NAME, cut_log
 
 from ..prompt.judge_prompt import DEMO_JUDGE, QUERY_JUDGE, DEMO_EXEC_JUDGE, QUERY_EXEC_JUDGE
 

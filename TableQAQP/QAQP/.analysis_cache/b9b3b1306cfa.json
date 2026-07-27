@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["Code", "Description"], "aggregation_column": null, "filter_columns": ["Code"], "filter_hint": "Code = 'RSW'", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by Code via SQL, then retrieve the Description. No AQP needed."}

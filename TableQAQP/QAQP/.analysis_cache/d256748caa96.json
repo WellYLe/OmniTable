@@ -1,1 +1,0 @@
-{"question_type": "average", "relevant_columns": ["BMI"], "aggregation_column": "BMI", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple AVG aggregation over the entire dataset with no filters. With only 768 rows, a full scan is efficient and provides exact results. No sampling or AQP is needed."}

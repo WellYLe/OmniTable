@@ -2,17 +2,11 @@
 QAQPReasoner: Creates and revises reasoning plans with operator tags.
 Like AutoTQA's Planner but AQP-aware, with CI-based finalization.
 """
-import sys
 import os
 import re
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-if autoprep_path not in sys.path:
-    sys.path.insert(0, autoprep_path)
-
 from .base_agent import Agent
-from global_values import LLM_NAME, cut_log
+from ..global_values import LLM_NAME, cut_log
 
 from .aqp_ops import AQPOperators
 from ..prompt.reasoner_prompt import (

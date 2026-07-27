@@ -1,0 +1,73 @@
+circuitId,circuitRef,name,location,country,lat,lng,alt,url
+2.00×10^+00,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,two point seven six zero eight three,1.02×10^+02,,http://en.wikipedia.org/wiki/Sepang_International_Circuit
+3.00×10^+00,bahrain,Bahrain International Circuit,Sakhir,Bahrain,twenty-six point zero three two five,5.05×10^+01,,http://en.wikipedia.org/wiki/Bahrain_International_Circuit
+4.00×10^+00,catalunya,Circuit de Barcelona-Catalunya,Montmeló,Spain,forty-one point five seven,2.26×10^+00,,http://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya
+5.00×10^+00,istanbul,Istanbul Park,Istanbul,Turkey,forty point nine five one seven,2.94×10^+01,,http://en.wikipedia.org/wiki/Istanbul_Park
+6.00×10^+00,monaco,Circuit de Monaco,Monte-Carlo,Monaco,forty-three point seven three four seven,7.42×10^+00,,http://en.wikipedia.org/wiki/Circuit_de_Monaco
+7.00×10^+00,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,forty-five point five,-7.35×10^+01,,http://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve
+8.00×10^+00,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,forty-six point eight six four two,3.16×10^+00,,http://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours
+9.00×10^+00,silverstone,Silverstone Circuit,Silverstone,UK,fifty-two point zero seven eight six,-1.02×10^+00,,http://en.wikipedia.org/wiki/Silverstone_Circuit
+1.00×10^+01,hockenheimring,Hockenheimring,Hockenheim,Germany,forty-nine point three two seven eight,8.57×10^+00,,http://en.wikipedia.org/wiki/Hockenheimring
+1.10×10^+01,hungaroring,Hungaroring,Budapest,Hungary,forty-seven point five seven eight nine,1.92×10^+01,,http://en.wikipedia.org/wiki/Hungaroring
+1.20×10^+01,valencia,Valencia Street Circuit,Valencia,Spain,thirty-nine point four five eight nine,-3.32×10^-01,,http://en.wikipedia.org/wiki/Valencia_Street_Circuit
+1.30×10^+01,spa,Circuit de Spa-Francorchamps,Spa,Belgium,fifty point four three seven two,5.97×10^+00,,http://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps
+1.40×10^+01,monza,Autodromo Nazionale di Monza,Monza,Italy,forty-five point six one five six,9.28×10^+00,,http://en.wikipedia.org/wiki/Autodromo_Nazionale_Monza
+1.50×10^+01,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,one point two nine one four,1.04×10^+02,,http://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit
+1.60×10^+01,fuji,Fuji Speedway,Oyama,Japan,thirty-five point three seven one seven,1.39×10^+02,,http://en.wikipedia.org/wiki/Fuji_Speedway
+1.70×10^+01,shanghai,Shanghai International Circuit,Shanghai,China,thirty-one point three three eight nine,1.21×10^+02,,http://en.wikipedia.org/wiki/Shanghai_International_Circuit
+1.80×10^+01,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,minus twenty-three point seven zero three six,-4.67×10^+01,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace
+1.90×10^+01,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,thirty-nine point seven nine five,-8.62×10^+01,,http://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway
+2.00×10^+01,nurburgring,Nürburgring,Nürburg,Germany,fifty point three three five six,6.95×10^+00,,http://en.wikipedia.org/wiki/N%C3%BCrburgring
+2.10×10^+01,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,forty-four point three four three nine,1.17×10^+01,,http://en.wikipedia.org/wiki/Autodromo_Enzo_e_Dino_Ferrari
+2.20×10^+01,suzuka,Suzuka Circuit,Suzuka,Japan,thirty-four point eight four three one,1.37×10^+02,,http://en.wikipedia.org/wiki/Suzuka_Circuit
+2.30×10^+01,osterreichring,A1-Ring,Spielburg,Austria,forty-seven point two one nine seven,1.48×10^+01,,http://en.wikipedia.org/wiki/A1-Ring
+2.40×10^+01,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,twenty-four point four six seven two,5.46×10^+01,,http://en.wikipedia.org/wiki/Yas_Marina_Circuit
+2.50×10^+01,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,minus thirty-four point six nine four three,-5.85×10^+01,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_Alfredo_G%C3%A1lvez
+2.60×10^+01,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,thirty-six point seven zero eight three,-6.03×10^+00,,http://en.wikipedia.org/wiki/Circuito_Permanente_de_Jerez
+2.70×10^+01,estoril,Autódromo do Estoril,Estoril,Portugal,thirty-eight point seven five zero six,-9.39×10^+00,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_do_Estoril
+2.80×10^+01,okayama,Okayama International Circuit,Okayama,Japan,thirty-four point nine one five,1.34×10^+02,,http://en.wikipedia.org/wiki/TI_Circuit
+2.90×10^+01,adelaide,Adelaide Street Circuit,Adelaide,Australia,minus thirty-four point nine two seven two,1.39×10^+02,,http://en.wikipedia.org/wiki/Adelaide_Street_Circuit
+3.00×10^+01,kyalami,Kyalami,Midrand,South Africa,minus twenty-five point nine eight nine four,2.81×10^+01,,http://en.wikipedia.org/wiki/Kyalami
+3.10×10^+01,donington,Donington Park,Castle Donington,UK,fifty-two point eight three zero six,-1.38×10^+00,,http://en.wikipedia.org/wiki/Donington_Park
+3.20×10^+01,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,nineteen point four zero four two,-9.91×10^+01,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez
+3.30×10^+01,phoenix,Phoenix street circuit,Phoenix,USA,thirty-three point four four seven nine,-1.12×10^+02,,http://en.wikipedia.org/wiki/Phoenix_street_circuit
+3.40×10^+01,ricard,Circuit Paul Ricard,Le Castellet,France,forty-three point two five zero six,5.79×10^+00,,http://en.wikipedia.org/wiki/Paul_Ricard_Circuit
+3.50×10^+01,yeongam,Korean International Circuit,Yeongam County,Korea,thirty-four point seven three three three,1.26×10^+02,,http://en.wikipedia.org/wiki/Korean_International_Circuit
+3.60×10^+01,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,minus twenty-two point nine seven five six,-4.34×10^+01,,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet
+3.70×10^+01,detroit,Detroit Street Circuit,Detroit,USA,forty-two point three two nine eight,-8.30×10^+01,,http://en.wikipedia.org/wiki/Detroit_street_circuit
+3.80×10^+01,brands_hatch,Brands Hatch,Kent,UK,fifty-one point three five six nine,2.63×10^-01,,http://en.wikipedia.org/wiki/Brands_Hatch
+3.90×10^+01,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,fifty-two point three eight eight eight,4.54×10^+00,,http://en.wikipedia.org/wiki/Circuit_Zandvoort
+4.00×10^+01,zolder,Zolder,Heusden-Zolder,Belgium,fifty point nine eight nine four,5.26×10^+00,,http://en.wikipedia.org/wiki/Zolder
+4.10×10^+01,dijon,Dijon-Prenois,Dijon,France,forty-seven point three six two five,4.90×10^+00,,http://en.wikipedia.org/wiki/Dijon-Prenois
+4.20×10^+01,dallas,Fair Park,Dallas,USA,thirty-two point seven seven seven four,-9.68×10^+01,,http://en.wikipedia.org/wiki/Fair_Park
+4.30×10^+01,long_beach,Long Beach,California,USA,thirty-three point seven six five one,-1.18×10^+02,,"http://en.wikipedia.org/wiki/Long_Beach,_California"
+4.40×10^+01,las_vegas,Las Vegas Street Circuit,Nevada,USA,thirty-six point one one six two,-1.15×10^+02,,"http://en.wikipedia.org/wiki/Las_Vegas,_Nevada"
+4.50×10^+01,jarama,Jarama,Madrid,Spain,forty point six one seven one,-3.59×10^+00,,http://en.wikipedia.org/wiki/Circuito_Permanente_Del_Jarama
+4.60×10^+01,watkins_glen,Watkins Glen,New York State,USA,forty-two point three three six nine,-7.69×10^+01,,http://en.wikipedia.org/wiki/Watkins_Glen_International
+4.70×10^+01,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,fifty-seven point two six five three,1.36×10^+01,,http://en.wikipedia.org/wiki/Scandinavian_Raceway
+4.80×10^+01,mosport,Mosport International Raceway,Ontario,Canada,forty-four point zero four eight one,-7.87×10^+01,,http://en.wikipedia.org/wiki/Mosport
+4.90×10^+01,montjuic,Montjuïc,Barcelona,Spain,forty-one point three six six four,2.15×10^+00,,http://en.wikipedia.org/wiki/Montju%C3%AFc_circuit
+5.00×10^+01,nivelles,Nivelles-Baulers,Brussels,Belgium,fifty point six two one one,4.33×10^+00,,http://en.wikipedia.org/wiki/Nivelles-Baulers
+5.10×10^+01,charade,Charade Circuit,Clermont-Ferrand,France,forty-five point seven four seven two,3.04×10^+00,,http://en.wikipedia.org/wiki/Charade_Circuit
+5.20×10^+01,tremblant,Circuit Mont-Tremblant,Quebec,Canada,forty-six point one eight seven seven,-7.46×10^+01,,http://en.wikipedia.org/wiki/Circuit_Mont-Tremblant
+5.30×10^+01,essarts,Rouen-Les-Essarts,Rouen,France,forty-nine point three three zero six,1.00×10^+00,,http://en.wikipedia.org/wiki/Rouen-Les-Essarts
+5.40×10^+01,lemans,Le Mans,Le Mans,France,forty-seven point nine five,2.24×10^-01,,http://en.wikipedia.org/wiki/Circuit_de_la_Sarthe#Bugatti_Circuit
+5.50×10^+01,reims,Reims-Gueux,Reims,France,forty-nine point two five four two,3.93×10^+00,,http://en.wikipedia.org/wiki/Reims-Gueux
+5.60×10^+01,george,Prince George Circuit,Eastern Cape Province,South Africa,minus thirty-three point zero four eight six,2.79×10^+01,,http://en.wikipedia.org/wiki/Prince_George_Circuit
+5.70×10^+01,zeltweg,Zeltweg,Styria,Austria,forty-seven point two zero three nine,1.47×10^+01,,http://en.wikipedia.org/wiki/Zeltweg_Airfield
+5.80×10^+01,aintree,Aintree,Liverpool,UK,fifty-three point four seven six nine,-2.94×10^+00,,http://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit
+5.90×10^+01,boavista,Circuito da Boavista,Oporto,Portugal,forty-one point one seven zero five,-8.67×10^+00,,http://en.wikipedia.org/wiki/Circuito_da_Boavista
+6.00×10^+01,riverside,Riverside International Raceway,California,USA,thirty-three point nine three seven,-1.17×10^+02,,http://en.wikipedia.org/wiki/Riverside_International_Raceway
+6.10×10^+01,avus,AVUS,Berlin,Germany,fifty-two point four eight zero six,1.33×10^+01,,http://en.wikipedia.org/wiki/AVUS
+6.20×10^+01,monsanto,Monsanto Park Circuit,Lisbon,Portugal,thirty-eight point seven one nine seven,-9.20×10^+00,,http://en.wikipedia.org/wiki/Monsanto_Park_Circuit
+6.30×10^+01,sebring,Sebring International Raceway,Florida,USA,twenty-seven point four five four seven,-8.13×10^+01,,http://en.wikipedia.org/wiki/Sebring_Raceway
+6.40×10^+01,ain-diab,Ain Diab,Casablanca,Morocco,thirty-three point five seven eight six,-7.69×10^+00,,http://en.wikipedia.org/wiki/Ain-Diab_Circuit
+6.50×10^+01,pescara,Pescara Circuit,Pescara,Italy,forty-two point four seven five,1.42×10^+01,,http://en.wikipedia.org/wiki/Pescara_Circuit
+6.60×10^+01,bremgarten,Circuit Bremgarten,Bern,Switzerland,forty-six point nine five eight nine,7.40×10^+00,,http://en.wikipedia.org/wiki/Circuit_Bremgarten
+6.70×10^+01,pedralbes,Circuit de Pedralbes,Barcelona,Spain,forty-one point three nine zero three,2.12×10^+00,,http://en.wikipedia.org/wiki/Pedralbes_Circuit
+6.80×10^+01,buddh,Buddh International Circuit,Uttar Pradesh,India,twenty-eight point three four eight seven,7.75×10^+01,,http://en.wikipedia.org/wiki/Buddh_International_Circuit
+6.90×10^+01,americas,Circuit of the Americas,Austin,USA,thirty point one three two eight,-9.76×10^+01,,http://en.wikipedia.org/wiki/Circuit_of_the_Americas
+7.00×10^+01,red_bull_ring,Red Bull Ring,Spielburg,Austria,forty-seven point two one nine seven,1.48×10^+01,,http://en.wikipedia.org/wiki/Red_Bull_Ring
+7.10×10^+01,sochi,Sochi Autodrom,Sochi,Russia,forty-three point four zero five seven,4.00×10^+01,,http://en.wikipedia.org/wiki/Sochi_Autodrom
+7.20×10^+01,port_imperial,Port Imperial Street Circuit,New Jersey,USA,forty point seven seven six nine,-7.40×10^+01,,http://en.wikipedia.org/wiki/Port_Imperial_Street_Circuit
+7.30×10^+01,BAK,Baku City Circuit,Baku,Azerbaijan,forty point three seven two five,4.99×10^+01,,http://en.wikipedia.org/wiki/Baku_City_Circuit

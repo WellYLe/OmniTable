@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["id", "releaseType"], "aggregation_column": null, "filter_columns": ["id"], "filter_hint": "id = 14711", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row by id. Filter by id first via SQL, then retrieve the releaseType. No AQP needed."}

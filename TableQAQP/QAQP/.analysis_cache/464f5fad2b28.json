@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["o_totalprice"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a MAX aggregation on a small table (399 rows). The table is small enough for a full scan to get the exact answer. No sampling or AQP is needed."}

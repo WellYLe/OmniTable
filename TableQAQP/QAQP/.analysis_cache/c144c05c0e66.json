@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["DailyRate"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "exact_query", "explanation": "This is a simple check for the maximum value of DailyRate. Since the table has only 1470 rows, we can compute the exact maximum using SQL without sampling. No AQP needed."}

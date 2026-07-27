@@ -1,0 +1,135 @@
+statusId,status
+one,Finished
+two,Disqualified
+three,Accident
+four,Collision
+five,Engine
+six,Gearbox
+seven,Transmission
+eight,Clutch
+nine,Hydraulics
+ten,Electrical
+eleven,+1 Lap
+twelve,+2 Laps
+thirteen,+3 Laps
+fourteen,+4 Laps
+fifteen,+5 Laps
+sixteen,+6 Laps
+seventeen,+7 Laps
+eighteen,+8 Laps
+nineteen,+9 Laps
+twenty,Spun off
+twenty-one,Radiator
+twenty-two,Suspension
+twenty-three,Brakes
+twenty-four,Differential
+twenty-five,Overheating
+twenty-six,Mechanical
+twenty-seven,Tyre
+twenty-eight,Driver Seat
+twenty-nine,Puncture
+thirty,Driveshaft
+thirty-one,Retired
+thirty-two,Fuel pressure
+thirty-three,Front wing
+thirty-four,Water pressure
+thirty-five,Refuelling
+thirty-six,Wheel
+thirty-seven,Throttle
+thirty-eight,Steering
+thirty-nine,Technical
+forty,Electronics
+forty-one,Broken wing
+forty-two,Heat shield fire
+forty-three,Exhaust
+forty-four,Oil leak
+forty-five,+11 Laps
+forty-six,Wheel rim
+forty-seven,Water leak
+forty-eight,Fuel pump
+forty-nine,Track rod
+fifty,+17 Laps
+fifty-one,Oil pressure
+fifty-three,+13 Laps
+fifty-four,Withdrew
+fifty-five,+12 Laps
+fifty-six,Engine fire
+fifty-eight,+26 Laps
+fifty-nine,Tyre puncture
+sixty,Out of fuel
+sixty-one,Wheel nut
+sixty-two,Not classified
+sixty-three,Pneumatics
+sixty-four,Handling
+sixty-five,Rear wing
+sixty-six,Fire
+sixty-seven,Wheel bearing
+sixty-eight,Physical
+sixty-nine,Fuel system
+seventy,Oil line
+seventy-one,Fuel rig
+seventy-two,Launch control
+seventy-three,Injured
+seventy-four,Fuel
+seventy-five,Power loss
+seventy-six,Vibrations
+seventy-seven,107% Rule
+seventy-eight,Safety
+seventy-nine,Drivetrain
+eighty,Ignition
+eighty-one,Did not qualify
+eighty-two,Injury
+eighty-three,Chassis
+eighty-four,Battery
+eighty-five,Stalled
+eighty-six,Halfshaft
+eighty-seven,Crankshaft
+eighty-eight,+10 Laps
+eighty-nine,Safety concerns
+ninety,Not restarted
+ninety-one,Alternator
+ninety-two,Underweight
+ninety-three,Safety belt
+ninety-four,Oil pump
+ninety-five,Fuel leak
+ninety-six,Excluded
+ninety-seven,Did not prequalify
+ninety-eight,Injection
+ninety-nine,Distributor
+one hundred,Driver unwell
+one hundred and one,Turbo
+one hundred and two,CV joint
+one hundred and three,Water pump
+one hundred and four,Fatal accident
+one hundred and five,Spark plugs
+one hundred and six,Fuel pipe
+one hundred and seven,Eye injury
+one hundred and eight,Oil pipe
+one hundred and nine,Axle
+one hundred and ten,Water pipe
+one hundred and eleven,+14 Laps
+one hundred and twelve,+15 Laps
+one hundred and thirteen,+25 Laps
+one hundred and fourteen,+18 Laps
+one hundred and fifteen,+22 Laps
+one hundred and sixteen,+16 Laps
+one hundred and seventeen,+24 Laps
+one hundred and eighteen,+29 Laps
+one hundred and nineteen,+23 Laps
+one hundred and twenty,+21 Laps
+one hundred and twenty-one,Magneto
+one hundred and twenty-two,+44 Laps
+one hundred and twenty-three,+30 Laps
+one hundred and twenty-four,+19 Laps
+one hundred and twenty-five,+46 Laps
+one hundred and twenty-six,Supercharger
+one hundred and twenty-seven,+20 Laps
+one hundred and twenty-eight,+42 Laps
+one hundred and twenty-nine,Engine misfire
+one hundred and thirty,Collision damage
+one hundred and thirty-one,Power Unit
+one hundred and thirty-two,ERS
+one hundred and thirty-three,+49 Laps
+one hundred and thirty-four,+38 Laps
+one hundred and thirty-five,Brake duct
+one hundred and thirty-six,Seat

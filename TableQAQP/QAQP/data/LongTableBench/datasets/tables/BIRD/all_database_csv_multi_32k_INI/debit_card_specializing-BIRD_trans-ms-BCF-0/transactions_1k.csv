@@ -1,0 +1,72 @@
+TransactionID,Date,Time,CustomerID,CardID,GasStationID,ProductID,Amount,Price
+3.00×10^+01,two thousand and twelve.eight.twenty-four,06:27:00,3.36×10^+04,6.69×10^+05,nine hundred and ten,nine,2.80×10^+01,7.08×10^+02
+6.90×10^+01,two thousand and twelve.eight.twenty-four,06:11:00,4.74×10^+04,5.82×10^+05,"one thousand, one hundred and fifty-five",five,2.00×10^+00,5.51×10^+01
+4.30×10^+01,two thousand and twelve.eight.twenty-four,12:42:00,1.37×10^+04,4.79×10^+05,"three thousand, two hundred and fifty",two,2.64×10^+02,5.76×10^+03
+6.60×10^+01,two thousand and twelve.eight.twenty-four,00:34:00,1.80×10^+04,5.21×10^+05,one hundred and twenty-eight,two,2.90×10^+01,6.44×10^+02
+5.60×10^+01,two thousand and twelve.eight.twenty-four,09:16:00,4.62×10^+04,6.88×10^+05,forty-eight,twenty-four,0.00×10^+00,1.54×10^+01
+2.30×10^+01,two thousand and twelve.eight.twenty-four,16:55:00,3.31×10^+04,4.65×10^+05,six hundred and thirty-six,five,4.00×10^+00,8.40×10^+01
+1.80×10^+01,two thousand and twelve.eight.twenty-four,16:32:00,3.09×10^+04,5.71×10^+05,nine hundred and sixty-seven,two,2.70×10^+01,6.15×10^+02
+3.50×10^+01,two thousand and twelve.eight.twenty-four,14:59:00,2.05×10^+04,5.15×10^+05,"one thousand, one hundred and sixty-three",two,2.60×10^+01,6.20×10^+02
+4.10×10^+01,two thousand and twelve.eight.twenty-four,08:16:00,1.25×10^+04,6.40×10^+05,"three thousand, two hundred and fifty-two",two,2.70×10^+01,6.06×10^+02
+6.80×10^+01,two thousand and twelve.eight.twenty-four,15:53:00,1.54×10^+04,6.86×10^+05,"three thousand, six hundred and eleven",five,7.00×10^+00,1.56×10^+02
+5.80×10^+01,two thousand and twelve.eight.twenty-four,10:06:00,9.18×10^+03,4.93×10^+05,forty-eight,two,2.30×10^+01,5.30×10^+02
+8.00×10^+00,two thousand and twelve.eight.twenty-four,14:01:00,1.73×10^+04,7.29×10^+05,six hundred and thirty-six,eleven,0.00×10^+00,2.18×10^+01
+1.00×10^+01,two thousand and twelve.eight.twenty-four,14:38:00,1.91×10^+04,7.27×10^+05,six hundred and thirty-six,two,2.10×10^+01,4.78×10^+02
+7.10×10^+01,two thousand and twelve.eight.twenty-four,10:25:00,3.08×10^+04,7.19×10^+05,"one thousand, four hundred and twenty-six",two,2.80×10^+01,6.28×10^+02
+2.10×10^+01,two thousand and twelve.eight.twenty-four,16:27:00,4.71×10^+04,5.36×10^+05,six hundred and thirty-six,two,2.40×10^+01,5.42×10^+02
+5.40×10^+01,two thousand and twelve.eight.twenty-four,10:38:00,8.31×10^+03,6.66×10^+05,"one thousand, two hundred and ninety-eight",two,3.10×10^+01,7.22×10^+02
+1.70×10^+01,two thousand and twelve.eight.twenty-four,12:56:00,1.27×10^+04,7.15×10^+05,nine hundred and sixty-seven,two,2.60×10^+01,5.79×10^+02
+2.60×10^+01,two thousand and twelve.eight.twenty-three,20:19:00,4.98×10^+04,7.54×10^+05,nine hundred and ten,two,2.20×10^+01,5.21×10^+02
+3.60×10^+01,two thousand and twelve.eight.twenty-three,20:12:00,2.33×10^+04,6.29×10^+05,"three thousand, one hundred and fourteen",five,3.00×10^+00,7.64×10^+01
+2.40×10^+01,two thousand and twelve.eight.twenty-four,18:03:00,1.97×10^+04,5.59×10^+05,six hundred and thirty-six,two,3.10×10^+01,7.10×10^+02
+1.20×10^+01,two thousand and twelve.eight.twenty-four,04:19:00,3.09×10^+04,7.27×10^+05,nine hundred and sixty-seven,two,2.00×10^+01,4.56×10^+02
+3.20×10^+01,two thousand and twelve.eight.twenty-four,14:48:00,5.80×10^+03,6.29×10^+05,nine hundred and ten,two,2.30×10^+01,5.44×10^+02
+3.30×10^+01,two thousand and twelve.eight.twenty-four,14:54:00,3.24×10^+04,6.48×10^+05,nine hundred and ten,five,6.00×10^+00,1.56×10^+02
+4.40×10^+01,two thousand and twelve.eight.twenty-four,14:52:00,9.88×10^+03,5.92×10^+05,"three thousand, two hundred and fifty",two,1.60×10^+01,3.44×10^+02
+4.70×10^+01,two thousand and twelve.eight.twenty-three,21:20:00,9.63×10^+03,5.87×10^+05,"one thousand, two hundred and sixty-two",two,9.10×10^+01,1.99×10^+03
+5.20×10^+01,two thousand and twelve.eight.twenty-four,06:18:00,2.98×10^+04,4.68×10^+05,forty-eight,two,2.70×10^+01,6.26×10^+02
+4.20×10^+01,two thousand and twelve.eight.twenty-four,10:43:00,4.00×10^+04,5.38×10^+05,"three thousand, two hundred and fifty",two,2.20×10^+01,4.76×10^+02
+4.00×10^+01,two thousand and twelve.eight.twenty-four,07:23:00,1.10×10^+04,5.52×10^+05,"three thousand, two hundred and fifty-two",two,2.70×10^+01,6.21×10^+02
+2.11×10^+02,two thousand and twelve.eight.twenty-four,11:16:00,7.17×10^+03,7.16×10^+05,"three thousand, four hundred and ninety",two,1.50×10^+01,3.40×10^+02
+3.70×10^+01,two thousand and twelve.eight.twenty-four,05:39:00,1.37×10^+04,6.89×10^+05,"three thousand, one hundred and fourteen",two,2.80×10^+01,6.39×10^+02
+2.70×10^+01,two thousand and twelve.eight.twenty-three,20:19:00,4.98×10^+04,7.54×10^+05,nine hundred and ten,twenty-three,1.00×10^+00,1.24×10^+02
+6.20×10^+01,two thousand and twelve.eight.twenty-four,17:24:00,9.63×10^+03,4.83×10^+05,forty-eight,two,1.50×10^+01,3.48×10^+02
+2.00×10^+01,two thousand and twelve.eight.twenty-four,16:25:00,1.84×10^+04,7.02×10^+05,six hundred and thirty-six,two,2.50×10^+01,5.66×10^+02
+6.00×10^+00,two thousand and twelve.eight.twenty-four,08:53:00,7.88×10^+03,9.97×10^+04,seven hundred and forty-one,five,4.00×10^+00,9.68×10^+01
+3.90×10^+01,two thousand and twelve.eight.twenty-four,18:34:00,4.03×10^+04,3.56×10^+05,"one thousand, two hundred and sixteen",five,6.00×10^+00,1.24×10^+02
+4.80×10^+01,two thousand and twelve.eight.twenty-four,04:43:00,2.18×10^+03,6.64×10^+05,"one thousand, two hundred and sixty-two",two,1.20×10^+01,2.58×10^+02
+5.70×10^+01,two thousand and twelve.eight.twenty-four,09:47:00,2.01×10^+04,5.58×10^+05,forty-eight,two,2.40×10^+01,5.57×10^+02
+1.10×10^+01,two thousand and twelve.eight.twenty-four,16:46:00,1.99×10^+04,5.46×10^+05,"three thousand, eight hundred and sixty-nine",two,2.70×10^+01,6.11×10^+02
+7.00×10^+00,two thousand and twelve.eight.twenty-four,14:20:00,1.72×10^+04,5.71×10^+05,"one thousand, one hundred and fifty-two",five,4.00×10^+00,8.19×10^+01
+6.40×10^+01,two thousand and twelve.eight.twenty-four,17:59:00,1.92×10^+04,4.24×10^+05,"three thousand, one hundred and fifty-two",two,2.60×10^+01,6.12×10^+02
+4.50×10^+01,two thousand and twelve.eight.twenty-four,16:03:00,2.03×10^+04,6.68×10^+05,"three thousand, two hundred and fifty",twenty-two,1.80×10^+01,1.62×10^+02
+3.10×10^+01,two thousand and twelve.eight.twenty-four,13:19:00,4.59×10^+04,6.67×10^+05,nine hundred and ten,two,2.20×10^+01,5.12×10^+02
+3.80×10^+01,two thousand and twelve.eight.twenty-four,17:05:00,4.73×10^+04,5.49×10^+05,"one thousand, two hundred and sixteen",two,2.30×10^+01,4.96×10^+02
+2.90×10^+01,two thousand and twelve.eight.twenty-four,06:19:00,9.64×10^+03,6.00×10^+05,nine hundred and ten,two,2.60×10^+01,6.11×10^+02
+5.10×10^+01,two thousand and twelve.eight.twenty-four,05:50:00,5.98×10^+03,4.54×10^+05,forty-eight,two,3.70×10^+01,8.48×10^+02
+2.80×10^+01,two thousand and twelve.eight.twenty-four,05:02:00,6.99×10^+03,8.07×10^+04,nine hundred and ten,two,2.20×10^+01,5.19×10^+02
+5.50×10^+01,two thousand and twelve.eight.twenty-four,09:16:00,4.62×10^+04,6.88×10^+05,forty-eight,two,2.90×10^+01,6.57×10^+02
+6.70×10^+01,two thousand and twelve.eight.twenty-four,15:45:00,1.94×10^+04,4.43×10^+05,"three thousand, six hundred and eleven",two,2.00×10^+01,4.47×10^+02
+6.50×10^+01,two thousand and twelve.eight.twenty-three,22:59:00,1.80×10^+04,6.20×10^+05,one hundred and twenty-eight,two,3.30×10^+01,7.18×10^+02
+5.90×10^+01,two thousand and twelve.eight.twenty-four,11:19:00,2.74×10^+04,5.03×10^+05,forty-eight,two,4.80×10^+01,1.10×10^+03
+9.00×10^+00,two thousand and twelve.eight.twenty-four,14:01:00,1.73×10^+04,7.29×10^+05,six hundred and thirty-six,two,3.40×10^+01,7.71×10^+02
+4.60×10^+01,two thousand and twelve.eight.twenty-four,18:15:00,5.40×10^+03,5.29×10^+05,"one thousand, two hundred and forty-nine",two,3.00×10^+01,6.82×10^+02
+1.90×10^+01,two thousand and twelve.eight.twenty-four,16:18:00,3.74×10^+04,4.56×10^+05,six hundred and thirty-six,two,2.30×10^+01,5.12×10^+02
+4.90×10^+01,two thousand and twelve.eight.twenty-four,04:43:00,2.18×10^+03,6.64×10^+05,"one thousand, two hundred and sixty-two",fifteen,0.00×10^+00,3.63×10^+01
+2.95×10^+02,two thousand and twelve.eight.twenty-four,08:05:00,4.52×10^+04,5.49×10^+05,"three thousand, six hundred and twenty-one",fifteen,0.00×10^+00,2.41×10^+01
+1.40×10^+01,two thousand and twelve.eight.twenty-four,06:42:00,7.63×10^+03,7.35×10^+05,nine hundred and sixty-seven,five,4.00×10^+00,1.01×10^+02
+6.30×10^+01,two thousand and twelve.eight.twenty-four,17:25:00,4.60×10^+04,6.78×10^+05,forty-eight,two,2.60×10^+01,6.04×10^+02
+3.40×10^+01,two thousand and twelve.eight.twenty-four,10:51:00,1.27×10^+04,5.43×10^+05,"one thousand, one hundred and sixty-three",two,3.00×10^+01,7.38×10^+02
+7.20×10^+01,two thousand and twelve.eight.twenty-four,12:08:00,3.74×10^+04,3.41×10^+05,"one thousand, four hundred and twenty-six",two,2.20×10^+01,5.08×10^+02
+1.50×10^+01,two thousand and twelve.eight.twenty-four,09:36:00,1.47×10^+04,5.70×10^+05,nine hundred and sixty-seven,seven,0.00×10^+00,6.05×10^+01
+2.50×10^+01,two thousand and twelve.eight.twenty-four,18:50:00,4.59×10^+04,7.26×10^+05,six hundred and sixty-two,five,3.00×10^+00,7.28×10^+01
+5.30×10^+01,two thousand and twelve.eight.twenty-four,03:53:00,5.38×10^+03,5.41×10^+05,"one thousand, two hundred and ninety-eight",two,3.00×10^+01,7.10×10^+02
+6.00×10^+01,two thousand and twelve.eight.twenty-four,11:31:00,1.92×10^+04,4.76×10^+05,forty-eight,nine,3.40×10^+01,8.37×10^+02
+7.00×10^+01,two thousand and twelve.eight.twenty-four,19:21:00,7.88×10^+03,6.52×10^+05,three thousand and seventeen,two,3.20×10^+01,7.24×10^+02
+2.20×10^+01,two thousand and twelve.eight.twenty-four,16:31:00,2.81×10^+04,6.33×10^+05,six hundred and thirty-six,five,6.00×10^+00,1.47×10^+02
+1.30×10^+01,two thousand and twelve.eight.twenty-four,06:23:00,7.63×10^+03,7.35×10^+05,nine hundred and sixty-seven,five,4.00×10^+00,1.01×10^+02
+6.10×10^+01,two thousand and twelve.eight.twenty-four,16:39:00,4.19×10^+04,6.89×10^+05,forty-eight,two,3.20×10^+01,7.43×10^+02
+5.00×10^+01,two thousand and twelve.eight.twenty-four,05:09:00,3.05×10^+04,5.63×10^+05,"three thousand, two hundred and fifty-nine",five,7.00×10^+00,1.52×10^+02
+9.64×10^+02,two thousand and twelve.eight.twenty-five,22:20:00,1.08×10^+04,7.52×10^+05,two hundred and sixty,two,3.40×10^+01,8.37×10^+02
+1.60×10^+01,two thousand and twelve.eight.twenty-four,11:47:00,3.09×10^+04,7.27×10^+05,nine hundred and sixty-seven,two,3.00×10^+01,6.84×10^+02
+5.35×10^+02,two thousand and twelve.eight.twenty-four,14:40:00,2.09×10^+04,5.09×10^+05,"one thousand, four hundred and ninety-one",nine,4.10×10^+01,9.89×10^+02

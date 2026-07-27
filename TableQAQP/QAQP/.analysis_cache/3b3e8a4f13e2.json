@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["temp"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple MAX aggregation to find the hottest temperature. With only 517 rows, a full scan is efficient and exact. No sampling or AQP needed."}

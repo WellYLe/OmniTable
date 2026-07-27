@@ -1,1 +1,0 @@
-{"question_type": "average", "relevant_columns": ["type", "score"], "aggregation_column": "score", "filter_columns": ["type"], "filter_hint": "type = 'Routine - Unscheduled'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 24 rows, so a full scan is trivial and more accurate than sampling. No AQP needed."}

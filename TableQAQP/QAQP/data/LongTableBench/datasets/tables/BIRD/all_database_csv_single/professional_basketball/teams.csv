@@ -1,0 +1,37 @@
+year,lgID,tmID,franchID,confID,divID,rank,confRank,playoff,name,o_fgm,o_ftm,o_pts,d_pts,homeWon,homeLost,awayWon,awayLost,won,lost,games,arena
+1977,NBA,ATL,ATL,EC,CD,4,6,C1,Atlanta Hawks,3335,1836,8506,8517,29,12,12,29,41,41,82,Omni Coliseum
+1990,NBA,SEA,SEA,WC,PC,5,8,C1,Seattle Supersonics,3500,1608,8744,8643,28,13,13,28,41,41,82,Seattle Center Coliseum
+1971,NBA,PHO,PHO,WC,MW,3,5,,Phoenix Suns,3599,2336,9534,9083,30,11,19,20,49,33,82,Arizona Veterans Memorial Coliseum
+1998,NBA,IND,IND,EC,CD,1,2,CF,Indiana Pacers,1731,977,4733,4546,18,7,15,10,33,17,50,Market Square Arena
+1985,NBA,NJN,NJN,EC,AT,3,7,C1,New Jersey Nets,3548,1810,8949,9112,26,15,13,28,39,43,82,Brendan Byrne Arena
+1996,NBA,TOR,TOR,EC,CD,8,12,,Toronto Raptors,2897,1446,7829,8085,18,23,12,29,30,52,82,SkyDome
+2007,NBA,DEN,DEN,WC,NW,2,8,C1,Denver Nuggets,3307,1891,9074,8770,33,8,17,24,50,32,82,Pepsi Center
+1986,NBA,DET,DET,EC,CD,2,3,CF,Detroit Pistons,3544,1991,9118,8836,32,9,20,21,52,30,82,Pontiac Silverdome
+1986,NBA,WSB,WAS,EC,AT,3,6,C1,Washington Bullets,3356,1935,8690,8802,27,14,15,26,42,40,82,Capital Centre
+1999,NBA,DAL,DAL,WC,MW,4,9,,Dallas Mavericks,3195,1407,8316,8363,22,19,18,23,40,42,82,Reunion Arena
+1976,NBA,NYN,NJN,EC,AT,5,11,,New York Nets,3096,1673,7865,8421,10,31,12,29,22,60,82,Nassau Veterans Memorial Coliseum
+1947,PBLA,GRR,GRR,,NO,3,0,,Grand Rapids Rangers,125,67,317,308,2,1,1,2,3,3,6,Civic Auditorium
+1974,NBA,DET,DET,WC,MW,3,5,C1,Detroit Pistons,3289,1533,8111,8228,26,15,14,27,40,42,82,Cobo Arena
+1956,NBA,PHW,GSW,,ED,3,0,DS,Philadelphia Warriors,2584,2062,7230,7116,26,5,5,26,37,35,72,Philadelphia Civic Center
+2001,NBA,SAS,SAS,WC,MW,1,2,CS,San Antonio Spurs,2913,1668,7932,7423,32,9,26,15,58,24,82,Alamodome
+1977,NBA,CLE,CLE,EC,CD,3,4,C1,Cleveland Cavaliers,3496,1569,8561,8522,27,14,16,25,43,39,82,Coliseum at Richfield
+1976,NBA,NYK,NYK,EC,AT,3,7,,New York Knicks,3659,1587,8905,8906,26,15,14,27,40,42,82,Madison Square Garden (IV)
+1991,NBA,NJN,NJN,EC,AT,3,6,C1,New Jersey Nets,3473,1471,8641,8780,25,16,15,26,40,42,82,Brendan Byrne Arena
+1977,NBA,NYK,NYK,EC,AT,2,5,CS,New York Knicks,3815,1670,9300,9345,29,12,14,27,43,39,82,Madison Square Garden (IV)
+1987,NBA,LAL,LAL,WC,PC,1,1,NC,Los Angeles Lakers,3576,1956,9250,8771,36,5,26,15,62,20,82,The Forum
+1946,NBA,PIT,PIT,,WD,5,0,,Pittsburgh Ironmen,1345,984,3674,4057,11,19,4,26,15,45,60,Duquesne Gardens
+1972,ABA,INA,IND,,WD,2,0,AC,Indiana Pacers,3668,2123,9631,9451,32,9,17,23,51,33,84,Indiana State Fair Coliseum
+1990,NBA,NJN,NJN,EC,AT,5,11,,New Jersey Nets,3311,1658,8441,8811,20,21,6,35,26,56,82,Brendan Byrne Arena
+1993,NBA,DET,DET,EC,CD,6,14,,Detroit Pistons,3169,1253,7949,8587,10,31,10,31,20,62,82,The Palace of Auburn Hills
+1948,NBL,AND,AND,,EA,1,0,WC,Anderson Duffey Packers,1705,1204,4614,4034,32,2,17,13,49,15,64,
+1950,NBA,SYR,PHI,,ED,4,0,DF,Syracuse Nationals,1884,1912,5680,5645,24,9,8,25,32,34,66,State Fair Coliseum
+1949,NBA,PHW,GSW,,ED,4,0,DS,Philadelphia Warriors,1779,1425,4983,5194,15,15,8,23,26,42,68,Philadelphia Arena
+2002,NBA,BOS,BOS,EC,AT,3,6,CS,Boston Celtics,2700,1480,7599,7631,25,16,19,22,44,38,82,FleetCenter
+1969,ABA,LAS,UTS,,WD,4,0,F,Los Angeles Stars,3575,2266,9547,9567,21,15,14,24,43,41,84,Los Angeles Memorial Sports Arena
+1943,NBL,SHE,SHE,,,2,0,LC,Sheboygan Redskins,340,233,913,900,8,3,6,5,14,8,22,
+1998,NBA,SAC,SAC,WC,PC,3,6,C1,Sacramento Kings,1918,883,5009,5030,16,9,11,14,27,23,50,ARCO Arena (II)
+2008,NBA,MIL,MIL,EC,CD,5,12,,Milwaukee Bucks,3009,1613,8142,8231,22,19,12,29,34,48,82,Bradley Center
+1999,NBA,MIL,MIL,EC,CD,4,8,C1,Milwaukee Bucks,3174,1558,8300,8282,23,18,19,22,42,40,82,Bradley Center
+1966,NBA,DET,DET,,WD,5,0,,Detroit Pistons,3523,1969,9015,9463,12,18,9,19,30,51,81,Cobo Arena
+1940,NBL,CHB,CHF,,,5,0,,Chicago Bruins,350,213,913,892,8,4,3,9,11,13,24,
+1970,ABA,DNR,DEN,,WD,4,0,DT,Denver Rockets,3852,2158,9965,10306,19,21,10,31,30,54,84,Denver Auditorium Arena

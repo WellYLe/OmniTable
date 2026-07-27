@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["ID"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a simple count of all rows in the dataset. With only 2240 rows, we can compute the exact count directly without sampling or AQP."}

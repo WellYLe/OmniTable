@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["calories"], "aggregation_column": null, "filter_columns": ["calories"], "filter_hint": "calories > 63.43", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 61 rows, which is very small. A full scan is trivial and will give an exact count. No sampling or AQP is needed."}

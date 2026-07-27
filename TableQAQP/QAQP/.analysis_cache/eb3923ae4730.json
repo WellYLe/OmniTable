@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["GROUP"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-k frequency question requiring exact counts of each group. With only 906 rows, a full scan is efficient and guarantees exact results. No sampling or AQP needed."}

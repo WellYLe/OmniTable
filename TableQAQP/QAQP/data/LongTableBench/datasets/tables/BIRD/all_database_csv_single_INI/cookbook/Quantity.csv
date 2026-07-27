@@ -1,0 +1,83 @@
+quantity_id,recipe_id,ingredient_id,max_qty,min_qty,unit,preparation,optional
+"four thousand, one hundred and twenty-four",one thousand and sixty-four point zero,"two thousand, two hundred and eighty-two point zero",0.5,zero point five,cup(s),chopped,zero
+"three thousand, seven hundred and forty-two",one thousand and twenty-four point zero,"one thousand, six hundred and ninety point zero",0.5,zero point five,teaspoon(s),zero,zero
+"one thousand, seven hundred and thirteen",five hundred and twenty-eight point zero,two hundred and nineteen point zero,0.5,zero point five,teaspoon(s),zero,zero
+two thousand and twelve,five hundred and fifty-four point zero,one hundred and seventy-five point zero,1.0,one point zero,pound(s),zero,zero
+"four thousand, seven hundred and sixty-six",eight hundred and eighteen point zero,"three thousand, six hundred and forty-nine point zero",1.5,one point five,cup(s),zero,zero
+"six thousand, one hundred and thirty-nine","one thousand, three hundred and eighty-five point zero",one thousand and ninety-eight point zero,0.75,zero point five,teaspoon(s),crushed,zero
+"three thousand, three hundred",six hundred and ninety-seven point zero,"one thousand, two hundred and ninety-two point zero",1.0,one point zero,tablespoon(s),chopped,zero
+"two thousand, five hundred and sixty-one",six hundred and eight point zero,"one thousand, one hundred and seventy-three point zero",1.0,one point zero,pound(s),uncooked,zero
+"four thousand, one hundred and twenty-six",one thousand and sixty-four point zero,"three thousand, five hundred and thirty-one point zero",2.0,two point zero,cup(s),or low sodium chicken bouillon,zero
+nine hundred and two,four hundred and twenty-four point zero,two hundred and nineteen point zero,1.0,one point zero,dash(es),zero,zero
+"two thousand, one hundred and two",five hundred and sixty-three point zero,four hundred and forty-six point zero,10.5,ten point five,fl. ounce(s),divided,zero
+three thousand and twenty-five,six hundred and fifty-eight point zero,four hundred and twenty-eight point zero,1.0,one point zero,cup(s),"or pinto beans, rinsed, drained",zero
+"four thousand, seven hundred and eight",seven hundred and seventy-three point zero,"two thousand, five hundred and fourteen point zero",2.0,two point zero,pound(s),zero,zero
+"four thousand, six hundred and seventy-four",seven hundred and thirty-nine point zero,"two thousand, two hundred and eighty-two point zero",1.0,one point zero,pound(s),zero,zero
+"four thousand, seven hundred and twenty-six",seven hundred and eighty-seven point zero,three thousand and twenty-one point zero,1.0,one point zero,teaspoon(s),zero,zero
+"six thousand, three hundred and sixty-three",zero,zero,,zero,,zero,zero
+"four thousand, seven hundred and fifty",eight hundred and twelve point zero,three hundred and forty-seven point zero,1.0,one point zero,cup(s),zero,zero
+"four thousand, eight hundred and seventy",nine hundred and eight point zero,"one thousand, two hundred and seventy-eight point zero",4.0,four point zero,tablespoon(s),zero,zero
+seventy-six,two hundred and twenty-four point zero,"two thousand, nine hundred and fifteen point zero",0.5,zero point five,cup(s),zero,zero
+"three thousand, three hundred and fifty-seven",six hundred and fifty-four point zero,seven hundred and eighteen point zero,1.0,one point zero,tablespoon(s),chopped,zero
+"one thousand, seven hundred and seventy-four",five hundred and thirty-three point zero,two hundred and forty-nine point zero,2.0,two point zero,cup(s),zero,zero
+"four thousand, four hundred and two",one thousand and ninety-four point zero,seven hundred and eighteen point zero,1.0,one point zero,tablespoon(s),minced,zero
+"two thousand, two hundred and sixty-two",five hundred and seventy-eight point zero,"one thousand, seven hundred and ninety-eight point zero",1.0,one point zero,teaspoon(s),zero,zero
+five hundred and ten,two hundred and seventy-two point zero,"three thousand, three hundred and thirty-four point zero",2.0,two point zero,tablespoon(s),zero,zero
+"three thousand, nine hundred and one",one thousand and forty point zero,"three thousand, five hundred and thirty-eight point zero",1.0,one point zero,cup(s),"diced, fully-cooked",zero
+"two thousand, nine hundred and sixty-three",six hundred and forty point zero,"one thousand, three hundred and sixty point zero",0.75,zero point seven five,cup(s),sliced,zero
+nine hundred and fifty-three,four hundred and thirty point zero,"three thousand, eight hundred and thirteen point zero",1.0,one point zero,cup(s),zero,zero
+"one thousand, three hundred and seventy-eight",four hundred and eighty-seven point zero,six hundred and seventeen point zero,1.0,one point zero,cup(s),halved,zero
+two hundred and sixty-one,two hundred and forty-five point zero,"three thousand, five hundred and ninety-five point zero",0.25,zero point two five,teaspoon(s),zero,zero
+"four thousand, six hundred and thirty-five","one thousand, one hundred and eighteen point zero","two thousand, two hundred and sixty point zero",2.0,two point zero,cup(s),diagonally sliced,zero
+"one thousand, two hundred and seventy-three",four hundred and seventy-two point zero,"two thousand, four hundred and fifty-four point zero",0.25,zero point two five,cup(s),zero,zero
+seven hundred and fifty-seven,three hundred and two point zero,"three thousand, six hundred and fifty-seven point zero",4.0,four point zero,cup(s),diced,zero
+"six thousand, two hundred and seventy-two","one thousand, four hundred and fifteen point zero",two hundred and thirty-six point zero,1.0,one point zero,cup(s),crumbled,zero
+"three thousand, one hundred and seventy-one",seven hundred and three point zero,"one thousand, six hundred and fifty point zero",0.25,zero point two five,cup(s),sliced,zero
+"four thousand, eight hundred and sixty-five",nine hundred and three point zero,"two thousand, five hundred and sixty point zero",4.0,four point zero,tablespoon(s),zero,zero
+three thousand and thirty-one,six hundred and sixty-one point zero,"four thousand, two hundred and twenty-nine point zero",3.0,three point zero,cup(s),zero,zero
+four hundred and eighty-two,two hundred and sixty-nine point zero,three hundred and fifty-one point zero,0.33,zero point three three,cup(s),packed,zero
+six thousand and sixty-one,"one thousand, three hundred and seventy-two point zero","three thousand, six hundred and forty-nine point zero",1.0,one point zero,cup(s),zero,zero
+eight hundred and eighteen,three hundred and ten point zero,"three thousand, six hundred and eighteen point zero",0.25,zero point two five,cup(s),zero,zero
+"one thousand, six hundred and seventy-five",five hundred and twenty-five point zero,three thousand and twenty-one point zero,0.25,zero point two five,teaspoon(s),zero,zero
+"five thousand, seven hundred and forty-four","one thousand, two hundred and five point zero","two thousand, two hundred and eighty-two point zero",1.0,one point zero,tablespoon(s),minced,zero
+"four thousand, four hundred and thirty-seven",one thousand and ninety-seven point zero,seven hundred and eighteen point zero,3.0,three point zero,tablespoon(s),minced,zero
+"one thousand, seven hundred and thirty-three",five hundred and thirty point zero,two hundred and sixty-seven point zero,1.0,one point zero,pound(s),cut in 1/8-inch strips,zero
+five hundred and eighty-six,two hundred and eighty-one point zero,"one thousand, six hundred and eighty-five point zero",0.25,zero point two five,teaspoon(s),zero,zero
+six thousand and fifty-nine,"one thousand, three hundred and seventy-two point zero",one hundred and twenty-six point zero,1.0,one point zero,teaspoon(s),zero,zero
+"two thousand, nine hundred and forty-three",six hundred and thirty-five point zero,"one thousand, two hundred and ninety-two point zero",0.5,zero point five,cup(s),chopped,zero
+"four thousand, eight hundred and ninety-one",nine hundred and twenty-nine point zero,"four thousand, two hundred and fifty-two point zero",4.0,four point zero,ounce(s),zero,zero
+two hundred and nineteen,two hundred and forty point zero,eight hundred and eighty-nine point zero,1.5,one point five,tablespoon(s),zero,zero
+"six thousand, one hundred and one","one thousand, three hundred and seventy-nine point zero","one thousand, three hundred and fifty point zero",0.25,zero point two five,cup(s),zero,zero
+"two thousand, four hundred and ninety-two",six hundred and two point zero,"three thousand, two hundred and twenty-five point zero",3.0,three point zero,cup(s),"or boiled ham, cooked and diced",zero
+"two thousand, six hundred and thirty-five",six hundred and nineteen point zero,"two thousand, two hundred and ninety-five point zero",8.0,eight point zero,ounce(s),uncooked,zero
+"five thousand, four hundred and nine","one thousand, one hundred and sixty-nine point zero","two thousand, two hundred and sixty point zero",0.5,zero point five,cup(s),thinly sliced,zero
+"two thousand, two hundred and forty-six",five hundred and seventy-seven point zero,eight hundred and two point zero,4.0,four point zero,cup(s),zero,zero
+"two thousand, four hundred and one",five hundred and ninety-two point zero,three hundred and fifty-one point zero,2.0,two point zero,tablespoon(s),zero,zero
+nine hundred and twelve,four hundred and twenty-six point zero,one thousand and eighty-six point zero,0.5,zero point five,teaspoon(s),crumbled,zero
+"three thousand, one hundred and five",six hundred and eighty-two point zero,"three thousand, seven hundred and one point zero",0.25,zero point two five,cup(s),zero,zero
+"two thousand, six hundred and eighty-two",six hundred and forty point zero,"two thousand, two hundred and sixty point zero",0.75,zero point seven five,cup(s),shredded,zero
+"five thousand, six hundred and eighty-eight","one thousand, one hundred and ninety-nine point zero",five hundred and seventy-four point zero,2.0,two point zero,pound(s),diced,zero
+"one thousand, seven hundred and eighty",five hundred and thirty-four point zero,"three thousand, four hundred and eighty-four point zero",0.5,zero point five,cup(s),zero,zero
+"two thousand, seven hundred and twenty-three",six hundred and sixty-two point zero,"three thousand, seven hundred and one point zero",18.0,eighteen point zero,ounce(s),"soaked, cooked",zero
+"two thousand, two hundred and forty-one",five hundred and seventy-six point zero,eight hundred and forty-one point zero,2.0,two point zero,cup(s),hot,zero
+"six thousand, one hundred and seventy-four","one thousand, three hundred and ninety-four point zero","two thousand, four hundred and thirty-five point zero",0.33,zero point three three,cup(s),zero,zero
+one hundred and eighty-five,two hundred and thirty-six point zero,"three thousand, six hundred and forty-nine point zero",0.5,zero point five,cup(s),zero,zero
+"three thousand, one hundred and seventy-two",seven hundred and three point zero,seven hundred and eighteen point zero,1.0,one point zero,tablespoon(s),snipped,zero
+"six thousand, two hundred and fourteen","one thousand, four hundred and one point zero",two thousand and seventy-three point zero,0.13,zero point one three,teaspoon(s),grated,zero
+"two thousand, two hundred and two",five hundred and seventy-three point zero,"one thousand, seven hundred and fourteen point zero",0.13,zero point one three,teaspoon(s),zero,zero
+"five thousand, nine hundred and five","one thousand, two hundred and nine point zero","one thousand, seven hundred and ninety-eight point zero",0.25,zero point two five,teaspoon(s),zero,zero
+"four thousand, five hundred and twenty-nine","one thousand, one hundred and seven point zero","two thousand, one hundred and seventy-one point zero",3.0,three point zero,tablespoon(s),zero,zero
+six hundred and forty-five,two hundred and eighty-nine point zero,"three thousand, five hundred and ninety-five point zero",1.0,one point zero,teaspoon(s),zero,zero
+"two thousand, one hundred and eighty-eight",five hundred and seventy-two point zero,"one thousand, six hundred and eighty-four point zero",0.25,zero point two five,teaspoon(s),zero,zero
+"five thousand, nine hundred and nine",two hundred and ninety-three point zero,thirty-five point zero,0.5,zero point five,cup(s),chopped,zero
+"two thousand, nine hundred and sixty-one",six hundred and thirty-nine point zero,"two thousand, two hundred and thirty-seven point zero",2.0,two point zero,cup(s),zero,zero
+"one thousand, two hundred and eighty-four",four hundred and seventy-five point zero,"three thousand, three hundred and thirty-four point zero",2.0,two point zero,tablespoon(s),zero,zero
+"five thousand, one hundred and thirty-nine","one thousand, one hundred and forty-three point zero","two thousand, five hundred and twenty-three point zero",2.0,two point zero,tablespoon(s),grated,zero
+"two thousand, two hundred and forty-three",five hundred and seventy-seven point zero,three hundred and seventy-four point zero,2.0,two point zero,tablespoon(s),zero,zero
+"five thousand, five hundred and twenty-five","one thousand, one hundred and eighty-three point zero","three thousand, four hundred and eighty-four point zero",1.0,one point zero,cup(s),zero,zero
+"one thousand, four hundred and two",four hundred and eighty-nine point zero,four hundred and ninety-nine point zero,16.0,sixteen point zero,ounce(s),chilled,zero
+"four thousand, three hundred and sixty-nine",one thousand and ninety-one point zero,three hundred and ninety point zero,3.0,three point zero,cup(s),cut in 1/2-inch slices,zero
+seven hundred and twenty-one,two hundred and ninety-eight point zero,"one thousand, eight hundred and ten point zero",7.0,seven point zero,pound(s),small,zero
+"four thousand, four hundred and eighty-four","one thousand, one hundred and two point zero",four hundred and twenty point zero,1.0,one point zero,14 oz. can(s),drained,zero
+"one thousand, nine hundred and ninety-nine",five hundred and fifty-two point zero,five hundred and eighty point zero,0.13,zero point one three,teaspoon(s),zero,zero
+"three thousand, seven hundred and twenty-one",one thousand and twenty-two point zero,seven hundred and eighteen point zero,2.0,two point zero,tablespoon(s),chopped,zero

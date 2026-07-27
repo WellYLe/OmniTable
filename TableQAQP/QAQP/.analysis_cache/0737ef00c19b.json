@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["loser_rank"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple MAX aggregation on loser_rank with no filters. The table has only 22 rows, so a full scan is trivial and no sampling or AQP is needed."}

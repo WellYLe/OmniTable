@@ -1,0 +1,6 @@
+TransactionID,Date,Time,CustomerID,CardID,GasStationID,ProductID,Amount,Price
+two hundred and ninety-five,2012-08-24,08:05:00,"forty-five thousand, one hundred and seventy-six","five hundred and forty-eight thousand, eight hundred and fifteen","three thousand, six hundred and twenty-one",1.50×10^+01,0.00×10^+00,24.09
+nine hundred and sixty-four,2012-08-25,22:20:00,"ten thousand, seven hundred and eighty-four","seven hundred and fifty-one thousand, six hundred and seven",two hundred and sixty,2.00×10^+00,3.40×10^+01,836.62
+five hundred and thirty-five,2012-08-24,14:40:00,"twenty thousand, eight hundred and ninety-seven","five hundred and nine thousand, two hundred and seventy-one","one thousand, four hundred and ninety-one",9.00×10^+00,4.10×10^+01,988.94
+two hundred and eleven,2012-08-24,11:16:00,"seven thousand, one hundred and sixty-eight","seven hundred and sixteen thousand, four hundred and sixty-one","three thousand, four hundred and ninety",2.00×10^+00,1.50×10^+01,339.94
+forty,2012-08-24,07:23:00,"ten thousand, nine hundred and sixty-one","five hundred and fifty-two thousand, four hundred and sixty-five","three thousand, two hundred and fifty-two",2.00×10^+00,2.70×10^+01,621.2

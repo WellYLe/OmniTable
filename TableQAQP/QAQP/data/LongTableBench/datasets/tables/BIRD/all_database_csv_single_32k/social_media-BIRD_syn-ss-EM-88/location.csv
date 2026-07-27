@@ -1,0 +1,473 @@
+LocationID,Country,State,StateCode,City,index
+235,Belgium,Walloon Region,BE,Wavre,234.0
+188,Austria,Vorarlberg,AT,Dornbirn,187.0
+413,Brazil,Rio de Janeiro,BR,So Gonalo,412.0
+314,Brazil,Pernambuco,BR,Recife,313.0
+220,Belgium,Flanders,BE,Neerpelt,219.0
+403,Brazil,Santa Catarina,BR,Navegantes,402.0
+486,Canada,British Columbia,CA,North Vancouver,
+156,Australia,Queensland,AU-04,Buderim,155.0
+3082,United Kingdom,Hampshire,GB-F2,Basingstoke,
+6183,United States,Wyoming,US-WY,Sundance,
+189,Austria,Carinthia,AT,Klagenfurt am Wrthersee,188.0
+6243,Venezuela,Estado Carabobo,VE,Valencia,
+398,Brazil,Sao Paulo,BR,Itapetininga,397.0
+378,Brazil,Sao Paulo,BR,Marlia,377.0
+5498,United States,Kansas,US-KS,Arkansas City,
+179,Australia,Western Australia,AU-08,Subiaco,178.0
+5424,United States,Missouri,US-MO,Festus,
+6063,United States,Alaska,US-AK,Nome,
+217,Belgium,Walloon Region,BE,Tubize,216.0
+4694,United States,Virginia,US-VA,Lynchburg,
+365,Brazil,Parana,BR,Araucria,364.0
+2275,Peru,Provincia de Lima,PE,Lima,
+445,Brazil,Sao Paulo,BR,So Manuel,444.0
+1047,France,Brittany,FR,Audierne,
+369,Brazil,Rio Grande do Sul,BR,So Leopoldo,368.0
+4115,United States,Utah,US-UT,Lehi,
+307,Brazil,Rio Grande do Sul,BR,Gravata,306.0
+491,Canada,Quebec,CA,Oka,490.0
+203,Bangladesh,Dhaka,BD,Kishorganj,202.0
+5098,United States,Minnesota,US-MN,Fergus Falls,
+970,France,Ile-de-France,FR,Asnires-sur-Seine,
+210,Belgium,Flanders,BE,Mechelen,209.0
+247,Belgium,Walloon Region,BE,Tournai,246.0
+229,Belgium,Flanders,BE,Wemmel,
+328,Brazil,Sao Paulo,BR,Sumar,327.0
+3493,United Kingdom,Essex,GB-E4,Epping,
+475,Canada,Ontario,CA,Barrie,474.0
+4390,United States,California,US-CA,El Granada,
+5287,United States,California,US-CA,Fontana,
+337,Brazil,Santa Catarina,BR,Cocal,336.0
+441,Brazil,Sao Paulo,BR,Botucatu,440.0
+407,Brazil,Sao Paulo,BR,Taubat,406.0
+5375,United States,Virginia,US-VA,Lovettsville,
+335,Brazil,Rio de Janeiro,BR,Paraba do Sul,334.0
+308,Brazil,Estado de Bahia,BR,Lauro de Freitas,307.0
+6287,Zambia,Copperbelt,ZM,Ndola,
+456,Burkina Faso,Centre,BF,Ouagadougou,455.0
+5979,United States,Minnesota,US-MN,White Bear Lake,
+165,Australia,Victoria,AU-07,Bendigo,164.0
+190,Austria,Salzburg,AT,Kaprun,189.0
+354,Brazil,Sao Paulo,BR,Suzano,353.0
+200,Bangladesh,Rajshahi,BD,Saidpur,199.0
+180,Australia,Tasmania,AU-06,Bellerive,179.0
+329,Brazil,Rio de Janeiro,BR,Niteri,328.0
+5869,United States,Utah,US-UT,Springville,
+193,Austria,Vorarlberg,AT,Thringen,192.0
+355,Brazil,Sao Paulo,BR,So Caetano do Sul,354.0
+351,Brazil,Sao Paulo,BR,Americana,350.0
+414,Brazil,Piaui,BR,Valena do Piau,413.0
+201,Bangladesh,Chittagong,BD,Chittagong,200.0
+352,Brazil,Sao Paulo,BR,So Jos do Rio Preto,351.0
+2709,Spain,Madrid,ES,Alcal de Henares,
+285,Botswana,North East,BW,Francistown,284.0
+360,Brazil,Minas Gerais,BR,Juiz de Fora,359.0
+448,Brazil,Paraiba,BR,Campina Grande,447.0
+487,Canada,Manitoba,CA,Winnipeg,486.0
+353,Brazil,Sao Paulo,BR,Franca,352.0
+358,Brazil,Sao Paulo,BR,Guaruj,357.0
+300,Brazil,Sao Paulo,BR,Santos,299.0
+3187,United Kingdom,East Riding of Yorkshire,GB-E1,Beverley,
+209,Belgium,Brussels Capital Region,BE,Brussels,208.0
+169,Australia,New South Wales,AU-02,Coogee,
+309,Brazil,Rio de Janeiro,BR,Nova Friburgo,308.0
+339,Brazil,Estado de Bahia,BR,Porto Seguro,338.0
+404,Brazil,Sao Paulo,BR,Embu,403.0
+830,France,Centre,FR,Tours,
+3241,United Kingdom,Farnborough,GB-,Farnborough,
+1836,Kenya,Kilifi,KE,Malindi,
+811,France,Midi-Pyrenees,FR,Grisolles,
+246,Belgium,Flanders,BE,Sint-Niklaas,245.0
+276,Bolivia,Chuquisaca,BO,San Juan,275.0
+186,Austria,Salzburg,AT,Salzburg,185.0
+289,Brazil,Sao Paulo,BR,So Paulo,288.0
+249,Belgium,Flanders,BE,Hamme,248.0
+323,Brazil,Minas Gerais,BR,Lambari,
+363,Brazil,Rio de Janeiro,BR,Angra dos Reis,362.0
+450,Brazil,Sao Paulo,BR,Ilha Solteira,449.0
+485,Canada,Ontario,CA,Mississauga,484.0
+213,Belgium,Flanders,BE,Tienen,212.0
+240,Belgium,Flanders,BE,Balen,239.0
+248,Belgium,Flanders,BE,Bilzen,247.0
+462,Cameroon,Centre Region,CM,Yaound,461.0
+3383,United Kingdom,Warwickshire,GB-P3,Rugby,
+474,Canada,Ontario,CA,Guelph,473.0
+241,Belgium,Flanders,BE,Edegem,240.0
+259,Belgium,Flanders,BE,Dendermonde,258.0
+382,Brazil,Sao Paulo,BR,Perube,
+4620,United States,Florida,US-FL,Deerfield Beach,
+654,Colombia,Huila,CO,Neiva,
+379,Brazil,Rio Grande do Sul,BR,Caxias do Sul,378.0
+5178,United States,Colorado,US-CO,Manitou Springs,
+359,Brazil,Minas Gerais,BR,Uberlndia,358.0
+231,Belgium,Flanders,BE,Diest,230.0
+4935,United States,California,US-CA,Willits,
+361,Brazil,Minas Gerais,BR,Lajinha,360.0
+150,Australia,New South Wales,AU-02,Campbelltown,149.0
+295,Brazil,Parana,BR,Colorado,294.0
+2320,Philippines,Northern Mindanao,PH,Tagoloan,
+158,Australia,New South Wales,AU-02,Dubbo,157.0
+460,Cameroon,North-West Province,CM,Bali,459.0
+390,Brazil,Rio de Janeiro,BR,Araruama,389.0
+253,Belgium,Flanders,BE,Geel,
+267,Belgium,Flanders,BE,Vilvoorde,266.0
+425,Brazil,Rio Grande do Sul,BR,Alegrete,424.0
+238,Belgium,Flanders,BE,Kontich,237.0
+4875,United States,New York,US-NY,Liverpool,
+434,Brazil,Rio Grande do Sul,BR,Capo da Canoa,433.0
+270,Belgium,Flanders,BE,Liedekerke,269.0
+207,Belarus,Brestskaya Voblasts',BY,Brest,206.0
+465,Canada,British Columbia,CA,Surrey,464.0
+444,Brazil,Minas Gerais,BR,Poos de Caldas,443.0
+1026,France,Rhone-Alpes,FR,Allevard,
+2878,Sweden,Uppsala,SE,Knivsta,
+417,Brazil,Pernambuco,BR,So Loureno da Mata,416.0
+430,Brazil,Santa Catarina,BR,Indaial,429.0
+350,Brazil,Piaui,BR,Parnaba,349.0
+412,Brazil,Rio de Janeiro,BR,Duque de Caxias,411.0
+3729,United Kingdom,Cambridgeshire,GB-C3,Swavesey,
+4773,United States,North Carolina,US-NC,High Point,
+362,Brazil,Sergipe,BR,Aracaju,361.0
+368,Brazil,Santa Catarina,BR,Blumenau,367.0
+384,Brazil,Minas Gerais,BR,Montes Claros,383.0
+331,Brazil,Parana,BR,Foz do Iguau,330.0
+191,Austria,Salzburg,AT,Hallein,190.0
+386,Brazil,Santa Catarina,BR,Itaja,385.0
+753,El Salvador,Sonsonate,SV,Sonsonate,
+164,Australia,New South Wales,AU-02,Wagga Wagga,163.0
+168,Australia,Western Australia,AU-08,Caversham,167.0
+440,Brazil,Sao Paulo,BR,Jundia,439.0
+263,Belgium,Flanders,BE,De Haan,262.0
+287,Brazil,Parana,BR,Curitiba,286.0
+159,Australia,Western Australia,AU-08,Bunbury,158.0
+293,Brazil,Rio Grande do Sul,BR,Novo Hamburgo,292.0
+454,Bulgaria,Burgas,BG,Ravda,453.0
+205,Barbados,Saint Michael,BB,Bridgetown,204.0
+389,Brazil,Estado de Bahia,BR,Ilhus,388.0
+507,Canada,Ontario,CA,St. Catharines,
+401,Brazil,Amapa,BR,Macap,400.0
+364,Brazil,Rio de Janeiro,BR,So Fidlis,363.0
+406,Brazil,Santa Catarina,BR,Joinville,405.0
+392,Brazil,Parana,BR,Umuarama,391.0
+482,Canada,Ontario,CA,Hamilton,481.0
+5426,United States,Ohio,US-OH,Twinsburg,
+338,Brazil,Sao Paulo,BR,Osasco,337.0
+266,Belgium,Flanders,BE,Wetteren,265.0
+6187,United States,Illinois,US-IL,Huntley,
+166,Australia,Western Australia,AU-08,Pinjarra,165.0
+2229,Norway,Rogaland,NO,Stavanger,
+3307,United Kingdom,West Sussex,GB-P6,Midhurst,
+348,Brazil,Sao Paulo,BR,Itapeva,347.0
+176,Australia,Queensland,AU-04,Toowoomba,175.0
+2032,Monaco,,,,
+2368,Philippines,Calabarzon,PH,Cavite City,
+535,Canada,British Columbia,CA,Whistler,
+315,Brazil,Goias,BR,Goinia,314.0
+451,Bulgaria,Sofia-Capital,BG,Sofia,450.0
+303,Brazil,Parana,BR,Pato Branco,302.0
+1821,Japan,Kanagawa,JP,Zushi,
+172,Australia,Victoria,AU-07,Sunbury,171.0
+185,Austria,Tyrol,AT,Innsbruck,184.0
+149,Australia,New South Wales,AU-02,Alexandria,148.0
+256,Belgium,Flanders,BE,Grimbergen,255.0
+212,Belgium,Flanders,BE,Leuven,211.0
+330,Brazil,Parana,BR,Londrina,329.0
+367,Brazil,Santa Catarina,BR,Imbituba,366.0
+174,Australia,Western Australia,AU-08,Wanneroo,173.0
+468,Canada,British Columbia,CA,Vancouver,467.0
+2735,Spain,Catalonia,ES,Cervera,
+3445,United Kingdom,Warwickshire,GB-P3,Stratford-upon-Avon,
+306,Brazil,Rio de Janeiro,BR,Barra Mansa,305.0
+1871,Malaysia,Johor,MY,Johor Bahru,
+171,Australia,New South Wales,AU-02,Armidale,170.0
+370,Brazil,Rio Grande do Sul,BR,Cachoeirinha,369.0
+357,Brazil,Santa Catarina,BR,Cricima,356.0
+1859,Luxembourg,,,,
+494,Canada,British Columbia,CA,Abbotsford,493.0
+4899,United States,Massachusetts,US-MA,Dunstable,
+479,Canada,Alberta,CA,Edmonton,
+274,Bolivia,Oruro,BO,Oruro,273.0
+197,Bahamas,New Providence,BS,Nassau,196.0
+349,Brazil,Minas Gerais,BR,Sete Lagoas,348.0
+245,Belgium,Flanders,BE,Kortrijk,244.0
+319,Brazil,Pernambuco,BR,Caruaru,318.0
+484,Canada,Quebec,CA,Sherbrooke,483.0
+416,Brazil,Sao Paulo,BR,Pindamonhangaba,415.0
+489,Canada,Quebec,CA,Crabtree,488.0
+459,Cameroon,Littoral Province,CM,Douala,458.0
+222,Belgium,Flanders,BE,Gent,221.0
+199,Bangladesh,Dhaka,BD,Dhaka,198.0
+344,Brazil,Santa Catarina,BR,So Jos,343.0
+438,Brazil,Minas Gerais,BR,Nova Lima,437.0
+396,Brazil,Rio Grande do Sul,BR,Torres,395.0
+4002,United States,Texas,US-TX,La Joya,
+324,Brazil,Minas Gerais,BR,Varginha,323.0
+3851,United States,California,US-CA,Sacramento,
+336,Brazil,Estado de Bahia,BR,Feira de Santana,335.0
+327,Brazil,Federal District,BR,Braslia,326.0
+388,Brazil,Sao Paulo,BR,Sorocaba,387.0
+252,Belgium,Flanders,BE,Haacht,251.0
+232,Belgium,Flanders,BE,Tongeren,231.0
+343,Brazil,Parana,BR,So Mateus do Sul,342.0
+273,Bolivia,La Paz,BO,La Paz,272.0
+2707,Spain,Madrid,ES,Mstoles,
+493,Canada,British Columbia,CA,Kamloops,492.0
+4485,United States,Ohio,US-OH,Marysville,
+422,Brazil,Sao Paulo,BR,Piracicaba,421.0
+1043,France,Rhone-Alpes,FR,Valence,
+1943,Mexico,Chihuahua,MX,Chihuahua,
+458,Cambodia,Phnom Penh,KH,Phnom Penh,457.0
+483,Canada,Ontario,CA,Kitchener,482.0
+292,Brazil,Rio de Janeiro,BR,Rio de Janeiro,291.0
+228,Belgium,Walloon Region,BE,Lige,227.0
+4841,United States,North Carolina,US-NC,Morrisville,
+397,Brazil,Sao Paulo,BR,Aruj,396.0
+242,Belgium,Flanders,BE,Wervik,241.0
+428,Brazil,Sao Paulo,BR,Paulnia,427.0
+4810,United States,Michigan,US-MI,Allen Park,
+161,Australia,Queensland,AU-04,South Brisbane,160.0
+4905,United States,Georgia,US-GA,Dahlonega,
+297,Brazil,Rio Grande do Sul,BR,Porto Alegre,296.0
+202,Bangladesh,Khulna,BD,Khulna,201.0
+5738,United States,Texas,US-TX,Tyler,
+4560,United States,Louisiana,US-LA,Shreveport,
+446,Brazil,Rio Grande do Norte,BR,So Miguel,445.0
+258,Belgium,Flanders,BE,Peer,257.0
+215,Belgium,Walloon Region,BE,Namur,214.0
+206,Belarus,Minsk,BY,Minsk,205.0
+3530,United Kingdom,Suffolk,GB-N5,Halesworth,
+181,Australia,Western Australia,AU-08,Armadale,180.0
+175,Australia,New South Wales,AU-02,Bulli,174.0
+178,Australia,Queensland,AU-04,,
+395,Brazil,Mato Grosso,BR,Cuiab,394.0
+373,Brazil,Ceara,BR,Eusbio,372.0
+286,Botswana,South East,BW,Gaborone,285.0
+2601,Slovakia,Zilinsky,SK,Martin,
+410,Brazil,Sao Paulo,BR,Presidente Prudente,409.0
+2676,Spain,Catalonia,ES,Tarragona,
+221,Belgium,Walloon Region,BE,Louvain-la-Neuve,220.0
+372,Brazil,Ceara,BR,Juazeiro do Norte,371.0
+268,Belgium,Flanders,BE,Izegem,267.0
+208,Belarus,Vitsyebskaya Voblasts',BY,Vitebsk,207.0
+469,Canada,British Columbia,CA,Sechelt,468.0
+284,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,BA,Novi Travnik,283.0
+3687,United Kingdom,Northumberland,GB-J6,Morpeth,
+492,Canada,Ontario,CA,Windsor,491.0
+192,Austria,Styria,AT,Hartberg,191.0
+391,Brazil,Sao Paulo,BR,Diadema,390.0
+304,Brazil,Minas Gerais,BR,Belo Horizonte,
+4785,United States,California,US-CA,Truckee,
+257,Belgium,Flanders,BE,Roeselare,256.0
+4181,United States,California,US-CA,Chester,
+5532,United States,Alaska,US-AK,Ketchikan,
+194,Austria,Vorarlberg,AT,Feldkirch,193.0
+375,Brazil,Mato Grosso,BR,Rondonpolis,374.0
+233,Belgium,Flanders,BE,Brugge,232.0
+310,Brazil,Sao Paulo,BR,So Jos dos Campos,309.0
+5487,United States,New York,US-NY,West Point,
+265,Belgium,Walloon Region,BE,Dinant,264.0
+277,Bolivia,El Beni,BO,Trinidad,276.0
+345,Brazil,Sao Paulo,BR,Boituva,344.0
+301,Brazil,Rio Grande do Sul,BR,Cidreira,300.0
+374,Brazil,Sao Paulo,BR,Bauru,373.0
+264,Belgium,Flanders,BE,Bredene,263.0
+1562,Indonesia,Daerah Istimewa Yogyakarta,ID,Sleman,
+495,Canada,Ontario,CA,Waterloo,494.0
+216,Belgium,Flanders,BE,Opwijk,215.0
+272,Bhutan,Thimphu,BT,Thimphu,271.0
+260,Belgium,Walloon Region,BE,Arlon,259.0
+457,Burundi,Bujumbura Mairie Province,BI,Bujumbura,456.0
+3157,United Kingdom,Surrey,GB-N7,Redhill,
+427,Brazil,Para,BR,Altamira,426.0
+195,Austria,Vorarlberg,AT,Gtzis,194.0
+291,Brazil,Ceara,BR,Fortaleza,290.0
+239,Belgium,Flanders,BE,Bree,
+426,Brazil,Sao Paulo,BR,Porto Ferreira,425.0
+371,Brazil,Parana,BR,Ponta Grossa,370.0
+5229,United States,Florida,US-FL,South Beach,
+347,Brazil,Rio de Janeiro,BR,Rio das Ostras,346.0
+442,Brazil,Sao Paulo,BR,Itanham,441.0
+435,Brazil,Sao Paulo,BR,Araraquara,434.0
+463,Canada,Alberta,CA,Calgary,462.0
+153,Australia,Victoria,AU-07,Fitzroy,152.0
+393,Brazil,Sao Paulo,BR,Ferraz de Vasconcelos,392.0
+409,Brazil,Sao Paulo,BR,Ourinhos,408.0
+325,Brazil,Maranhao,BR,So Lus,324.0
+6256,Venezuela,Estado Miranda,VE,Guarenas,
+318,Brazil,Espirito Santo,BR,Vitria,317.0
+196,Azerbaijan,Baki,AZ,Baku,195.0
+399,Brazil,Goias,BR,Anpolis,398.0
+316,Brazil,Amazonas,BR,Manaus,
+227,Belgium,Walloon Region,BE,Limbourg,226.0
+1731,Italy,Calabria,IT,Reggio Calabria,
+251,Belgium,Flanders,BE,Baarle-Hertog,250.0
+4435,United States,Texas,US-TX,Atlanta,
+1269,Germany,Baden-Wuerttemberg Region,DE,Mehrstetten,
+332,Brazil,Estado de Mato Grosso do Sul,BR,Campo Grande,331.0
+411,Brazil,Minas Gerais,BR,Contagem,410.0
+1733,Italy,Apulia,IT,Bari,
+899,France,Ile-de-France,FR,Jouy-en-Josas,
+184,Austria,Styria,AT,Graz,183.0
+302,Brazil,Santa Catarina,BR,Tijucas,301.0
+443,Brazil,Sao Paulo,BR,Taboo da Serra,442.0
+280,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,BA,Sarajevo,279.0
+405,Brazil,Parana,BR,So Jos dos Pinhais,404.0
+4636,United States,Nebraska,US-NE,Lincoln,
+244,Belgium,Flanders,BE,Merchtem,243.0
+223,Belgium,Flanders,BE,Aalst,222.0
+400,Brazil,Parana,BR,Palmas,399.0
+466,Canada,Ontario,CA,Ottawa,465.0
+162,Australia,New South Wales,AU-02,Katoomba,161.0
+436,Brazil,Sao Paulo,BR,So Bernardo do Campo,435.0
+299,Brazil,Sao Paulo,BR,Ribeiro Preto,298.0
+449,Brazil,Rio de Janeiro,BR,Itaocara,448.0
+5369,United States,Illinois,US-IL,Skokie,
+2578,Saudi Arabia,Makkah,SA,Jeddah,
+2099,Netherlands,North Brabant,NL,Roosendaal,
+311,Brazil,Rio Grande do Sul,BR,Santiago,310.0
+312,Brazil,Pernambuco,BR,Olinda,311.0
+437,Brazil,Rio Grande do Sul,BR,Bento Gonalves,436.0
+234,Belgium,Flanders,BE,Stabroek,233.0
+5218,United States,Texas,US-TX,Dripping Springs,
+1256,Germany,North Rhine-Westphalia,DE,Soest,
+271,Benin,Littoral,BJ,Cotonou,270.0
+4945,United States,California,US-CA,Porterville,
+4766,United States,Florida,US-FL,Stuart,
+5769,United States,New York,US-NY,Village of South Floral Park,
+321,Brazil,Sao Paulo,BR,Guarulhos,320.0
+420,Brazil,Sao Paulo,BR,Cajamar,419.0
+5106,United States,Massachusetts,US-MA,Arlington,
+317,Brazil,Piaui,BR,Picos,316.0
+2417,Philippines,Bicol,PH,Guinobatan,
+261,Belgium,Walloon Region,BE,La Louvire,260.0
+187,Austria,Upper Austria,AT,Linz,186.0
+1631,Ireland,Ulster,IE,Virginia,
+4504,United States,Louisiana,US-LA,Zachary,
+254,Belgium,Flanders,BE,Herentals,253.0
+402,Brazil,Sao Paulo,BR,Jardinpolis,401.0
+269,Belgium,Flanders,BE,Overijse,268.0
+2262,Panama,Panama,PA,Panam,
+5061,United States,California,US-CA,Westminster,
+472,Canada,Quebec,CA,Qubec,471.0
+3879,United States,Ohio,US-OH,Toledo,
+226,Belgium,Flanders,BE,Beerse,225.0
+421,Brazil,Sao Paulo,BR,Santana de Parnaba,420.0
+478,Canada,Quebec,CA,Montral,477.0
+255,Belgium,Flanders,BE,Kalmthout,254.0
+305,Brazil,Estado de Bahia,BR,Salvador,304.0
+381,Brazil,Sao Paulo,BR,Valinhos,380.0
+380,Brazil,Pernambuco,BR,Goiana,379.0
+3476,United Kingdom,Derbyshire,GB-D3,Alfreton,
+3359,United Kingdom,Central Bedfordshire,GB-Z6,Flitwick,
+46,Argentina,Santa Fe,AR,Avellaneda,
+334,Brazil,Alagoas,BR,Macei,333.0
+278,Bolivia,Tarija,BO,Tarija,277.0
+480,Canada,Saskatchewan,CA,Saskatoon,479.0
+471,Canada,Nova Scotia,CA,Halifax,470.0
+2566,Russia,Moskovskaya,RU,Dubna,
+341,Brazil,Rio de Janeiro,BR,Maca,340.0
+155,Australia,Victoria,AU-07,Caroline Springs,154.0
+146,Australia,New South Wales,AU-02,Epping,145.0
+376,Brazil,Estado de Mato Grosso do Sul,BR,Costa Rica,375.0
+225,Belgium,Flanders,BE,Zaventem,224.0
+383,Brazil,Rio de Janeiro,BR,Cabo Frio,382.0
+294,Brazil,Santa Catarina,BR,Florianpolis,293.0
+243,Belgium,Flanders,BE,Turnhout,242.0
+177,Australia,South Australia,AU-05,McLaren Vale,176.0
+470,Canada,New Brunswick,CA,Fredericton,469.0
+453,Bulgaria,Varna,BG,Varna,452.0
+813,France,,,,
+3498,United Kingdom,Nottinghamshire,GB-J9,Sutton Bonington,
+313,Brazil,Parana,BR,Maring,312.0
+152,Australia,South Australia,AU-05,Freeling,151.0
+173,Australia,New South Wales,AU-02,Fairy Meadow,172.0
+433,Brazil,Sao Paulo,BR,Atibaia,432.0
+452,Bulgaria,Plovdiv,BG,Plovdiv,451.0
+477,Canada,Ontario,CA,Markham,476.0
+183,Austria,Vienna,AT,Vienna,182.0
+230,Belgium,Flanders,BE,Hasselt,229.0
+288,Brazil,Espirito Santo,BR,Vila Velha,287.0
+1920,Mexico,Michoacan,MX,Morelia,
+408,Brazil,Paraiba,BR,Joo Pessoa,407.0
+394,Brazil,Rio Grande do Sul,BR,Horizontina,393.0
+219,Belgium,Flanders,BE,Oostende,218.0
+488,Canada,British Columbia,CA,Kelowna,487.0
+377,Brazil,Sao Paulo,BR,Catanduva,376.0
+3096,United Kingdom,West Lothian,GB-W9,Kirknewton,
+163,Australia,New South Wales,AU-02,Albury,162.0
+3165,United Kingdom,Buckinghamshire,GB-B9,Aylesbury,
+157,Australia,New South Wales,AU-02,Randwick,
+476,Canada,British Columbia,CA,Burnaby,475.0
+3702,United Kingdom,Isles of Scilly,GB-Z9,Hugh Town,
+250,Belgium,Flanders,BE,Lier,249.0
+366,Brazil,Sao Paulo,BR,Mau,365.0
+282,Bosnia and Herzegovina,Republika Srpska,BA,Banja Luka,281.0
+346,Brazil,Sao Paulo,BR,Mogi das Cruzes,345.0
+1663,Italy,Emilia-Romagna,IT,Rimini,
+356,Brazil,Minas Gerais,BR,Cataguases,355.0
+5353,United States,Missouri,US-MO,Raytown,
+418,Brazil,Ceara,BR,Viosa do Cear,417.0
+151,Australia,New South Wales,AU-02,East Maitland,150.0
+419,Brazil,Rio Grande do Sul,BR,Pelotas,418.0
+283,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,BA,Biha,282.0
+218,Belgium,Flanders,BE,Brasschaat,217.0
+3762,United States,Colorado,US-CO,Westminster,
+262,Belgium,Flanders,BE,Wommelgem,261.0
+424,Brazil,Goias,BR,Aparecida de Goinia,423.0
+326,Brazil,Parana,BR,Cascavel,325.0
+3046,United Kingdom,Fife,GB-V1,Dunfermline,
+2450,Poland,Kujawsko-Pomorskie,PL,Toru,
+387,Brazil,Santa Catarina,BR,Pomerode,386.0
+3048,United Kingdom,County of Flintshire,GB-Y1,Deeside,
+756,El Salvador,Santa Ana,SV,Texistepeque,
+5718,United States,Illinois,US-IL,East Saint Louis,
+6246,Venezuela,Estado Falcon,VE,Punto Fijo,
+1540,Indonesia,West Java,ID,Garut,
+2979,Turkey,Samsun,TR,Samsun,
+170,Australia,Victoria,AU-07,Burwood,169.0
+224,Belgium,Flanders,BE,Antwerpen,223.0
+320,Brazil,Parana,BR,Rio Negro,319.0
+431,Brazil,Minas Gerais,BR,Iturama,430.0
+439,Brazil,Sao Paulo,BR,Salto,438.0
+790,Finland,Southern Finland Province,FI,Heinola,
+340,Brazil,Sao Paulo,BR,Santo Andr,339.0
+4844,United States,Texas,US-TX,Muenster,
+148,Australia,New South Wales,AU-02,Redfern,147.0
+490,Canada,Alberta,CA,Sherwood Park,489.0
+467,Canada,British Columbia,CA,Pitt Meadows,466.0
+290,Brazil,Sao Paulo,BR,Campinas,289.0
+160,Australia,Victoria,AU-07,Port Melbourne,159.0
+429,Brazil,Alagoas,BR,Pilar,428.0
+211,Belgium,Flanders,BE,Aarschot,210.0
+3643,United Kingdom,Somerset,GB-M3,Bridgwater,
+296,Brazil,Piaui,BR,Teresina,295.0
+473,Canada,Ontario,CA,Toronto,472.0
+167,Australia,New South Wales,AU-02,Hunters Hill,166.0
+333,Brazil,Rio Grande do Sul,BR,Rio Grande,332.0
+237,Belgium,Flanders,BE,Heist-op-den-Berg,236.0
+481,Canada,Ontario,CA,Pickering,480.0
+3294,United Kingdom,Sunderland,GB-,Sunderland,
+154,Australia,Western Australia,AU-08,Joondalup,153.0
+236,Belgium,Flanders,BE,Herzele,235.0
+342,Brazil,Sao Paulo,BR,Barueri,341.0
+432,Brazil,Sao Paulo,BR,So Vicente,431.0
+182,Austria,,,,
+275,Bolivia,Tarija,BO,Entre Ros,274.0
+108,Australia,New South Wales,AU-02,Kensington,
+4009,United States,California,US-CA,Burbank,
+423,Brazil,Rio Grande do Sul,BR,Trs Coroas,422.0
+415,Brazil,Sao Paulo,BR,Indaiatuba,414.0
+5023,United States,Pennsylvania,US-PA,Audubon,
+1826,Jordan,Amman,JO,Amman,
+147,Australia,Western Australia,AU-08,Victoria Park,146.0
+499,Canada,Alberta,CA,Rocky Mountain House,
+2379,Philippines,Calabarzon,PH,Las Pias,
+3635,United Kingdom,Southampton,GB-,Southampton,
+3348,United Kingdom,Lancashire,GB-H2,Fleetwood,
+4346,United States,Texas,US-TX,Farmers Branch,
+5274,United States,Ohio,US-OH,Avon,
+385,Brazil,Rio Grande do Sul,BR,Santa Maria,384.0
+322,Brazil,Sao Paulo,BR,So Carlos,
+713,Denmark,South Denmark,DK,Billund,
+447,Brazil,Sao Paulo,BR,Nova Odessa,446.0

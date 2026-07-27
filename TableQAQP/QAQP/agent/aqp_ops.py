@@ -1,21 +1,14 @@
 """
 Unified AQP operator wrapper.
-Provides a clean interface to python_aqpp for the QAQP pipeline.
+Uses python_aqpp when installed and a local NumPy fallback otherwise.
 """
-import sys
-import os
 import math
 import sqlite3
 import pandas as pd
 import numpy as np
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-aqpp_path = os.path.join(current_dir, '../../../aqppp/aqppp')
-if aqpp_path not in sys.path:
-    sys.path.insert(0, aqpp_path)
-
 try:
-    from python_aqpp import (
+    from ..third_party.aqppp.python_aqpp import (
         Aqpp, Condition, Sampling, StratifiedSampling,
         Tool, Precompute, Bootstrap, QueryTemplate, Settings
     )
@@ -31,7 +24,7 @@ class AQPOperators:
 
     @staticmethod
     def is_available():
-        return AQPP_AVAILABLE
+        return True
 
     @staticmethod
     def build_artifacts(conn_or_df, table_name, target_col, condition_cols=None,
@@ -40,9 +33,6 @@ class AQPOperators:
         Build AQP artifacts from a SQLite connection or DataFrame.
         Samples from the full table; filter_hint is unused (conditions handled by AQP engine).
         """
-        if not AQPP_AVAILABLE:
-            return None
-
         condition_cols = condition_cols or []
 
         is_expr = any(op in target_col for op in ('*', '+', '-', '/'))
@@ -125,14 +115,18 @@ class AQPOperators:
         if len(matrix[0]) <= 1:
             return None
 
-        # Build precompute structures
-        try:
-            mtl_points = Tool.trans_sample(matrix)
-            precompute = Precompute('inmem', 'sample', target_alias, valid_cond_cols)
-            mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
-            mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
-        except Exception:
-            return None
+        # Build AQP++ precompute structures when the optional engine exists.
+        mtl_points = None
+        mtl_res = None
+        if AQPP_AVAILABLE:
+            try:
+                mtl_points = Tool.trans_sample(matrix)
+                precompute = Precompute('inmem', 'sample', target_alias, valid_cond_cols)
+                mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
+                mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
+            except Exception:
+                mtl_points = None
+                mtl_res = None
 
         # Build small matrix for search
         small_n = max(2, int(len(working) * 0.3))
@@ -178,13 +172,53 @@ class AQPOperators:
         return demands
 
     @staticmethod
+    def _filtered_target(artifacts, filter_conditions=None):
+        """Return sampled target values satisfying the supplied ranges."""
+        matrix = np.asarray(artifacts["matrix"], dtype=float)
+        if matrix.ndim != 2 or matrix.shape[0] == 0:
+            return np.asarray([], dtype=float)
+        mask = np.ones(matrix.shape[1], dtype=bool)
+        filter_map = {
+            item.get("column"): item
+            for item in (filter_conditions or [])
+            if isinstance(item, dict) and item.get("column")
+        }
+        for index, column in enumerate(artifacts.get("condition_columns", []), start=1):
+            if index >= matrix.shape[0]:
+                break
+            item = filter_map.get(column, {})
+            lower = float(item.get("lb", float("-inf")))
+            upper = float(item.get("ub", float("inf")))
+            mask &= (matrix[index] >= lower) & (matrix[index] <= upper)
+        values = matrix[0, mask]
+        return values[np.isfinite(values)]
+
+    @staticmethod
+    def _sum_estimate(values, sample_rate):
+        """Estimate a population sum and normal-approximation confidence interval."""
+        values = np.asarray(values, dtype=float)
+        if values.size == 0:
+            return 0.0, 0.0, 0.0
+        rate = max(float(sample_rate), 1e-8)
+        point = float(values.sum() / rate)
+        if values.size < 2:
+            return point, point, point
+        standard_error = math.sqrt(values.size * float(values.var(ddof=1))) / rate
+        half_width = AQPOperators.CI_INDEX * standard_error
+        return point, point - half_width, point + half_width
+
+    @staticmethod
     def estimate_sum(artifacts, filter_conditions=None):
         """
         Estimate SUM using AQP++.
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
-        if not AQPP_AVAILABLE or not artifacts:
+        if not artifacts:
             return None
+
+        if not AQPP_AVAILABLE or artifacts.get("mtl_points") is None:
+            values = AQPOperators._filtered_target(artifacts, filter_conditions)
+            return AQPOperators._sum_estimate(values, artifacts["sample_rate"])
 
         try:
             demands = AQPOperators._build_demands(
@@ -210,8 +244,20 @@ class AQPOperators:
         Estimate COUNT using sampling with ones-vector.
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
-        if not AQPP_AVAILABLE or not artifacts:
+        if not artifacts:
             return None
+
+        if not AQPP_AVAILABLE:
+            sample_size = len(artifacts["matrix"][0])
+            matched = len(AQPOperators._filtered_target(artifacts, filter_conditions))
+            rate = max(float(artifacts["sample_rate"]), 1e-8)
+            point = matched / rate
+            if sample_size < 2:
+                return float(point), float(point), float(point)
+            proportion = matched / sample_size
+            standard_error = math.sqrt(sample_size * proportion * (1.0 - proportion)) / rate
+            half_width = AQPOperators.CI_INDEX * standard_error
+            return float(point), float(max(0.0, point - half_width)), float(point + half_width)
 
         try:
             demands = AQPOperators._build_demands(
@@ -266,10 +312,44 @@ class AQPOperators:
         sample_data: column-major List[List[float]], [0]=target, rest=conditions
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
-        if not AQPP_AVAILABLE:
-            return None
-
         try:
+            if not AQPP_AVAILABLE:
+                matrix = np.asarray(sample_data, dtype=float)
+                if matrix.ndim != 2 or matrix.shape[1] == 0:
+                    return None
+                mask = np.ones(matrix.shape[1], dtype=bool)
+                for index, item in enumerate(filter_conditions or [], start=1):
+                    if index >= matrix.shape[0]:
+                        break
+                    lower = float(item.get("lb", float("-inf")))
+                    upper = float(item.get("ub", float("inf")))
+                    mask &= (matrix[index] >= lower) & (matrix[index] <= upper)
+                values = matrix[0, mask]
+                values = values[np.isfinite(values)]
+                if values.size == 0:
+                    return None
+                rng = np.random.default_rng(42)
+                draws = rng.choice(values, size=(resample_num, values.size), replace=True)
+                rate = max(float(sample_rate), 1e-8)
+                if est_fun == "sum":
+                    estimates = draws.sum(axis=1) / rate
+                    point = values.sum() / rate
+                elif est_fun == "count":
+                    estimates = np.full(resample_num, values.size / rate)
+                    point = values.size / rate
+                elif est_fun in ("variance", "var"):
+                    estimates = draws.var(axis=1)
+                    point = values.var()
+                elif est_fun in ("median", "percentile"):
+                    estimates = np.median(draws, axis=1)
+                    point = np.median(values)
+                else:
+                    estimates = draws.mean(axis=1)
+                    point = values.mean()
+                alpha = (1.0 - ci_level) / 2.0
+                lower, upper = np.quantile(estimates, [alpha, 1.0 - alpha])
+                return float(point), float(lower), float(upper)
+
             query_condition = []
             if filter_conditions:
                 conds = []

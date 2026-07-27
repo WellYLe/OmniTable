@@ -1,1 +1,0 @@
-{"question_type": "boolean", "relevant_columns": ["Age"], "aggregation_column": null, "filter_columns": ["Age"], "filter_hint": "Age < 18", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple existence check. Since the table has only 1012 rows, we can filter directly for Age < 18 without sampling. No AQP needed."}

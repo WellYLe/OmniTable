@@ -1,0 +1,2300 @@
+[
+  {
+    "question_id": "Multi-0",
+    "db_id": "california_schools_inf",
+    "evidence": "Eligible free rates for students aged 5-17 = `Free Meal Count (Ages 5-17)` / `Enrollment (Ages 5-17)`",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools in Los Angeles County that have a `Percent (%) Eligible Free (Ages 5-17)` greater than 50%.",
+        "answer": [
+          "Alexander Hamilton Senior High",
+          "W. R. Powell Elementary",
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the schools listed in round 1, identify those that are elementary schools.",
+        "answer": [
+          "W. R. Powell Elementary",
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the elementary schools identified in round 2, list the ones offering grades K-5.",
+        "answer": [
+          "W. R. Powell Elementary",
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "For the elementary schools offering grades K-5 identified in round 3, list the ones with a `Charter` status of 'N'.",
+        "answer": [
+          "W. R. Powell Elementary",
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-1",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools in Los Angeles County that are active and provide education up to grade 12.",
+        "answer": [
+          "Alexander Hamilton Senior High",
+          "PUC Early College Academy for Leaders and Scholars (ECALS)",
+          "Susan Miller Dorsey Senior High"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the schools in Los Angeles County that are active and provide education up to grade 12, which ones have a charter school status?",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the charter schools in Los Angeles County providing education up to grade 12, which are directly funded?",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "satscores",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-2",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which schools in Los Angeles County have a percentage of students eligible for free meals (K-12) greater than 50%?",
+        "answer": [
+          "Alexander Hamilton Senior High",
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary",
+          "Susan Miller Dorsey Senior High"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the schools identified in Los Angeles County with over 50% eligible for free meals, which ones serve grades K-5?",
+        "answer": [
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the K-5 schools in Los Angeles County with over 50% eligible for free meals, which ones are public traditional schools?",
+        "answer": [
+          "Bridge Street Elementary",
+          "Cohasset Street Elementary"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-3",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools located in Los Angeles County that are categorized as 'High Schools (Public)' and have grades 9-12.",
+        "answer": [
+          "Alexander Hamilton Senior High",
+          "PUC Early College Academy for Leaders and Scholars (ECALS)",
+          "Susan Miller Dorsey Senior High"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the schools listed in Los Angeles County with grades 9-12, how many are charter schools?",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the charter high school in Los Angeles County with grades 9-12, what is the associated funding type?",
+        "answer": [
+          "Directly funded"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-4",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools located in Los Angeles County that are charter schools.",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)",
+          "Open Charter Magnet",
+          "Emelita Academy Charter"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the charter schools located in Los Angeles County, which ones have 'Elementary' in their school type?",
+        "answer": [
+          "Open Charter Magnet",
+          "Emelita Academy Charter"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Of the charter schools in Los Angeles County with 'Elementary' in their school type, which ones are funded locally?",
+        "answer": [
+          "Open Charter Magnet",
+          "Emelita Academy Charter"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "For the locally funded charter schools in Los Angeles County with 'Elementary' in their school type, which ones have a grade range that includes kindergarten?",
+        "answer": [
+          "Open Charter Magnet",
+          "Emelita Academy Charter"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "satscores",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-5",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools in Los Angeles County that are charter schools and have a directly funded charter funding type.",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)",
+          "California Connections Academy @ North Bay"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the schools in Los Angeles County that are charter schools and have a directly funded charter funding type, which ones serve grades K-12?",
+        "answer": [
+          "California Connections Academy @ North Bay"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the schools in Los Angeles County that are charter schools, directly funded, and serve grades K-12, list their open dates.",
+        "answer": [
+          "2014-09-02"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "satscores",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-6",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of schools located in Los Angeles County that are charter schools.",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)",
+          "Open Charter Magnet",
+          "Emelita Academy Charter"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the charter schools located in Los Angeles County, which ones are directly funded?",
+        "answer": [
+          "PUC Early College Academy for Leaders and Scholars (ECALS)"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the directly funded charter school in Los Angeles County, what is its educational option type?",
+        "answer": [
+          "Traditional"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the high grade level served by the directly funded charter school in Los Angeles County?",
+        "answer": [
+          "12"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "frpm",
+      "satscores",
+      "schools"
+    ],
+    "is_multi_table": true,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-7",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which circuits are located in countries where the latitude is greater than 40?",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Gilles Villeneuve",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the circuits located in countries with latitude greater than 40, which ones are associated with races that occurred after the year 2000?",
+        "answer": [
+          "Circuit Gilles Villeneuve",
+          "Autodromo Nazionale di Monza"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuits located in countries with latitude greater than 40 and races after 2000, which constructors scored more than 5 points in any race?",
+        "answer": [
+          "Ferrari"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "constructorResults"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-8",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which circuits are located in countries with latitude greater than 40?",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "AVUS",
+          "Phoenix street circuit",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the circuits located in countries with latitude greater than 40, which ones were used in races held in or after the year 2000?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the circuits identified in the previous round, which ones hosted races with a round number greater than 10?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-9",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which circuits are located in countries with latitude greater than 40?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Circuit Mont-Tremblant",
+          "AVUS",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Which of these circuits were used in races held in or after the year 2000?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which of these circuits hosted races with the name 'Grand Prix' in their title?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-10",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS",
+          "Phoenix street circuit",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with latitude greater than 40, which ones hosted races in 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the circuits that hosted races in 2005, which ones had a race time of 14:00:00?",
+        "answer": [
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-11",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitude greater than 45.",
+        "answer": [
+          "Autodromo Nazionale di Monza",
+          "Scandinavian Raceway",
+          "Circuit Mont-Tremblant",
+          "Dijon-Prenois",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits listed above, which ones hosted races in 2005?",
+        "answer": [
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the Hungaroring circuit, list the drivers who finished in the top 5 positions during the 2005 Hungarian Grand Prix.",
+        "answer": [
+          "Kimi Räikkönen",
+          "Michael Schumacher",
+          "Ralf Schumacher",
+          "Jenson Button",
+          "Takuma Sato"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races",
+      "results"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-12",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which circuits are located in countries with latitude greater than 40?",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with latitude greater than 40, which ones were used in races during or after the year 2000?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the circuits used in races during or after the year 2000, which ones are located in countries with longitude less than 10?",
+        "answer": [
+          "Monaco",
+          "Autodromo Nazionale di Monza"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-13",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all circuits located in countries with a latitude greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS",
+          "Phoenix street circuit",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits with a latitude greater than 40, which ones are in countries with a longitude less than 10?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "AVUS",
+          "Hungaroring",
+          "Dijon-Prenois"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the remaining circuits, which ones hosted a race in a year greater than 2000?",
+        "answer": [
+          "Circuit de Monaco",
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-14",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of circuits located in countries with latitudes greater than 40.",
+        "answer": [
+          "Circuit de Monaco",
+          "Scandinavian Raceway",
+          "Autodromo Nazionale di Monza",
+          "Circuit Mont-Tremblant",
+          "AVUS",
+          "Phoenix street circuit",
+          "Circuit Gilles Villeneuve",
+          "Dijon-Prenois",
+          "Hungaroring"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the circuits located in countries with latitudes greater than 40, which hosted races in the year 2005?",
+        "answer": [
+          "Autodromo Nazionale di Monza",
+          "Hungaroring",
+          "Circuit Gilles Villeneuve"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the circuits hosting races in 2005, which had races with a round number greater than 10?",
+        "answer": [
+          "Autodromo Nazionale di Monza",
+          "Hungaroring"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "circuits",
+      "races"
+    ],
+    "is_multi_table": true,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_multi_inf"
+  },
+  {
+    "question_id": "Multi-15",
+    "db_id": "superhero_inf",
+    "evidence": "difference = SUBTRACT(SUM(weight_kg WHERE full_name = 'Emil Blonsky'), SUM(weight_kg WHERE full_name = 'Charles Chandler')); Emil Blonsky is the full name of superhero; Charles Chandler is the full name of superhero;",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the weight difference (in kg) between the superheroes Emil Blonsky and Charles Chandler?",
+        "answer": [
+          "351"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the height difference (in cm) between the superheroes Emil Blonsky and Charles Chandler?",
+        "answer": [
+          "15"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the alignment of the superhero with the full name Emil Blonsky?",
+        "answer": [
+          "2"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the alignment of the superhero with the full name Charles Chandler?",
+        "answer": [
+          "1"
+        ]
+      },
+      {
+        "round": 5,
+        "question": "Which superhero is taller, Emil Blonsky or Charles Chandler, and by how many cm?",
+        "answer": [
+          "Emil Blonsky",
+          "15"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-15_INI",
+    "db_id": "superhero_inf",
+    "evidence": "difference = SUBTRACT(SUM(weight_kg WHERE full_name = 'Emil Blonsky'), SUM(weight_kg WHERE full_name = 'Charles Chandler')); Emil Blonsky is the full name of superhero; Charles Chandler is the full name of superhero;",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the weight difference (in kg) between the superheroes Emil Blonsky and Charles Chandler?",
+        "answer": [
+          "351"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the height difference (in cm) between the superheroes Emil Blonsky and Charles Chandler?",
+        "answer": [
+          "15"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the alignment of the superhero with the full name Emil Blonsky?",
+        "answer": [
+          "2"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the alignment of the superhero with the full name Charles Chandler?",
+        "answer": [
+          "1"
+        ]
+      },
+      {
+        "round": 5,
+        "question": "Which superhero is taller, Emil Blonsky or Charles Chandler, and by how many cm?",
+        "answer": [
+          "Emil Blonsky",
+          "15"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-16",
+    "db_id": "formula_1_inf",
+    "evidence": "youngest driver refers to Max (year(dob)); Netherlandic and Dutch refer to the same country",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Who is the youngest driver in the table?",
+        "answer": [
+          "Max Verstappen"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the nationality of the youngest driver?",
+        "answer": [
+          "Dutch"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the driver code for the youngest driver?",
+        "answer": [
+          "VER"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the birthdate of the youngest driver?",
+        "answer": [
+          "1997-09-30"
+        ]
+      },
+      {
+        "round": 5,
+        "question": "What is the URL for the youngest driver?",
+        "answer": [
+          "http://en.wikipedia.org/wiki/Max_Verstappen"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-16_INI",
+    "db_id": "formula_1_inf",
+    "evidence": "youngest driver refers to Max (year(dob)); Netherlandic and Dutch refer to the same country",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Who is the youngest driver in the table?",
+        "answer": [
+          "Max Verstappen"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the nationality of the youngest driver?",
+        "answer": [
+          "Dutch"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the driver code for the youngest driver?",
+        "answer": [
+          "VER"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the birthdate of the youngest driver?",
+        "answer": [
+          "1997-09-30"
+        ]
+      },
+      {
+        "round": 5,
+        "question": "What is the URL for the youngest driver?",
+        "answer": [
+          "http://en.wikipedia.org/wiki/Max_Verstappen"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-17",
+    "db_id": "formula_1_inf",
+    "evidence": "races in date between '2000-01-01' and '2010-12-31'",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all races that occurred between '2000-01-01' and '2010-12-31'.",
+        "answer": [
+          "Australian Grand Prix",
+          "Malaysian Grand Prix",
+          "Bahrain Grand Prix",
+          "San Marino Grand Prix",
+          "Spanish Grand Prix",
+          "Monaco Grand Prix",
+          "Canadian Grand Prix",
+          "European Grand Prix",
+          "British Grand Prix",
+          "German Grand Prix",
+          "Hungarian Grand Prix",
+          "Belgian Grand Prix",
+          "Italian Grand Prix",
+          "Singapore Grand Prix",
+          "Japanese Grand Prix",
+          "Brazilian Grand Prix",
+          "Abu Dhabi Grand Prix",
+          "Chinese Grand Prix",
+          "Turkish Grand Prix",
+          "United States Grand Prix",
+          "French Grand Prix"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Which of the races listed in the previous answer occurred in the year 2009?",
+        "answer": [
+          "Australian Grand Prix",
+          "Malaysian Grand Prix",
+          "Chinese Grand Prix",
+          "Bahrain Grand Prix",
+          "Spanish Grand Prix",
+          "Monaco Grand Prix",
+          "Turkish Grand Prix",
+          "British Grand Prix",
+          "German Grand Prix",
+          "Hungarian Grand Prix",
+          "European Grand Prix",
+          "Belgian Grand Prix",
+          "Italian Grand Prix",
+          "Singapore Grand Prix",
+          "Japanese Grand Prix",
+          "Brazilian Grand Prix",
+          "Abu Dhabi Grand Prix"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the 2009 races, which ones occurred in April?",
+        "answer": [
+          "Malaysian Grand Prix",
+          "Chinese Grand Prix",
+          "Bahrain Grand Prix"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What are the URLs of the races in April 2009?",
+        "answer": [
+          "http://en.wikipedia.org/wiki/2009_Malaysian_Grand_Prix",
+          "http://en.wikipedia.org/wiki/2009_Chinese_Grand_Prix",
+          "http://en.wikipedia.org/wiki/2009_Bahrain_Grand_Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-18",
+    "db_id": "card_games_inf",
+    "evidence": "more converted mana for the face refers to Max(faceConvertedManaCost);",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which cards have the maximum faceConvertedManaCost?",
+        "answer": [
+          "Emrakul, the Promised End"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the cards with the maximum faceConvertedManaCost, which have the type 'Creature'?",
+        "answer": [
+          "Emrakul, the Promised End"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the 'Creature' cards with the maximum faceConvertedManaCost, which have the subtype 'Eldrazi'?",
+        "answer": [
+          "Emrakul, the Promised End"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is the text description of the card with the subtype 'Eldrazi' and the maximum faceConvertedManaCost?",
+        "answer": [
+          "This spell costs {1} less to cast for each card type among cards in your graveyard."
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-19",
+    "db_id": "card_games_inf",
+    "evidence": "borderless card refers to borderColor = 'borderless'; percentage = Divide(Count (id) where borderColor = 'borderless', Count(id)) *100",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of all cards with 'borderless' as their borderColor.",
+        "answer": [
+          "Goblin Guide"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the cards with 'borderless' as their borderColor, which ones have a manaCost of {R}?",
+        "answer": [
+          "Goblin Guide"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the card(s) with 'borderless' borderColor and manaCost {R}, what is their rarity?",
+        "answer": [
+          "rare"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-20",
+    "db_id": "card_games_inf",
+    "evidence": "created by Aleksi Briclot refers to artist = 'Aleksi Briclot'; doesn't have a text box refers to isTextless = 1; available printing types refers to availability",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of cards created by the artist 'Aleksi Briclot' that are not textless.",
+        "answer": [
+          "Jace Beleren"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the cards listed above, which ones are available in the 'mtgo' printing type?",
+        "answer": [
+          "Jace Beleren"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the cards identified above, which have a converted mana cost greater than 2?",
+        "answer": [
+          "Jace Beleren"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EKF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-21",
+    "db_id": "codebase_community_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the DisplayNames of users whose Reputation is 101?",
+        "answer": [
+          "user1069539",
+          "Alex Flint",
+          "Benteh",
+          "Nabla",
+          "amar",
+          "danodonovan",
+          "Try Hard",
+          "martina",
+          "Hongying",
+          "NOP",
+          "Ziyao Wei",
+          "jlbriggs",
+          "Edward",
+          "Shreyas Karnik",
+          "xiao 啸",
+          "Slater Tyranus",
+          "Malipivo",
+          "Mawg",
+          "martina",
+          "James Adams",
+          "Pau",
+          "Anthony Gatlin",
+          "danodonovan"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What are the DisplayNames of users whose Reputation is 101 and Location is 'New York, United States'?",
+        "answer": [
+          "Ziyao Wei"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the AccountId of the user whose Reputation is 101, Location is 'New York, United States', and DisplayName is 'Ziyao Wei'?",
+        "answer": [
+          "351889"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-22",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the names of schools in the 'Los Angeles Unified' district?",
+        "answer": [
+          "Alliance College-Ready Middle Academy 12",
+          "Aragon Avenue Elementary",
+          "Bryson Avenue Elementary",
+          "Christopher Dena Elementary",
+          "East Los Angeles Renaissance Academy at Esteban E. Torres High No. 2",
+          "Estrella Elementary",
+          "One Hundred Seventh Street Elementary",
+          "Playa del Rey Elementary",
+          "PUC Inspire Charter Academy",
+          "Sherman Oaks Elementary Charter",
+          "Topanga Elementary Charter"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Which schools in the 'Los Angeles Unified' district have a grade span that includes 'K-5'?",
+        "answer": [
+          "Aragon Avenue Elementary",
+          "Bryson Avenue Elementary",
+          "Estrella Elementary",
+          "One Hundred Seventh Street Elementary",
+          "Playa del Rey Elementary"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which schools in the 'Los Angeles Unified' district with a grade span of 'K-5' are charter schools?",
+        "answer": [
+          "Topanga Elementary Charter"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-23",
+    "db_id": "superhero_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the superhero names corresponding to the full name 'Richard John Grayson'?",
+        "answer": [
+          "Batman II",
+          "Nightwing",
+          "Robin"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the superheroes with the full name 'Richard John Grayson', which ones have a height of 178 cm?",
+        "answer": [
+          "Nightwing",
+          "Robin"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the superheroes with the full name 'Richard John Grayson' and a height of 178 cm, which one has a weight of 79 kg?",
+        "answer": [
+          "Nightwing"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-24",
+    "db_id": "superhero_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the full name of the superhero with the superhero_name 'Batman'?",
+        "answer": [
+          "Bruce Wayne"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the alignment of the superhero with the superhero_name 'Batman' and a height of 188 cm?",
+        "answer": [
+          "1"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which publisher ID is associated with the superhero 'Batman', who has an alignment of 1 and a height of 188 cm?",
+        "answer": [
+          "4"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-24_INI",
+    "db_id": "superhero_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the full name of the superhero with the superhero_name 'Batman'?",
+        "answer": [
+          "Bruce Wayne"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the alignment of the superhero with the superhero_name 'Batman' and a height of 188 cm?",
+        "answer": [
+          "1"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which publisher ID is associated with the superhero 'Batman', who has an alignment of 1 and a height of 188 cm?",
+        "answer": [
+          "4"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-25",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which races in the year 2009 had a circuitId of 1?",
+        "answer": [
+          "Australian Grand Prix"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Out of the races in 2009 with circuitId 1, which one was held in March?",
+        "answer": [
+          "Australian Grand Prix"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Provide the URL for the 2009 race with circuitId 1 held in March.",
+        "answer": [
+          "http://en.wikipedia.org/wiki/2009_Australian_Grand_Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-26",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the names of the races that occurred in 2009?",
+        "answer": [
+          "Australian Grand Prix",
+          "Malaysian Grand Prix",
+          "Chinese Grand Prix",
+          "Bahrain Grand Prix",
+          "Spanish Grand Prix"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What are the names of the races in 2009 that occurred in April?",
+        "answer": [
+          "Malaysian Grand Prix",
+          "Chinese Grand Prix",
+          "Bahrain Grand Prix"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which race in 2009 that occurred in April had the circuitId of 17?",
+        "answer": [
+          "Chinese Grand Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-27",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What is the 'name' of the race with 'raceId' 1?",
+        "answer": [
+          "Australian Grand Prix"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the 'date' of the 'Australian Grand Prix' with 'raceId' 1?",
+        "answer": [
+          "2009-03-29"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the 'url' of the 'Australian Grand Prix' held on 2009-03-29?",
+        "answer": [
+          "http://en.wikipedia.org/wiki/2009_Australian_Grand_Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-28",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Which schools in the table have a FundingType of 'Directly funded'?",
+        "answer": [
+          "Alliance College-Ready Middle Academy 12",
+          "PUC Inspire Charter Academy",
+          "Manzanita Middle",
+          "California Connections Academy @ North Bay"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Out of the schools that are 'Directly funded', which ones are located in Los Angeles County?",
+        "answer": [
+          "Alliance College-Ready Middle Academy 12",
+          "PUC Inspire Charter Academy"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Which of the 'Directly funded' schools in Los Angeles County offer grades 6-8?",
+        "answer": [
+          "Alliance College-Ready Middle Academy 12"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-29",
+    "db_id": "card_games_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the names of cards with a manaCost of {2}{G}?",
+        "answer": [
+          "Pincher Beetles",
+          "Fists of Ironwood",
+          "Elvish Rejuvenator"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the cards with a manaCost of {2}{G}, which ones have a type that includes 'Creature'?",
+        "answer": [
+          "Elvish Rejuvenator",
+          "Pincher Beetles"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the cards 'Elvish Rejuvenator' and 'Pincher Beetles', which one has the keyword 'Shroud'?",
+        "answer": [
+          "Pincher Beetles"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-30",
+    "db_id": "card_games_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the names of sets with a release date of '2018-11-16'?",
+        "answer": [
+          "Game Night"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the code of the set named 'Game Night' with a release date of '2018-11-16'?",
+        "answer": [
+          "GNT"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the total set size of the set with the name 'Game Night' and the code 'GNT'?",
+        "answer": [
+          "68"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "sets"
+    ],
+    "is_multi_table": false,
+    "question_type": "EM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-30_INI",
+    "db_id": "card_games_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the names of sets with a release date of '2018-11-16'?",
+        "answer": [
+          "Game Night"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What is the code of the set named 'Game Night' with a release date of '2018-11-16'?",
+        "answer": [
+          "GNT"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the total set size of the set with the name 'Game Night' and the code 'GNT'?",
+        "answer": [
+          "68"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "sets"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-31",
+    "db_id": "superhero_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a superhero with a height of 244 cm? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "id": 19,
+          "superhero_name": "Alien",
+          "full_name": "Xenomorph",
+          "gender_id": 1,
+          "eye_colour_id": 1,
+          "hair_colour_id": 1,
+          "skin_colour_id": 4,
+          "race_id": 57,
+          "publisher_id": 3,
+          "alignment_id": 2,
+          "height_cm": 244,
+          "weight_kg": 169
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the weight of the superhero with a height of 244 cm?",
+        "answer": [
+          "169"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the race_id of the superhero with a height of 244 cm?",
+        "answer": [
+          "57"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "superhero"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-32",
+    "db_id": "financial_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any loan with a duration of 36 months and a status of 'D'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "loan_id": 5593,
+          "account_id": 3037,
+          "date": "1996-04-18",
+          "amount": 277884,
+          "duration": 36,
+          "payments": 7719,
+          "status": "D"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the amount of the loan with loan_id 5593?",
+        "answer": [
+          "277884"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the payment amount for the loan with loan_id 5593?",
+        "answer": [
+          "7719"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "loan"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-33",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any data in the table about a race named 'Australian Grand Prix' that occurred in 2009? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "raceId": 1,
+          "year": 2009,
+          "round": 1,
+          "circuitId": 1,
+          "name": "Australian Grand Prix",
+          "date": "2009-03-29",
+          "time": "06:00:00",
+          "url": "http://en.wikipedia.org/wiki/2009_Australian_Grand_Prix"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What was the date of the 'Australian Grand Prix' in 2009?",
+        "answer": [
+          "2009-03-29"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What was the scheduled time for the 'Australian Grand Prix' in 2009?",
+        "answer": [
+          "06:00:00"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "Can you provide the URL for the 'Australian Grand Prix' in 2009?",
+        "answer": [
+          "http://en.wikipedia.org/wiki/2009_Australian_Grand_Prix"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "races"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-34",
+    "db_id": "toxicology_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any bond in the table where 'atom_id' is TR096_20 and 'atom_id2' is TR096_32? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR096_20",
+          "atom_id2": "TR096_32",
+          "bond_id": "TR096_20_32"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the 'bond_id' for the bond involving 'atom_id' TR096_20 and 'atom_id2' TR096_32?",
+        "answer": [
+          "TR096_20_32"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Is there another bond involving 'atom_id' TR096_20? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "atom_id": "TR096_20",
+          "atom_id2": "TR096_30",
+          "bond_id": "TR096_20_30"
+        }
+      },
+      {
+        "round": 4,
+        "question": "What are the 'atom_id2' values for all bonds involving 'atom_id' TR096_20?",
+        "answer": [
+          "TR096_32",
+          "TR096_30"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "connected"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-35",
+    "db_id": "codebase_community_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a user with the DisplayName 'Amanda' who has a Reputation of 125? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "Id": 23956,
+          "Reputation": 125,
+          "CreationDate": "2013-04-05 12:00:42.0",
+          "DisplayName": "Amanda",
+          "LastAccessDate": "2014-05-21 07:25:44.0",
+          "WebsiteUrl": "nan",
+          "Location": "Israel",
+          "AboutMe": "nan",
+          "Views": 59,
+          "UpVotes": 5,
+          "DownVotes": 0,
+          "AccountId": 2319761,
+          "Age": "nan",
+          "ProfileImageUrl": "https://www.gravatar.com/avatar/?s=128&d=identicon&r=PG&f=1"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the Location of the user with DisplayName 'Amanda'?",
+        "answer": [
+          "Israel"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Does Amanda have more than 50 Views?",
+        "answer": [
+          "Yes"
+        ]
+      },
+      {
+        "round": 4,
+        "question": "What is Amanda's AccountId?",
+        "answer": [
+          "2319761"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-36",
+    "db_id": "codebase_community_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there any user in the table who has a reputation of 114? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "Id": 9546,
+          "Reputation": 114,
+          "CreationDate": "2012-03-01 20:09:31.0",
+          "DisplayName": "Stephen",
+          "LastAccessDate": "2012-04-19 15:41:28.0",
+          "WebsiteUrl": "http://www.google.com",
+          "Location": "nan",
+          "AboutMe": "nan",
+          "Views": 30,
+          "UpVotes": 1,
+          "DownVotes": 0,
+          "AccountId": 1291622,
+          "Age": "nan",
+          "ProfileImageUrl": "nan"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the display name of the user with a reputation of 114?",
+        "answer": [
+          "Stephen"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Does this user have any profile image URL associated?",
+        "answer": [
+          "nan"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "users"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-37",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "Is there a driver with the forename 'Lewis' and surname 'Hamilton'? Please determine whether the given table supports the above statement. Output the full row corresponding to the fact using a Python dict if it exists; otherwise, output 'Unsupported'",
+        "answer": {
+          "driverId": "1",
+          "driverRef": "hamilton",
+          "number": "44",
+          "code": "HAM",
+          "forename": "Lewis",
+          "surname": "Hamilton",
+          "dob": "1985-01-07",
+          "nationality": "British",
+          "url": "http://en.wikipedia.org/wiki/Lewis_Hamilton"
+        }
+      },
+      {
+        "round": 2,
+        "question": "What is the nationality of Lewis Hamilton?",
+        "answer": [
+          "British"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is Lewis Hamilton's birth date?",
+        "answer": [
+          "1985-01-07"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FR",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-38",
+    "db_id": "card_games_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of cards that have the color identity 'G' and have a converted mana cost (CMC) of 2.",
+        "answer": [
+          "Fists of Ironwood",
+          "Wall of Blossoms"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the cards with color identity 'G' and CMC 2, which cards have the 'Defender' keyword?",
+        "answer": [
+          "Wall of Blossoms"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the cards with color identity 'G', CMC 2, and the 'Defender' keyword, which card has a toughness value greater than 3?",
+        "answer": [
+          "Wall of Blossoms"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-39",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the driver codes of drivers who were born after 1990 and have a nationality that is not European.",
+        "answer": [
+          "PER",
+          "HARY",
+          "RSS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the drivers identified in the previous round, who has a driver code starting with 'P'?",
+        "answer": [
+          "PER"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the full name of the driver identified in the previous round?",
+        "answer": [
+          "Sergio Pérez"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-39_INI",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the driver codes of drivers who were born after 1990 and have a nationality that is not European.",
+        "answer": [
+          "PER",
+          "HARY",
+          "RSS"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the drivers identified in the previous round, who has a driver code starting with 'P'?",
+        "answer": [
+          "PER"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What is the full name of the driver identified in the previous round?",
+        "answer": [
+          "Sergio Pérez"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-40",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of drivers born after 1990 who are from countries where English is an official language.",
+        "answer": [
+          "Max Verstappen",
+          "Lance Stroll"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the drivers born after 1990 from countries where English is an official language, who has a driver number less than 20?",
+        "answer": [
+          "Lance Stroll"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the driver with a driver number less than 20 among those born after 1990 from countries where English is an official language, what is their nationality?",
+        "answer": [
+          "Canadian"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-40_INI",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of drivers born after 1990 who are from countries where English is an official language.",
+        "answer": [
+          "Max Verstappen",
+          "Lance Stroll"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the drivers born after 1990 from countries where English is an official language, who has a driver number less than 20?",
+        "answer": [
+          "Lance Stroll"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "For the driver with a driver number less than 20 among those born after 1990 from countries where English is an official language, what is their nationality?",
+        "answer": [
+          "Canadian"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-41",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the driverRef of all drivers who were born in the 1980s and are British.",
+        "answer": [
+          "hamilton",
+          "button"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the British drivers born in the 1980s, which ones have a non-null code?",
+        "answer": [
+          "hamilton",
+          "button"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the British drivers born in the 1980s with a non-null code, who has the number 44?",
+        "answer": [
+          "hamilton"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-41_INI",
+    "db_id": "formula_1_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the driverRef of all drivers who were born in the 1980s and are British.",
+        "answer": [
+          "hamilton",
+          "button"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "Among the British drivers born in the 1980s, which ones have a non-null code?",
+        "answer": [
+          "hamilton",
+          "button"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "Among the British drivers born in the 1980s with a non-null code, who has the number 44?",
+        "answer": [
+          "hamilton"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "drivers"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-42",
+    "db_id": "toxicology_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the bond_id values where both atom_id and atom_id2 start with 'TR043'.",
+        "answer": [
+          "TR043_13_14",
+          "TR043_20_22",
+          "TR043_15_16",
+          "TR043_11_44",
+          "TR043_8_14"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the bond_id values where both atom_id and atom_id2 start with 'TR043', which ones have atom_id2 ending in '14'?",
+        "answer": [
+          "TR043_13_14",
+          "TR043_8_14"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the bond_id values where both atom_id and atom_id2 start with 'TR043' and atom_id2 ends in '14', which ones have atom_id ending in '13'?",
+        "answer": [
+          "TR043_13_14"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "connected"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-42_INI",
+    "db_id": "toxicology_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the bond_id values where both atom_id and atom_id2 start with 'TR043'.",
+        "answer": [
+          "TR043_13_14",
+          "TR043_20_22",
+          "TR043_15_16",
+          "TR043_11_44",
+          "TR043_8_14"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the bond_id values where both atom_id and atom_id2 start with 'TR043', which ones have atom_id2 ending in '14'?",
+        "answer": [
+          "TR043_13_14",
+          "TR043_8_14"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the bond_id values where both atom_id and atom_id2 start with 'TR043' and atom_id2 ends in '14', which ones have atom_id ending in '13'?",
+        "answer": [
+          "TR043_13_14"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "connected"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-43",
+    "db_id": "card_games_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List the names of cards where the 'convertedManaCost' is greater than 5 and the 'rarity' is 'mythic'.",
+        "answer": [
+          "Emrakul, the Promised End",
+          "Axis of Mortality"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the cards with 'convertedManaCost' greater than 5 and 'rarity' as 'mythic', which ones have the 'type' containing 'Creature'?",
+        "answer": [
+          "Emrakul, the Promised End"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the cards with 'convertedManaCost' greater than 5, 'rarity' as 'mythic', and 'type' containing 'Creature', which one has the keyword 'Flying'?",
+        "answer": [
+          "Emrakul, the Promised End"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "cards"
+    ],
+    "is_multi_table": false,
+    "question_type": "FCM",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-44",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all schools located in Los Angeles County that are currently active.",
+        "answer": [
+          "Soledad Enrichment Action Charter High",
+          "Alliance College-Ready Middle Academy 12",
+          "Sherman Oaks Elementary Charter",
+          "Topanga Elementary Charter",
+          "Christopher Dena Elementary",
+          "Bryson Avenue Elementary",
+          "Playa del Rey Elementary",
+          "Estrella Elementary"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the active schools in Los Angeles County, which ones have a grade span that includes K-5?",
+        "answer": [
+          "Topanga Elementary Charter",
+          "Christopher Dena Elementary",
+          "Bryson Avenue Elementary",
+          "Playa del Rey Elementary",
+          "Estrella Elementary"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the K-5 schools in Los Angeles County, which ones are charter schools?",
+        "answer": [
+          "Topanga Elementary Charter"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-44_INI",
+    "db_id": "california_schools_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "List all schools located in Los Angeles County that are currently active.",
+        "answer": [
+          "Soledad Enrichment Action Charter High",
+          "Alliance College-Ready Middle Academy 12",
+          "Sherman Oaks Elementary Charter",
+          "Topanga Elementary Charter",
+          "Christopher Dena Elementary",
+          "Bryson Avenue Elementary",
+          "Playa del Rey Elementary",
+          "Estrella Elementary"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "From the active schools in Los Angeles County, which ones have a grade span that includes K-5?",
+        "answer": [
+          "Topanga Elementary Charter",
+          "Christopher Dena Elementary",
+          "Bryson Avenue Elementary",
+          "Playa del Rey Elementary",
+          "Estrella Elementary"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "From the K-5 schools in Los Angeles County, which ones are charter schools?",
+        "answer": [
+          "Topanga Elementary Charter"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "schools"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  },
+  {
+    "question_id": "Multi-45",
+    "db_id": "toxicology_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the bond_ids where atom_id starts with 'TR043'?",
+        "answer": [
+          "TR043_20_22",
+          "TR043_13_14",
+          "TR043_15_16"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What are the bond_ids where atom_id starts with 'TR043' and atom_id2 ends with '14'?",
+        "answer": [
+          "TR043_13_14",
+          "TR043_15_16"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What are the bond_ids where atom_id starts with 'TR043', atom_id2 ends with '14', and bond_id contains '_13_'?",
+        "answer": [
+          "TR043_13_14"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "connected"
+    ],
+    "is_multi_table": false,
+    "question_type": "BCF",
+    "db_path": "BIRD/all_database_csv_single_inf"
+  },
+  {
+    "question_id": "Multi-45_INI",
+    "db_id": "toxicology_inf",
+    "QA": [
+      {
+        "round": 1,
+        "question": "What are the bond_ids where atom_id starts with 'TR043'?",
+        "answer": [
+          "TR043_20_22",
+          "TR043_13_14",
+          "TR043_15_16"
+        ]
+      },
+      {
+        "round": 2,
+        "question": "What are the bond_ids where atom_id starts with 'TR043' and atom_id2 ends with '14'?",
+        "answer": [
+          "TR043_13_14",
+          "TR043_15_16"
+        ]
+      },
+      {
+        "round": 3,
+        "question": "What are the bond_ids where atom_id starts with 'TR043', atom_id2 ends with '14', and bond_id contains '_13_'?",
+        "answer": [
+          "TR043_13_14"
+        ]
+      }
+    ],
+    "highlighted_table": [
+      "connected"
+    ],
+    "is_multi_table": false,
+    "question_type": "INI",
+    "db_path": "BIRD/all_database_csv_single_inf_INI"
+  }
+]

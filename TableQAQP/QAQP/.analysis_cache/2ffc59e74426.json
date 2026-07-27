@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["Country"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple COUNT of all rows (each row represents a country). With only 121 rows, a full scan is trivial and provides exact results. No sampling or AQP is needed."}

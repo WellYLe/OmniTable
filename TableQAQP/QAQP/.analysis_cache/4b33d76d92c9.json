@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["Sodium (g)"], "aggregation_column": null, "filter_columns": ["Sodium (g)"], "filter_hint": "Sodium (g) > 1", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a COUNT with a filter. The table has only 58 rows, which is very small. A full scan is trivial and more accurate than sampling. No AQP needed."}

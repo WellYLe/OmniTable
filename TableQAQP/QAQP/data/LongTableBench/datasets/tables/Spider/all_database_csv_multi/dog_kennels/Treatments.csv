@@ -1,0 +1,5 @@
+treatment_id,dog_id,professional_id,treatment_type_code,date_of_treatment,cost_of_treatment
+12,13,9,EXAM,2018-03-16 10:27:36,428
+6,10,4,EXAM,2018-03-11 04:23:15,313
+3,14,4,EXAM,2018-03-08 05:26:23,429
+5,12,14,VAC,2018-03-23 13:52:10,668

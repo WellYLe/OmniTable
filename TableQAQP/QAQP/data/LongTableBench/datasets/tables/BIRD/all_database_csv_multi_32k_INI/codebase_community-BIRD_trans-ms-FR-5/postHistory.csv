@@ -1,0 +1,4 @@
+Id,PostHistoryTypeId,PostId,RevisionGUID,CreationDate,UserId,Text,Comment,UserDisplayName
+2.00×10^+00,1.00×10^+00,1.00×10^+00,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,07.19.2010,eight point zero,Eliciting priors from experts,,zero
+1.00×10^+00,2.00×10^+00,1.00×10^+00,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,07.19.2010,eight point zero,How should I elicit prior distributions from experts when fitting a Bayesian model?,,zero
+3.00×10^+00,3.00×10^+00,1.00×10^+00,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,07.19.2010,eight point zero,<bayesian><prior><elicitation>,,zero

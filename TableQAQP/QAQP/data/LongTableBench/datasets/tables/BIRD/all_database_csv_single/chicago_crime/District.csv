@@ -1,0 +1,23 @@
+district_no,district_name,address,zip_code,commander,email,phone,fax,tty,twitter
+1,Central,1718 South State Street,60616,Jake M. Alderden, CAPS001District@chicagopolice.org,312-745-4290,312-745-3694,312-745-3693, ChicagoCAPS01
+2,Wentworth,5101 South Wentworh Avenue,60609,Joshua Wallace, CAPS002District@chicagopolice.org,312-747-8366,312-747-5396,312-747-6656, ChicagoCAPS02
+3,Grand Crossing,7040 South Cottage Grove Ave,60637,Eve T. Quarterman, CAPS003District@chicagopolice.org,312-747-8201,312-747-5479,312-747-9168, ChicagoCAPS03
+4,South Chicago,2255 East 103rd St,60617,Robert A. Rubio, caps.004district@chicagopolice.org,312-747-8205,312-747-4559,312-747-9169, ChicagoCAPS04
+5,Calumet,727 East 111th St,60628,Glenn White, CAPS005District@chicagopolice.org,312-747-8210,312-747-5935,312-747-9170, ChicagoCAPS05
+6,Gresham,7808 South Halsted Street,60620,Rahman S. Muhammad, CAPS006District@chicagopolice.org,312-745-3610,312-745-3649,312-745-3639, ChicagoCAPS06
+7,Englewood,1438 W. 63rd Street,60636,Larry Snelling, CAPS007District@chicagopolice.org,312-747-8220,312-747-6558,312-747-6652, ChicagoCAPS07
+8,Chicago Lawn,3420 West 63rd St,60629,Brian P. McDermott, CAPS008District@chicagopolice.org,312-747-8730,312-747-8545,312-747-8116, ChicagoCAPS08
+9,Deering,3120 S. Halsted St.,60608,Don J. Jerome, caps.009district@chicagopolice.org,312-747-8227,312-747-5329,312-747-9172, ChicagoCAPS09
+10,Ogden,3315 West Ogden Avenue,60623,Gilberto Calderon, CAPS010District@chicagopolice.org,312-747-7511,312-747-7429,312-747-7471, ChicagoCAPS10
+11,Harrison,3151 West Harrison St,60612,Darrell F. Spencer, CAPS.011District@chicagopolice.org,312-746-8386,312-746-4281,312-746-5151, ChicagoCAPS11
+12,Near West,1412 S. Blue Island,60608,Stephen C. Chung, CAPS012District@chicagopolice.org,312-746-8396,312-746-9480,312-746-9868, ChicagoCAPS12
+14,Shakespeare,2150 North California Ave,60647,Melvin Roman, CAPS.014District@chicagopolice.org,312-744-8290,312-744-2422,, ChicagoCAPS14
+15,Austin,5701 West Madison Ave,60644,Yolanda Talley, CAPS015District@chicagopolice.org,312-743-1440,312-743-1366,312-743-1485, ChicagoCAPS15
+16,Jefferson Park,5151 North Milwaukee Ave,60630,Maureen C. Biggane, CAPS016District@chicagopolice.org,312-742-4480,312-742-4421,312-742-4423, ChicagoCAPS16
+17,Albany Park,4650 North Pulaski Rd,60630,Ronald A. Pontecore Jr., CAPS.017District@chicagopolice.org,312-742-4410,312-742-5411,312-742-5451, ChicagoCAPS17
+18,Near North,1160 North Larrabee Ave,60610,Jill M. Stevens, CAPS018District@chicagopolice.org,312-742-5870,312-742-5771,312-742-5773, ChicagoCAPS18
+19,Town Hall,850 West Addison St.,60613,Chris Papaioannou, CAPS019District@chicagopolice.org,312-744-8320,312-744-4481,312-744-8011, ChicagoCAPS19
+20,Lincoln,5400 North Lincoln Avenue,60625,Brendan McCrudden, CAPS020District@chicagopolice.org,312-742-8714,312-742-8803,312-742-8841, ChicagoCAPS20
+22,Morgan Park,1900 West Monterey Ave,60643,Sean Joyce, CAPS022District@chicagopolice.org,312-745-0570,312-745-0814,312-745-0569, ChicagoCAPS22
+24,Rogers Park,6464 North Clark St,60626,Michelle A. Rubino, CAPS.024District@chicagopolice.org,312-744-5907,312-744-6928,312-744-7603, ChicagoCAPS24
+25,Grand Central,5555 West Grand Ave,60639,Adnardo Gutierrez, CAPS025District@chicagopolice.org,312-746-8605,312-746-4353,312-746-8383, ChicagoCAPS25

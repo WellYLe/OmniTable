@@ -1,0 +1,1211 @@
+id,language,setCode,translation
+one,Chinese Simplified,10E,核心系列第十版
+two,Chinese Traditional,10E,核心系列第十版
+three,French,10E,Dixième édition
+four,German,10E,Hauptset Zehnte Edition
+five,Italian,10E,Set Base Decima Edizione
+six,Japanese,10E,第10版基本セット
+seven,Korean,10E,코어세트 10판
+eight,Portuguese (Brazil),10E,Coleção Básica Décima Edição
+nine,Russian,10E,Базовый выпуск Десятое Издание
+ten,Spanish,10E,Colección Básica - Décima Edición
+eleven,Chinese Simplified,4ED,
+twelve,Chinese Traditional,4ED,
+thirteen,French,4ED,Quatrième édition
+fourteen,German,4ED,
+fifteen,Italian,4ED,
+sixteen,Japanese,4ED,
+seventeen,Korean,4ED,
+eighteen,Portuguese (Brazil),4ED,
+nineteen,Russian,4ED,
+twenty,Spanish,4ED,
+twenty-one,Chinese Simplified,5DN,五色曙光
+twenty-two,Chinese Traditional,5DN,五色曙光
+twenty-three,French,5DN,La cinquième aube
+twenty-four,German,5DN,Fünfte Morgenröte
+twenty-five,Italian,5DN,Quinta Alba
+twenty-six,Japanese,5DN,フィフス・ドーン
+twenty-seven,Korean,5DN,다섯번째 새벽
+twenty-eight,Portuguese (Brazil),5DN,Aquinta Aurora
+twenty-nine,Russian,5DN,Fifth Dawn
+thirty,Spanish,5DN,Quinto amanecer
+thirty-one,Chinese Simplified,5ED,
+thirty-two,Chinese Traditional,5ED,
+thirty-three,French,5ED,Cinquième édition
+thirty-four,German,5ED,
+thirty-five,Italian,5ED,
+thirty-six,Japanese,5ED,
+thirty-seven,Korean,5ED,
+thirty-eight,Portuguese (Brazil),5ED,
+thirty-nine,Russian,5ED,
+forty,Spanish,5ED,
+forty-one,Chinese Simplified,6ED,
+forty-two,Chinese Traditional,6ED,
+forty-three,French,6ED,Sixième édition
+forty-four,German,6ED,
+forty-five,Italian,6ED,
+forty-six,Japanese,6ED,
+forty-seven,Korean,6ED,
+forty-eight,Portuguese (Brazil),6ED,
+forty-nine,Russian,6ED,
+fifty,Spanish,6ED,
+fifty-one,Chinese Simplified,7ED,
+fifty-two,Chinese Traditional,7ED,
+fifty-three,French,7ED,Septième édition
+fifty-four,German,7ED,
+fifty-five,Italian,7ED,
+fifty-six,Japanese,7ED,
+fifty-seven,Korean,7ED,
+fifty-eight,Portuguese (Brazil),7ED,
+fifty-nine,Russian,7ED,
+sixty,Spanish,7ED,
+sixty-one,Chinese Simplified,8ED,核心系列第八版
+sixty-two,Chinese Traditional,8ED,核心系列第八版
+sixty-three,French,8ED,Huitième édition
+sixty-four,German,8ED,Hauptset Achte Edition
+sixty-five,Italian,8ED,Set Base Ottava Edizione
+sixty-six,Japanese,8ED,第８版 基本セット
+sixty-seven,Korean,8ED,코어세트 8판
+sixty-eight,Portuguese (Brazil),8ED,Oitava Edição
+sixty-nine,Russian,8ED,Базовый выпуск Eighth Edition
+seventy,Spanish,8ED,Colección Básica - Octava edición
+seventy-one,Chinese Simplified,9ED,核心系列 第九版
+seventy-two,Chinese Traditional,9ED,核心系列 第九版
+seventy-three,French,9ED,Neuvième édition
+seventy-four,German,9ED,Hauptset Neunte Edition
+seventy-five,Italian,9ED,Set Base Nona Edizione
+seventy-six,Japanese,9ED,第９版 基本セット
+seventy-seven,Korean,9ED,코어세트 9판
+seventy-eight,Portuguese (Brazil),9ED,Nona Edição
+seventy-nine,Russian,9ED,Базовый выпуск Девятая редакция
+eighty,Spanish,9ED,Colección Básica - Novena edición
+eighty-one,Chinese Simplified,AER,乙太之乱
+eighty-two,Chinese Traditional,AER,乙太之亂
+eighty-three,French,AER,La révolte éthérique
+eighty-four,German,AER,Äther-Rebellion
+eighty-five,Italian,AER,Rivolta dell’Etere
+eighty-six,Japanese,AER,『霊気紛争』
+eighty-seven,Korean,AER,에테르 봉기
+eighty-eight,Portuguese (Brazil),AER,Revolta do Éter
+eighty-nine,Russian,AER,«Эфирный Бунт»
+ninety,Spanish,AER,La revuelta del éter
+ninety-one,Chinese Simplified,AKH,阿芒凯
+ninety-two,Chinese Traditional,AKH,阿芒凱
+ninety-three,French,AKH,Amonkhet
+ninety-four,German,AKH,Amonkhet
+ninety-five,Italian,AKH,Amonkhet
+ninety-six,Japanese,AKH,『アモンケット』
+ninety-seven,Korean,AKH,아몬케트
+ninety-eight,Portuguese (Brazil),AKH,Amonkhet
+ninety-nine,Russian,AKH,Амонхет
+one hundred,Spanish,AKH,Amonkhet
+one hundred and one,Chinese Simplified,ALA,阿拉若断片
+one hundred and two,Chinese Traditional,ALA,阿拉若斷片
+one hundred and three,French,ALA,Les éclats d'Alara
+one hundred and four,German,ALA,Fragmente von Alara
+one hundred and five,Italian,ALA,Frammenti di Alara
+one hundred and six,Japanese,ALA,アラーラの断片
+one hundred and seven,Korean,ALA,알라라의 파편
+one hundred and eight,Portuguese (Brazil),ALA,Fragmentos de Alara
+one hundred and nine,Russian,ALA,Осколки Алары
+one hundred and ten,Spanish,ALA,Fragmentos de Alara
+one hundred and eleven,Chinese Simplified,APC,启示录
+one hundred and twelve,Chinese Traditional,APC,啟示錄
+one hundred and thirteen,French,APC,Apocalypse
+one hundred and fourteen,German,APC,Apokalypse
+one hundred and fifteen,Italian,APC,Apocalisse
+one hundred and sixteen,Japanese,APC,アポカリプス
+one hundred and seventeen,Korean,APC,파멸
+one hundred and eighteen,Portuguese (Brazil),APC,Apocalipse
+one hundred and nineteen,Russian,APC,Apocalypse
+one hundred and twenty,Spanish,APC,Apocalipsis
+one hundred and twenty-one,Chinese Simplified,ARB,阿拉若新生
+one hundred and twenty-two,Chinese Traditional,ARB,阿拉若新生
+one hundred and twenty-three,French,ARB,La renaissance d'Alara
+one hundred and twenty-four,German,ARB,Alara: Die Erneuerung
+one hundred and twenty-five,Italian,ARB,Rinascita di Alara
+one hundred and twenty-six,Japanese,ARB,アラーラ再誕
+one hundred and twenty-seven,Korean,ARB,신생 알라라
+one hundred and twenty-eight,Portuguese (Brazil),ARB,Alara Reunida
+one hundred and twenty-nine,Russian,ARB,Перерожденная Алара
+one hundred and thirty,Spanish,ARB,Alara renacida
+one hundred and thirty-one,Chinese Simplified,ARC,Archenemy
+one hundred and thirty-two,Chinese Traditional,ARC,Archenemy
+one hundred and thirty-three,French,ARC,Archenemy
+one hundred and thirty-four,German,ARC,Archenemy
+one hundred and thirty-five,Italian,ARC,Archenemy
+one hundred and thirty-six,Japanese,ARC,Archenemy
+one hundred and thirty-seven,Korean,ARC,Archenemy
+one hundred and thirty-eight,Portuguese (Brazil),ARC,Archenemy
+one hundred and thirty-nine,Russian,ARC,Archenemy
+one hundred and forty,Spanish,ARC,Archenemy
+one hundred and forty-one,Chinese Simplified,BFZ,再战赞迪卡
+one hundred and forty-two,Chinese Traditional,BFZ,再戰贊迪卡​
+one hundred and forty-three,French,BFZ,La bataille de Zendikar
+one hundred and forty-four,German,BFZ,Kampf um Zendikar​
+one hundred and forty-five,Italian,BFZ,Battaglia per Zendikar​
+one hundred and forty-six,Japanese,BFZ,『戦乱のゼンディカー』
+one hundred and forty-seven,Korean,BFZ,젠디카르 전투
+one hundred and forty-eight,Portuguese (Brazil),BFZ,Batalha por Zendikar​
+one hundred and forty-nine,Russian,BFZ,Битва за Зендикар​
+one hundred and fifty,Spanish,BFZ,La batalla por Zendikar​
+one hundred and fifty-one,Chinese Simplified,BNG,天神创生
+one hundred and fifty-two,Chinese Traditional,BNG,天神創生
+one hundred and fifty-three,French,BNG,Créations divines
+one hundred and fifty-four,German,BNG,Kinder der Götter
+one hundred and fifty-five,Italian,BNG,Figli degli dei
+one hundred and fifty-six,Japanese,BNG,『神々の軍勢』
+one hundred and fifty-seven,Korean,BNG,신들의 피조물
+one hundred and fifty-eight,Portuguese (Brazil),BNG,Nascidos dos Deuses
+one hundred and fifty-nine,Russian,BNG,Порождения Богов
+one hundred and sixty,Spanish,BNG,Nacidos de los Dioses
+one hundred and sixty-one,Chinese Simplified,BOK,神河叛将谱
+one hundred and sixty-two,Chinese Traditional,BOK,神河叛將譜
+one hundred and sixty-three,French,BOK,Traîtres de Kamigawa
+one hundred and sixty-four,German,BOK,Verräter von Kamigawa
+one hundred and sixty-five,Italian,BOK,Traditori di Kamigawa
+one hundred and sixty-six,Japanese,BOK,神河謀叛
+one hundred and sixty-seven,Korean,BOK,카미가와의 배신자들
+one hundred and sixty-eight,Portuguese (Brazil),BOK,Traidores de Kamigawa
+one hundred and sixty-nine,Russian,BOK,Betrayers of Kamigawa
+one hundred and seventy,Spanish,BOK,Traidores de Kamigawa
+one hundred and seventy-one,Chinese Simplified,BRB,Battle Royale
+one hundred and seventy-two,Chinese Traditional,BRB,Battle Royale
+one hundred and seventy-three,French,BRB,Battle Royale
+one hundred and seventy-four,German,BRB,Battle Royale
+one hundred and seventy-five,Italian,BRB,Battle Royale
+one hundred and seventy-six,Japanese,BRB,Battle Royale
+one hundred and seventy-seven,Korean,BRB,Battle Royale
+one hundred and seventy-eight,Portuguese (Brazil),BRB,Battle Royale
+one hundred and seventy-nine,Russian,BRB,Battle Royale
+one hundred and eighty,Spanish,BRB,Battle Royale
+one hundred and eighty-one,Chinese Simplified,BTD,Beatdown
+one hundred and eighty-two,Chinese Traditional,BTD,Beatdown
+one hundred and eighty-three,French,BTD,Beatdown
+one hundred and eighty-four,German,BTD,Beatdown
+one hundred and eighty-five,Italian,BTD,Beatdown
+one hundred and eighty-six,Japanese,BTD,Beatdown
+one hundred and eighty-seven,Korean,BTD,Beatdown
+one hundred and eighty-eight,Portuguese (Brazil),BTD,Beatdown
+one hundred and eighty-nine,Russian,BTD,Beatdown
+one hundred and ninety,Spanish,BTD,Beatdown
+one hundred and ninety-one,Chinese Simplified,C13,Commander (2013 Edition)
+one hundred and ninety-two,Chinese Traditional,C13,Commander (2013 Edition)
+one hundred and ninety-three,French,C13,Commander (2013 Edition)
+one hundred and ninety-four,German,C13,Commander (2013 Edition)
+one hundred and ninety-five,Italian,C13,Commander (2013 Edition)
+one hundred and ninety-six,Japanese,C13,Commander (2013 Edition)
+one hundred and ninety-seven,Korean,C13,Commander (2013 Edition)
+one hundred and ninety-eight,Portuguese (Brazil),C13,Commander (2013 Edition)
+one hundred and ninety-nine,Russian,C13,Commander (2013 Edition)
+two hundred,Spanish,C13,Commander (2013 Edition)
+two hundred and one,Chinese Simplified,C14,Commander (2014 Edition)
+two hundred and two,Chinese Traditional,C14,Commander (2014 Edition)
+two hundred and three,French,C14,Commander (2014 Edition)
+two hundred and four,German,C14,Commander (2014 Edition)
+two hundred and five,Italian,C14,Commander (2014 Edition)
+two hundred and six,Japanese,C14,Commander (2014 Edition)
+two hundred and seven,Korean,C14,Commander (2014 Edition)
+two hundred and eight,Portuguese (Brazil),C14,Commander (2014 Edition)
+two hundred and nine,Russian,C14,Commander (2014 Edition)
+two hundred and ten,Spanish,C14,Commander (2014 Edition)
+two hundred and eleven,Chinese Simplified,C15,Commander (2015 Edition)
+two hundred and twelve,Chinese Traditional,C15,Commander (2015 Edition)
+two hundred and thirteen,French,C15,Commander (2015 Edition)
+two hundred and fourteen,German,C15,Commander (2015 Edition)
+two hundred and fifteen,Italian,C15,Commander (2015 Edition)
+two hundred and sixteen,Japanese,C15,Commander (2015 Edition)
+two hundred and seventeen,Korean,C15,Commander (2015 Edition)
+two hundred and eighteen,Portuguese (Brazil),C15,Commander (2015 Edition)
+two hundred and nineteen,Russian,C15,Commander (2015 Edition)
+two hundred and twenty,Spanish,C15,Commander (2015 Edition)
+two hundred and twenty-one,Chinese Simplified,C16,Commander (2016 Edition)
+two hundred and twenty-two,Chinese Traditional,C16,Commander (2016 Edition)
+two hundred and twenty-three,French,C16,Commander (2016 Edition)
+two hundred and twenty-four,German,C16,Commander (2016 Edition)
+two hundred and twenty-five,Italian,C16,Commander (2016 Edition)
+two hundred and twenty-six,Japanese,C16,Commander (2016 Edition)
+two hundred and twenty-seven,Korean,C16,Commander (2016 Edition)
+two hundred and twenty-eight,Portuguese (Brazil),C16,Commander (2016 Edition)
+two hundred and twenty-nine,Russian,C16,Commander (2016 Edition)
+two hundred and thirty,Spanish,C16,Commander (2016 Edition)
+two hundred and thirty-one,Chinese Simplified,C17,Commander (2017 EDITION)
+two hundred and thirty-two,Chinese Traditional,C17,Commander (2017 EDITION)
+two hundred and thirty-three,French,C17,Commander (2017 EDITION)
+two hundred and thirty-four,German,C17,Commander (2017 EDITION)
+two hundred and thirty-five,Italian,C17,Commander (2017 EDITION)
+two hundred and thirty-six,Japanese,C17,Commander (2017 EDITION)
+two hundred and thirty-seven,Korean,C17,Commander (2017 EDITION)
+two hundred and thirty-eight,Portuguese (Brazil),C17,Commander (2017 EDITION)
+two hundred and thirty-nine,Russian,C17,Commander (2017 EDITION)
+two hundred and forty,Spanish,C17,Commander (2017 EDITION)
+two hundred and forty-one,Chinese Simplified,CHK,神河群英录
+two hundred and forty-two,Chinese Traditional,CHK,神河群英錄
+two hundred and forty-three,French,CHK,Guerriers de Kamigawa
+two hundred and forty-four,German,CHK,Meister von Kamigawa
+two hundred and forty-five,Italian,CHK,Campioni di Kamigawa
+two hundred and forty-six,Japanese,CHK,神河物語
+two hundred and forty-seven,Korean,CHK,카미가와의 투사
+two hundred and forty-eight,Portuguese (Brazil),CHK,Campeões de Kamigawa
+two hundred and forty-nine,Russian,CHK,Champions of Kamigawa
+two hundred and fifty,Spanish,CHK,Campeones de Kamigawa
+two hundred and fifty-one,Chinese Simplified,CHR,Chronicles / Renaissance
+two hundred and fifty-two,Chinese Traditional,CHR,Chronicles / Renaissance
+two hundred and fifty-three,French,CHR,Chronicles / Renaissance
+two hundred and fifty-four,German,CHR,Chronicles / Renaissance
+two hundred and fifty-five,Italian,CHR,Chronicles / Renaissance
+two hundred and fifty-six,Japanese,CHR,Chronicles / Renaissance
+two hundred and fifty-seven,Korean,CHR,Chronicles / Renaissance
+two hundred and fifty-eight,Portuguese (Brazil),CHR,Chronicles / Renaissance
+two hundred and fifty-nine,Russian,CHR,Chronicles / Renaissance
+two hundred and sixty,Spanish,CHR,Chronicles / Renaissance
+two hundred and sixty-one,Chinese Simplified,CM1,Commander's Arsenal
+two hundred and sixty-two,Chinese Traditional,CM1,Commander's Arsenal
+two hundred and sixty-three,French,CM1,Commander's Arsenal
+two hundred and sixty-four,German,CM1,Commander's Arsenal
+two hundred and sixty-five,Italian,CM1,Commander's Arsenal
+two hundred and sixty-six,Japanese,CM1,Commander's Arsenal
+two hundred and sixty-seven,Korean,CM1,Commander's Arsenal
+two hundred and sixty-eight,Portuguese (Brazil),CM1,Commander's Arsenal
+two hundred and sixty-nine,Russian,CM1,Commander's Arsenal
+two hundred and seventy,Spanish,CM1,Commander's Arsenal
+two hundred and seventy-one,Chinese Simplified,CMD,Magic: the Gathering Commander
+two hundred and seventy-two,Chinese Traditional,CMD,Magic: the Gathering Commander
+two hundred and seventy-three,French,CMD,Magic: the Gathering Commander
+two hundred and seventy-four,German,CMD,Magic: the Gathering Commander
+two hundred and seventy-five,Italian,CMD,Magic: the Gathering Commander
+two hundred and seventy-six,Japanese,CMD,Magic: the Gathering Commander
+two hundred and seventy-seven,Korean,CMD,Magic: the Gathering Commander
+two hundred and seventy-eight,Portuguese (Brazil),CMD,Magic: the Gathering Commander
+two hundred and seventy-nine,Russian,CMD,Magic: the Gathering Commander
+two hundred and eighty,Spanish,CMD,Magic: the Gathering Commander
+two hundred and eighty-one,Chinese Simplified,CN2,诡局：王权争霸
+two hundred and eighty-two,Chinese Traditional,CN2,詭局：王權爭霸
+two hundred and eighty-three,French,CN2,Conspiracy: Take the Crown
+two hundred and eighty-four,German,CN2,Conspiracy: Take the Crown
+two hundred and eighty-five,Italian,CN2,Conspiracy: Take the Crown
+two hundred and eighty-six,Japanese,CN2,『コンスピラシー：王位争奪』
+two hundred and eighty-seven,Korean,CN2,음모: 왕관을 차지하라
+two hundred and eighty-eight,Portuguese (Brazil),CN2,Conspiracy: Take the Crown
+two hundred and eighty-nine,Russian,CN2,Conspiracy: Take the Crown
+two hundred and ninety,Spanish,CN2,Conspiracy: Take the Crown
+two hundred and ninety-one,Chinese Simplified,CNS,Conspiracy
+two hundred and ninety-two,Chinese Traditional,CNS,Conspiracy
+two hundred and ninety-three,French,CNS,Conspiracy
+two hundred and ninety-four,German,CNS,Conspiracy
+two hundred and ninety-five,Italian,CNS,Conspiracy
+two hundred and ninety-six,Japanese,CNS,Conspiracy
+two hundred and ninety-seven,Korean,CNS,Conspiracy
+two hundred and ninety-eight,Portuguese (Brazil),CNS,Conspiracy
+two hundred and ninety-nine,Russian,CNS,Conspiracy
+three hundred,Spanish,CNS,Conspiracy
+three hundred and one,Chinese Simplified,CON,聚流
+three hundred and two,Chinese Traditional,CON,聚流
+three hundred and three,French,CON,Conflux
+three hundred and four,German,CON,Conflux
+three hundred and five,Italian,CON,Conflux
+three hundred and six,Japanese,CON,コンフラックス
+three hundred and seven,Korean,CON,합일
+three hundred and eight,Portuguese (Brazil),CON,Conflux
+three hundred and nine,Russian,CON,Conflux
+three hundred and ten,Spanish,CON,Conflux
+three hundred and eleven,Chinese Simplified,CSP,骤霜
+three hundred and twelve,Chinese Traditional,CSP,驟霜
+three hundred and thirteen,French,CSP,Souffle glaciaire
+three hundred and fourteen,German,CSP,Kälteeinbruch
+three hundred and fifteen,Italian,CSP,Ondata Glaciale
+three hundred and sixteen,Japanese,CSP,コールドスナップ
+three hundred and seventeen,Korean,CSP,한파
+three hundred and eighteen,Portuguese (Brazil),CSP,Frente Fria
+three hundred and nineteen,Russian,CSP,Coldsnap
+three hundred and twenty,Spanish,CSP,Ola de frío
+three hundred and twenty-one,Chinese Simplified,DD1,Elves vs. Goblins
+three hundred and twenty-two,Chinese Traditional,DD1,Elves vs. Goblins
+three hundred and twenty-three,French,DD1,Elves vs. Goblins
+three hundred and twenty-four,German,DD1,Elves vs. Goblins
+three hundred and twenty-five,Italian,DD1,Elves vs. Goblins
+three hundred and twenty-six,Japanese,DD1,Elves vs. Goblins
+three hundred and twenty-seven,Korean,DD1,Elves vs. Goblins
+three hundred and twenty-eight,Portuguese (Brazil),DD1,Elves vs. Goblins
+three hundred and twenty-nine,Russian,DD1,Elves vs. Goblins
+three hundred and thirty,Spanish,DD1,Elves vs. Goblins
+three hundred and thirty-one,Chinese Simplified,DD2,Jace vs. Chandra
+three hundred and thirty-two,Chinese Traditional,DD2,Jace vs. Chandra
+three hundred and thirty-three,French,DD2,Jace vs. Chandra
+three hundred and thirty-four,German,DD2,Jace vs. Chandra
+three hundred and thirty-five,Italian,DD2,Jace vs. Chandra
+three hundred and thirty-six,Japanese,DD2,Jace vs. Chandra
+three hundred and thirty-seven,Korean,DD2,Jace vs. Chandra
+three hundred and thirty-eight,Portuguese (Brazil),DD2,Jace vs. Chandra
+three hundred and thirty-nine,Russian,DD2,Jace vs. Chandra
+three hundred and forty,Spanish,DD2,Jace vs. Chandra
+three hundred and forty-one,Chinese Simplified,DDC,Divine vs. Demonic
+three hundred and forty-two,Chinese Traditional,DDC,Divine vs. Demonic
+three hundred and forty-three,French,DDC,Divine vs. Demonic
+three hundred and forty-four,German,DDC,Divine vs. Demonic
+three hundred and forty-five,Italian,DDC,Divine vs. Demonic
+three hundred and forty-six,Japanese,DDC,Divine vs. Demonic
+three hundred and forty-seven,Korean,DDC,Divine vs. Demonic
+three hundred and forty-eight,Portuguese (Brazil),DDC,Divine vs. Demonic
+three hundred and forty-nine,Russian,DDC,Divine vs. Demonic
+three hundred and fifty,Spanish,DDC,Divine vs. Demonic
+three hundred and fifty-one,Chinese Simplified,DDD,Garruk vs. Liliana
+three hundred and fifty-two,Chinese Traditional,DDD,Garruk vs. Liliana
+three hundred and fifty-three,French,DDD,Garruk vs. Liliana
+three hundred and fifty-four,German,DDD,Garruk vs. Liliana
+three hundred and fifty-five,Italian,DDD,Garruk vs. Liliana
+three hundred and fifty-six,Japanese,DDD,Garruk vs. Liliana
+three hundred and fifty-seven,Korean,DDD,Garruk vs. Liliana
+three hundred and fifty-eight,Portuguese (Brazil),DDD,Garruk vs. Liliana
+three hundred and fifty-nine,Russian,DDD,Garruk vs. Liliana
+three hundred and sixty,Spanish,DDD,Garruk vs. Liliana
+three hundred and sixty-one,Chinese Simplified,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-two,Chinese Traditional,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-three,French,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-four,German,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-five,Italian,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-six,Japanese,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-seven,Korean,DDE,Phyrexia vs. The Coalition
+three hundred and sixty-eight,Portuguese (Brazil),DDE,Phyrexia vs. The Coalition
+three hundred and sixty-nine,Russian,DDE,Phyrexia vs. The Coalition
+three hundred and seventy,Spanish,DDE,Phyrexia vs. The Coalition
+three hundred and seventy-one,Chinese Simplified,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-two,Chinese Traditional,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-three,French,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-four,German,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-five,Italian,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-six,Japanese,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-seven,Korean,DDF,Elspeth vs. Tezzeret
+three hundred and seventy-eight,Portuguese (Brazil),DDF,Elspeth vs. Tezzeret
+three hundred and seventy-nine,Russian,DDF,Elspeth vs. Tezzeret
+three hundred and eighty,Spanish,DDF,Elspeth vs. Tezzeret
+three hundred and eighty-one,Chinese Simplified,DDG,Knights vs. Dragons
+three hundred and eighty-two,Chinese Traditional,DDG,Knights vs. Dragons
+three hundred and eighty-three,French,DDG,Knights vs. Dragons
+three hundred and eighty-four,German,DDG,Knights vs. Dragons
+three hundred and eighty-five,Italian,DDG,Knights vs. Dragons
+three hundred and eighty-six,Japanese,DDG,Knights vs. Dragons
+three hundred and eighty-seven,Korean,DDG,Knights vs. Dragons
+three hundred and eighty-eight,Portuguese (Brazil),DDG,Knights vs. Dragons
+three hundred and eighty-nine,Russian,DDG,Knights vs. Dragons
+three hundred and ninety,Spanish,DDG,Knights vs. Dragons
+three hundred and ninety-one,Chinese Simplified,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-two,Chinese Traditional,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-three,French,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-four,German,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-five,Italian,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-six,Japanese,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-seven,Korean,DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-eight,Portuguese (Brazil),DDH,Ajani vs. Nicol Bolas
+three hundred and ninety-nine,Russian,DDH,Ajani vs. Nicol Bolas
+four hundred,Spanish,DDH,Ajani vs. Nicol Bolas
+four hundred and one,Chinese Simplified,DDI,Venser vs. Koth
+four hundred and two,Chinese Traditional,DDI,Venser vs. Koth
+four hundred and three,French,DDI,Venser vs. Koth
+four hundred and four,German,DDI,Venser vs. Koth
+four hundred and five,Italian,DDI,Venser vs. Koth
+four hundred and six,Japanese,DDI,Venser vs. Koth
+four hundred and seven,Korean,DDI,Venser vs. Koth
+four hundred and eight,Portuguese (Brazil),DDI,Venser vs. Koth
+four hundred and nine,Russian,DDI,Venser vs. Koth
+four hundred and ten,Spanish,DDI,Venser vs. Koth
+four hundred and eleven,Chinese Simplified,DDJ,Izzet vs. Golgari
+four hundred and twelve,Chinese Traditional,DDJ,Izzet vs. Golgari
+four hundred and thirteen,French,DDJ,Izzet vs. Golgari
+four hundred and fourteen,German,DDJ,Izzet vs. Golgari
+four hundred and fifteen,Italian,DDJ,Izzet vs. Golgari
+four hundred and sixteen,Japanese,DDJ,Izzet vs. Golgari
+four hundred and seventeen,Korean,DDJ,Izzet vs. Golgari
+four hundred and eighteen,Portuguese (Brazil),DDJ,Izzet vs. Golgari
+four hundred and nineteen,Russian,DDJ,Izzet vs. Golgari
+four hundred and twenty,Spanish,DDJ,Izzet vs. Golgari
+four hundred and twenty-one,Chinese Simplified,DDK,Sorin vs. Tibalt
+four hundred and twenty-two,Chinese Traditional,DDK,Sorin vs. Tibalt
+four hundred and twenty-three,French,DDK,Sorin vs. Tibalt
+four hundred and twenty-four,German,DDK,Sorin vs. Tibalt
+four hundred and twenty-five,Italian,DDK,Sorin vs. Tibalt
+four hundred and twenty-six,Japanese,DDK,Sorin vs. Tibalt
+four hundred and twenty-seven,Korean,DDK,Sorin vs. Tibalt
+four hundred and twenty-eight,Portuguese (Brazil),DDK,Sorin vs. Tibalt
+four hundred and twenty-nine,Russian,DDK,Sorin vs. Tibalt
+four hundred and thirty,Spanish,DDK,Sorin vs. Tibalt
+four hundred and thirty-one,Chinese Simplified,DDL,Heroes vs. Monsters
+four hundred and thirty-two,Chinese Traditional,DDL,Heroes vs. Monsters
+four hundred and thirty-three,French,DDL,Heroes vs. Monsters
+four hundred and thirty-four,German,DDL,Heroes vs. Monsters
+four hundred and thirty-five,Italian,DDL,Heroes vs. Monsters
+four hundred and thirty-six,Japanese,DDL,Heroes vs. Monsters
+four hundred and thirty-seven,Korean,DDL,Heroes vs. Monsters
+four hundred and thirty-eight,Portuguese (Brazil),DDL,Heroes vs. Monsters
+four hundred and thirty-nine,Russian,DDL,Heroes vs. Monsters
+four hundred and forty,Spanish,DDL,Heroes vs. Monsters
+four hundred and forty-one,Chinese Simplified,DDM,Jace vs. Vraska
+four hundred and forty-two,Chinese Traditional,DDM,Jace vs. Vraska
+four hundred and forty-three,French,DDM,Jace vs. Vraska
+four hundred and forty-four,German,DDM,Jace vs. Vraska
+four hundred and forty-five,Italian,DDM,Jace vs. Vraska
+four hundred and forty-six,Japanese,DDM,Jace vs. Vraska
+four hundred and forty-seven,Korean,DDM,Jace vs. Vraska
+four hundred and forty-eight,Portuguese (Brazil),DDM,Jace vs. Vraska
+four hundred and forty-nine,Russian,DDM,Jace vs. Vraska
+four hundred and fifty,Spanish,DDM,Jace vs. Vraska
+four hundred and fifty-one,Chinese Simplified,DDN,Speed vs. Cunning
+four hundred and fifty-two,Chinese Traditional,DDN,Speed vs. Cunning
+four hundred and fifty-three,French,DDN,Speed vs. Cunning
+four hundred and fifty-four,German,DDN,Speed vs. Cunning
+four hundred and fifty-five,Italian,DDN,Speed vs. Cunning
+four hundred and fifty-six,Japanese,DDN,Speed vs. Cunning
+four hundred and fifty-seven,Korean,DDN,Speed vs. Cunning
+four hundred and fifty-eight,Portuguese (Brazil),DDN,Speed vs. Cunning
+four hundred and fifty-nine,Russian,DDN,Speed vs. Cunning
+four hundred and sixty,Spanish,DDN,Speed vs. Cunning
+four hundred and sixty-one,Chinese Simplified,DDO,Elspeth vs. Kiora
+four hundred and sixty-two,Chinese Traditional,DDO,Elspeth vs. Kiora
+four hundred and sixty-three,French,DDO,Elspeth vs. Kiora
+four hundred and sixty-four,German,DDO,Elspeth vs. Kiora
+four hundred and sixty-five,Italian,DDO,Elspeth vs. Kiora
+four hundred and sixty-six,Japanese,DDO,『デュエルデッキ: エルズペスVSキオーラ』
+four hundred and sixty-seven,Korean,DDO,Elspeth vs. Kiora
+four hundred and sixty-eight,Portuguese (Brazil),DDO,Elspeth vs. Kiora
+four hundred and sixty-nine,Russian,DDO,Elspeth vs. Kiora
+four hundred and seventy,Spanish,DDO,Elspeth vs. Kiora
+four hundred and seventy-one,Chinese Simplified,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-two,Chinese Traditional,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-three,French,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-four,German,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-five,Italian,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-six,Japanese,DDP,
+four hundred and seventy-seven,Korean,DDP,Zendikar vs. Eldrazi
+four hundred and seventy-eight,Portuguese (Brazil),DDP,Zendikar vs. Eldrazi
+four hundred and seventy-nine,Russian,DDP,Zendikar vs. Eldrazi
+four hundred and eighty,Spanish,DDP,Zendikar vs. Eldrazi
+four hundred and eighty-one,Chinese Simplified,DDQ,Blessed vs. Cursed
+four hundred and eighty-two,Chinese Traditional,DDQ,Blessed vs. Cursed
+four hundred and eighty-three,French,DDQ,Blessed vs. Cursed
+four hundred and eighty-four,German,DDQ,Blessed vs. Cursed
+four hundred and eighty-five,Italian,DDQ,Blessed vs. Cursed
+four hundred and eighty-six,Japanese,DDQ,
+four hundred and eighty-seven,Korean,DDQ,Blessed vs. Cursed
+four hundred and eighty-eight,Portuguese (Brazil),DDQ,Blessed vs. Cursed
+four hundred and eighty-nine,Russian,DDQ,Blessed vs. Cursed
+four hundred and ninety,Spanish,DDQ,Blessed vs. Cursed
+four hundred and ninety-one,Chinese Simplified,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-two,Chinese Traditional,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-three,French,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-four,German,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-five,Italian,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-six,Japanese,DDR,『デュエルデッキ：ニッサ VS オブ・ニクシリス』
+four hundred and ninety-seven,Korean,DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-eight,Portuguese (Brazil),DDR,Nissa vs. Ob Nixilis
+four hundred and ninety-nine,Russian,DDR,Nissa vs. Ob Nixilis
+five hundred,Spanish,DDR,Nissa vs. Ob Nixilis
+five hundred and one,Chinese Simplified,DIS,纷争
+five hundred and two,Chinese Traditional,DIS,紛爭
+five hundred and three,French,DIS,Discorde
+five hundred and four,German,DIS,Zwietracht
+five hundred and five,Italian,DIS,Discordia
+five hundred and six,Japanese,DIS,ディセンション
+five hundred and seven,Korean,DIS,갈등
+five hundred and eight,Portuguese (Brazil),DIS,Insurreição
+five hundred and nine,Russian,DIS,Раскол
+five hundred and ten,Spanish,DIS,Discordia
+five hundred and eleven,Chinese Simplified,DKM,Deckmasters 2001
+five hundred and twelve,Chinese Traditional,DKM,Deckmasters 2001
+five hundred and thirteen,French,DKM,Deckmasters 2001
+five hundred and fourteen,German,DKM,Deckmasters 2001
+five hundred and fifteen,Italian,DKM,Deckmasters 2001
+five hundred and sixteen,Japanese,DKM,Deckmasters 2001
+five hundred and seventeen,Korean,DKM,Deckmasters 2001
+five hundred and eighteen,Portuguese (Brazil),DKM,Deckmasters 2001
+five hundred and nineteen,Russian,DKM,Deckmasters 2001
+five hundred and twenty,Spanish,DKM,Deckmasters 2001
+five hundred and twenty-one,Chinese Simplified,DOM,
+five hundred and twenty-two,Chinese Traditional,DOM,
+five hundred and twenty-three,French,DOM,Dominaria
+five hundred and twenty-four,German,DOM,
+five hundred and twenty-five,Italian,DOM,
+five hundred and twenty-six,Japanese,DOM,
+five hundred and twenty-seven,Korean,DOM,
+five hundred and twenty-eight,Portuguese (Brazil),DOM,
+five hundred and twenty-nine,Russian,DOM,
+five hundred and thirty,Spanish,DOM,
+five hundred and thirty-one,Chinese Simplified,DST,玄铁
+five hundred and thirty-two,Chinese Traditional,DST,玄鐵
+five hundred and thirty-three,French,DST,Sombracier
+five hundred and thirty-four,German,DST,Nachtstahl
+five hundred and thirty-five,Italian,DST,Darksteel
+five hundred and thirty-six,Japanese,DST,ダークスティール
+five hundred and thirty-seven,Korean,DST,다크스틸
+five hundred and thirty-eight,Portuguese (Brazil),DST,Darksteel
+five hundred and thirty-nine,Russian,DST,Darksteel
+five hundred and forty,Spanish,DST,Darksteel
+five hundred and forty-one,Chinese Simplified,DTK,鞑契龙王
+five hundred and forty-two,Chinese Traditional,DTK,韃契龍王
+five hundred and forty-three,French,DTK,Les dragons de Tarkir
+five hundred and forty-four,German,DTK,Drachen von Tarkir
+five hundred and forty-five,Italian,DTK,Draghi di Tarkir
+five hundred and forty-six,Japanese,DTK,『タルキール龍紀伝』
+five hundred and forty-seven,Korean,DTK,타르커의 용
+five hundred and forty-eight,Portuguese (Brazil),DTK,Dragões de Tarkir
+five hundred and forty-nine,Russian,DTK,Драконы Таркира
+five hundred and fifty,Spanish,DTK,Dragones de Tarkir
+five hundred and fifty-one,Chinese Simplified,ELD,
+five hundred and fifty-two,Chinese Traditional,ELD,
+five hundred and fifty-three,French,ELD,Le Trône d'Eldraine
+five hundred and fifty-four,German,ELD,
+five hundred and fifty-five,Italian,ELD,
+five hundred and fifty-six,Japanese,ELD,
+five hundred and fifty-seven,Korean,ELD,
+five hundred and fifty-eight,Portuguese (Brazil),ELD,
+five hundred and fifty-nine,Russian,ELD,
+five hundred and sixty,Spanish,ELD,
+five hundred and sixty-one,Chinese Simplified,EMA,Eternal Masters
+five hundred and sixty-two,Chinese Traditional,EMA,Eternal Masters
+five hundred and sixty-three,French,EMA,Eternal Masters
+five hundred and sixty-four,German,EMA,Eternal Masters
+five hundred and sixty-five,Italian,EMA,Eternal Masters
+five hundred and sixty-six,Japanese,EMA,Eternal Masters
+five hundred and sixty-seven,Korean,EMA,Eternal Masters
+five hundred and sixty-eight,Portuguese (Brazil),EMA,Eternal Masters
+five hundred and sixty-nine,Russian,EMA,Eternal Masters
+five hundred and seventy,Spanish,EMA,Eternal Masters
+five hundred and seventy-one,Chinese Simplified,EMN,异月传奇
+five hundred and seventy-two,Chinese Traditional,EMN,異月傳奇
+five hundred and seventy-three,French,EMN,Confrontez les ténèbres
+five hundred and seventy-four,German,EMN,Stell dich der Dunkelheit
+five hundred and seventy-five,Italian,EMN,Affronta l’oscurità
+five hundred and seventy-six,Japanese,EMN,『異界月』
+five hundred and seventy-seven,Korean,EMN,어둠과 맞서라
+five hundred and seventy-eight,Portuguese (Brazil),EMN,Enfrente as Trevas
+five hundred and seventy-nine,Russian,EMN,Встретьтесь с тьмой
+five hundred and eighty,Spanish,EMN,Luna de horrores
+five hundred and eighty-one,Chinese Simplified,EVE,暮光
+five hundred and eighty-two,Chinese Traditional,EVE,暮光
+five hundred and eighty-three,French,EVE,Coucheciel
+five hundred and eighty-four,German,EVE,Abendkühle
+five hundred and eighty-five,Italian,EVE,Vespro
+five hundred and eighty-six,Japanese,EVE,イーブンタイド
+five hundred and eighty-seven,Korean,EVE,일몰
+five hundred and eighty-eight,Portuguese (Brazil),EVE,Entardecer
+five hundred and eighty-nine,Russian,EVE,Сумерки
+five hundred and ninety,Spanish,EVE,Crepúsculo
+five hundred and ninety-one,Chinese Simplified,EXO,
+five hundred and ninety-two,Chinese Traditional,EXO,
+five hundred and ninety-three,French,EXO,Exode
+five hundred and ninety-four,German,EXO,
+five hundred and ninety-five,Italian,EXO,
+five hundred and ninety-six,Japanese,EXO,
+five hundred and ninety-seven,Korean,EXO,
+five hundred and ninety-eight,Portuguese (Brazil),EXO,
+five hundred and ninety-nine,Russian,EXO,
+six hundred,Spanish,EXO,
+six hundred and one,Chinese Simplified,FRF,龙命殊途
+six hundred and two,Chinese Traditional,FRF,龍命殊途
+six hundred and three,French,FRF,Destin Reforgé
+six hundred and four,German,FRF,Schmiede des Schicksals
+six hundred and five,Italian,FRF,Riforgiare il Destino
+six hundred and six,Japanese,FRF,『運命再編』
+six hundred and seven,Korean,FRF,재창조된 운명
+six hundred and eight,Portuguese (Brazil),FRF,Destino Reescrito
+six hundred and nine,Russian,FRF,Перекованная Судьба
+six hundred and ten,Spanish,FRF,Destino Reescrito
+six hundred and eleven,Chinese Simplified,FUT,预知将来
+six hundred and twelve,Chinese Traditional,FUT,Future Sight
+six hundred and thirteen,French,FUT,Vision de l'avenir
+six hundred and fourteen,German,FUT,Blick in die Zukunft
+six hundred and fifteen,Italian,FUT,Visione Futura
+six hundred and sixteen,Japanese,FUT,未来予知
+six hundred and seventeen,Korean,FUT,미래를 보는 눈
+six hundred and eighteen,Portuguese (Brazil),FUT,Visão do Futuro
+six hundred and nineteen,Russian,FUT,Взгляд в Будущее
+six hundred and twenty,Spanish,FUT,Visión del futuro
+six hundred and twenty-one,Chinese Simplified,GPT,十会盟
+six hundred and twenty-two,Chinese Traditional,GPT,十會盟
+six hundred and twenty-three,French,GPT,Le Pacte des Guildes
+six hundred and twenty-four,German,GPT,Gildenbund
+six hundred and twenty-five,Italian,GPT,Patto delle Gilde
+six hundred and twenty-six,Japanese,GPT,ギルドパクト
+six hundred and twenty-seven,Korean,GPT,길드팩트
+six hundred and twenty-eight,Portuguese (Brazil),GPT,Pacto das Guildas
+six hundred and twenty-nine,Russian,GPT,Договор Гильдий
+six hundred and thirty,Spanish,GPT,El Pacto entre Gremios
+six hundred and thirty-one,Chinese Simplified,GTC,兵临古城
+six hundred and thirty-two,Chinese Traditional,GTC,兵臨古城
+six hundred and thirty-three,French,GTC,Insurrection
+six hundred and thirty-four,German,GTC,Gildensturm
+six hundred and thirty-five,Italian,GTC,Irruzione
+six hundred and thirty-six,Japanese,GTC,『ギルド門侵犯』
+six hundred and thirty-seven,Korean,GTC,충돌의 관문
+six hundred and thirty-eight,Portuguese (Brazil),GTC,Portões Violados
+six hundred and thirty-nine,Russian,GTC,Незваные Гости
+six hundred and forty,Spanish,GTC,Intrusión
+six hundred and forty-one,Chinese Simplified,HML,
+six hundred and forty-two,Chinese Traditional,HML,
+six hundred and forty-three,French,HML,Terres natales
+six hundred and forty-four,German,HML,
+six hundred and forty-five,Italian,HML,
+six hundred and forty-six,Japanese,HML,
+six hundred and forty-seven,Korean,HML,
+six hundred and forty-eight,Portuguese (Brazil),HML,
+six hundred and forty-nine,Russian,HML,
+six hundred and fifty,Spanish,HML,
+six hundred and fifty-one,Chinese Simplified,ICE,
+six hundred and fifty-two,Chinese Traditional,ICE,
+six hundred and fifty-three,French,ICE,Ère glaciaire
+six hundred and fifty-four,German,ICE,
+six hundred and fifty-five,Italian,ICE,
+six hundred and fifty-six,Japanese,ICE,
+six hundred and fifty-seven,Korean,ICE,
+six hundred and fifty-eight,Portuguese (Brazil),ICE,
+six hundred and fifty-nine,Russian,ICE,
+six hundred and sixty,Spanish,ICE,
+six hundred and sixty-one,Chinese Simplified,IKO,
+six hundred and sixty-two,Chinese Traditional,IKO,
+six hundred and sixty-three,French,IKO,Ikoria la Terre de Béhémoths
+six hundred and sixty-four,German,IKO,
+six hundred and sixty-five,Italian,IKO,
+six hundred and sixty-six,Japanese,IKO,
+six hundred and sixty-seven,Korean,IKO,
+six hundred and sixty-eight,Portuguese (Brazil),IKO,
+six hundred and sixty-nine,Russian,IKO,
+six hundred and seventy,Spanish,IKO,
+six hundred and seventy-one,Chinese Simplified,JOU,尼兹之旅
+six hundred and seventy-two,Chinese Traditional,JOU,尼茲之旅
+six hundred and seventy-three,French,JOU,Incursion dans Nyx
+six hundred and seventy-four,German,JOU,Reise nach Nyx
+six hundred and seventy-five,Italian,JOU,Viaggio verso Nyx
+six hundred and seventy-six,Japanese,JOU,『ニクスへの旅』
+six hundred and seventy-seven,Korean,JOU,닉스로 가는 길
+six hundred and seventy-eight,Portuguese (Brazil),JOU,Viagem para Nyx
+six hundred and seventy-nine,Russian,JOU,Путешествие в Никс
+six hundred and eighty,Spanish,JOU,Travesía hacia Nyx
+six hundred and eighty-one,Chinese Simplified,JUD,神谴
+six hundred and eighty-two,Chinese Traditional,JUD,神譴
+six hundred and eighty-three,French,JUD,Jugement
+six hundred and eighty-four,German,JUD,Abrechnung
+six hundred and eighty-five,Italian,JUD,Sentenza
+six hundred and eighty-six,Japanese,JUD,ジャッジメント
+six hundred and eighty-seven,Korean,JUD,심판
+six hundred and eighty-eight,Portuguese (Brazil),JUD,Judgment
+six hundred and eighty-nine,Russian,JUD,Judgment
+six hundred and ninety,Spanish,JUD,Juicio
+six hundred and ninety-one,Chinese Simplified,KLD,卡拉德许
+six hundred and ninety-two,Chinese Traditional,KLD,卡拉德許
+six hundred and ninety-three,French,KLD,Kaladesh
+six hundred and ninety-four,German,KLD,Kaladesh
+six hundred and ninety-five,Italian,KLD,Kaladesh
+six hundred and ninety-six,Japanese,KLD,『カラデシュ』
+six hundred and ninety-seven,Korean,KLD,칼라데시
+six hundred and ninety-eight,Portuguese (Brazil),KLD,Kaladesh
+six hundred and ninety-nine,Russian,KLD,«Каладеш»
+seven hundred,Spanish,KLD,Kaladesh
+seven hundred and one,Chinese Simplified,KTK,鞑契可汗
+seven hundred and two,Chinese Traditional,KTK,韃契可汗
+seven hundred and three,French,KTK,Les Khans de Tarkir
+seven hundred and four,German,KTK,Khane von Tarkir
+seven hundred and five,Italian,KTK,I Khan di Tarkir
+seven hundred and six,Japanese,KTK,『タルキール覇王譚』
+seven hundred and seven,Korean,KTK,타르커의 칸
+seven hundred and eight,Portuguese (Brazil),KTK,Khans de Tarkir
+seven hundred and nine,Russian,KTK,Ханы Таркира
+seven hundred and ten,Spanish,KTK,Kans de Tarkir
+seven hundred and eleven,Chinese Simplified,LGN,
+seven hundred and twelve,Chinese Traditional,LGN,
+seven hundred and thirteen,French,LGN,Légions
+seven hundred and fourteen,German,LGN,Legions
+seven hundred and fifteen,Italian,LGN,
+seven hundred and sixteen,Japanese,LGN,
+seven hundred and seventeen,Korean,LGN,
+seven hundred and eighteen,Portuguese (Brazil),LGN,
+seven hundred and nineteen,Russian,LGN,
+seven hundred and twenty,Spanish,LGN,Legiones
+seven hundred and twenty-one,Chinese Simplified,LRW,洛温
+seven hundred and twenty-two,Chinese Traditional,LRW,洛溫
+seven hundred and twenty-three,French,LRW,Lorwyn
+seven hundred and twenty-four,German,LRW,Lorwyn
+seven hundred and twenty-five,Italian,LRW,Lorwyn
+seven hundred and twenty-six,Japanese,LRW,ローウィン
+seven hundred and twenty-seven,Korean,LRW,로윈
+seven hundred and twenty-eight,Portuguese (Brazil),LRW,Lorwyn
+seven hundred and twenty-nine,Russian,LRW,Лорвин
+seven hundred and thirty,Spanish,LRW,Lorwyn
+seven hundred and thirty-one,Chinese Simplified,M10,核心系列2010
+seven hundred and thirty-two,Chinese Traditional,M10,核心系列2010
+seven hundred and thirty-three,French,M10,Édition de base 2010
+seven hundred and thirty-four,German,M10,2010 Hauptset
+seven hundred and thirty-five,Italian,M10,Set Base 2010
+seven hundred and thirty-six,Japanese,M10,基本セット2010
+seven hundred and thirty-seven,Korean,M10,2010 코어세트
+seven hundred and thirty-eight,Portuguese (Brazil),M10,Coleção Básica 2010
+seven hundred and thirty-nine,Russian,M10,Базовый выпуск 2010
+seven hundred and forty,Spanish,M10,Colección básica 2010
+seven hundred and forty-one,Chinese Simplified,M14,万智牌2014 核心系列
+seven hundred and forty-two,Chinese Traditional,M14,魔法風雲會2014 核心系列
+seven hundred and forty-three,French,M14,Édition de base Magic 2014
+seven hundred and forty-four,German,M14,Hauptset Magic 2014
+seven hundred and forty-five,Italian,M14,Set Base Magic 2014
+seven hundred and forty-six,Japanese,M14,『マジック基本セット2014』
+seven hundred and forty-seven,Korean,M14,매직 2014 코어세트
+seven hundred and forty-eight,Portuguese (Brazil),M14,Coleção Básica de Magic 2014
+seven hundred and forty-nine,Russian,M14,Базовый выпуск Magic 2014
+seven hundred and fifty,Spanish,M14,Colección básica Magic 2014
+seven hundred and fifty-one,Chinese Simplified,M15,万智牌2015 核心系列
+seven hundred and fifty-two,Chinese Traditional,M15,魔法風雲會2015 核心系列
+seven hundred and fifty-three,French,M15,Édition de base Magic 2015
+seven hundred and fifty-four,German,M15,Hauptset Magic 2015
+seven hundred and fifty-five,Italian,M15,Set Base Magic 2015
+seven hundred and fifty-six,Japanese,M15,『マジック基本セット2015』
+seven hundred and fifty-seven,Korean,M15,매직 2015 코어세트
+seven hundred and fifty-eight,Portuguese (Brazil),M15,Coleção Básica de Magic 2015
+seven hundred and fifty-nine,Russian,M15,Базовый выпуск Magic 2015
+seven hundred and sixty,Spanish,M15,Colección básica Magic 2015
+seven hundred and sixty-one,Chinese Simplified,M20,
+seven hundred and sixty-two,Chinese Traditional,M20,
+seven hundred and sixty-three,French,M20,Edition de base 2020
+seven hundred and sixty-four,German,M20,
+seven hundred and sixty-five,Italian,M20,
+seven hundred and sixty-six,Japanese,M20,
+seven hundred and sixty-seven,Korean,M20,
+seven hundred and sixty-eight,Portuguese (Brazil),M20,
+seven hundred and sixty-nine,Russian,M20,
+seven hundred and seventy,Spanish,M20,
+seven hundred and seventy-one,Chinese Simplified,M21,
+seven hundred and seventy-two,Chinese Traditional,M21,
+seven hundred and seventy-three,French,M21,Edition de base 2021
+seven hundred and seventy-four,German,M21,
+seven hundred and seventy-five,Italian,M21,
+seven hundred and seventy-six,Japanese,M21,
+seven hundred and seventy-seven,Korean,M21,
+seven hundred and seventy-eight,Portuguese (Brazil),M21,
+seven hundred and seventy-nine,Russian,M21,
+seven hundred and eighty,Spanish,M21,
+seven hundred and eighty-one,Chinese Simplified,MBS,围攻秘罗地
+seven hundred and eighty-two,Chinese Traditional,MBS,圍攻秘羅地
+seven hundred and eighty-three,French,MBS,Mirrodin Besieged
+seven hundred and eighty-four,German,MBS,Mirrodins Belagerung
+seven hundred and eighty-five,Italian,MBS,Mirrodin Assediato
+seven hundred and eighty-six,Japanese,MBS,ミラディン包囲戦
+seven hundred and eighty-seven,Korean,MBS,미로딘 포위전
+seven hundred and eighty-eight,Portuguese (Brazil),MBS,Mirrodin Sitiada
+seven hundred and eighty-nine,Russian,MBS,Осада Мирродина
+seven hundred and ninety,Spanish,MBS,Mirrodin sitiado
+seven hundred and ninety-one,Chinese Simplified,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-two,Chinese Traditional,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-three,French,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-four,German,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-five,Italian,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-six,Japanese,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-seven,Korean,MM2,Modern Masters 2015 Edition
+seven hundred and ninety-eight,Portuguese (Brazil),MM2,Modern Masters 2015 Edition
+seven hundred and ninety-nine,Russian,MM2,Modern Masters 2015 Edition
+eight hundred,Spanish,MM2,Modern Masters 2015 Edition
+eight hundred and one,Chinese Simplified,MMA,Modern Masters
+eight hundred and two,Chinese Traditional,MMA,Modern Masters
+eight hundred and three,French,MMA,Modern Masters
+eight hundred and four,German,MMA,Modern Masters
+eight hundred and five,Italian,MMA,Modern Masters
+eight hundred and six,Japanese,MMA,Modern Masters
+eight hundred and seven,Korean,MMA,Modern Masters
+eight hundred and eight,Portuguese (Brazil),MMA,Modern Masters
+eight hundred and nine,Russian,MMA,Modern Masters
+eight hundred and ten,Spanish,MMA,Modern Masters
+eight hundred and eleven,Chinese Simplified,MMQ,
+eight hundred and twelve,Chinese Traditional,MMQ,
+eight hundred and thirteen,French,MMQ,Masques de Mercadia
+eight hundred and fourteen,German,MMQ,
+eight hundred and fifteen,Italian,MMQ,
+eight hundred and sixteen,Japanese,MMQ,
+eight hundred and seventeen,Korean,MMQ,
+eight hundred and eighteen,Portuguese (Brazil),MMQ,
+eight hundred and nineteen,Russian,MMQ,
+eight hundred and twenty,Spanish,MMQ,
+eight hundred and twenty-one,Chinese Simplified,MOR,晨光
+eight hundred and twenty-two,Chinese Traditional,MOR,晨光
+eight hundred and twenty-three,French,MOR,Lèveciel
+eight hundred and twenty-four,German,MOR,Morgenluft
+eight hundred and twenty-five,Italian,MOR,Aurora
+eight hundred and twenty-six,Japanese,MOR,モーニングタイド
+eight hundred and twenty-seven,Korean,MOR,일출
+eight hundred and twenty-eight,Portuguese (Brazil),MOR,Alvorecer
+eight hundred and twenty-nine,Russian,MOR,Рассвет
+eight hundred and thirty,Spanish,MOR,
+eight hundred and thirty-one,Chinese Simplified,MRD,秘罗地
+eight hundred and thirty-two,Chinese Traditional,MRD,秘羅地
+eight hundred and thirty-three,French,MRD,Mirrodin
+eight hundred and thirty-four,German,MRD,Mirrodin
+eight hundred and thirty-five,Italian,MRD,Mirrodin
+eight hundred and thirty-six,Japanese,MRD,ミラディン
+eight hundred and thirty-seven,Korean,MRD,미로딘
+eight hundred and thirty-eight,Portuguese (Brazil),MRD,Mirrodin
+eight hundred and thirty-nine,Russian,MRD,Mirrodin
+eight hundred and forty,Spanish,MRD,Mirrodin
+eight hundred and forty-one,Chinese Simplified,ODY,奥德赛
+eight hundred and forty-two,Chinese Traditional,ODY,奧德賽
+eight hundred and forty-three,French,ODY,Odyssée
+eight hundred and forty-four,German,ODY,Odyssee
+eight hundred and forty-five,Italian,ODY,Odissea
+eight hundred and forty-six,Japanese,ODY,オデッセイ
+eight hundred and forty-seven,Korean,ODY,오디세이
+eight hundred and forty-eight,Portuguese (Brazil),ODY,Odyssey
+eight hundred and forty-nine,Russian,ODY,Odyssey
+eight hundred and fifty,Spanish,ODY,Odisea
+eight hundred and fifty-one,Chinese Simplified,OGW,守护者誓约
+eight hundred and fifty-two,Chinese Traditional,OGW,守護者誓約
+eight hundred and fifty-three,French,OGW,Le serment des Sentinelles
+eight hundred and fifty-four,German,OGW,Eid der Wächter
+eight hundred and fifty-five,Italian,OGW,Giuramento dei Guardiani
+eight hundred and fifty-six,Japanese,OGW,『ゲートウォッチの誓い』
+eight hundred and fifty-seven,Korean,OGW,관문수호대의 맹세
+eight hundred and fifty-eight,Portuguese (Brazil),OGW,Juramento das Sentinelas
+eight hundred and fifty-nine,Russian,OGW,Клятва Стражей
+eight hundred and sixty,Spanish,OGW,El juramento de los Guardianes
+eight hundred and sixty-one,Chinese Simplified,ONS,
+eight hundred and sixty-two,Chinese Traditional,ONS,
+eight hundred and sixty-three,French,ONS,Carnage
+eight hundred and sixty-four,German,ONS,Onslaught
+eight hundred and sixty-five,Italian,ONS,
+eight hundred and sixty-six,Japanese,ONS,
+eight hundred and sixty-seven,Korean,ONS,
+eight hundred and sixty-eight,Portuguese (Brazil),ONS,
+eight hundred and sixty-nine,Russian,ONS,
+eight hundred and seventy,Spanish,ONS,Embestida
+eight hundred and seventy-one,Chinese Simplified,ORI,万智牌：起源
+eight hundred and seventy-two,Chinese Traditional,ORI,魔法風雲會：起源
+eight hundred and seventy-three,French,ORI,Magic Origines
+eight hundred and seventy-four,German,ORI,Magic Ursprünge
+eight hundred and seventy-five,Italian,ORI,Magic Origins
+eight hundred and seventy-six,Japanese,ORI,『マジック・オリジン』
+eight hundred and seventy-seven,Korean,ORI,매직의 기원
+eight hundred and seventy-eight,Portuguese (Brazil),ORI,Magic – Origens
+eight hundred and seventy-nine,Russian,ORI,Magic: Истоки
+eight hundred and eighty,Spanish,ORI,Magic Orígenes
+eight hundred and eighty-one,Chinese Simplified,PC2,Planechase (2012 Edition)
+eight hundred and eighty-two,Chinese Traditional,PC2,Planechase (2012 Edition)
+eight hundred and eighty-three,French,PC2,Planechase (2012 Edition)
+eight hundred and eighty-four,German,PC2,Planechase (2012 Edition)
+eight hundred and eighty-five,Italian,PC2,Planechase (2012 Edition)
+eight hundred and eighty-six,Japanese,PC2,Planechase (2012 Edition)
+eight hundred and eighty-seven,Korean,PC2,Planechase (2012 Edition)
+eight hundred and eighty-eight,Portuguese (Brazil),PC2,Planechase (2012 Edition)
+eight hundred and eighty-nine,Russian,PC2,Planechase (2012 Edition)
+eight hundred and ninety,Spanish,PC2,Planechase (2012 Edition)
+eight hundred and ninety-one,Chinese Simplified,PCA,Planechase Anthology
+eight hundred and ninety-two,Chinese Traditional,PCA,Planechase Anthology
+eight hundred and ninety-three,French,PCA,Planechase Anthology
+eight hundred and ninety-four,German,PCA,Planechase Anthology
+eight hundred and ninety-five,Italian,PCA,Planechase Anthology
+eight hundred and ninety-six,Japanese,PCA,Planechase Anthology
+eight hundred and ninety-seven,Korean,PCA,Planechase Anthology
+eight hundred and ninety-eight,Portuguese (Brazil),PCA,Planechase Anthology
+eight hundred and ninety-nine,Russian,PCA,Planechase Anthology
+nine hundred,Spanish,PCA,Planechase Anthology
+nine hundred and one,Chinese Simplified,PCY,Prophecy
+nine hundred and two,Chinese Traditional,PCY,Prophecy
+nine hundred and three,French,PCY,Prophétie
+nine hundred and four,German,PCY,Prophecy
+nine hundred and five,Italian,PCY,Prophecy
+nine hundred and six,Japanese,PCY,Prophecy
+nine hundred and seven,Korean,PCY,Prophecy
+nine hundred and eight,Portuguese (Brazil),PCY,Prophecy
+nine hundred and nine,Russian,PCY,Prophecy
+nine hundred and ten,Spanish,PCY,Prophecy
+nine hundred and eleven,Chinese Simplified,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and twelve,Chinese Traditional,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and thirteen,French,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and fourteen,German,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and fifteen,Italian,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and sixteen,Japanese,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and seventeen,Korean,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and eighteen,Portuguese (Brazil),PD2,Premium Deck Series: Fire & Lightning
+nine hundred and nineteen,Russian,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and twenty,Spanish,PD2,Premium Deck Series: Fire & Lightning
+nine hundred and twenty-one,Chinese Simplified,PLC,时空混沌
+nine hundred and twenty-two,Chinese Traditional,PLC,Planar Chaos
+nine hundred and twenty-three,French,PLC,Chaos planaire
+nine hundred and twenty-four,German,PLC,Weltenchaos
+nine hundred and twenty-five,Italian,PLC,Caos Planar
+nine hundred and twenty-six,Japanese,PLC,次元の混乱
+nine hundred and twenty-seven,Korean,PLC,차원의 혼돈
+nine hundred and twenty-eight,Portuguese (Brazil),PLC,Caos Planar
+nine hundred and twenty-nine,Russian,PLC,Вселенский Хаос
+nine hundred and thirty,Spanish,PLC,Caos Planar
+nine hundred and thirty-one,Chinese Simplified,RAV,拉尼卡公会城
+nine hundred and thirty-two,Chinese Traditional,RAV,拉尼卡公會城
+nine hundred and thirty-three,French,RAV,Ravnica: la Cité des Guildes
+nine hundred and thirty-four,German,RAV,Ravnica: Stadt der Gilden
+nine hundred and thirty-five,Italian,RAV,Ravnica: Città delle Gilde
+nine hundred and thirty-six,Japanese,RAV,ラヴニカ：ギルドの都
+nine hundred and thirty-seven,Korean,RAV,라브니카: 길드들의 도시
+nine hundred and thirty-eight,Portuguese (Brazil),RAV,Ravnica: A Cidade das Guildas
+nine hundred and thirty-nine,Russian,RAV,Равника: Город Гильдий
+nine hundred and forty,Spanish,RAV,Rávnica: Ciudad de gremios
+nine hundred and forty-one,Chinese Simplified,RIX,
+nine hundred and forty-two,Chinese Traditional,RIX,
+nine hundred and forty-three,French,RIX,Les combattants d'Ixalan
+nine hundred and forty-four,German,RIX,
+nine hundred and forty-five,Italian,RIX,
+nine hundred and forty-six,Japanese,RIX,
+nine hundred and forty-seven,Korean,RIX,
+nine hundred and forty-eight,Portuguese (Brazil),RIX,
+nine hundred and forty-nine,Russian,RIX,
+nine hundred and fifty,Spanish,RIX,
+nine hundred and fifty-one,Chinese Simplified,RNA,
+nine hundred and fifty-two,Chinese Traditional,RNA,
+nine hundred and fifty-three,French,RNA,L'allégeance de Ravnica
+nine hundred and fifty-four,German,RNA,
+nine hundred and fifty-five,Italian,RNA,
+nine hundred and fifty-six,Japanese,RNA,
+nine hundred and fifty-seven,Korean,RNA,
+nine hundred and fifty-eight,Portuguese (Brazil),RNA,
+nine hundred and fifty-nine,Russian,RNA,
+nine hundred and sixty,Spanish,RNA,
+nine hundred and sixty-one,Chinese Simplified,RTR,再访拉尼卡
+nine hundred and sixty-two,Chinese Traditional,RTR,再訪拉尼卡
+nine hundred and sixty-three,French,RTR,Retour sur Ravnica
+nine hundred and sixty-four,German,RTR,Rückkehr nach Ravnica
+nine hundred and sixty-five,Italian,RTR,Ritorno a Ravnica
+nine hundred and sixty-six,Japanese,RTR,『ラヴニカへの回帰』
+nine hundred and sixty-seven,Korean,RTR,라브니카로의 귀환
+nine hundred and sixty-eight,Portuguese (Brazil),RTR,Retorno a Ravnica
+nine hundred and sixty-nine,Russian,RTR,Возвращение в Равнику
+nine hundred and seventy,Spanish,RTR,Regreso a Rávnica
+nine hundred and seventy-one,Chinese Simplified,SCG,
+nine hundred and seventy-two,Chinese Traditional,SCG,
+nine hundred and seventy-three,French,SCG,Fléau
+nine hundred and seventy-four,German,SCG,Scourge
+nine hundred and seventy-five,Italian,SCG,
+nine hundred and seventy-six,Japanese,SCG,
+nine hundred and seventy-seven,Korean,SCG,
+nine hundred and seventy-eight,Portuguese (Brazil),SCG,
+nine hundred and seventy-nine,Russian,SCG,
+nine hundred and eighty,Spanish,SCG,Azote
+nine hundred and eighty-one,Chinese Simplified,SHM,暗影荒原
+nine hundred and eighty-two,Chinese Traditional,SHM,闇影荒原
+nine hundred and eighty-three,French,SHM,Sombrelande
+nine hundred and eighty-four,German,SHM,Schattenmoor
+nine hundred and eighty-five,Italian,SHM,Landa Tenebrosa
+nine hundred and eighty-six,Japanese,SHM,シャドウムーア
+nine hundred and eighty-seven,Korean,SHM,샤도우무어
+nine hundred and eighty-eight,Portuguese (Brazil),SHM,Pântano Sombrio
+nine hundred and eighty-nine,Russian,SHM,Шэдоумур
+nine hundred and ninety,Spanish,SHM,Páramo Sombrío
+nine hundred and ninety-one,Chinese Simplified,SOI,依尼翠暗影
+nine hundred and ninety-two,Chinese Traditional,SOI,依尼翠闇影
+nine hundred and ninety-three,French,SOI,Ténèbres sur Innistrad
+nine hundred and ninety-four,German,SOI,Schatten über Innistrad
+nine hundred and ninety-five,Italian,SOI,Ombre su Innistrad
+nine hundred and ninety-six,Japanese,SOI,『イニストラードを覆う影』
+nine hundred and ninety-seven,Korean,SOI,이니스트라드에 드리운 그림자
+nine hundred and ninety-eight,Portuguese (Brazil),SOI,Sombras Em Innistrad
+nine hundred and ninety-nine,Russian,SOI,Тени над Иннистрадом
+one thousand,Spanish,SOI,Sombras sobre Innistrad
+one thousand and one,Chinese Simplified,SOK,神河任侠传
+one thousand and two,Chinese Traditional,SOK,神河任俠傳
+one thousand and three,French,SOK,Libérateurs de Kamigawa
+one thousand and four,German,SOK,Retter von Kamigawa
+one thousand and five,Italian,SOK,Liberatori di Kamigawa
+one thousand and six,Japanese,SOK,神河救済
+one thousand and seven,Korean,SOK,카미가와의 구원자
+one thousand and eight,Portuguese (Brazil),SOK,Salvadores de Kamigawa
+one thousand and nine,Russian,SOK,Saviors of Kamigawa
+one thousand and ten,Spanish,SOK,Salvadores de Kamigawa
+one thousand and eleven,Chinese Simplified,STH,
+one thousand and twelve,Chinese Traditional,STH,
+one thousand and thirteen,French,STH,Forteresse
+one thousand and fourteen,German,STH,
+one thousand and fifteen,Italian,STH,
+one thousand and sixteen,Japanese,STH,
+one thousand and seventeen,Korean,STH,
+one thousand and eighteen,Portuguese (Brazil),STH,
+one thousand and nineteen,Russian,STH,
+one thousand and twenty,Spanish,STH,
+one thousand and twenty-one,Chinese Simplified,THB,
+one thousand and twenty-two,Chinese Traditional,THB,
+one thousand and twenty-three,French,THB,Theros par-delà la mort
+one thousand and twenty-four,German,THB,
+one thousand and twenty-five,Italian,THB,
+one thousand and twenty-six,Japanese,THB,
+one thousand and twenty-seven,Korean,THB,
+one thousand and twenty-eight,Portuguese (Brazil),THB,
+one thousand and twenty-nine,Russian,THB,
+one thousand and thirty,Spanish,THB,
+one thousand and thirty-one,Chinese Simplified,THS,塞洛斯
+one thousand and thirty-two,Chinese Traditional,THS,塞洛斯
+one thousand and thirty-three,French,THS,Theros
+one thousand and thirty-four,German,THS,Theros
+one thousand and thirty-five,Italian,THS,Theros
+one thousand and thirty-six,Japanese,THS,『テーロス』
+one thousand and thirty-seven,Korean,THS,테로스
+one thousand and thirty-eight,Portuguese (Brazil),THS,Theros
+one thousand and thirty-nine,Russian,THS,Терос
+one thousand and forty,Spanish,THS,Theros
+one thousand and forty-one,Chinese Simplified,TMP,
+one thousand and forty-two,Chinese Traditional,TMP,
+one thousand and forty-three,French,TMP,Tempête
+one thousand and forty-four,German,TMP,
+one thousand and forty-five,Italian,TMP,
+one thousand and forty-six,Japanese,TMP,
+one thousand and forty-seven,Korean,TMP,
+one thousand and forty-eight,Portuguese (Brazil),TMP,
+one thousand and forty-nine,Russian,TMP,
+one thousand and fifty,Spanish,TMP,
+one thousand and fifty-one,Chinese Simplified,TOR,绝境
+one thousand and fifty-two,Chinese Traditional,TOR,絕境
+one thousand and fifty-three,French,TOR,Tourment
+one thousand and fifty-four,German,TOR,Qualen
+one thousand and fifty-five,Italian,TOR,Tormento
+one thousand and fifty-six,Japanese,TOR,トーメント
+one thousand and fifty-seven,Korean,TOR,고통
+one thousand and fifty-eight,Portuguese (Brazil),TOR,Torment
+one thousand and fifty-nine,Russian,TOR,Torment
+one thousand and sixty,Spanish,TOR,Tormento
+one thousand and sixty-one,Chinese Simplified,TPR,Tempest Remastered
+one thousand and sixty-two,Chinese Traditional,TPR,Tempest Remastered
+one thousand and sixty-three,French,TPR,Tempest Remastered
+one thousand and sixty-four,German,TPR,Tempest Remastered
+one thousand and sixty-five,Italian,TPR,Tempest Remastered
+one thousand and sixty-six,Japanese,TPR,Tempest Remastered
+one thousand and sixty-seven,Korean,TPR,Tempest Remastered
+one thousand and sixty-eight,Portuguese (Brazil),TPR,Tempest Remastered
+one thousand and sixty-nine,Russian,TPR,Tempest Remastered
+one thousand and seventy,Spanish,TPR,Tempest Remastered
+one thousand and seventy-one,Chinese Simplified,TSP,时间漩涡
+one thousand and seventy-two,Chinese Traditional,TSP,Time Spiral
+one thousand and seventy-three,French,TSP,Spirale temporelle
+one thousand and seventy-four,German,TSP,Zeitspirale
+one thousand and seventy-five,Italian,TSP,Espiral Temporal
+one thousand and seventy-six,Japanese,TSP,時のらせん
+one thousand and seventy-seven,Korean,TSP,시간의 나선
+one thousand and seventy-eight,Portuguese (Brazil),TSP,Espiral Temporal
+one thousand and seventy-nine,Russian,TSP,Спираль Времени
+one thousand and eighty,Spanish,TSP,Espiral del tiempo
+one thousand and eighty-one,Chinese Simplified,UDS,
+one thousand and eighty-two,Chinese Traditional,UDS,
+one thousand and eighty-three,French,UDS,La destinée d'Urza
+one thousand and eighty-four,German,UDS,
+one thousand and eighty-five,Italian,UDS,
+one thousand and eighty-six,Japanese,UDS,
+one thousand and eighty-seven,Korean,UDS,
+one thousand and eighty-eight,Portuguese (Brazil),UDS,
+one thousand and eighty-nine,Russian,UDS,
+one thousand and ninety,Spanish,UDS,
+one thousand and ninety-one,Chinese Simplified,ULG,
+one thousand and ninety-two,Chinese Traditional,ULG,
+one thousand and ninety-three,French,ULG,L'héritage d'Urza
+one thousand and ninety-four,German,ULG,
+one thousand and ninety-five,Italian,ULG,
+one thousand and ninety-six,Japanese,ULG,
+one thousand and ninety-seven,Korean,ULG,
+one thousand and ninety-eight,Portuguese (Brazil),ULG,
+one thousand and ninety-nine,Russian,ULG,
+"one thousand, one hundred",Spanish,ULG,
+"one thousand, one hundred and one",Chinese Simplified,USG,
+"one thousand, one hundred and two",Chinese Traditional,USG,
+"one thousand, one hundred and three",French,USG,L'épopée d'Urza
+"one thousand, one hundred and four",German,USG,
+"one thousand, one hundred and five",Italian,USG,
+"one thousand, one hundred and six",Japanese,USG,
+"one thousand, one hundred and seven",Korean,USG,
+"one thousand, one hundred and eight",Portuguese (Brazil),USG,
+"one thousand, one hundred and nine",Russian,USG,
+"one thousand, one hundred and ten",Spanish,USG,
+"one thousand, one hundred and eleven",Chinese Simplified,V09,From The Vault: Exiled
+"one thousand, one hundred and twelve",Chinese Traditional,V09,From The Vault: Exiled
+"one thousand, one hundred and thirteen",French,V09,From The Vault: Exiled
+"one thousand, one hundred and fourteen",German,V09,From The Vault: Exiled
+"one thousand, one hundred and fifteen",Italian,V09,From The Vault: Exiled
+"one thousand, one hundred and sixteen",Japanese,V09,From The Vault: Exiled
+"one thousand, one hundred and seventeen",Korean,V09,From The Vault: Exiled
+"one thousand, one hundred and eighteen",Portuguese (Brazil),V09,From The Vault: Exiled
+"one thousand, one hundred and nineteen",Russian,V09,From The Vault: Exiled
+"one thousand, one hundred and twenty",Spanish,V09,From The Vault: Exiled
+"one thousand, one hundred and twenty-one",Chinese Simplified,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-two",Chinese Traditional,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-three",French,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-four",German,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-five",Italian,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-six",Japanese,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-seven",Korean,V10,From The Vault: Relics
+"one thousand, one hundred and twenty-eight",Portuguese (Brazil),V10,From The Vault: Relics
+"one thousand, one hundred and twenty-nine",Russian,V10,From The Vault: Relics
+"one thousand, one hundred and thirty",Spanish,V10,From The Vault: Relics
+"one thousand, one hundred and thirty-one",Chinese Simplified,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-two",Chinese Traditional,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-three",French,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-four",German,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-five",Italian,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-six",Japanese,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-seven",Korean,V11,From The Vault: Legends
+"one thousand, one hundred and thirty-eight",Portuguese (Brazil),V11,From The Vault: Legends
+"one thousand, one hundred and thirty-nine",Russian,V11,From The Vault: Legends
+"one thousand, one hundred and forty",Spanish,V11,From The Vault: Legends
+"one thousand, one hundred and forty-one",Chinese Simplified,V12,From The Vault: Realms
+"one thousand, one hundred and forty-two",Chinese Traditional,V12,From The Vault: Realms
+"one thousand, one hundred and forty-three",French,V12,From The Vault: Realms
+"one thousand, one hundred and forty-four",German,V12,From The Vault: Realms
+"one thousand, one hundred and forty-five",Italian,V12,From The Vault: Realms
+"one thousand, one hundred and forty-six",Japanese,V12,From The Vault: Realms
+"one thousand, one hundred and forty-seven",Korean,V12,From The Vault: Realms
+"one thousand, one hundred and forty-eight",Portuguese (Brazil),V12,From The Vault: Realms
+"one thousand, one hundred and forty-nine",Russian,V12,From The Vault: Realms
+"one thousand, one hundred and fifty",Spanish,V12,From The Vault: Realms
+"one thousand, one hundred and fifty-one",Chinese Simplified,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-two",Chinese Traditional,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-three",French,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-four",German,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-five",Italian,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-six",Japanese,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-seven",Korean,V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-eight",Portuguese (Brazil),V13,From The Vault: Twenty
+"one thousand, one hundred and fifty-nine",Russian,V13,From The Vault: Twenty
+"one thousand, one hundred and sixty",Spanish,V13,From The Vault: Twenty
+"one thousand, one hundred and sixty-one",Chinese Simplified,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-two",Chinese Traditional,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-three",French,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-four",German,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-five",Italian,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-six",Japanese,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-seven",Korean,V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-eight",Portuguese (Brazil),V14,From The Vault: Annihilation
+"one thousand, one hundred and sixty-nine",Russian,V14,From The Vault: Annihilation
+"one thousand, one hundred and seventy",Spanish,V14,From The Vault: Annihilation
+"one thousand, one hundred and seventy-one",Chinese Simplified,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-two",Chinese Traditional,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-three",French,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-four",German,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-five",Italian,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-six",Japanese,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-seven",Korean,V15,From the Vault: Angels
+"one thousand, one hundred and seventy-eight",Portuguese (Brazil),V15,From the Vault: Angels
+"one thousand, one hundred and seventy-nine",Russian,V15,From the Vault: Angels
+"one thousand, one hundred and eighty",Spanish,V15,From the Vault: Angels
+"one thousand, one hundred and eighty-one",Chinese Simplified,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-two",Chinese Traditional,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-three",French,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-four",German,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-five",Italian,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-six",Japanese,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-seven",Korean,V16,From The Vault: Lore
+"one thousand, one hundred and eighty-eight",Portuguese (Brazil),V16,From The Vault: Lore
+"one thousand, one hundred and eighty-nine",Russian,V16,From The Vault: Lore
+"one thousand, one hundred and ninety",Spanish,V16,From The Vault: Lore
+"one thousand, one hundred and ninety-one",Chinese Simplified,WAR,
+"one thousand, one hundred and ninety-two",Chinese Traditional,WAR,
+"one thousand, one hundred and ninety-three",French,WAR,La Guerre des Planeswlakers
+"one thousand, one hundred and ninety-four",German,WAR,
+"one thousand, one hundred and ninety-five",Italian,WAR,
+"one thousand, one hundred and ninety-six",Japanese,WAR,
+"one thousand, one hundred and ninety-seven",Korean,WAR,
+"one thousand, one hundred and ninety-eight",Portuguese (Brazil),WAR,
+"one thousand, one hundred and ninety-nine",Russian,WAR,
+"one thousand, two hundred",Spanish,WAR,
+"one thousand, two hundred and one",Chinese Simplified,WTH,
+"one thousand, two hundred and two",Chinese Traditional,WTH,
+"one thousand, two hundred and three",French,WTH,Aquilon
+"one thousand, two hundred and four",German,WTH,
+"one thousand, two hundred and five",Italian,WTH,
+"one thousand, two hundred and six",Japanese,WTH,
+"one thousand, two hundred and seven",Korean,WTH,
+"one thousand, two hundred and eight",Portuguese (Brazil),WTH,
+"one thousand, two hundred and nine",Russian,WTH,
+"one thousand, two hundred and ten",Spanish,WTH,

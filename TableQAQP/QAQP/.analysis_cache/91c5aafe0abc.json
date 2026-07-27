@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["region"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a simple frequency count across 4 categories in a small dataset (1338 rows). A full scan is efficient and exact. No sampling or AQP needed."}

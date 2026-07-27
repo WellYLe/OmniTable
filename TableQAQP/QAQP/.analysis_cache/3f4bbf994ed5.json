@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["tag"], "aggregation_column": null, "filter_columns": ["tag"], "filter_hint": "tag = '2010s'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 96 rows, so a full scan is trivial and more accurate than sampling. This is a simple COUNT with a filter on tag. No AQP needed."}

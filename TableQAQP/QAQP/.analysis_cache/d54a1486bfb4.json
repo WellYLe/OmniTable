@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": ["station_id", "status"], "aggregation_column": null, "filter_columns": ["status"], "filter_hint": "status = 'San Bernardino'", "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 12 rows, so a full scan is trivial and more accurate than sampling. No AQP needed."}

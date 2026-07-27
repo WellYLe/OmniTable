@@ -1,0 +1,7 @@
+status_id,status_value
+I,Order Received
+II,Pending Delivery
+III,Delivery In Progress
+IV,Delivered
+V,Cancelled
+VI,Returned

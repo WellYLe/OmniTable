@@ -1,0 +1,139 @@
+Id,Name,FullComment,Summary,ApiCalls,CommentIsXml,SampledAt,SolutionId,Lang,NameTokenized
+1148597,Vestris.ResourceLib.DialogTemplateControl.Write," <summary>
+        /// Write the dialog control to a binary stream.
+        /// </summary>
+        /// <param name=""w"">Binary stream.</param>
+",Write the dialog control to a binary stream.,Vestris.ResourceLib.User32.DIALOGITEMTEMPLATE.style System.IO.BinaryWriter.Write Vestris.ResourceLib.User32.DIALOGITEMTEMPLATE.dwExtendedStyle System.IO.BinaryWriter.Write Vestris.ResourceLib.User32.DIALOGITEMTEMPLATE.x System.IO.BinaryWriter.Write Vestri,1,636439668614707031,26553,en,dialog template control write
+7361908,SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD.Subtract," <summary>Translates a <see cref=""T:SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD""></see> by the negative of a specified size.</summary>
+        /// <returns>The translated <see cref=""T:SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD""></see>.</returns",Translates a T:SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD by the negative of a specified size.,SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD.X System.Drawing.Size.Width SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD.Y System.Drawing.Size.Height SharpMap.Data.Providers.EGIS.ShapeFileLib.PointD.new,1,636449196160409922,164972,en,point d subtract
+8745928,VaultFileRetrieve.Document.DocumentService.GetFileRenameRestrictionsByMasterIdAsync," <remarks/>
+",,VaultFileRetrieve.Document.DocumentService.GetFileRenameRestrictionsByMasterIdOperationCompleted VaultFileRetrieve.Document.DocumentService.GetFileRenameRestrictionsByMasterIdOperationCompleted VaultFileRetrieve.Document.DocumentService.OnGetFileRenameRes,1,636461513327724937,216427,,document service get file rename restrictions by master id async
+445229,Rhino.DocObjects.Tables.ObjectTable.Replace," <summary>
+    /// Replaces one object with new pointcloud object.
+    /// </summary>
+    /// <param name=""objref"">reference to old object to be replaced. The objref.Object() will be deleted.</param>
+    /// <param name=""pointcloud"">
+    /// new pointclou",Replaces one object with new pointcloud object.,Rhino.DocObjects.ObjRef.ConstPointer Rhino.Geometry.PointCloud.ConstPointer Rhino.RhinoDoc.m_docId <global namespace>.CRhinoDoc_ReplacePointCloud,1,636438438321499844,7896,en,object table replace
+4655860,Dataweb.NShape.Advanced.CursorProvider.RegisterCursor," <summary>
+		/// Registers a custom cursor that can be used with SetCursor.
+		/// </summary>
+		/// <param name=""resource"">The cursor resource.</param>
+		/// <returns>Id of the cursor.</returns>
+",Registers a custom cursor that can be used with SetCursor.,System.ArgumentNullException.new Dataweb.NShape.Advanced.CursorProvider.RegisterCursorResource,1,636444803636728281,110469,en,cursor provider register cursor
+8119542,Dataweb.NShape.Advanced.Geometry.UniteRectangles," <summary>
+		/// Merges two rectangles to a new rectangle that contains all the points of the two.
+		/// </summary>
+",Merges two rectangles to a new rectangle that contains all the points of the two.,Dataweb.NShape.Advanced.Geometry.IsValid Dataweb.NShape.Advanced.Geometry.IsValid System.Drawing.Rectangle.Round System.Drawing.Rectangle.Empty System.Drawing.Rectangle.X System.Drawing.RectangleF.X System.Math.Floor System.Drawing.Rectangle.X System.Math,1,636451056935136485,190485,en,geometry unite rectangles
+9121518,Uhuru.CloudFoundry.FileService.DirectoryAccounting.GetDirectoryFsrmQuota," <summary>
+        /// Gets the directory quota.
+        /// </summary>
+        /// <param name=""path"">The path.</param>
+        /// <returns>The fsrm quota instance.</returns>
+",Gets the directory quota.,Uhuru.CloudFoundry.FileService.DirectoryAccounting.CanonicalPath Uhuru.CloudFoundry.FileService.DirectoryAccounting.quotasCacheLock System.Collections.Generic.Dictionary.TryGetValue System.Runtime.InteropServices.COMException.ErrorCode System.Runtime.Inte,1,636472736144336285,230836,en,directory accounting get directory fsrm quota
+1114992,HCSAnalyzer.Forms.FormForMultivariateScreen.InitializeComponent," <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+",Required method for Designer support - do not modify  the contents of this method with the code editor.,System.Windows.Forms.DataGridViewCellStyle.new System.ComponentModel.ComponentResourceManager.new HCSAnalyzer.Forms.FormForMultivariateScreen.numericUpDownDimensionNumber System.Windows.Forms.NumericUpDown.new HCSAnalyzer.Forms.FormForMultivariateScreen.l,1,636439612024775390,24275,en,form for multivariate screen initialize component
+10297634,ICPSystemAlert.ICPEntities.AddToMeetingPresentationMappingInfoes," <summary>
+        /// Deprecated Method for adding a new object to the MeetingPresentationMappingInfoes EntitySet. Consider using the .Add method of the associated ObjectSet&lt;T&gt; property instead.
+        /// </summary>
+",Deprecated Method for adding a new object to the MeetingPresentationMappingInfoes EntitySet. Consider using the .Add method of the associated ObjectSet&lt;T&gt; property instead.,System.Data.Objects.ObjectContext.AddObject,1,636475362484449190,275114,en,icp entities add to meeting presentation mapping infoes
+1133479,location.LocationService.BeginSetGenericNotification," <remarks/>
+",,location.LocationService.BeginInvoke,1,636439637555488281,25253,,location service begin set generic notification
+6409395,RPG_Paper_Maker.GraphicControl.ResetGraphics, -------------------------------------------------------------------  ResetGraphics  -------------------------------------------------------------------,,RPG_Paper_Maker.GraphicControl.GraphicPanel.Image RPG_Paper_Maker.GraphicControl.GraphicPanel.Frame RPG_Paper_Maker.GraphicControl.GraphicPanel.Graphic RPG_Paper_Maker.SystemGraphic.GetDefaultEventGraphic RPG_Paper_Maker.GraphicControl.GraphicPanel.Invali,0,636447131182900156,147416,,graphic control reset graphics
+331075,Genetibase.UI.NuGenMeters.NuGenMeterGeneric.OnReleaseTickLineChanged," <summary>
+		/// Raises the <see cref=""E:Genetibase.UI.NuGenMeters.NuGenMeterGeneric.ReleaseTickLineChanged""/> event.
+		/// </summary>
+		/// <param name=""e"">The <see cref=""System.EventArgs""/> instance containing the event data.</param>
+",Raises the E:Genetibase.UI.NuGenMeters.NuGenMeterGeneric.ReleaseTickLineChanged event.,Genetibase.UI.NuGenMeters.NuGenMeterGeneric.InvokePropertyChanged,1,636438404165249844,6452,en,nu gen meter generic on release tick line changed
+9323807,PetriNetworkSimulator.Forms.Dialogs.TrustStoreForm.Dispose," <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name=""disposing"">true if managed resources should be disposed; otherwise, false.</param>
+",Clean up any resources being used.,System.ComponentModel.IContainer.Dispose PetriNetworkSimulator.Forms.Common.GeneralDialogForm.Dispose,1,636473007403432276,239504,en,trust store form dispose
+3917718,Microsoft.Windows.PowerShell.ScriptAnalyzer.BuiltinRules.AvoidUsernameAndPasswordParams.GetSourceType," <summary>
+        /// GetSourceType: Retrieves the type of the rule: builtin, managed or module.
+        /// </summary>
+","GetSourceType: Retrieves the type of the rule: builtin, managed or module.",Microsoft.Windows.PowerShell.ScriptAnalyzer.Generic.SourceType.Builtin,1,636444074768113594,98264,en,avoid username and password params get source type
+1026194,SobekCM.Resource_Object.Metadata_Modules.LearningObjects.LearningObjectMetadata.Add_TypicalAgeRange," <summary> Add a new typical age range ( IEEE-LOM 5.7 )  </summary>
+        /// <param name=""Value""></param>
+        /// <param name=""Language""></param>
+",Add a new typical age range ,SobekCM.Resource_Object.Metadata_Modules.LearningObjects.LOM_LanguageString.new System.Collections.Generic.List.Add,1,636439545597119140,21783,en,learning object metadata add_typical age range
+4277088,SharpMap.Data.FeatureDataTable.Select," <summary>
+        /// Selects a set of <see cref=""FeatureDataRow""/> instances 
+        /// which intersect with the given <paramref name=""geometry""/>.
+        /// </summary>
+        /// <param name=""geometry"">
+        /// The <see cref=""IGeometry""/> to p",Selects a set of FeatureDataRow instances  which intersect with the given .,SharpMap.Data.FeatureDataTable.GetAttributesExpression SharpMap.Expressions.FeatureQueryExpression.Intersects SharpMap.Data.FeatureDataTable.OnSelectRequested SharpMap.Data.FeatureDataRow.Geometry SharpMap.Data.FeatureDataRow.Geometry,1,636444380409676094,102614,en,feature data table select
+8729499,ChinookDatabase.Test.DatabaseTests.ChinookSqlServerFixture.CustomerId02HasProperUnicodeCharacters," <summary>
+        /// Verifies that the Unicode characters are populated properly.
+        /// </summary>
+",Verifies that the Unicode characters are populated properly.,ChinookDatabase.Test.DatabaseTests.ChinookSqlServerFixture.ExecuteQuery System.Data.DataRowCollection.Count Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.Equal Xunit.Assert.E,1,636461364461547100,215076,en,chinook sql server fixture customer id02has proper unicode characters
+10274180,KSPModAdmin.MainForm.ShowMe," <summary>
+        /// Bring form to front.
+        /// </summary>
+",Bring form to front.,System.Windows.Forms.FormWindowState.Minimized System.Windows.Forms.FormWindowState.Normal,1,636474973235906850,272128,en,main form show me
+2785726,Aardvark.Base.FastConcurrentLongSet.AddRange," <summary>
+        /// Add the supplied keys to the FastConcurrentLongSet.
+        /// </summary>
+",Add the supplied keys to the FastConcurrentLongSet.,Aardvark.Base.FastConcurrentLongSet.Add,1,636442432581214922,73610,en,fast concurrent long set add range
+5350134,iControl.LocalLBProfileTCPAnalytics.delete_all_profiles,-----------------------------------------------------------------------  delete_all_profiles -----------------------------------------------------------------------,,iControl.LocalLBProfileTCPAnalytics.Invoke,0,636445887169570078,124252,,local lb profile tcp analytics delete_all_profiles
+2796476,Aardvark.Base.ArrayFun.Map," <summary>
+        /// Create a copy of specified length starting at the specified
+        /// offset with the elements piped through a function.
+        /// The function gets the target index of the element as a second
+        /// argument.
+        /// <",Create a copy of specified length starting at the specified  offset with the elements piped through a function.  The function gets the target index of the element as a second  argument.,"T[].LongLength System.Math.Min Aardvark.Base.ArrayFun.Map<T, Tr>(T[], long, long, System.Func<T, long, Tr>).element_index_fun",1,636442432585433672,73610,en,array fun map
+9689355,PixPuzzle.Data.Grid.CreatePath," <summary>
+		/// Create a path between the current known path and the given cell.
+		/// </summary>
+		/// <param name=""cell"">Cell.</param>
+",Create a path between the current known path and the given cell.,System.String.Empty PixPuzzle.Data.Path.Length PixPuzzle.Data.Path.ExpectedLength PixPuzzle.Data.Cell.X PixPuzzle.Data.Cell.X PixPuzzle.Data.Cell.Y PixPuzzle.Data.Cell.Y System.Math.Abs System.Math.Abs PixPuzzle.Data.Cell.Path PixPuzzle.Data.Path.AddCell ,1,636473459866353472,248753,en,grid create path
+302751,NGit.Revwalk.Filter.PatternMatchRevFilter.ForceToRaw," <summary>Encode a string pattern for faster matching on byte arrays.</summary>
+		/// <remarks>
+		/// Encode a string pattern for faster matching on byte arrays.
+		/// <p>
+		/// Force the characters to our funny UTF-8 only convention that we use on
+		/// ",Encode a string pattern for faster matching on byte arrays.,NGit.Constants.Encode System.Byte[].Length System.Text.StringBuilder.new System.Byte[].Length System.Text.StringBuilder.Append System.Text.StringBuilder.ToString,1,636438384740249844,5959,en,pattern match rev filter force to raw
+674705,ExpressionParser.Form1.WriteResult," <summary>
+		/// Summary of WriteResult.
+		/// </summary>
+		/// <param name=szResult></param>
+		/// 		
+",Summary of WriteResult.,System.Windows.Forms.TextBox.Text,1,636438744319702969,15231,en,form1 write result
+4533928,IllusionPlugin.ModPrefs.GetInt," <summary>
+        /// Gets an int from the ini.
+        /// </summary>
+        /// <param name=""section"">Section of the key.</param>
+        /// <param name=""name"">Name of the key.</param>
+        /// <param name=""defaultValue"">Value that should be used ",Gets an int from the ini.,IllusionPlugin.IniFile.IniReadValue System.Int32.TryParse IllusionPlugin.ModPrefs.SetInt,1,636444617540790781,106671,en,mod prefs get int
+2446294,System.Windows.Media.Animation.CharAnimationBase.GetCurrentValue," <summary> 
+        /// Calculates the value this animation believes should be the current value for the property. 
+        /// </summary>
+        /// <param name=""defaultOriginValue""> 
+        /// This value is the suggested origin value provided to the ",Calculates the value this animation believes should be the current value for the property.,System.ArgumentNullException.new System.Windows.Media.Animation.AnimationClock.CurrentState System.Windows.Media.Animation.CharAnimationBase.GetCurrentValueCore,1,636441648333320312,62614,en,char animation base get current value
+2987160,Miotsukushi.Model.KanColle.FleetData.Recalc," <summary>
+        /// 合計レベルとかの計算
+        /// </summary>
+",合計レベルとかの計算,Miotsukushi.Model.MainModel.kancolleModel System.Collections.ObjectModel.ObservableCollection.Count Miotsukushi.Model.KanColle.ShipData.shipid System.Collections.ObjectModel.ObservableCollection.FirstOrDefault Miotsukushi.Model.KanColle.ShipData.level Mio,1,636442912115473047,77615,ja,fleet data recalc
+3336019,NetOffice.MSHTMLApi.DispHTMLWndSelectElement.querySelectorAll," <summary>
+		/// SupportByVersion MSHTML 4
+		/// 
+		/// </summary>
+		/// <param name=""v"">string v</param>
+",SupportByVersion MSHTML 4,NetOffice.Invoker.ValidateParamsArray NetOffice.Invoker.MethodReturn NetOffice.Core.CreateObjectFromComProxy,1,636443356490242500,84212,en,disp html wnd select element query selector all
+6076941,BF2ScriptingEngine.Scripting.Tokenizer.Tokenize," <summary>
+        /// Performs tokenization on a non-tokenized input string with the specified patterns
+        /// </summary>
+        /// <param name=""input"">The input string we are trying to tokenize</param>
+        /// <exception cref=""ArgumentExcepti",Performs tokenization on a non-tokenized input string with the specified patterns,System.Collections.Generic.KeyValuePair.Value System.Text.RegularExpressions.RegexOptions.Multiline System.Text.RegularExpressions.RegexOptions.IgnoreCase System.Text.RegularExpressions.Regex.new System.String.Trim System.Text.RegularExpressions.Regex.Mat,1,636446543214003672,135667,en,tokenizer tokenize
+3011714,Nettiers.AdventureWorks.Data.WebServiceClient.WsVendorContactProviderBase.Convert," <summary>
+		/// Convert a collection from  to a nettiers collection to a the ws proxy collection.
+		/// </summary>
+",Convert a collection from to a nettiers collection to a the ws proxy collection.,Nettiers.AdventureWorks.Entities.TList.Count Nettiers.AdventureWorks.Data.WebServiceClient.WsVendorContactProviderBase.Convert,1,636442951682973047,77898,en,ws vendor contact provider base convert
+6078833,FreeRaider.Gui.Update,"
+         * General GUI update routines.
+",,FreeRaider.Global.FontManager FreeRaider.FontManager.Update,1,636446546095878672,135745,,gui update
+10060458,DragDropSF.sforce1.SforceService.describeThemeAsync," <remarks/>
+",,DragDropSF.sforce1.SforceService.describeThemeOperationCompleted DragDropSF.sforce1.SforceService.describeThemeOperationCompleted DragDropSF.sforce1.SforceService.OndescribeThemeOperationCompleted System.Threading.SendOrPostCallback.new DragDropSF.sforce1,1,636474396708867535,263704,,sforce service describe theme async

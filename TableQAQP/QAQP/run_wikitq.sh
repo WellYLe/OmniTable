@@ -1,2 +1,0 @@
-# python experiment_multi.py --benchmark wikitq4k --samples 10000 > ./wikitq4k/qaqp_dsv4_0518.log 2>&1
-# python experiment_multi.py --benchmark wikitq --samples 10000 > ./wikitqall/qaqp_dsv4_0518.log 2>&1

@@ -1,0 +1,11 @@
+id,flavorText,language,multiverseid,name,text,type,uuid
+5,すべての意思を、この手で成そう。,Japanese,148028.0,祖神に選ばれし者,"先制攻撃 （このクリーチャーは先制攻撃を持たないクリーチャーよりも先に戦闘ダメージを与える。）
+祖神に選ばれし者が場に出たとき、あなたはあなたの墓地にあるカード１枚につき１点のライフを得る。",クリーチャー — 人間・クレリック,5f8287b1-5bb6-5f4c-ad17-316a40d5bb0c
+6,"""A vontade de todos pelas minhas mãos realizada.""",Portuguese (Brazil),149551.0,Eleito da Ancestral,"Iniciativa (Esta criatura causa dano de combate antes de criaturas sem a habilidade de iniciativa.)
+Quando Eleito da Ancestral entra em jogo, você ganha 1 ponto de vida para cada card em seu cemitério.",Criatura — Humano Clérigo,5f8287b1-5bb6-5f4c-ad17-316a40d5bb0c
+2,"""La voluntad de todos, realizada por mi mano.""",Spanish,150317.0,Elegido de la Antepasada,"Daña primero. (Esta criatura hace daño de combate antes que las criaturas sin la habilidad de dañar primero.)
+Cuando el Elegido de la Antepasada entre en juego, ganas 1 vida por cada carta en tu cementerio.",Criatura — Clérigo humano,5f8287b1-5bb6-5f4c-ad17-316a40d5bb0c
+3,« La volonté de tous passe par ma main. »,French,149934.0,Élu de l'Ancêtre,"Initiative (Cette créature inflige des blessures de combat avant les créatures sans l'initiative.)
+Quand l'Élu de l'Ancêtre arrive en jeu, vous gagnez 1 point de vie pour chaque carte dans votre cimetière.",Créature : humain et clerc,5f8287b1-5bb6-5f4c-ad17-316a40d5bb0c
+4,"""La volontà di tutti, eseguita per mano mia.""",Italian,148794.0,Prescelto dell'Antenata,"Attacco improvviso (Questa creatura infligge danno da combattimento prima delle creature senza attacco improvviso.)
+Quando il Prescelto dell'Antenata entra in gioco, guadagni 1 punto vita per ogni carta nel tuo cimitero.",Creatura — Chierico Umano,5f8287b1-5bb6-5f4c-ad17-316a40d5bb0c

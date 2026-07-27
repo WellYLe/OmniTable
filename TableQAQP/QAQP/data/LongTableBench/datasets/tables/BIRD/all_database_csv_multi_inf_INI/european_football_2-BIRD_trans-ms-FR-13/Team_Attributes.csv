@@ -1,0 +1,48 @@
+id,team_fifa_api_id,team_api_id,date,buildUpPlaySpeed,buildUpPlaySpeedClass,buildUpPlayDribbling,buildUpPlayDribblingClass,buildUpPlayPassing,buildUpPlayPassingClass,buildUpPlayPositioningClass,chanceCreationPassing,chanceCreationPassingClass,chanceCreationCrossing,chanceCreationCrossingClass,chanceCreationShooting,chanceCreationShootingClass,chanceCreationPositioningClass,defencePressure,defencePressureClass,defenceAggression,defenceAggressionClass,defenceTeamWidth,defenceTeamWidthClass,defenceDefenderLineClass
+3.20×10^+01,6.50×10^+02,1.02×10^+04,09.19.2014,58,Balanced,forty-seven point zero,Normal,55,Mixed,Organised,LV,Normal,52,Normal,44,Normal,Organised,fifty-seven,Medium,5.00×10^+01,Press,5.20×10^+01,Normal,Cover
+1.60×10^+01,4.70×10^+01,8.56×10^+03,02.22.2010,45,Balanced,zero,Little,30,Short,Free Form,LV,Normal,45,Normal,70,Lots,Free Form,thirty,Deep,3.50×10^+01,Press,6.00×10^+01,Normal,Offside Trap
+8.00×10^+00,7.70×10^+01,8.48×10^+03,09.19.2014,58,Balanced,sixty-four point zero,Normal,62,Mixed,Organised,LVI,Normal,68,Lots,57,Normal,Organised,forty-one,Medium,4.20×10^+01,Press,6.00×10^+01,Normal,Cover
+5.00×10^+00,7.70×10^+01,8.48×10^+03,02.22.2011,47,Balanced,zero,Little,52,Mixed,Organised,LIII,Normal,48,Normal,52,Normal,Organised,forty-seven,Medium,4.70×10^+01,Press,5.20×10^+01,Normal,Cover
+1.40×10^+01,6.14×10^+02,8.58×10^+03,09.19.2014,59,Balanced,fifty-seven point zero,Normal,52,Mixed,Organised,XLVIII,Normal,38,Normal,52,Normal,Organised,thirty-eight,Medium,4.70×10^+01,Press,5.30×10^+01,Normal,Cover
+1.00×10^+01,6.14×10^+02,8.58×10^+03,02.22.2010,60,Balanced,zero,Little,40,Mixed,Organised,XLV,Normal,35,Normal,55,Normal,Organised,thirty,Deep,7.00×10^+01,Double,3.00×10^+01,Narrow,Offside Trap
+2.60×10^+01,1.90×10^+03,1.02×10^+04,09.19.2014,52,Balanced,fifty-three point zero,Normal,44,Mixed,Organised,LV,Normal,51,Normal,60,Normal,Organised,thirty-nine,Medium,3.80×10^+01,Press,6.10×10^+01,Normal,Cover
+2.70×10^+01,1.90×10^+03,1.02×10^+04,09.10.2015,53,Balanced,fifty-three point zero,Normal,44,Mixed,Organised,LV,Normal,51,Normal,60,Normal,Organised,thirty-nine,Medium,3.80×10^+01,Press,6.10×10^+01,Normal,Cover
+4.60×10^+01,2.29×10^+02,8.64×10^+03,02.22.2010,50,Balanced,zero,Little,35,Mixed,Organised,LXX,Risky,50,Normal,60,Normal,Organised,seventy,High,5.00×10^+01,Press,7.00×10^+01,Wide,Cover
+2.90×10^+01,6.50×10^+02,1.02×10^+04,02.22.2011,53,Balanced,zero,Little,53,Mixed,Organised,XLVIII,Normal,67,Lots,66,Normal,Organised,forty-six,Medium,6.20×10^+01,Press,6.50×10^+01,Normal,Cover
+3.30×10^+01,6.50×10^+02,1.02×10^+04,09.10.2015,56,Balanced,forty point zero,Normal,66,Mixed,Organised,LV,Normal,52,Normal,38,Normal,Organised,forty,Medium,5.00×10^+01,Press,5.20×10^+01,Normal,Cover
+2.30×10^+01,1.90×10^+03,1.02×10^+04,02.22.2011,30,Slow,zero,Little,50,Mixed,Organised,L,Normal,50,Normal,55,Normal,Organised,thirty,Deep,4.50×10^+01,Press,6.50×10^+01,Normal,Cover
+3.50×10^+01,2.45×10^+02,8.59×10^+03,02.22.2011,40,Balanced,zero,Little,38,Mixed,Free Form,LXVII,Risky,65,Normal,67,Lots,Organised,sixty-five,Medium,5.70×10^+01,Press,6.30×10^+01,Normal,Cover
+4.70×10^+01,2.29×10^+02,8.64×10^+03,02.22.2011,50,Balanced,zero,Little,52,Mixed,Free Form,LXX,Risky,50,Normal,60,Normal,Organised,seventy,High,5.00×10^+01,Press,7.00×10^+01,Wide,Offside Trap
+4.00×10^+01,1.86×10^+03,9.86×10^+03,02.22.2010,65,Balanced,zero,Little,45,Mixed,Organised,XLV,Normal,45,Normal,70,Lots,Organised,seventy,High,6.50×10^+01,Press,3.00×10^+01,Narrow,Cover
+9.00×10^+00,7.70×10^+01,8.48×10^+03,09.10.2015,59,Balanced,sixty-four point zero,Normal,53,Mixed,Organised,LI,Normal,72,Lots,63,Normal,Free Form,forty-nine,Medium,4.50×10^+01,Press,6.30×10^+01,Normal,Cover
+3.00×10^+01,6.50×10^+02,1.02×10^+04,02.22.2012,38,Balanced,zero,Little,44,Mixed,Organised,LV,Normal,60,Normal,44,Normal,Organised,fifty,Medium,5.80×10^+01,Press,6.20×10^+01,Normal,Cover
+2.50×10^+01,1.90×10^+03,1.02×10^+04,09.20.2013,45,Balanced,zero,Little,44,Mixed,Organised,LV,Normal,57,Normal,60,Normal,Organised,fifty-two,Medium,3.80×10^+01,Press,6.10×10^+01,Normal,Cover
+2.20×10^+01,1.90×10^+03,1.02×10^+04,02.22.2010,30,Slow,zero,Little,30,Short,Organised,L,Normal,60,Normal,55,Normal,Organised,thirty,Deep,3.00×10^+01,Contain,3.00×10^+01,Narrow,Offside Trap
+1.20×10^+01,6.14×10^+02,8.58×10^+03,02.22.2012,59,Balanced,zero,Little,52,Mixed,Organised,XLVIII,Normal,34,Normal,52,Normal,Organised,thirty-eight,Medium,4.70×10^+01,Press,5.30×10^+01,Normal,Cover
+6.00×10^+00,7.70×10^+01,8.48×10^+03,02.22.2012,58,Balanced,zero,Little,62,Mixed,Organised,XLV,Normal,70,Lots,55,Normal,Organised,forty,Medium,4.00×10^+01,Press,6.00×10^+01,Normal,Cover
+2.00×10^+01,4.70×10^+01,8.56×10^+03,09.19.2014,48,Balanced,seventy point zero,Lots,52,Mixed,Organised,LXVI,Normal,36,Normal,75,Lots,Organised,fifty-eight,Medium,5.70×10^+01,Press,4.90×10^+01,Normal,Cover
+1.80×10^+01,4.70×10^+01,8.56×10^+03,02.22.2012,45,Balanced,zero,Little,50,Mixed,Organised,LXV,Normal,20,Little,50,Normal,Free Form,forty-five,Medium,4.50×10^+01,Press,5.00×10^+01,Normal,Cover
+1.30×10^+01,6.14×10^+02,8.58×10^+03,09.20.2013,59,Balanced,zero,Little,52,Mixed,Organised,XLVIII,Normal,34,Normal,52,Normal,Organised,thirty-eight,Medium,4.70×10^+01,Press,5.30×10^+01,Normal,Cover
+2.80×10^+01,6.50×10^+02,1.02×10^+04,02.22.2010,30,Slow,zero,Little,35,Mixed,Organised,XXX,Safe,50,Normal,65,Normal,Organised,thirty,Deep,3.00×10^+01,Contain,3.00×10^+01,Narrow,Cover
+1.50×10^+01,6.14×10^+02,8.58×10^+03,09.10.2015,59,Balanced,fifty-seven point zero,Normal,52,Mixed,Organised,XLVIII,Normal,38,Normal,52,Normal,Organised,thirty-eight,Medium,4.70×10^+01,Press,5.30×10^+01,Normal,Cover
+3.80×10^+01,2.45×10^+02,8.59×10^+03,09.19.2014,40,Balanced,forty point zero,Normal,30,Short,Organised,LI,Normal,55,Normal,39,Normal,Free Form,sixty-four,Medium,5.30×10^+01,Press,6.40×10^+01,Normal,Cover
+4.30×10^+01,1.86×10^+03,9.86×10^+03,09.20.2013,46,Balanced,zero,Little,65,Mixed,Organised,LVII,Normal,54,Normal,40,Normal,Organised,thirty-seven,Medium,5.30×10^+01,Press,4.50×10^+01,Normal,Cover
+3.00×10^+00,4.34×10^+02,9.93×10^+03,09.10.2015,47,Balanced,forty-one point zero,Normal,54,Mixed,Organised,LIV,Normal,63,Normal,64,Normal,Organised,forty-seven,Medium,4.40×10^+01,Press,5.40×10^+01,Normal,Cover
+2.10×10^+01,4.70×10^+01,8.56×10^+03,09.10.2015,48,Balanced,seventy point zero,Lots,52,Mixed,Organised,LXVI,Normal,36,Normal,69,Lots,Organised,fifty-eight,Medium,5.70×10^+01,Press,4.90×10^+01,Normal,Cover
+3.90×10^+01,2.45×10^+02,8.59×10^+03,09.10.2015,35,Balanced,forty-three point zero,Normal,39,Mixed,Organised,LVIII,Normal,55,Normal,30,Little,Free Form,sixty-four,Medium,5.30×10^+01,Press,5.90×10^+01,Normal,Cover
+1.70×10^+01,4.70×10^+01,8.56×10^+03,02.22.2011,65,Balanced,zero,Little,50,Mixed,Organised,L,Normal,60,Normal,50,Normal,Free Form,fifty,Medium,5.00×10^+01,Press,5.00×10^+01,Normal,Offside Trap
+3.60×10^+01,2.45×10^+02,8.59×10^+03,02.22.2012,31,Slow,zero,Little,33,Short,Organised,XXXIX,Normal,64,Normal,46,Normal,Free Form,sixty-eight,High,6.50×10^+01,Press,6.00×10^+01,Normal,Cover
+7.00×10^+00,7.70×10^+01,8.48×10^+03,09.20.2013,62,Balanced,zero,Little,45,Mixed,Organised,XL,Normal,50,Normal,55,Normal,Organised,forty-two,Medium,4.20×10^+01,Press,6.00×10^+01,Normal,Cover
+1.00×10^+00,4.34×10^+02,9.93×10^+03,02.22.2010,60,Balanced,zero,Little,50,Mixed,Organised,LX,Normal,65,Normal,55,Normal,Organised,fifty,Medium,5.50×10^+01,Press,4.50×10^+01,Normal,Cover
+3.70×10^+01,2.45×10^+02,8.59×10^+03,09.20.2013,35,Balanced,zero,Little,33,Short,Free Form,XXXIX,Normal,52,Normal,46,Normal,Free Form,sixty-eight,High,6.50×10^+01,Press,5.00×10^+01,Normal,Cover
+3.40×10^+01,2.45×10^+02,8.59×10^+03,02.22.2010,30,Slow,zero,Little,30,Short,Free Form,L,Normal,60,Normal,70,Lots,Organised,thirty,Deep,3.00×10^+01,Contain,3.00×10^+01,Narrow,Cover
+4.20×10^+01,1.86×10^+03,9.86×10^+03,02.22.2012,42,Balanced,zero,Little,70,Long,Organised,LVII,Normal,54,Normal,40,Normal,Organised,thirty-seven,Medium,5.30×10^+01,Press,4.50×10^+01,Normal,Cover
+4.50×10^+01,1.86×10^+03,9.86×10^+03,09.10.2015,46,Balanced,forty-one point zero,Normal,65,Mixed,Organised,LVII,Normal,54,Normal,40,Normal,Organised,thirty-seven,Medium,5.30×10^+01,Press,4.50×10^+01,Normal,Cover
+4.00×10^+00,7.70×10^+01,8.48×10^+03,02.22.2010,70,Fast,zero,Little,70,Long,Organised,LXX,Risky,70,Lots,70,Lots,Organised,sixty,Medium,7.00×10^+01,Double,7.00×10^+01,Wide,Cover
+1.10×10^+01,6.14×10^+02,8.58×10^+03,02.22.2011,65,Balanced,zero,Little,45,Mixed,Organised,LXV,Normal,65,Normal,50,Normal,Organised,forty-five,Medium,4.50×10^+01,Press,5.00×10^+01,Normal,Cover
+1.90×10^+01,4.70×10^+01,8.56×10^+03,09.20.2013,48,Balanced,zero,Little,54,Mixed,Organised,LI,Normal,53,Normal,64,Normal,Free Form,forty-eight,Medium,4.90×10^+01,Press,5.30×10^+01,Normal,Cover
+4.40×10^+01,1.86×10^+03,9.86×10^+03,09.19.2014,46,Balanced,forty-one point zero,Normal,65,Mixed,Organised,LVII,Normal,54,Normal,40,Normal,Organised,thirty-seven,Medium,5.30×10^+01,Press,4.50×10^+01,Normal,Cover
+2.40×10^+01,1.90×10^+03,1.02×10^+04,02.22.2012,45,Balanced,zero,Little,44,Mixed,Organised,LV,Normal,57,Normal,60,Normal,Organised,fifty-two,Medium,3.80×10^+01,Press,6.10×10^+01,Normal,Cover
+4.10×10^+01,1.86×10^+03,9.86×10^+03,02.22.2011,55,Balanced,zero,Little,53,Mixed,Organised,LVII,Normal,54,Normal,69,Lots,Organised,fifty-eight,Medium,6.80×10^+01,Double,6.70×10^+01,Wide,Cover
+2.00×10^+00,4.34×10^+02,9.93×10^+03,09.19.2014,52,Balanced,forty-eight point zero,Normal,56,Mixed,Organised,LIV,Normal,63,Normal,64,Normal,Organised,forty-seven,Medium,4.40×10^+01,Press,5.40×10^+01,Normal,Cover
+3.10×10^+01,6.50×10^+02,1.02×10^+04,09.20.2013,38,Balanced,zero,Little,47,Mixed,Organised,LV,Normal,55,Normal,44,Normal,Organised,fifty,Medium,5.80×10^+01,Press,5.20×10^+01,Normal,Cover

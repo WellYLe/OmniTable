@@ -1,0 +1,683 @@
+loan_id,account_id,date,amount,duration,payments,status
+4959,2,"one thousand, nine hundred and ninety-four.one.five","eighty thousand, nine hundred and fifty-two",twenty-four,3373.0,A
+4961,19,"one thousand, nine hundred and ninety-six.four.twenty-nine","thirty thousand, two hundred and seventy-six",twelve,2523.0,B
+4962,25,"one thousand, nine hundred and ninety-seven.twelve.eight","thirty thousand, two hundred and seventy-six",twelve,2523.0,A
+4967,37,"one thousand, nine hundred and ninety-eight.ten.fourteen","three hundred and eighteen thousand, four hundred and eighty",sixty,5308.0,D
+4968,38,"one thousand, nine hundred and ninety-eight.four.nineteen","one hundred and ten thousand, seven hundred and thirty-six",forty-eight,2307.0,C
+4973,67,"one thousand, nine hundred and ninety-six.five.two","one hundred and sixty-five thousand, nine hundred and sixty",twenty-four,6915.0,A
+4986,97,"one thousand, nine hundred and ninety-seven.eight.ten","one hundred and two thousand, eight hundred and seventy-six",twelve,8573.0,A
+4988,103,"one thousand, nine hundred and ninety-seven.twelve.six","two hundred and sixty-five thousand, three hundred and twenty",thirty-six,7370.0,D
+4989,105,"one thousand, nine hundred and ninety-eight.twelve.five","three hundred and fifty-two thousand, seven hundred and four",forty-eight,7348.0,C
+4990,110,"one thousand, nine hundred and ninety-seven.nine.eight","one hundred and sixty-two thousand, five hundred and seventy-six",thirty-six,4516.0,C
+4996,132,"one thousand, nine hundred and ninety-six.eleven.six","eighty-eight thousand, four hundred and forty",twelve,7370.0,A
+5002,173,"one thousand, nine hundred and ninety-four.five.thirty-one","one hundred and four thousand, eight hundred and eight",twelve,8734.0,A
+5005,176,"one thousand, nine hundred and ninety-seven.four.ten","twenty-seven thousand, four hundred and fifty-six",twelve,2288.0,A
+5015,226,"one thousand, nine hundred and ninety-eight.seven.twelve","one hundred and nine thousand, three hundred and forty-four",twelve,9112.0,C
+5027,276,"one thousand, nine hundred and ninety-eight.twelve.two","one hundred and sixty thousand, nine hundred and twenty",thirty-six,4470.0,C
+5032,290,"one thousand, nine hundred and ninety-four.eleven.three","one hundred and twenty-three thousand, six hundred and ninety-six",forty-eight,2577.0,A
+5034,303,"one thousand, nine hundred and ninety-eight.five.thirty","one hundred and twelve thousand, seven hundred and fifty-two",thirty-six,3132.0,C
+5036,309,"one thousand, nine hundred and ninety-eight.eleven.twenty-five","ninety-one thousand, two hundred and forty-eight",forty-eight,1901.0,C
+5039,314,"one thousand, nine hundred and ninety-seven.five.three","sixty-six thousand, eight hundred and forty",twenty-four,2785.0,C
+5041,319,"one thousand, nine hundred and ninety-seven.seven.eleven",three hundred and sixty-nine thousand,sixty,6150.0,C
+5042,330,"one thousand, nine hundred and ninety-eight.seven.twelve","three hundred and thirty-one thousand, five hundred and eighty-four",forty-eight,6908.0,C
+5043,339,"one thousand, nine hundred and ninety-seven.twelve.twenty-five",four hundred and sixty-eight thousand and sixty,sixty,7801.0,C
+5044,344,"one thousand, nine hundred and ninety-four.twelve.twenty-one","one hundred thousand, nine hundred and eighty",sixty,1683.0,C
+5045,347,"one thousand, nine hundred and ninety-five.five.one","one hundred and eighty-seven thousand, two hundred and twenty-four",twenty-four,7801.0,B
+5046,349,"one thousand, nine hundred and ninety-eight.nine.nine","forty-two thousand, eight hundred and sixteen",twelve,3568.0,C
+5051,378,"one thousand, nine hundred and ninety-seven.ten.eleven","two hundred and thirty thousand, four hundred",sixty,3840.0,C
+5060,426,"one thousand, nine hundred and ninety-four.seven.nineteen",two hundred and fifty-two thousand and sixty,sixty,4201.0,D
+5061,440,"one thousand, nine hundred and ninety-eight.three.thirteen","eighty-four thousand, two hundred and eighty-eight",forty-eight,1756.0,C
+5063,442,"one thousand, nine hundred and ninety-seven.seven.ten","three hundred and fifty-seven thousand, eight hundred and forty",forty-eight,7455.0,D
+5072,472,"one thousand, nine hundred and ninety-seven.four.twenty-eight","one hundred and ninety-six thousand, eight hundred",twenty-four,8200.0,D
+5082,501,"one thousand, nine hundred and ninety-six.ten.twenty-four","two hundred and sixty-two thousand, nine hundred and eighty",sixty,4383.0,C
+5086,525,"one thousand, nine hundred and ninety-seven.seven.sixteen","two hundred and ten thousand, three hundred and eighty-four",forty-eight,4383.0,C
+5088,544,"one thousand, nine hundred and ninety-six.eight.twenty-two","ninety-one thousand, one hundred and fifty-two",twenty-four,3798.0,A
+5103,666,"one thousand, nine hundred and ninety-seven.eleven.twenty-eight","twelve thousand, five hundred and forty",twelve,1045.0,A
+5110,675,"one thousand, nine hundred and ninety-seven.four.one","one hundred and two thousand, two hundred and forty",sixty,1704.0,C
+5117,718,"one thousand, nine hundred and ninety-seven.eight.twenty","seventy-six thousand, nine hundred and forty-four",twelve,6412.0,A
+5124,785,"one thousand, nine hundred and ninety-eight.two.twelve",one hundred and fifty-six thousand and ninety-six,thirty-six,4336.0,C
+5125,789,"one thousand, nine hundred and ninety-five.eleven.twenty-three",seventy-three thousand and fifty-six,forty-eight,1522.0,C
+5126,790,"one thousand, nine hundred and ninety-four.seven.twenty-four","two hundred and eight thousand, one hundred and twenty-eight",forty-eight,4336.0,B
+5128,808,"one thousand, nine hundred and ninety-six.four.eleven","two hundred and fifteen thousand, six hundred and sixteen",forty-eight,4492.0,D
+5130,813,"one thousand, nine hundred and ninety-four.five.eleven","twenty-four thousand, three hundred and twelve",twelve,2026.0,A
+5131,816,"one thousand, nine hundred and ninety-five.one.eight","forty-eight thousand, six hundred and twenty-four",twenty-four,2026.0,A
+5132,817,"one thousand, nine hundred and ninety-five.two.seventeen","five hundred and thirty-eight thousand, five hundred",sixty,8975.0,C
+5134,825,"one thousand, nine hundred and ninety-seven.two.two",fifty-three thousand and seventy-six,twelve,4423.0,A
+5136,846,"one thousand, nine hundred and ninety-six.seven.twenty-eight","one hundred and eighty-seven thousand, one hundred and four",twenty-four,7796.0,A
+5138,854,"one thousand, nine hundred and ninety-five.five.thirty","eighty-seven thousand, two hundred and sixteen",forty-eight,1817.0,C
+5140,873,"one thousand, nine hundred and ninety-eight.two.twenty-four","one hundred and seventy-eight thousand, five hundred",sixty,2975.0,C
+5145,915,"one thousand, nine hundred and ninety-five.nine.sixteen","three hundred and nine thousand, five hundred and fifty-two",forty-eight,6449.0,C
+5147,938,"one thousand, nine hundred and ninety-eight.five.twenty-one","twenty-two thousand, two hundred and sixty",sixty,371.0,C
+5148,940,"one thousand, nine hundred and ninety-six.five.twenty-nine","two hundred and eighty-four thousand, two hundred and eighty",sixty,4738.0,C
+5151,960,"one thousand, nine hundred and ninety-five.five.twenty-four",one hundred and eighty-nine thousand and sixty,sixty,3151.0,C
+5154,993,"one thousand, nine hundred and ninety-eight.seven.one","one hundred and eight thousand, seven hundred and twenty",sixty,1812.0,C
+5158,1004,"one thousand, nine hundred and ninety-eight.four.eleven","one hundred and eighty-eight thousand, five hundred and thirty-two",thirty-six,5237.0,C
+5160,1011,"one thousand, nine hundred and ninety-five.twelve.eighteen",two hundred and four thousand,sixty,3400.0,C
+5161,1012,"one thousand, nine hundred and ninety-four.ten.twenty-eight","ninety-eight thousand, one hundred and eighty-four",twenty-four,4091.0,A
+5169,1068,"one thousand, nine hundred and ninety-eight.nine.twenty-four","two hundred and fifty-three thousand, two hundred",sixty,4220.0,C
+5170,1071,"one thousand, nine hundred and ninety-four.one.twenty","two hundred and fifty-three thousand, two hundred",sixty,4220.0,C
+5172,1083,"one thousand, nine hundred and ninety-eight.four.sixteen","fifty thousand, nine hundred and seventy-six",thirty-six,1416.0,C
+5174,1093,"one thousand, nine hundred and ninety-seven.six.thirteen","three hundred and eighty-five thousand, one hundred and four",forty-eight,8023.0,C
+5176,1106,"one thousand, nine hundred and ninety-four.eleven.twelve","one hundred and ninety-two thousand, five hundred and fifty-two",twenty-four,8023.0,B
+5189,1166,"one thousand, nine hundred and ninety-four.two.seven",one hundred and forty-nine thousand and forty,forty-eight,3105.0,A
+5206,1242,"one thousand, nine hundred and ninety-seven.nine.seven","one hundred and twenty-eight thousand, five hundred and forty-four",twenty-four,5356.0,C
+5207,1244,"one thousand, nine hundred and ninety-seven.two.twenty-eight","thirty-five thousand, nine hundred and four",forty-eight,748.0,C
+5208,1247,"one thousand, nine hundred and ninety-five.three.sixteen","ninety-nine thousand, six hundred and ninety-six",forty-eight,2077.0,D
+5209,1250,"one thousand, nine hundred and ninety-six.eleven.twenty-five","one hundred and eighty-two thousand, six hundred and forty",forty-eight,3805.0,C
+5210,1252,"one thousand, nine hundred and ninety-seven.four.one","one hundred and forty-eight thousand, one hundred and forty",thirty-six,4115.0,C
+5212,1256,"one thousand, nine hundred and ninety-five.five.twenty-nine",seventy-one thousand and sixty-four,thirty-six,1974.0,A
+5214,1270,"one thousand, nine hundred and ninety-seven.seven.one","seventy-four thousand, seven hundred and seventy-two",thirty-six,2077.0,C
+5221,1284,"one thousand, nine hundred and ninety-eight.twelve.five","fifty-two thousand, five hundred and twelve",twelve,4376.0,C
+5226,1318,"one thousand, nine hundred and ninety-eight.ten.eleven","one hundred and eighty-five thousand, five hundred and forty-four",thirty-six,5154.0,C
+5229,1329,"one thousand, nine hundred and ninety-seven.nine.six","twenty-three thousand, five hundred and twenty",twelve,1960.0,A
+5236,1374,"one thousand, nine hundred and ninety-seven.nine.fifteen","three hundred and eighty-nine thousand, one hundred and thirty-six",forty-eight,8107.0,C
+5237,1375,"one thousand, nine hundred and ninety-five.eight.twenty-nine","forty-five thousand, three hundred and thirty-six",twenty-four,1889.0,A
+5241,1389,"one thousand, nine hundred and ninety-eight.nine.two","one hundred and twenty-five thousand, four hundred and seventy-two",twenty-four,5228.0,C
+5245,1407,"one thousand, nine hundred and ninety-eight.one.seventeen","one hundred and twenty-five thousand, four hundred and seventy-two",twenty-four,5228.0,C
+5253,1447,"one thousand, nine hundred and ninety-seven.six.three",one hundred thousand and eighty,forty-eight,2085.0,C
+5260,1480,"one thousand, nine hundred and ninety-eight.one.nineteen","one hundred and twenty-three thousand, three hundred",thirty-six,3425.0,C
+5265,1498,"one thousand, nine hundred and ninety-eight.ten.seven","one hundred and sixty-five thousand, seven hundred and eighty",sixty,2763.0,C
+5269,1527,"one thousand, nine hundred and ninety-four.eleven.nineteen",one hundred and sixty-four thousand and fifty-two,thirty-six,4557.0,B
+5270,1528,"one thousand, nine hundred and ninety-seven.seven.twenty-one",one hundred and ninety-one thousand and eighty-eight,forty-eight,3981.0,C
+5281,1580,"one thousand, nine hundred and ninety-seven.eleven.twenty-seven","one hundred and ninety-four thousand, two hundred and fifty-six",twenty-four,8094.0,C
+5282,1583,"one thousand, nine hundred and ninety-six.eight.twenty-four","three hundred and eighty-eight thousand, five hundred and twelve",forty-eight,8094.0,D
+5285,1603,"one thousand, nine hundred and ninety-four.two.six","seventy-eight thousand, nine hundred and thirty-six",twelve,6578.0,A
+5287,1638,"one thousand, nine hundred and ninety-eight.one.twenty-six","sixty-four thousand, two hundred and twenty-four",twenty-four,2676.0,C
+5293,1656,"one thousand, nine hundred and ninety-eight.ten.twenty-nine","one hundred and eighty-nine thousand, seven hundred and ninety-two",forty-eight,3954.0,C
+5301,1698,"one thousand, nine hundred and ninety-six.seven.six","one hundred and forty-one thousand, nine hundred and forty-eight",thirty-six,3943.0,C
+5304,1718,"one thousand, nine hundred and ninety-eight.eight.twenty","one hundred and seventy-two thousand, two hundred and seventy-two",twenty-four,7178.0,C
+5310,1762,"one thousand, nine hundred and ninety-five.four.twenty-eight","two hundred and forty-eight thousand, one hundred and forty-eight",thirty-six,6893.0,A
+5311,1766,"one thousand, nine hundred and ninety-six.six.fifteen",thirty thousand and sixty,sixty,501.0,C
+5312,1772,"one thousand, nine hundred and ninety-six.three.thirteen","two hundred and two thousand, seven hundred and eighty-eight",thirty-six,5633.0,C
+5313,1776,"one thousand, nine hundred and ninety-eight.five.twenty-seven","forty-three thousand, two hundred",twenty-four,1800.0,C
+5314,1787,"one thousand, nine hundred and ninety-three.seven.five","ninety-six thousand, three hundred and ninety-six",twelve,8033.0,B
+5316,1801,"one thousand, nine hundred and ninety-three.seven.eleven","one hundred and sixty-five thousand, nine hundred and sixty",thirty-six,4610.0,A
+5318,1808,"one thousand, nine hundred and ninety-eight.nine.thirty","three hundred and eighty-five thousand, five hundred and eighty-four",forty-eight,8033.0,C
+5319,1811,"one thousand, nine hundred and ninety-four.six.twenty-three","two hundred and thirty-nine thousand, four hundred and sixty",sixty,3991.0,C
+5320,1819,"one thousand, nine hundred and ninety-eight.one.eleven","one hundred and forty-three thousand, six hundred and seventy-six",thirty-six,3991.0,C
+5325,1843,"one thousand, nine hundred and ninety-three.eight.three","one hundred and five thousand, eight hundred and four",thirty-six,2939.0,A
+5329,1862,"one thousand, nine hundred and ninety-six.ten.sixteen","three hundred and ninety-six thousand, one hundred and twenty",sixty,6602.0,C
+5332,1869,"one thousand, nine hundred and ninety-eight.one.twenty-nine","thirty-seven thousand, nine hundred and forty-four",thirty-six,1054.0,C
+5334,1876,"one thousand, nine hundred and ninety-eight.nine.ten",two hundred and nine thousand and forty,twenty-four,8710.0,C
+5337,1886,"one thousand, nine hundred and ninety-six.seven.thirty-one","one hundred and sixty-two thousand, four hundred and sixty-eight",thirty-six,4513.0,C
+5338,1888,"one thousand, nine hundred and ninety-seven.eight.thirty","fifty-seven thousand, three hundred and sixty",twelve,4780.0,B
+5343,1906,"one thousand, nine hundred and ninety-seven.ten.eight","forty-four thousand, nine hundred and fifty-two",twenty-four,1873.0,C
+5346,1928,"one thousand, nine hundred and ninety-eight.twelve.six","fifty-five thousand, six hundred and thirty-two",twenty-four,2318.0,C
+5350,1967,"one thousand, nine hundred and ninety-six.four.twenty-one","two hundred and forty-nine thousand, three hundred and twelve",forty-eight,5194.0,C
+5351,1978,"one thousand, nine hundred and ninety-four.twelve.four","two hundred and five thousand, two hundred",thirty-six,5700.0,A
+5352,1993,"one thousand, nine hundred and ninety-five.four.fifteen","sixty-eight thousand, four hundred",twelve,5700.0,B
+5354,2000,"one thousand, nine hundred and ninety-eight.seven.fourteen","two hundred and ninety thousand, eight hundred and twenty",sixty,4847.0,C
+5358,2018,"one thousand, nine hundred and ninety-seven.one.twenty-one","thirty-eight thousand, five hundred and twenty",twelve,3210.0,A
+5360,2035,"one thousand, nine hundred and ninety-eight.one.twenty-five","one hundred and seventy-six thousand, three hundred and twenty-eight",thirty-six,4898.0,C
+5363,2051,"one thousand, nine hundred and ninety-seven.four.twenty-two","two hundred and ninety-three thousand, eight hundred and eighty",sixty,4898.0,D
+5365,2055,"one thousand, nine hundred and ninety-eight.seven.nineteen","two hundred and seventy-one thousand, two hundred and sixty",sixty,4521.0,C
+5366,2062,"one thousand, nine hundred and ninety-six.ten.twenty-nine","eighty-six thousand, one hundred and eighty-four",twelve,7182.0,A
+5367,2064,"one thousand, nine hundred and ninety-seven.eight.twenty-six","eighty-three thousand, six hundred and twenty-eight",thirty-six,2323.0,C
+5368,2073,"one thousand, nine hundred and ninety-eight.ten.five","forty-four thousand, six hundred and forty",twenty-four,1860.0,C
+5369,2080,"one thousand, nine hundred and ninety-seven.nine.twelve","two hundred and fourteen thousand, five hundred and ninety-six",thirty-six,5961.0,C
+5375,2106,"one thousand, nine hundred and ninety-six.ten.three","one hundred and one thousand, five hundred and twenty",twelve,8460.0,A
+5377,2116,"one thousand, nine hundred and ninety-seven.eight.four","ninety-two thousand, four hundred",twelve,7700.0,A
+5382,2134,"one thousand, nine hundred and ninety-seven.three.seventeen","twenty-two thousand, nine hundred and thirty-two",thirty-six,637.0,C
+5384,2142,"one thousand, nine hundred and ninety-eight.three.seven","twenty-three thousand, three hundred and twenty-eight",twelve,1944.0,C
+5385,2143,"one thousand, nine hundred and ninety-six.nine.nine","seventy-one thousand, four hundred and sixty",thirty-six,1985.0,C
+5388,2153,"one thousand, nine hundred and ninety-six.eleven.twenty-eight","sixty-one thousand, five hundred and sixty",twelve,5130.0,A
+5389,2165,"one thousand, nine hundred and ninety-seven.eight.twenty-two","seventy-eight thousand, six hundred",twenty-four,3275.0,C
+5390,2167,"one thousand, nine hundred and ninety-four.ten.thirty","one hundred and seventy thousand, two hundred and fifty-six",twenty-four,7094.0,A
+5395,2176,"one thousand, nine hundred and ninety-four.seven.thirty",two hundred and ninety-nine thousand and eighty-eight,thirty-six,8308.0,B
+5398,2187,"one thousand, nine hundred and ninety-seven.eleven.four","fifty-three thousand, four hundred and seventy-two",twelve,4456.0,A
+5409,2218,"one thousand, nine hundred and ninety-five.eleven.eighteen",one hundred and eighty-two thousand and forty,sixty,3034.0,C
+5413,2227,"one thousand, nine hundred and ninety-five.twelve.twelve","ninety-two thousand, nine hundred and seventy-six",twenty-four,3874.0,A
+5414,2228,"one thousand, nine hundred and ninety-five.three.twenty-nine","one hundred and eighty-five thousand, nine hundred and fifty-two",forty-eight,3874.0,C
+5415,2236,"one thousand, nine hundred and ninety-six.nine.twenty-six","one hundred and thirty-nine thousand, four hundred and sixty-four",thirty-six,3874.0,D
+5418,2245,"one thousand, nine hundred and ninety-five.one.sixteen","three hundred and forty-seven thousand, nine hundred and fifty-two",forty-eight,7249.0,C
+5419,2246,"one thousand, nine hundred and ninety-seven.two.five","four hundred and fifteen thousand, eight hundred",sixty,6930.0,C
+5420,2247,"one thousand, nine hundred and ninety-seven.two.twenty-four","seventy-two thousand, five hundred and four",twenty-four,3021.0,C
+5428,2262,"one thousand, nine hundred and ninety-eight.twelve.two","two hundred and thirty thousand, two hundred and twenty",thirty-six,6395.0,C
+5429,2268,"one thousand, nine hundred and ninety-six.seven.eighteen","twenty thousand, one hundred and ninety-six",thirty-six,561.0,C
+5435,2279,"one thousand, nine hundred and ninety-eight.six.one","three hundred and fourteen thousand, six hundred and eighty-eight",forty-eight,6556.0,C
+5445,2322,"one thousand, nine hundred and ninety-six.six.twenty-nine","forty-six thousand, three hundred and twenty",twenty-four,1930.0,A
+5446,2334,"one thousand, nine hundred and ninety-seven.eight.four","forty-eight thousand, three hundred and twelve",twenty-four,2013.0,C
+5447,2335,"one thousand, nine hundred and ninety-seven.eleven.twelve","five hundred and forty-one thousand, two hundred",sixty,9020.0,D
+5449,2343,"one thousand, nine hundred and ninety-five.eleven.four","ninety-nine thousand, three hundred and thirty-six",twenty-four,4139.0,A
+5450,2345,"one thousand, nine hundred and ninety-four.twelve.eleven","one hundred and ninety-nine thousand, six hundred and eighty",sixty,3328.0,C
+5451,2350,"one thousand, nine hundred and ninety-seven.five.eleven","one hundred and fifty-nine thousand, seven hundred and forty-four",forty-eight,3328.0,C
+5452,2352,"one thousand, nine hundred and ninety-six.four.twenty-nine","forty-nine thousand, four hundred and forty",sixty,824.0,C
+5453,2361,"one thousand, nine hundred and ninety-five.four.one","one hundred and fifty-six thousand, six hundred and seventy-two",thirty-six,4352.0,A
+5463,2413,"one thousand, nine hundred and ninety-eight.ten.six","seventeen thousand, nine hundred and fifty-two",twelve,1496.0,C
+5464,2419,"one thousand, nine hundred and ninety-five.one.thirty","ninety-five thousand, eight hundred and eight",twelve,7984.0,A
+5469,2445,"one thousand, nine hundred and ninety-seven.twelve.twenty-six","two hundred and ninety-three thousand, one hundred and sixty",sixty,4886.0,C
+5470,2456,"one thousand, nine hundred and ninety-six.four.fifteen","two hundred thousand, nine hundred and seventy-six",forty-eight,4187.0,C
+5479,2486,"one thousand, nine hundred and ninety-four.one.ten","twenty-four thousand, five hundred and sixteen",twelve,2043.0,A
+5482,2496,"one thousand, nine hundred and ninety-six.one.twelve","one hundred and sixty-five thousand, one hundred and twenty",sixty,2752.0,C
+5486,2516,"one thousand, nine hundred and ninety-seven.six.thirteen","four hundred and sixty-six thousand, six hundred and eight",forty-eight,9721.0,C
+5491,2545,"one thousand, nine hundred and ninety-eight.two.thirteen","four hundred and twenty-eight thousand, seven hundred and eighty-four",forty-eight,8933.0,C
+5494,2572,"one thousand, nine hundred and ninety-six.six.thirteen",three hundred and sixty thousand,forty-eight,7500.0,C
+5495,2580,"one thousand, nine hundred and ninety-six.eight.two","eighty-nine thousand, three hundred and forty",sixty,1489.0,C
+5501,2622,"one thousand, nine hundred and ninety-eight.five.twenty-one","one hundred and thirty-six thousand, three hundred and forty-four",twenty-four,5681.0,C
+5519,2694,"one thousand, nine hundred and ninety-four.three.eight","ninety-one thousand, six hundred and thirty-two",twelve,7636.0,A
+5520,2699,"one thousand, nine hundred and ninety-eight.eight.thirty","two hundred and thirty-one thousand, one hundred and sixty-eight",forty-eight,4816.0,C
+5523,2705,"one thousand, nine hundred and ninety-three.twelve.eight","ninety-three thousand, eight hundred and eighty-eight",thirty-six,2608.0,A
+5525,2720,"one thousand, nine hundred and ninety-eight.four.twenty-seven","ninety-three thousand, eight hundred and eighty-eight",thirty-six,2608.0,C
+5526,2725,"one thousand, nine hundred and ninety-eight.eleven.eight","sixty-nine thousand, six hundred and twenty-four",thirty-six,1934.0,C
+5527,2728,"one thousand, nine hundred and ninety-eight.six.fifteen","one hundred and fifty-six thousand, four hundred and twenty",sixty,2607.0,C
+5531,2753,"one thousand, nine hundred and ninety-seven.nine.thirty","sixty-six thousand, four hundred and thirty-two",twenty-four,2768.0,C
+5532,2754,"one thousand, nine hundred and ninety-seven.five.four","three hundred and thirty-five thousand, two hundred and eighty",forty-eight,6985.0,C
+5533,2762,"one thousand, nine hundred and ninety-four.seven.five","one hundred and eleven thousand, three hundred and eighty-four",twenty-four,4641.0,A
+5549,2824,"one thousand, nine hundred and ninety-four.seven.sixteen","fifty thousand, four hundred and sixty",sixty,841.0,C
+5556,2872,"one thousand, nine hundred and ninety-seven.five.nineteen","two hundred and sixty-eight thousand, three hundred and twenty",sixty,4472.0,C
+5561,2910,"one thousand, nine hundred and ninety-eight.eight.twenty-nine","four hundred and thirty-seven thousand, four hundred and sixty",sixty,7291.0,C
+5563,2912,"one thousand, nine hundred and ninety-six.two.twenty-nine","three hundred and eighty thousand, one hundred and sixty",sixty,6336.0,C
+5568,2933,"one thousand, nine hundred and ninety-four.five.seventeen","two hundred and seventy-two thousand, five hundred and twenty",sixty,4542.0,C
+5569,2936,"one thousand, nine hundred and ninety-eight.one.twenty",five hundred and four thousand,sixty,8400.0,C
+5576,2962,"one thousand, nine hundred and ninety-four.twelve.twenty-one","thirty-one thousand, two hundred and forty-eight",twelve,2604.0,A
+5582,2982,"one thousand, nine hundred and ninety-eight.four.seventeen","forty-one thousand, two hundred and fifty-six",twelve,3438.0,C
+5584,2986,"one thousand, nine hundred and ninety-seven.twelve.six","twenty-four thousand, seven hundred and ninety-two",twenty-four,1033.0,C
+5585,2988,"one thousand, nine hundred and ninety-eight.seven.eight","eighty-eight thousand, six hundred and eight",twelve,7384.0,C
+5586,2994,"one thousand, nine hundred and ninety-six.nine.fourteen","forty-eight thousand, seven hundred and forty-four",thirty-six,1354.0,C
+5589,3005,"one thousand, nine hundred and ninety-eight.six.five",three hundred and ninety thousand,forty-eight,8125.0,C
+5591,3021,"one thousand, nine hundred and ninety-six.twelve.four","one hundred and fifty-five thousand, six hundred and sixteen",forty-eight,3242.0,C
+5593,3037,"one thousand, nine hundred and ninety-six.four.eighteen","two hundred and seventy-seven thousand, eight hundred and eighty-four",thirty-six,7719.0,D
+5595,3050,"one thousand, nine hundred and ninety-four.nine.two","eighty-two thousand, eight hundred and ninety-six",twelve,6908.0,A
+5599,3064,"one thousand, nine hundred and ninety-five.three.twenty-one","fifteen thousand, four hundred and twenty",twelve,1285.0,A
+5606,3084,"one thousand, nine hundred and ninety-six.eight.twenty-eight","two hundred and fifty-three thousand, five hundred and twelve",thirty-six,7042.0,D
+5610,3112,"one thousand, nine hundred and ninety-six.two.twenty-four","one hundred and twenty-three thousand, two hundred and sixteen",forty-eight,2567.0,C
+5611,3115,"one thousand, nine hundred and ninety-six.eleven.fifteen","three hundred and twenty-one thousand, one hundred and eighty",sixty,5353.0,C
+5614,3137,"one thousand, nine hundred and ninety-eight.nine.twenty-one","two hundred and fifty-three thousand, five hundred and sixty",sixty,4226.0,C
+5616,3143,"one thousand, nine hundred and ninety-eight.five.fifteen","one hundred and thirty thousand, eight hundred and ninety-six",twenty-four,5454.0,C
+5620,3161,"one thousand, nine hundred and ninety-eight.six.sixteen",thirty thousand and twelve,twelve,2501.0,C
+5624,3166,"one thousand, nine hundred and ninety-five.one.three","one hundred and seventy-seven thousand, seven hundred and forty-four",forty-eight,3703.0,D
+5625,3189,"one thousand, nine hundred and ninety-six.twelve.fifteen","two hundred and twenty-two thousand, one hundred and eighty",sixty,3703.0,D
+5634,3229,"one thousand, nine hundred and ninety-seven.five.one",thirty-nine thousand and twenty-four,twelve,3252.0,A
+5635,3230,"one thousand, nine hundred and ninety-six.ten.four","seventy-seven thousand, one hundred and eighty-four",thirty-six,2144.0,C
+5638,3249,"one thousand, nine hundred and ninety-seven.eight.twenty-seven","sixty-eight thousand, one hundred and twenty-four",twelve,5677.0,A
+5643,3273,"one thousand, nine hundred and ninety-seven.nine.twenty-one","ninety-four thousand, five hundred and twelve",twelve,7876.0,B
+5644,3293,"one thousand, nine hundred and ninety-eight.eleven.twenty-seven",two hundred and seventy-six thousand and eighty-four,thirty-six,7669.0,C
+5651,3329,"one thousand, nine hundred and ninety-seven.twelve.eight","nineteen thousand, two hundred and forty-eight",twelve,1604.0,A
+5656,3353,"one thousand, nine hundred and ninety-seven.two.nine",one hundred and forty-six thousand and sixty-four,twenty-four,6086.0,C
+5657,3354,"one thousand, nine hundred and ninety-four.seven.five","four thousand, nine hundred and eighty",twelve,415.0,A
+5665,3390,"one thousand, nine hundred and ninety-eight.three.eleven","forty thousand, six hundred and thirty-two",twelve,3386.0,C
+5669,3403,"one thousand, nine hundred and ninety-eight.six.twenty-seven","seventy-one thousand, eight hundred and twenty",thirty-six,1995.0,C
+5674,3418,"one thousand, nine hundred and ninety-seven.six.ten","two hundred and seven thousand, two hundred and sixty-four",forty-eight,4318.0,C
+5681,3448,"one thousand, nine hundred and ninety-seven.ten.twenty","sixty-eight thousand, six hundred and sixty-four",twenty-four,2861.0,C
+5682,3455,"one thousand, nine hundred and ninety-seven.three.seven","sixty-seven thousand, four hundred and sixty-four",twelve,5622.0,A
+5683,3460,"one thousand, nine hundred and ninety-eight.five.twenty-nine","one hundred and forty thousand, six hundred and eighty-eight",forty-eight,2931.0,C
+5693,3489,"one thousand, nine hundred and ninety-five.eight.one",forty-four thousand and eighty-eight,twenty-four,1837.0,A
+5698,3556,"one thousand, nine hundred and ninety-eight.nine.twenty-two","one hundred and seventy-four thousand, eight hundred and forty",sixty,2914.0,C
+5699,3562,"one thousand, nine hundred and ninety-eight.five.twenty-four","one hundred and seventy-four thousand, nine hundred and sixty",twenty-four,7290.0,C
+5706,3608,"one thousand, nine hundred and ninety-six.five.twenty-four","one hundred and sixty-one thousand, four hundred and ninety-six",thirty-six,4486.0,C
+5713,3629,"one thousand, nine hundred and ninety-five.five.thirty","one hundred and fifty-eight thousand, seven hundred and sixty",sixty,2646.0,C
+5718,3637,"one thousand, nine hundred and ninety-seven.nine.one",fourteen thousand and twenty-eight,twelve,1169.0,A
+5719,3664,"one thousand, nine hundred and ninety-seven.nine.twenty","two hundred and seventy-one thousand, five hundred and eighty-four",forty-eight,5658.0,C
+5723,3674,"one thousand, nine hundred and ninety-four.nine.ten","twenty-three thousand, six hundred and twenty-eight",twelve,1969.0,A
+5724,3678,"one thousand, nine hundred and ninety-five.two.five","three hundred and sixteen thousand, one hundred and forty",sixty,5269.0,D
+5725,3679,"one thousand, nine hundred and ninety-six.seven.twenty-three","four hundred and forty-four thousand, eight hundred and sixty-four",forty-eight,9268.0,C
+5731,3711,"one thousand, nine hundred and ninety-seven.eleven.five","four hundred and sixty thousand, nine hundred and eighty",sixty,7683.0,D
+5739,3747,"one thousand, nine hundred and ninety-five.one.two","seventy-six thousand, three hundred and eighty",twelve,6365.0,A
+5740,3752,"one thousand, nine hundred and ninety-five.four.two","eighteen thousand, five hundred and sixty-four",twelve,1547.0,A
+5741,3754,"one thousand, nine hundred and ninety-six.eleven.three","sixty-eight thousand, five hundred and forty-four",twenty-four,2856.0,A
+5750,3804,"one thousand, nine hundred and ninety-six.two.eight","sixty-three thousand, two hundred and fifty-two",twelve,5271.0,A
+5754,3834,"one thousand, nine hundred and ninety-four.nine.twenty-eight",twenty-three thousand and fifty-two,twelve,1921.0,A
+5758,3859,"one thousand, nine hundred and ninety-seven.five.two","three hundred and seven thousand, two hundred",sixty,5120.0,D
+5760,3862,"one thousand, nine hundred and ninety-eight.nine.eighteen","seventy-four thousand, nine hundred and sixteen",thirty-six,2081.0,C
+5765,3875,"one thousand, nine hundred and ninety-eight.two.ten","one hundred and fifty-three thousand, nine hundred and thirty-six",twenty-four,6414.0,C
+5772,3906,"one thousand, nine hundred and ninety-eight.three.eight","three hundred and thirty-four thousand, six hundred and twenty",sixty,5577.0,C
+5773,3907,"one thousand, nine hundred and ninety-eight.three.sixteen","one hundred and thirty-three thousand, eight hundred and forty-eight",twenty-four,5577.0,C
+5774,3916,"one thousand, nine hundred and ninety-eight.seven.twelve","ninety-six thousand, nine hundred and eighty-four",thirty-six,2694.0,C
+5779,3942,"one thousand, nine hundred and ninety-seven.ten.fourteen","one hundred and seven thousand, three hundred and fifty-two",thirty-six,2982.0,C
+5782,3953,"one thousand, nine hundred and ninety-eight.one.four","sixty-three thousand, five hundred and seventy-six",twelve,5298.0,C
+5784,3967,"one thousand, nine hundred and ninety-seven.three.twenty-nine","eighty-four thousand, six hundred",thirty-six,2350.0,D
+5790,4033,"one thousand, nine hundred and ninety-seven.three.twenty","eighty-four thousand, two hundred and eighty-eight",forty-eight,1756.0,C
+5799,4052,"one thousand, nine hundred and ninety-seven.twelve.twenty-eight","one hundred and six thousand, one hundred and twenty-eight",thirty-six,2948.0,C
+5804,4079,"one thousand, nine hundred and ninety-five.four.five","one hundred and fifty-eight thousand, nine hundred and seventy-six",forty-eight,3312.0,C
+5805,4081,"one thousand, nine hundred and ninety-five.eleven.twenty-eight","one hundred and thirty-seven thousand, nine hundred and four",twenty-four,5746.0,B
+5808,4099,"one thousand, nine hundred and ninety-seven.seven.thirty-one","forty-one thousand, eight hundred and fifty-six",forty-eight,872.0,C
+5815,4116,"one thousand, nine hundred and ninety-eight.six.three","one hundred and fifty-one thousand, two hundred",thirty-six,4200.0,C
+5817,4127,"one thousand, nine hundred and ninety-seven.eight.fifteen","one hundred thousand, eight hundred",twenty-four,4200.0,D
+5823,4144,"one thousand, nine hundred and ninety-eight.six.twenty-one","two hundred and twelve thousand, nine hundred and seventy-six",thirty-six,5916.0,C
+5830,4190,"one thousand, nine hundred and ninety-seven.eight.twenty-eight","four hundred and five thousand, seven hundred and eighty",sixty,6763.0,C
+5836,4259,"one thousand, nine hundred and ninety-four.eight.twenty-seven","seventy-nine thousand, six hundred and thirty-two",twenty-four,3318.0,A
+5837,4260,"one thousand, nine hundred and ninety-four.six.twenty-nine","two hundred and forty-four thousand, five hundred and sixty",sixty,4076.0,C
+5841,4268,"one thousand, nine hundred and ninety-eight.eleven.four","forty-one thousand, nine hundred and eighty-eight",twelve,3499.0,C
+5850,4293,"one thousand, nine hundred and ninety-seven.five.twenty-two","one hundred and sixty-four thousand, one hundred and ninety-six",thirty-six,4561.0,C
+5856,4320,"one thousand, nine hundred and ninety-seven.eight.nine","fifty-one thousand, three hundred and sixty",twelve,4280.0,B
+5861,4337,"one thousand, nine hundred and ninety-four.twelve.eight","fifty-one thousand, four hundred and eight",twenty-four,2142.0,A
+5862,4342,"one thousand, nine hundred and ninety-seven.twelve.nine","one hundred thousand, one hundred and twenty-eight",twenty-four,4172.0,C
+5865,4354,"one thousand, nine hundred and ninety-eight.ten.thirty","three hundred and twenty-seven thousand, six hundred and sixty",sixty,5461.0,C
+5868,4361,"one thousand, nine hundred and ninety-seven.three.twenty-nine","ninety thousand, one hundred and fifty-six",twelve,7513.0,A
+5876,4413,"one thousand, nine hundred and ninety-five.two.eight","two hundred and twenty-one thousand, two hundred and eighty",forty-eight,4610.0,C
+5877,4414,"one thousand, nine hundred and ninety-five.two.twenty-three","ninety-seven thousand, two hundred and twenty-four",twenty-four,4051.0,A
+5878,4415,"one thousand, nine hundred and ninety-seven.four.one",seventy-four thousand and forty,twelve,6170.0,A
+5880,4423,"one thousand, nine hundred and ninety-five.ten.thirty-one","seventy-three thousand, eight hundred and thirty-six",thirty-six,2051.0,A
+5882,4427,"one thousand, nine hundred and ninety-four.nine.twenty-six","eighty-seven thousand, eight hundred and sixteen",twelve,7318.0,A
+5886,4447,"one thousand, nine hundred and ninety-six.ten.thirty-one","one hundred and ninety-two thousand, seven hundred and forty-four",thirty-six,5354.0,C
+5887,4448,"one thousand, nine hundred and ninety-four.ten.three","one hundred and ninety-two thousand, seven hundred and forty-four",thirty-six,5354.0,A
+5889,4456,"one thousand, nine hundred and ninety-eight.two.nine","three hundred and twenty-one thousand, two hundred and forty",sixty,5354.0,C
+5892,4462,"one thousand, nine hundred and ninety-six.five.fourteen","sixty-six thousand, four hundred and eighty",twenty-four,2770.0,B
+5893,4467,"one thousand, nine hundred and ninety-eight.eight.three","eighty-six thousand, one hundred and eighty-four",thirty-six,2394.0,C
+5895,4473,"one thousand, nine hundred and ninety-seven.one.three","ninety-three thousand, nine hundred and sixty",sixty,1566.0,C
+5897,4476,"one thousand, nine hundred and ninety-six.nine.twenty-five","fifteen thousand, one hundred and ninety-two",twenty-four,633.0,A
+5900,4503,"one thousand, nine hundred and ninety-six.one.one","one hundred and thirty-five thousand, three hundred and sixty",forty-eight,2820.0,C
+5906,4533,"one thousand, nine hundred and ninety-eight.five.five","eighty-one thousand, one hundred and forty-four",thirty-six,2254.0,C
+5909,4550,"one thousand, nine hundred and ninety-eight.one.three","sixty-one thousand, three hundred and twenty",sixty,1022.0,C
+5918,4576,"one thousand, nine hundred and ninety-four.six.four","three hundred thousand, two hundred and four",thirty-six,8339.0,A
+5922,4580,"one thousand, nine hundred and ninety-five.eight.five","twenty thousand, two hundred and twenty",twelve,1685.0,A
+5923,4585,"one thousand, nine hundred and ninety-six.ten.ten","sixty-four thousand, six hundred and fifty-six",forty-eight,1347.0,C
+5930,4616,"one thousand, nine hundred and ninety-eight.one.twelve","sixty-six thousand, six hundred and ninety-six",twenty-four,2779.0,C
+5931,4618,"one thousand, nine hundred and ninety-seven.three.seventeen","sixty-six thousand, six hundred and ninety-six",twenty-four,2779.0,D
+5932,4626,"one thousand, nine hundred and ninety-seven.six.eighteen","thirty-three thousand, three hundred and forty-eight",twelve,2779.0,A
+5933,4631,"one thousand, nine hundred and ninety-seven.twelve.thirteen","eighty-seven thousand, five hundred and twenty-eight",twenty-four,3647.0,C
+5938,4650,"one thousand, nine hundred and ninety-six.eight.twenty-five",four hundred and two thousand,sixty,6700.0,C
+5940,4660,"one thousand, nine hundred and ninety-seven.five.twenty-eight","one hundred and six thousand, nine hundred and forty-four",twenty-four,4456.0,C
+5942,4681,"one thousand, nine hundred and ninety-seven.three.fifteen","one hundred and sixty-two thousand, six hundred and twenty-four",forty-eight,3388.0,C
+5953,4715,"one thousand, nine hundred and ninety-seven.three.fourteen","ninety-seven thousand, one hundred and seventy-six",twenty-four,4049.0,C
+5956,4725,"one thousand, nine hundred and ninety-seven.eleven.four","one hundred and sixty-eight thousand, two hundred and sixty-four",thirty-six,4674.0,C
+5959,4727,"one thousand, nine hundred and ninety-five.eight.eleven","one hundred and seven thousand, six hundred and forty",twenty-four,4485.0,A
+5963,4746,"one thousand, nine hundred and ninety-seven.nine.seven","two hundred and four thousand, seven hundred and eighty",sixty,3413.0,C
+5970,4774,"one thousand, nine hundred and ninety-five.seven.nine",four hundred and sixty-five thousand and seventy-two,forty-eight,9689.0,C
+5973,4784,"one thousand, nine hundred and ninety-seven.eleven.twenty-four","two hundred and nineteen thousand, four hundred and fifty-six",forty-eight,4572.0,C
+5976,4794,"one thousand, nine hundred and ninety-seven.twelve.twenty-seven","four hundred and sixty-five thousand, five hundred and four",forty-eight,9698.0,D
+5977,4803,"one thousand, nine hundred and ninety-seven.two.twenty-five","fifty-nine thousand, one hundred and thirty-six",forty-eight,1232.0,C
+5980,4825,"one thousand, nine hundred and ninety-five.eight.eighteen","twenty-one thousand, three hundred and ninety-six",twelve,1783.0,A
+5988,4851,"one thousand, nine hundred and ninety-six.eight.twenty-two","one hundred and forty-one thousand, six hundred and forty-eight",twenty-four,5902.0,A
+5989,4852,"one thousand, nine hundred and ninety-six.three.four","two hundred and thirteen thousand, three hundred",thirty-six,5925.0,C
+5991,4858,"one thousand, nine hundred and ninety-eight.seven.twenty-seven","three hundred and thirty-five thousand, one hundred and eighty-four",forty-eight,6983.0,D
+5992,4863,"one thousand, nine hundred and ninety-seven.three.eighteen",seventy-six thousand and eighty,twelve,6340.0,A
+5997,4894,"one thousand, nine hundred and ninety-three.eleven.four",one hundred and seventeen thousand and twenty-four,twenty-four,4876.0,A
+5999,4907,"one thousand, nine hundred and ninety-six.one.three","ninety-eight thousand, eight hundred and thirty-two",forty-eight,2059.0,C
+6004,4937,"one thousand, nine hundred and ninety-four.seven.twenty-three","one hundred and forty-three thousand, nine hundred and four",twenty-four,5996.0,A
+6006,4948,"one thousand, nine hundred and ninety-six.eleven.fifteen","three hundred and fifty-nine thousand, seven hundred and sixty",sixty,5996.0,C
+6007,4949,"one thousand, nine hundred and ninety-seven.eight.thirty","two hundred and eighty-nine thousand, nine hundred and twenty",forty-eight,6040.0,C
+6010,4969,"one thousand, nine hundred and ninety-seven.three.six","one hundred and fifty thousand, one hundred and eighty",sixty,2503.0,C
+6011,4981,"one thousand, nine hundred and ninety-six.eleven.twenty-eight","one hundred and seventy-nine thousand, three hundred and twenty-eight",forty-eight,3736.0,C
+6012,4994,"one thousand, nine hundred and ninety-six.eight.three","two hundred and fifty-eight thousand, four hundred and forty-four",thirty-six,7179.0,C
+6013,4995,"one thousand, nine hundred and ninety-six.two.three","one hundred and twenty-eight thousand, nine hundred and eighty-eight",thirty-six,3583.0,D
+6014,4999,"one thousand, nine hundred and ninety-seven.five.eighteen","one hundred and sixty-five thousand, one hundred and sixty-eight",thirty-six,4588.0,C
+6015,5001,"one thousand, nine hundred and ninety-six.eleven.nine","one hundred and ten thousand, one hundred and twelve",twenty-four,4588.0,A
+6019,5033,"one thousand, nine hundred and ninety-six.seven.twenty-five","eleven thousand, four hundred",twelve,950.0,A
+6027,5066,"one thousand, nine hundred and ninety-six.two.ten","sixty-one thousand, six hundred and fifty-six",twenty-four,2569.0,B
+6028,5072,"one thousand, nine hundred and ninety-seven.two.nine","three hundred and seventeen thousand, five hundred and twenty",sixty,5292.0,C
+6037,5118,"one thousand, nine hundred and ninety-seven.five.four","fifty-three thousand, two hundred and thirty-two",forty-eight,1109.0,C
+6038,5120,"one thousand, nine hundred and ninety-four.eight.ten","three hundred and twenty-three thousand, four hundred and seventy-two",forty-eight,6739.0,A
+6043,5126,"one thousand, nine hundred and ninety-six.one.eleven","twenty thousand, three hundred and fifty-two",forty-eight,424.0,C
+6044,5133,"one thousand, nine hundred and ninety-eight.one.twenty-seven",fifty-seven thousand and sixty,twelve,4755.0,C
+6052,5164,"one thousand, nine hundred and ninety-eight.three.twenty-three","twenty-two thousand, three hundred and fifty-six",thirty-six,621.0,C
+6054,5180,"one thousand, nine hundred and ninety-eight.seven.sixteen","fifty-eight thousand, seven hundred and sixty-four",twelve,4897.0,C
+6055,5181,"one thousand, nine hundred and ninety-seven.four.twenty-eight","three hundred and ninety-nine thousand, one hundred and twenty",sixty,6652.0,C
+6059,5196,"one thousand, nine hundred and ninety-seven.twelve.twenty-eight","seventy-nine thousand, eight hundred and twenty-four",twelve,6652.0,A
+6063,5213,"one thousand, nine hundred and ninety-six.four.twenty-five","three hundred and twenty thousand, nine hundred and seventy-six",forty-eight,6687.0,D
+6064,5215,"one thousand, nine hundred and ninety-four.eight.four","fourteen thousand, six hundred and twenty-eight",twelve,1219.0,A
+6066,5228,"one thousand, nine hundred and ninety-four.seven.eleven","one hundred and seventy-three thousand, eight hundred and eight",twenty-four,7242.0,A
+6072,5256,"one thousand, nine hundred and ninety-four.five.ten","one hundred and ninety-three thousand, nine hundred and sixty-eight",thirty-six,5388.0,A
+6073,5263,"one thousand, nine hundred and ninety-six.eleven.twelve","two hundred and seventy-six thousand, three hundred",sixty,4605.0,C
+6075,5267,"one thousand, nine hundred and ninety-seven.eleven.twenty-six","one hundred and twenty-nine thousand, three hundred and twelve",twenty-four,5388.0,D
+6076,5269,"one thousand, nine hundred and ninety-seven.two.two","one hundred and seventeen thousand, four hundred and twenty",sixty,1957.0,C
+6077,5270,"one thousand, nine hundred and ninety-three.eleven.twenty-two","seventy-nine thousand, six hundred and eight",twenty-four,3317.0,A
+6078,5283,"one thousand, nine hundred and ninety-eight.nine.nine","one hundred and seventy thousand, eight hundred and thirty-two",forty-eight,3559.0,C
+6083,5305,"one thousand, nine hundred and ninety-eight.three.thirty-one","two hundred and forty thousand, five hundred and twenty-eight",forty-eight,5011.0,C
+6087,5313,"one thousand, nine hundred and ninety-four.two.twenty-seven","three hundred thousand, six hundred and sixty",sixty,5011.0,C
+6088,5317,"one thousand, nine hundred and ninety-seven.three.seven","ninety thousand, one hundred and eighty",thirty-six,2505.0,C
+6095,5358,"one thousand, nine hundred and ninety-seven.one.twenty-four","sixty-eight thousand, three hundred and forty",sixty,1139.0,C
+6097,5362,"one thousand, nine hundred and ninety-seven.eight.twenty-one","two hundred and two thousand, eight hundred and forty-eight",forty-eight,4226.0,C
+6103,5385,"one thousand, nine hundred and ninety-four.four.seven","one hundred and forty-nine thousand, three hundred and forty",sixty,2489.0,C
+6104,5395,"one thousand, nine hundred and ninety-seven.nine.five","one hundred and fifty-eight thousand, one hundred and eighty-four",thirty-six,4394.0,C
+6109,5422,"one thousand, nine hundred and ninety-six.six.three","three hundred and sixty-eight thousand, eight hundred and eighty",sixty,6148.0,C
+6111,5428,"one thousand, nine hundred and ninety-three.nine.twenty-four","one hundred and seventy-four thousand, seven hundred and forty-four",twenty-four,7281.0,B
+6112,5442,"one thousand, nine hundred and ninety-four.six.seventeen","one hundred and seventy-four thousand, seven hundred and forty-four",twenty-four,7281.0,B
+6113,5445,"one thousand, nine hundred and ninety-seven.ten.one","seventy-eight thousand, six hundred and ninety-six",thirty-six,2186.0,C
+6118,5477,"one thousand, nine hundred and ninety-seven.ten.four","three hundred and forty-nine thousand, three hundred and ninety-two",forty-eight,7279.0,C
+6120,5481,"one thousand, nine hundred and ninety-four.nine.eleven","two hundred and nine thousand, one hundred and eighty-four",forty-eight,4358.0,A
+6130,5541,"one thousand, nine hundred and ninety-six.seven.eighteen","thirty-two thousand, six hundred and forty",forty-eight,680.0,C
+6136,5572,"one thousand, nine hundred and ninety-eight.four.nineteen","one hundred and forty thousand, eight hundred and eighty",sixty,2348.0,C
+6137,5574,"one thousand, nine hundred and ninety-six.four.ten","forty-four thousand, six hundred and twenty-eight",twelve,3719.0,A
+6142,5591,"one thousand, nine hundred and ninety-seven.one.twenty-one","two hundred and twenty-one thousand, eight hundred and eighty",sixty,3698.0,C
+6144,5593,"one thousand, nine hundred and ninety-six.eight.nine","forty-four thousand, three hundred and seventy-six",twelve,3698.0,A
+6147,5602,"one thousand, nine hundred and ninety-seven.twelve.twenty-eight","one hundred and seventy-seven thousand, five hundred and four",forty-eight,3698.0,C
+6150,5622,"one thousand, nine hundred and ninety-four.eleven.two",eighty-three thousand and sixteen,twelve,6918.0,A
+6151,5628,"one thousand, nine hundred and ninety-five.four.twenty-five","two hundred and twenty-five thousand, four hundred and twenty",sixty,3757.0,C
+6153,5632,"one thousand, nine hundred and ninety-five.seven.twenty-five","two hundred and eighty-five thousand, six hundred",sixty,4760.0,C
+6157,5650,"one thousand, nine hundred and ninety-five.seven.ten","ninety-eight thousand, five hundred and ninety-two",twenty-four,4108.0,A
+6168,5698,"one thousand, nine hundred and ninety-eight.eleven.twenty-one","ninety-nine thousand, two hundred and sixteen",thirty-six,2756.0,C
+6169,5700,"one thousand, nine hundred and ninety-five.three.sixteen","one hundred and three thousand, six hundred and eighty",sixty,1728.0,D
+6173,5724,"one thousand, nine hundred and ninety-seven.one.eight","two hundred and thirty-two thousand, five hundred and sixty",forty-eight,4845.0,C
+6175,5735,"one thousand, nine hundred and ninety-six.two.twenty-one","two hundred and ninety thousand, seven hundred",sixty,4845.0,D
+6178,5742,"one thousand, nine hundred and ninety-five.twelve.sixteen","two hundred and thirty-two thousand, five hundred and sixty",forty-eight,4845.0,C
+6185,5774,"one thousand, nine hundred and ninety-five.eleven.twenty-eight","thirty-one thousand, one hundred and seventy-six",twenty-four,1299.0,A
+6190,5794,"one thousand, nine hundred and ninety-six.five.six","one hundred and twenty-three thousand, six hundred",sixty,2060.0,C
+6196,5837,"one thousand, nine hundred and ninety-seven.nine.fourteen","one hundred and seventy-seven thousand, eight hundred and four",thirty-six,4939.0,C
+6202,5891,"one thousand, nine hundred and ninety-four.four.eighteen","sixty-five thousand, one hundred and eighty-four",twelve,5432.0,A
+6207,5912,"one thousand, nine hundred and ninety-eight.six.twenty-three","one hundred and eighty-four thousand, six hundred and twenty",sixty,3077.0,C
+6210,5927,"one thousand, nine hundred and ninety-four.six.six","eighty-seven thousand, two hundred and sixteen",forty-eight,1817.0,B
+6215,5944,"one thousand, nine hundred and ninety-eight.six.eighteen","seventy-eight thousand, seven hundred and twenty",forty-eight,1640.0,C
+6216,5952,"one thousand, nine hundred and ninety-four.nine.thirty","one hundred and forty-one thousand, two hundred and forty",twenty-four,5885.0,A
+6223,5991,"one thousand, nine hundred and ninety-four.eleven.three",sixty-one thousand and fifty-six,forty-eight,1272.0,A
+6227,6030,"one thousand, nine hundred and ninety-five.three.four","twenty-eight thousand, two hundred and forty-eight",twenty-four,1177.0,A
+6228,6034,"one thousand, nine hundred and ninety-three.twelve.one","four hundred and sixty-four thousand, five hundred and twenty",sixty,7742.0,B
+6229,6040,"one thousand, nine hundred and ninety-four.ten.two","eleven thousand, seven hundred and thirty-six",twenty-four,489.0,A
+6232,6051,"one thousand, nine hundred and ninety-four.seven.eight","two hundred and seventy-six thousand, six hundred and sixty",thirty-six,7685.0,B
+6234,6061,"one thousand, nine hundred and ninety-eight.five.twenty-eight","five thousand, one hundred and forty-eight",twelve,429.0,C
+6235,6062,"one thousand, nine hundred and ninety-eight.four.nineteen","three hundred and twenty-one thousand, three hundred and sixty",sixty,5356.0,C
+6237,6075,"one thousand, nine hundred and ninety-eight.one.six","four hundred and seven thousand, nine hundred and fifty-two",forty-eight,8499.0,D
+6239,6083,"one thousand, nine hundred and ninety-seven.nine.twenty-eight","three hundred and sixty thousand, eight hundred and sixty-four",forty-eight,7518.0,D
+6242,6097,"one thousand, nine hundred and ninety-seven.ten.twenty-two","twenty-six thousand, two hundred and eight",thirty-six,728.0,C
+6244,6118,"one thousand, nine hundred and ninety-five.one.eight","two hundred and seventy thousand, six hundred and forty-eight",thirty-six,7518.0,B
+6249,6138,"one thousand, nine hundred and ninety-seven.seven.thirty","sixty-seven thousand, six hundred and eight",twenty-four,2817.0,C
+6253,6148,"one thousand, nine hundred and ninety-four.eleven.four","fifty-nine thousand, seven hundred and sixty",twenty-four,2490.0,A
+6254,6157,"one thousand, nine hundred and ninety-seven.twelve.twenty-eight","two hundred and forty-seven thousand, nine hundred and twenty",forty-eight,5165.0,C
+6255,6158,"one thousand, nine hundred and ninety-seven.two.eight","two hundred and forty-seven thousand, nine hundred and twenty",forty-eight,5165.0,D
+6272,6226,"one thousand, nine hundred and ninety-four.twelve.twenty","three hundred and ninety-eight thousand, six hundred and forty",sixty,6644.0,C
+6278,6265,"one thousand, nine hundred and ninety-seven.six.ten","eighty-seven thousand, three hundred and sixty",twenty-four,3640.0,C
+6279,6273,"one thousand, nine hundred and ninety-four.six.seven","eighty-seven thousand, three hundred and sixty",twenty-four,3640.0,A
+6283,6289,"one thousand, nine hundred and ninety-six.eight.eleven","eighty-five thousand, six hundred and thirty-two",forty-eight,1784.0,C
+6294,6353,"one thousand, nine hundred and ninety-five.two.twelve","seventy-nine thousand, nine hundred and twenty",sixty,1332.0,C
+6296,6358,"one thousand, nine hundred and ninety-six.eight.six","two hundred and seventy thousand, three hundred and eighty-four",forty-eight,5633.0,C
+6297,6363,"one thousand, nine hundred and ninety-four.ten.twenty-five","seventeen thousand, five hundred and eight",twelve,1459.0,A
+6302,6397,"one thousand, nine hundred and ninety-six.nine.sixteen",one hundred and eighty-one thousand and twenty,sixty,3017.0,C
+6303,6400,"one thousand, nine hundred and ninety-six.two.twelve","seventy-two thousand, four hundred and eight",twenty-four,3017.0,B
+6306,6425,"one thousand, nine hundred and ninety-four.twelve.twenty","thirty-six thousand, six hundred and eighty-four",twelve,3057.0,A
+6309,6434,"one thousand, nine hundred and ninety-six.eleven.eleven","one hundred and ten thousand, one hundred and thirty-six",twenty-four,4589.0,A
+6310,6440,"one thousand, nine hundred and ninety-seven.six.seventeen","thirty-four thousand, five hundred and seventy-two",twelve,2881.0,A
+6312,6453,"one thousand, nine hundred and ninety-eight.five.seventeen","ten thousand, nine hundred and forty-four",thirty-six,304.0,C
+6313,6461,"one thousand, nine hundred and ninety-seven.six.fifteen","one hundred and fifty thousand, nine hundred and twelve",thirty-six,4192.0,C
+6315,6472,"one thousand, nine hundred and ninety-five.two.six","forty-three thousand, one hundred and sixty-four",twelve,3597.0,A
+6316,6473,"one thousand, nine hundred and ninety-four.five.twenty-six","seventy-six thousand, nine hundred and eight",twelve,6409.0,B
+6320,6495,"one thousand, nine hundred and ninety-eight.four.twenty-eight","one hundred and four thousand, nine hundred and sixty-four",twelve,8747.0,C
+6321,6505,"one thousand, nine hundred and ninety-eight.ten.eight","thirty-eight thousand, four hundred and ninety-six",twelve,3208.0,C
+6322,6510,"one thousand, nine hundred and ninety-seven.five.six","seventy-six thousand, nine hundred and ninety-two",twenty-four,3208.0,C
+6336,6555,"one thousand, nine hundred and ninety-four.three.thirty-one","two hundred and twelve thousand, four hundred",thirty-six,5900.0,A
+6338,6592,"one thousand, nine hundred and ninety-seven.eight.twenty-four","three hundred and ninety thousand, six hundred and sixty",sixty,6511.0,C
+6342,6609,"one thousand, nine hundred and ninety-five.eleven.twelve","sixty thousand, one hundred and fifty-six",thirty-six,1671.0,B
+6346,6649,"one thousand, nine hundred and ninety-seven.five.twenty-two","one hundred thousand, two hundred and sixty",sixty,1671.0,C
+6350,6678,"one thousand, nine hundred and ninety-seven.seven.nine","two hundred and ninety-four thousand, three hundred and eighty-four",forty-eight,6133.0,C
+6353,6686,"one thousand, nine hundred and ninety-seven.twelve.twenty-five","one hundred and sixteen thousand, four hundred and ninety-six",twenty-four,4854.0,C
+6354,6688,"one thousand, nine hundred and ninety-six.ten.twenty-three","twenty-two thousand, nine hundred and sixty-eight",thirty-six,638.0,C
+6355,6699,"one thousand, nine hundred and ninety-seven.nine.twenty-four","one hundred and twenty-seven thousand, two hundred",forty-eight,2650.0,C
+6356,6701,"one thousand, nine hundred and ninety-three.twelve.eight","ninety-five thousand, four hundred",thirty-six,2650.0,A
+6357,6706,"one thousand, nine hundred and ninety-eight.seven.twelve","sixty-four thousand, eight hundred and sixty",sixty,1081.0,C
+6358,6715,"one thousand, nine hundred and ninety-five.one.fourteen","one hundred and thirty-seven thousand, eight hundred and eighty",sixty,2298.0,D
+6362,6738,"one thousand, nine hundred and ninety-five.ten.thirty-one","thirty-seven thousand, nine hundred and eight",twelve,3159.0,A
+6377,6792,"one thousand, nine hundred and ninety-seven.three.seventeen","seventeen thousand, one hundred and eighty-four",twelve,1432.0,A
+6386,6856,"one thousand, nine hundred and ninety-seven.four.thirty","one hundred and twenty-four thousand, three hundred and forty-four",thirty-six,3454.0,C
+6399,6902,"one thousand, nine hundred and ninety-seven.twelve.twenty-one","forty-nine thousand, three hundred and twenty",thirty-six,1370.0,C
+6402,6922,"one thousand, nine hundred and ninety-eight.twelve.six","one hundred and thirty-nine thousand, four hundred and eighty-eight",twenty-four,5812.0,C
+6403,6924,"one thousand, nine hundred and ninety-five.twelve.five","one hundred and ninety-four thousand, eight hundred and eighty",forty-eight,4060.0,C
+6407,6930,"one thousand, nine hundred and ninety-four.five.twenty-six","twenty-five thousand, nine hundred and forty-four",twenty-four,1081.0,A
+6415,6950,"one thousand, nine hundred and ninety-seven.two.twelve","four hundred and seventy-five thousand, six hundred and eighty",forty-eight,9910.0,C
+6421,6985,"one thousand, nine hundred and ninety-six.seven.twenty-five","ninety-six thousand, seven hundred and sixty-eight",thirty-six,2688.0,C
+6435,7045,"one thousand, nine hundred and ninety-seven.six.sixteen","two hundred and eighty-eight thousand, seven hundred and twenty",forty-eight,6015.0,C
+6436,7049,"one thousand, nine hundred and ninety-eight.five.twenty-two","four hundred and ninety-five thousand, one hundred and eighty",sixty,8253.0,C
+6437,7052,"one thousand, nine hundred and ninety-seven.eleven.nine","sixty-three thousand, nine hundred and seventy-two",thirty-six,1777.0,D
+6442,7082,"one thousand, nine hundred and ninety-eight.two.eight","one hundred and ninety-four thousand, one hundred and sixty",forty-eight,4045.0,C
+6450,7099,"one thousand, nine hundred and ninety-eight.six.ten","two hundred and thirty-four thousand, three hundred and thirty-six",forty-eight,4882.0,C
+6456,7123,"one thousand, nine hundred and ninety-three.twelve.nine",forty-seven thousand and sixteen,twelve,3918.0,A
+6460,7133,"one thousand, nine hundred and ninety-four.eleven.six","forty-eight thousand, six hundred and seventy-two",thirty-six,1352.0,A
+6461,7136,"one thousand, nine hundred and ninety-six.nine.nineteen","seventy-four thousand, one hundred and twenty-four",thirty-six,2059.0,C
+6464,7156,"one thousand, nine hundred and ninety-eight.four.sixteen","forty-nine thousand, four hundred and eighty-eight",twenty-four,2062.0,C
+6468,7176,"one thousand, nine hundred and ninety-seven.eleven.thirty","two hundred and three thousand, nine hundred and forty",sixty,3399.0,C
+6469,7180,"one thousand, nine hundred and ninety-eight.eleven.seventeen","ninety-nine thousand, seven hundred and forty-four",twenty-four,4156.0,C
+6470,7181,"one thousand, nine hundred and ninety-eight.five.seventeen","forty-nine thousand, eight hundred and seventy-two",twelve,4156.0,C
+6471,7184,"one thousand, nine hundred and ninety-six.eight.four","one hundred and fifty-five thousand, six hundred and forty",twenty-four,6485.0,A
+6474,7190,"one thousand, nine hundred and ninety-five.six.six","sixty-three thousand, three hundred and sixty",sixty,1056.0,C
+6486,7240,"one thousand, nine hundred and ninety-eight.one.fifteen","one hundred and fifty-two thousand, one hundred and sixty",sixty,2536.0,C
+6490,7262,"one thousand, nine hundred and ninety-seven.two.ten","seventy-three thousand, two hundred and sixty",sixty,1221.0,C
+6495,7274,"one thousand, nine hundred and ninety-eight.three.twelve",forty-nine thousand and forty-four,twelve,4087.0,C
+6499,7401,"one thousand, nine hundred and ninety-four.one.five","eighty thousand, nine hundred and fifty-two",twenty-four,3373.0,A
+6501,7418,"one thousand, nine hundred and ninety-six.four.twenty-nine","thirty thousand, two hundred and seventy-six",twelve,2523.0,B
+6502,7424,"one thousand, nine hundred and ninety-seven.twelve.eight","thirty thousand, two hundred and seventy-six",twelve,2523.0,A
+6508,7437,"one thousand, nine hundred and ninety-eight.four.nineteen","one hundred and ten thousand, seven hundred and thirty-six",forty-eight,2307.0,C
+6509,7445,"one thousand, nine hundred and ninety-four.three.fifteen","fifty-five thousand, three hundred and sixty-eight",twenty-four,2307.0,A
+6512,7454,"one thousand, nine hundred and ninety-four.five.twenty-six","sixty-three thousand, three hundred and twelve",forty-eight,1319.0,A
+6520,7485,"one thousand, nine hundred and ninety-four.three.sixteen","ninety-one thousand, two hundred",twenty-four,3800.0,A
+6526,7523,"one thousand, nine hundred and ninety-five.one.three","two hundred and eighty-eight thousand, four hundred and sixty-eight",thirty-six,8013.0,A
+6534,7542,"one thousand, nine hundred and ninety-seven.ten.nineteen","five hundred and ninety thousand, eight hundred and twenty",sixty,9847.0,C
+6535,7546,"one thousand, nine hundred and ninety-five.eleven.two","forty-one thousand, nine hundred and fifty-two",twelve,3496.0,A
+6539,7559,"one thousand, nine hundred and ninety-eight.seven.eleven","twelve thousand, seven hundred and ninety-two",twelve,1066.0,C
+6540,7562,"one thousand, nine hundred and ninety-five.twelve.thirty-one","three hundred and nine thousand, six hundred",forty-eight,6450.0,C
+6541,7565,"one thousand, nine hundred and ninety-seven.eight.seventeen","one hundred and fifty-three thousand, five hundred and four",forty-eight,3198.0,C
+6544,7594,"one thousand, nine hundred and ninety-seven.twelve.eleven","one hundred and thirty thousand, four hundred and sixty-four",forty-eight,2718.0,C
+6545,7606,"one thousand, nine hundred and ninety-five.twelve.twelve","one hundred and ninety-one thousand, eight hundred and eighty",sixty,3198.0,C
+6546,7607,"one thousand, nine hundred and ninety-five.three.twenty-seven","thirty-one thousand, seven hundred and twenty-eight",twenty-four,1322.0,A
+6550,7614,"one thousand, nine hundred and ninety-six.five.eighteen","three hundred and twenty thousand, five hundred and ninety-two",forty-eight,6679.0,C
+6552,7632,"one thousand, nine hundred and ninety-eight.one.eight","one hundred and seventy thousand, four hundred and forty-eight",forty-eight,3551.0,C
+6553,7636,"one thousand, nine hundred and ninety-eight.one.twenty-six","forty-two thousand, three hundred and eighty-four",twelve,3532.0,C
+6554,7637,"one thousand, nine hundred and ninety-seven.one.twenty-nine",three hundred and ninety thousand and ninety-six,forty-eight,8127.0,C
+6562,7674,"one thousand, nine hundred and ninety-seven.three.twenty-one","ninety-four thousand, four hundred and eighty-eight",twenty-four,3937.0,C
+6568,7713,"one thousand, nine hundred and ninety-eight.two.twenty-five","two hundred and twenty thousand, four hundred and forty",sixty,3674.0,C
+6569,7721,"one thousand, nine hundred and ninety-eight.five.twenty-eight","forty-five thousand, four hundred and fifty-six",twelve,3788.0,C
+6571,7733,"one thousand, nine hundred and ninety-eight.five.twelve",one hundred and forty thousand and sixty-four,twenty-four,5836.0,C
+6574,7745,"one thousand, nine hundred and ninety-seven.twelve.twenty","seventy-seven thousand, five hundred and forty-four",thirty-six,2154.0,C
+6577,7753,"one thousand, nine hundred and ninety-four.three.eleven","fifty-one thousand, six hundred and ninety-six",twenty-four,2154.0,A
+6578,7765,"one thousand, nine hundred and ninety-five.twelve.eleven","twenty-seven thousand, nine hundred and eighty-four",twelve,2332.0,A
+6580,7769,"one thousand, nine hundred and ninety-four.five.twenty-two",one hundred and ninety-six thousand and eighty,forty-eight,4085.0,A
+6585,7795,"one thousand, nine hundred and ninety-six.ten.twenty-nine","three hundred and seventy-two thousand, one hundred and twenty",sixty,6202.0,C
+6589,7815,"one thousand, nine hundred and ninety-six.one.one","one hundred and eighty-nine thousand, six hundred and ninety-six",twenty-four,7904.0,A
+6591,7819,"one thousand, nine hundred and ninety-five.two.two","twenty thousand, eight hundred and thirty-two",forty-eight,434.0,C
+6594,7824,"one thousand, nine hundred and ninety-four.nine.twenty-eight","one hundred and eighty-nine thousand, six hundred and ninety-six",twenty-four,7904.0,B
+6596,7844,"one thousand, nine hundred and ninety-four.six.twenty-five","ninety-one thousand, five hundred and eighty-four",twenty-four,3816.0,A
+6598,7857,"one thousand, nine hundred and ninety-five.one.eighteen","sixty-eight thousand, one hundred and twelve",twelve,5676.0,A
+6599,7859,"one thousand, nine hundred and ninety-six.eleven.nineteen","seventy-two thousand, one hundred and twenty",twelve,6010.0,A
+6600,7861,"one thousand, nine hundred and ninety-five.ten.eight","twenty-one thousand, eight hundred and fifty-two",thirty-six,607.0,A
+6605,7890,"one thousand, nine hundred and ninety-seven.ten.fourteen","seventy-nine thousand, three hundred and forty-four",forty-eight,1653.0,C
+6607,7894,"one thousand, nine hundred and ninety-seven.ten.twenty-one","one hundred and fifty-three thousand, one hundred and forty-four",thirty-six,4254.0,C
+6612,7907,"one thousand, nine hundred and ninety-seven.eight.thirty-one","ninety-seven thousand, three hundred and ninety-two",twelve,8116.0,A
+6613,7926,"one thousand, nine hundred and ninety-six.nine.twenty-two","eighty-four thousand, one hundred and twenty",twenty-four,3505.0,A
+6621,7957,"one thousand, nine hundred and ninety-seven.six.fourteen","forty-two thousand, nine hundred",twelve,3575.0,A
+6624,7965,"one thousand, nine hundred and ninety-four.nine.thirty","seventy-one thousand, four hundred and sixty",twelve,5955.0,A
+6625,7966,"one thousand, nine hundred and ninety-seven.nine.seven","four hundred and seventy-three thousand, two hundred and eighty",sixty,7888.0,D
+6632,7990,"one thousand, nine hundred and ninety-eight.four.twenty-three","one hundred and forty-four thousand, nine hundred and sixty",forty-eight,3020.0,C
+6633,7997,"one thousand, nine hundred and ninety-eight.two.five","one hundred and sixty thousand, six hundred and fifty-six",twenty-four,6694.0,C
+6641,8026,"one thousand, nine hundred and ninety-seven.nine.nine","one hundred and twenty-eight thousand, two hundred and sixty-eight",thirty-six,3563.0,C
+6642,8027,"one thousand, nine hundred and ninety-four.six.five","seventy-seven thousand, six hundred and forty",twelve,6470.0,A
+6643,8038,"one thousand, nine hundred and ninety-eight.one.eighteen","thirty-five thousand, eight hundred and fifty-six",twenty-four,1494.0,C
+6644,8039,"one thousand, nine hundred and ninety-six.ten.twenty","ninety-three thousand, six hundred",twenty-four,3900.0,A
+6645,8041,"one thousand, nine hundred and ninety-four.eleven.six","one hundred and forty thousand, four hundred",thirty-six,3900.0,A
+6647,8051,"one thousand, nine hundred and ninety-four.six.one","two hundred and eight thousand, three hundred and twenty",forty-eight,4340.0,A
+6650,8073,"one thousand, nine hundred and ninety-four.two.seventeen","forty-nine thousand, three hundred and twenty",twelve,4110.0,B
+6655,8085,"one thousand, nine hundred and ninety-seven.ten.seventeen","two hundred and sixty thousand, four hundred",sixty,4340.0,D
+6659,8092,"one thousand, nine hundred and ninety-six.two.twenty","fifty-six thousand, one hundred",sixty,935.0,C
+6660,8094,"one thousand, nine hundred and ninety-seven.five.nine","two hundred and twenty thousand, four hundred and twenty-eight",thirty-six,6123.0,C
+6665,8114,"one thousand, nine hundred and ninety-seven.eight.fifteen","ninety-nine thousand, three hundred",sixty,1655.0,C
+6667,8127,"one thousand, nine hundred and ninety-six.seven.fifteen","one hundred and fifty-five thousand, eight hundred and eighty",twenty-four,6495.0,A
+6668,8129,"one thousand, nine hundred and ninety-four.seven.thirty","seventy-four thousand, seven hundred and thirty-six",thirty-six,2076.0,A
+6675,8158,"one thousand, nine hundred and ninety-seven.eleven.one","two hundred and thirty-eight thousand, seven hundred and sixteen",thirty-six,6631.0,C
+6676,8159,"one thousand, nine hundred and ninety-five.six.thirteen","twenty-nine thousand, seven hundred and eighty-four",twenty-four,1241.0,A
+6677,8169,"one thousand, nine hundred and ninety-seven.eight.twelve","ninety-seven thousand, nine hundred and eighty",sixty,1633.0,C
+6678,8173,"one thousand, nine hundred and ninety-four.five.twenty","eighty thousand, three hundred and forty",twelve,6695.0,A
+6682,8225,"one thousand, nine hundred and ninety-eight.three.thirty","thirty-six thousand, two hundred and four",twelve,3017.0,D
+6686,8260,"one thousand, nine hundred and ninety-four.eight.twenty-five","two hundred and twenty-four thousand, six hundred and four",thirty-six,6239.0,A
+6687,8261,"one thousand, nine hundred and ninety-three.nine.thirteen","eighty-seven thousand, eight hundred and forty",twenty-four,3660.0,A
+6688,8268,"one thousand, nine hundred and ninety-seven.nine.twenty-six","eight thousand, six hundred and sixteen",twenty-four,359.0,C
+6694,8316,"one thousand, nine hundred and ninety-five.three.nineteen","one hundred and thirty-four thousand, seven hundred and eighty-four",twenty-four,5616.0,A
+6695,8320,"one thousand, nine hundred and ninety-seven.six.four","three hundred and nine thousand, six hundred and sixty",sixty,5161.0,C
+6696,8321,"one thousand, nine hundred and ninety-four.five.nine",eighty-nine thousand and forty,sixty,1484.0,C
+6698,8327,"one thousand, nine hundred and ninety-six.three.ten","two hundred and forty-seven thousand, seven hundred and twenty-eight",forty-eight,5161.0,C
+6699,8330,"one thousand, nine hundred and ninety-four.three.thirty","seven thousand, six hundred and fifty-six",twenty-four,319.0,A
+6704,8377,"one thousand, nine hundred and ninety-five.six.one",four hundred and seventeen thousand and sixty,sixty,6951.0,C
+6705,8381,"one thousand, nine hundred and ninety-seven.seven.twenty-five","three hundred and thirty-three thousand, six hundred and forty-eight",forty-eight,6951.0,D
+6712,8405,"one thousand, nine hundred and ninety-five.ten.fourteen","two hundred and sixty-six thousand, two hundred and twenty",sixty,4437.0,C
+6715,8411,"one thousand, nine hundred and ninety-six.five.six","two hundred and twenty thousand, six hundred and twenty",sixty,3677.0,C
+6721,8475,"one thousand, nine hundred and ninety-four.one.twenty-one",twenty-one thousand and seventy-two,twenty-four,878.0,A
+6725,8489,"one thousand, nine hundred and ninety-five.six.twenty-three","two hundred and sixty-five thousand, three hundred and twenty",thirty-six,7370.0,A
+6726,8492,"one thousand, nine hundred and ninety-five.nine.three","eighty-five thousand, eight hundred and sixty",sixty,1431.0,C
+6727,8505,"one thousand, nine hundred and ninety-seven.twelve.ten","forty-two thousand, eight hundred and forty",twelve,3570.0,A
+6729,8519,"one thousand, nine hundred and ninety-four.eight.eleven","seventy-four thousand, six hundred and eighty-eight",twelve,6224.0,A
+6730,8523,"one thousand, nine hundred and ninety-eight.two.fifteen",ninety-three thousand and thirty-six,twelve,7753.0,C
+6732,8533,"one thousand, nine hundred and ninety-six.nine.nineteen",one hundred and seventy-four thousand and forty-eight,forty-eight,3626.0,C
+6734,8547,"one thousand, nine hundred and ninety-six.five.thirty",one hundred and seventy-three thousand and sixteen,thirty-six,4806.0,C
+6736,8558,"one thousand, nine hundred and ninety-four.six.fourteen","two hundred and eighty-eight thousand, three hundred and sixty",sixty,4806.0,C
+6737,8564,"one thousand, nine hundred and ninety-five.three.eleven","seventy-six thousand, six hundred and eighty",twenty-four,3195.0,A
+6738,8566,"one thousand, nine hundred and ninety-four.nine.twenty-nine","two hundred and thirty thousand, two hundred and twenty",thirty-six,6395.0,B
+6745,8625,"one thousand, nine hundred and ninety-five.four.ten","forty-seven thousand, three hundred and four",twenty-four,1971.0,A
+6746,8639,"one thousand, nine hundred and ninety-eight.six.six","one hundred and eighty-five thousand, six hundred and forty",sixty,3094.0,C
+6748,8645,"one thousand, nine hundred and ninety-eight.twelve.eight","two hundred and forty thousand, nine hundred",sixty,4015.0,C
+6751,8680,"one thousand, nine hundred and ninety-six.seven.fourteen","eighty-five thousand, seven hundred and sixteen",thirty-six,2381.0,C
+6753,8688,"one thousand, nine hundred and ninety-seven.three.twenty","sixty-seven thousand, nine hundred and eighty",twelve,5665.0,A
+6755,8713,"one thousand, nine hundred and ninety-eight.seven.twenty-four","one hundred and seventy thousand, seven hundred",sixty,2845.0,C
+6758,8742,"one thousand, nine hundred and ninety-seven.seven.twenty-nine","thirty-three thousand, one hundred and forty-four",twelve,2762.0,A
+6763,8772,"one thousand, nine hundred and ninety-seven.six.nineteen","eighty-eight thousand, two hundred and seventy-two",forty-eight,1839.0,C
+6764,8776,"one thousand, nine hundred and ninety-five.eight.twenty-six","thirty-three thousand, nine hundred and eighty-four",forty-eight,708.0,C
+6766,8784,"one thousand, nine hundred and ninety-eight.four.twenty-eight","seventy-four thousand, three hundred and fifty-two",twenty-four,3098.0,C
+6785,8899,"one thousand, nine hundred and ninety-five.twelve.twenty-five","one hundred and twenty-five thousand, three hundred and forty",sixty,2089.0,C
+6790,8919,"one thousand, nine hundred and ninety-eight.six.eight","seventy-six thousand, one hundred and four",twenty-four,3171.0,C
+6791,8926,"one thousand, nine hundred and ninety-eight.one.twenty-three","five hundred and sixty-six thousand, six hundred and forty",sixty,9444.0,C
+6793,8931,"one thousand, nine hundred and ninety-seven.one.thirty","one hundred and eighty-six thousand, three hundred",sixty,3105.0,C
+6805,8972,"one thousand, nine hundred and ninety-six.twelve.twenty-one",forty-five thousand and twenty-four,forty-eight,938.0,C
+6808,8982,"one thousand, nine hundred and ninety-four.ten.twelve","two hundred and twenty-seven thousand, eight hundred and eighty",thirty-six,6330.0,A
+6810,9006,"one thousand, nine hundred and ninety-six.six.eight","one hundred and eighty-six thousand, three hundred and eighty-four",forty-eight,3883.0,C
+6816,9017,"one thousand, nine hundred and ninety-six.three.twenty-six","one hundred thousand, two hundred and twenty-four",forty-eight,2088.0,D
+6817,9024,"one thousand, nine hundred and ninety-six.ten.four","seventy thousand, six hundred and fifty-six",forty-eight,1472.0,C
+6818,9030,"one thousand, nine hundred and ninety-six.twelve.twelve","one hundred and fifty-five thousand, six hundred and sixteen",forty-eight,3242.0,C
+6819,9031,"one thousand, nine hundred and ninety-seven.five.three","fifty thousand, one hundred and twelve",twenty-four,2088.0,C
+6820,9034,"one thousand, nine hundred and ninety-three.twelve.sixteen","thirty-eight thousand, one hundred and forty-eight",twelve,3179.0,A
+6821,9037,"one thousand, nine hundred and ninety-eight.nine.fifteen","three hundred and twenty-one thousand, nine hundred and thirty-six",forty-eight,6707.0,C
+6824,9052,"one thousand, nine hundred and ninety-seven.two.twenty-six","seventy-one thousand, nine hundred and seventy-six",twenty-four,2999.0,D
+6836,9093,"one thousand, nine hundred and ninety-four.eight.three","one hundred and eighty-nine thousand, three hundred",sixty,3155.0,C
+6841,9104,"one thousand, nine hundred and ninety-four.eight.seven",one hundred and seventy-two thousand and eighty,forty-eight,3585.0,A
+6851,9138,"one thousand, nine hundred and ninety-seven.six.three","two hundred and seventy-two thousand, two hundred and twenty",sixty,4537.0,D
+6852,9140,"one thousand, nine hundred and ninety-eight.eleven.ten",sixteen thousand and thirty-two,forty-eight,334.0,C
+6855,9153,"one thousand, nine hundred and ninety-eight.three.one","fifty-two thousand, two hundred and thirty-six",thirty-six,1451.0,C
+6856,9156,"one thousand, nine hundred and ninety-eight.twelve.one","one hundred and sixty-three thousand, three hundred and thirty-two",thirty-six,4537.0,C
+6857,9159,"one thousand, nine hundred and ninety-eight.six.eight","sixty-nine thousand, six hundred",forty-eight,1450.0,C
+6859,9167,"one thousand, nine hundred and ninety-eight.three.seven","two hundred and seventy-two thousand, two hundred and twenty",sixty,4537.0,C
+6861,9179,"one thousand, nine hundred and ninety-eight.two.twenty-eight",two hundred and fifteen thousand and forty,sixty,3584.0,C
+6863,9188,"one thousand, nine hundred and ninety-three.seven.twenty-eight",one hundred and twenty-seven thousand and eighty,sixty,2118.0,A
+6865,9199,"one thousand, nine hundred and ninety-six.nine.eleven","twenty-nine thousand, four hundred and forty-eight",twelve,2454.0,B
+6866,9201,"one thousand, nine hundred and ninety-eight.two.five","one hundred and twenty-two thousand, four hundred and seventy-two",twenty-four,5103.0,C
+6868,9208,"one thousand, nine hundred and ninety-eight.ten.twelve","eighty-two thousand, one hundred and twenty-eight",twenty-four,3422.0,C
+6871,9225,"one thousand, nine hundred and ninety-seven.four.thirteen","one hundred and sixty-four thousand, two hundred and fifty-six",forty-eight,3422.0,C
+6872,9227,"one thousand, nine hundred and ninety-eight.four.twenty-nine","one hundred and ninety-one thousand, five hundred and eighty",sixty,3193.0,C
+6875,9235,"one thousand, nine hundred and ninety-seven.three.thirteen","eighty-three thousand, two hundred and eighty",forty-eight,1735.0,C
+6876,9236,"one thousand, nine hundred and ninety-three.twelve.twenty-one","eighty-six thousand, six hundred and sixteen",twelve,7218.0,A
+6877,9241,"one thousand, nine hundred and ninety-seven.six.nineteen","two hundred and eighty-five thousand, two hundred and forty",sixty,4754.0,C
+6878,9242,"one thousand, nine hundred and ninety-seven.one.twenty-four","twenty-three thousand, one hundred and eighty-four",twelve,1932.0,A
+6887,9263,"one thousand, nine hundred and ninety-seven.five.eight","thirty-nine thousand, five hundred and seventy-six",twelve,3298.0,A
+6888,9265,"one thousand, nine hundred and ninety-four.seven.eleven","thirty-nine thousand, five hundred and seventy-six",twelve,3298.0,A
+6895,9307,"one thousand, nine hundred and ninety-four.nine.nineteen","forty-one thousand, nine hundred and four",twelve,3492.0,A
+6903,9337,"one thousand, nine hundred and ninety-four.six.four","fifty-two thousand, one hundred and twenty-eight",twenty-four,2172.0,A
+6908,9353,"one thousand, nine hundred and ninety-seven.six.eight","one hundred and eighty-eight thousand, six hundred and sixteen",twenty-four,7859.0,C
+6913,9377,"one thousand, nine hundred and ninety-seven.four.twenty-nine","ninety-nine thousand, nine hundred and thirty-six",twenty-four,4164.0,C
+6919,9403,"one thousand, nine hundred and ninety-four.eight.five","one hundred and twenty thousand, eight hundred and eighty-eight",thirty-six,3358.0,A
+6921,9422,"one thousand, nine hundred and ninety-six.ten.twenty-nine","eighty-six thousand, one hundred and eighty-four",twelve,7182.0,A
+6922,9424,"one thousand, nine hundred and ninety-seven.eight.twenty-six","eighty-three thousand, six hundred and twenty-eight",thirty-six,2323.0,C
+6923,9433,"one thousand, nine hundred and ninety-eight.ten.five","forty-four thousand, six hundred and forty",twenty-four,1860.0,C
+6926,9455,"one thousand, nine hundred and ninety-eight.two.seven","three hundred and seventy-four thousand, seven hundred and sixty",sixty,6246.0,C
+6929,9472,"one thousand, nine hundred and ninety-five.five.eight","thirty-six thousand, three hundred and ninety-six",twelve,3033.0,A
+6932,9491,"one thousand, nine hundred and ninety-eight.six.twenty-five","two hundred and twenty-five thousand, five hundred and four",forty-eight,4698.0,C
+6933,9493,"one thousand, nine hundred and ninety-five.nine.nine","one hundred and eighty-eight thousand, six hundred and eighty-eight",forty-eight,3931.0,C
+6934,9494,"one thousand, nine hundred and ninety-seven.two.nine","one hundred and sixteen thousand, eight hundred and thirty-two",twelve,9736.0,A
+6938,9504,"one thousand, nine hundred and ninety-seven.three.ten","three hundred and forty-one thousand, two hundred and eighty",sixty,5688.0,C
+6940,9510,"one thousand, nine hundred and ninety-six.eleven.twenty-two","two hundred and twenty-eight thousand, two hundred and seventy-six",thirty-six,6341.0,C
+6942,9513,"one thousand, nine hundred and ninety-seven.seven.sixteen","eighteen thousand, three hundred and twenty-four",twelve,1527.0,A
+6944,9548,"one thousand, nine hundred and ninety-six.eleven.fifteen","forty-six thousand, one hundred and seventy-six",forty-eight,962.0,C
+6948,9560,"one thousand, nine hundred and ninety-eight.three.fifteen",one hundred and fifty-seven thousand and sixty-eight,thirty-six,4363.0,C
+6949,9583,"one thousand, nine hundred and ninety-five.twelve.twelve","one hundred and four thousand, seven hundred and twelve",twenty-four,4363.0,A
+6950,9591,"one thousand, nine hundred and ninety-five.four.eleven","one hundred and four thousand, seven hundred and twelve",twenty-four,4363.0,A
+6955,9627,"one thousand, nine hundred and ninety-five.eleven.twenty-two","two hundred and forty-four thousand, three hundred and sixty-eight",forty-eight,5091.0,C
+6956,9631,"one thousand, nine hundred and ninety-seven.eleven.nine","fifty-nine thousand, four hundred and forty-eight",twenty-four,2477.0,C
+6959,9633,"one thousand, nine hundred and ninety-seven.six.thirty","fifty-nine thousand, four hundred and forty-eight",twenty-four,2477.0,D
+6960,9640,"one thousand, nine hundred and ninety-five.one.eleven","seventy-six thousand, four hundred and sixteen",twenty-four,3184.0,A
+6961,9645,"one thousand, nine hundred and ninety-six.six.six","one hundred and seventy-six thousand, one hundred and forty-eight",thirty-six,4893.0,C
+6962,9646,"one thousand, nine hundred and ninety-eight.four.two",two hundred and seventy-nine thousand and seventy-two,forty-eight,5814.0,C
+6965,9656,"one thousand, nine hundred and ninety-five.six.thirteen","one hundred and thirty-nine thousand, five hundred and thirty-six",twenty-four,5814.0,A
+6969,9673,"one thousand, nine hundred and ninety-eight.nine.twelve","eighty-eight thousand, two hundred",thirty-six,2450.0,C
+6970,9677,"one thousand, nine hundred and ninety-seven.six.seventeen","thirty-one thousand, six hundred and twenty",sixty,527.0,C
+6984,9730,"one thousand, nine hundred and ninety-seven.eight.fifteen",one hundred and sixteen thousand and forty,sixty,1934.0,C
+6985,9731,"one thousand, nine hundred and ninety-five.eleven.twenty-two","one hundred and thirteen thousand, seven hundred and ninety-six",thirty-six,3161.0,A
+6986,9750,"one thousand, nine hundred and ninety-five.two.eleven","one hundred and fifty-one thousand, seven hundred and twenty-eight",forty-eight,3161.0,D
+6992,9790,"one thousand, nine hundred and ninety-six.seven.twenty-seven","one hundred and thirty-three thousand, nine hundred and sixty-eight",forty-eight,2791.0,C
+6995,9814,"one thousand, nine hundred and ninety-six.nine.twenty-six","ninety-six thousand, one hundred and sixty-eight",twelve,8014.0,A
+6996,9828,"one thousand, nine hundred and ninety-five.four.thirteen","one hundred and twenty-six thousand, six hundred",twenty-four,5275.0,A
+6998,9833,"one thousand, nine hundred and ninety-four.five.twenty-one","ninety-seven thousand, six hundred and thirty-two",twelve,8136.0,A
+7001,9859,"one thousand, nine hundred and ninety-seven.eight.ten","three hundred thousand, six hundred",sixty,5010.0,C
+7004,9869,"one thousand, nine hundred and ninety-five.three.fifteen","three hundred and thirty-one thousand, five hundred and sixty",sixty,5526.0,C
+7008,9897,"one thousand, nine hundred and ninety-five.nine.twenty-two","thirty-six thousand, one hundred and sixty-eight",twelve,3014.0,A
+7013,9928,"one thousand, nine hundred and ninety-six.eight.two","eighty-nine thousand, three hundred and forty",sixty,1489.0,C
+7034,10001,"one thousand, nine hundred and ninety-six.seven.eleven",nineteen thousand and forty-four,thirty-six,529.0,C
+7035,10005,"one thousand, nine hundred and ninety-eight.seven.twenty-nine","two hundred and ten thousand, seven hundred and forty-four",thirty-six,5854.0,C
+7036,10019,"one thousand, nine hundred and ninety-six.nine.twenty-five","one hundred and ninety-four thousand, nine hundred and forty",thirty-six,5415.0,C
+7037,10022,"one thousand, nine hundred and ninety-eight.one.three",two hundred and eighteen thousand and sixty-four,forty-eight,4543.0,C
+7046,10049,"one thousand, nine hundred and ninety-seven.three.twenty-eight","ninety-one thousand, six hundred and thirty-two",twelve,7636.0,A
+7049,10063,"one thousand, nine hundred and ninety-seven.six.twenty-four","two hundred and thirty-three thousand, four hundred and twenty-four",thirty-six,6484.0,C
+7050,10065,"one thousand, nine hundred and ninety-seven.nine.twenty-three","three hundred and eleven thousand, two hundred and thirty-two",forty-eight,6484.0,C
+7051,10068,"one thousand, nine hundred and ninety-seven.seven.twenty-eight","seventy-seven thousand, eight hundred and eight",twelve,6484.0,A
+7055,10079,"one thousand, nine hundred and ninety-four.four.six","one hundred and sixty-seven thousand, one hundred",sixty,2785.0,C
+7057,10093,"one thousand, nine hundred and ninety-five.ten.twenty","two hundred and thirty-one thousand, six hundred and ninety-six",thirty-six,6436.0,A
+7061,10105,"one thousand, nine hundred and ninety-four.eight.twenty-seven","one hundred and twenty-one thousand, eight hundred and ninety-six",twenty-four,5079.0,A
+7066,10131,"one thousand, nine hundred and ninety-four.five.two","two hundred and fifteen thousand, three hundred and eighty-eight",thirty-six,5983.0,B
+7067,10134,"one thousand, nine hundred and ninety-eight.one.eleven","one hundred and thirty-six thousand, three hundred and sixty-eight",twenty-four,5682.0,C
+7072,10148,"one thousand, nine hundred and ninety-eight.one.twenty-seven","twenty-two thousand, one hundred and four",twelve,1842.0,C
+7085,10202,"one thousand, nine hundred and ninety-seven.six.nineteen","three hundred and five thousand, four hundred and twenty-four",forty-eight,6363.0,C
+7087,10215,"one thousand, nine hundred and ninety-seven.two.twenty","forty-four thousand, three hundred and four",twenty-four,1846.0,C
+7088,10233,"one thousand, nine hundred and ninety-seven.five.three","two hundred and thirty-nine thousand, one hundred and sixty",sixty,3986.0,C
+7091,10243,"one thousand, nine hundred and ninety-eight.nine.twenty-two","one hundred and thirteen thousand, four hundred and thirty-six",thirty-six,3151.0,C
+7096,10257,"one thousand, nine hundred and ninety-eight.nine.two","thirty-seven thousand, eight hundred and twelve",twelve,3151.0,C
+7097,10266,"one thousand, nine hundred and ninety-three.twelve.twenty-three","seventy-five thousand, six hundred and twenty-four",twenty-four,3151.0,B
+7100,10280,"one thousand, nine hundred and ninety-seven.twelve.thirty-one","three hundred and forty-eight thousand, one hundred and twenty",sixty,5802.0,C
+7101,10297,"one thousand, nine hundred and ninety-six.eleven.eighteen",four hundred and twenty-one thousand and eight,forty-eight,8771.0,C
+7104,10320,"one thousand, nine hundred and ninety-three.twelve.thirteen","two hundred and fifty-nine thousand, seven hundred and forty",sixty,4329.0,A
+7110,10345,"one thousand, nine hundred and ninety-eight.one.twenty-one","thirty-one thousand, two hundred and sixty",twelve,2605.0,C
+7115,10351,"one thousand, nine hundred and ninety-seven.three.four","eighty-eight thousand, seven hundred and four",forty-eight,1848.0,C
+7119,10361,"one thousand, nine hundred and ninety-seven.six.two","eighty-six thousand, eight hundred and eighty",twelve,7240.0,A
+7121,10364,"one thousand, nine hundred and ninety-three.eleven.ten","twenty-one thousand, nine hundred and twenty-four",thirty-six,609.0,A
+7122,10365,"one thousand, nine hundred and ninety-seven.one.four","two hundred and sixty thousand, six hundred and forty",thirty-six,7240.0,D
+7129,10404,"one thousand, nine hundred and ninety-eight.three.one","one hundred and ninety-four thousand, two hundred and eighty",sixty,3238.0,C
+7130,10411,"one thousand, nine hundred and ninety-six.twelve.eleven","one hundred and twenty-three thousand, four hundred and eight",twenty-four,5142.0,A
+7136,10436,"one thousand, nine hundred and ninety-six.nine.twenty-eight","fifty-four thousand, three hundred and ninety-six",thirty-six,1511.0,C
+7137,10439,"one thousand, nine hundred and ninety-four.six.three","one hundred and fifty-one thousand, five hundred and sixty",twenty-four,6315.0,A
+7138,10440,"one thousand, nine hundred and ninety-five.seven.three",sixty thousand,sixty,1000.0,C
+7139,10445,"one thousand, nine hundred and ninety-eight.one.twenty-two","twenty-three thousand, four hundred and twelve",twelve,1951.0,C
+7142,10451,"one thousand, nine hundred and ninety-four.twelve.nineteen","four hundred and eighty-two thousand, nine hundred and forty",sixty,8049.0,D
+7147,10478,"one thousand, nine hundred and ninety-eight.one.two","two hundred and sixty-seven thousand, six hundred",forty-eight,5575.0,C
+7151,10493,"one thousand, nine hundred and ninety-eight.two.eighteen","one hundred and thirty-three thousand, eight hundred",twenty-four,5575.0,C
+7154,10520,"one thousand, nine hundred and ninety-six.twelve.five","four hundred and seventeen thousand, six hundred",sixty,6960.0,C
+7164,10613,"one thousand, nine hundred and ninety-eight.eight.fifteen","two hundred and forty-nine thousand, seven hundred and ninety-two",forty-eight,5204.0,C
+7166,10630,"one thousand, nine hundred and ninety-five.six.twenty-four","one hundred and ninety-eight thousand, two hundred and forty",twenty-four,8260.0,A
+7167,10644,"one thousand, nine hundred and ninety-eight.six.eighteen","two hundred and sixty-nine thousand, nine hundred and sixty-four",thirty-six,7499.0,C
+7168,10645,"one thousand, nine hundred and ninety-eight.seven.five","two hundred and eight thousand, three hundred and thirty-two",thirty-six,5787.0,C
+7171,10650,"one thousand, nine hundred and ninety-eight.two.twenty-four","one hundred and ninety-six thousand, two hundred and twenty-four",forty-eight,4088.0,C
+7172,10652,"one thousand, nine hundred and ninety-eight.five.seven","forty-five thousand, seven hundred and twenty",twelve,3810.0,C
+7176,10663,"one thousand, nine hundred and ninety-five.ten.twenty-eight",two hundred and sixty thousand and twenty-eight,thirty-six,7223.0,A
+7181,10679,"one thousand, nine hundred and ninety-seven.ten.two","one hundred and ninety-seven thousand, eight hundred and eight",twenty-four,8242.0,C
+7187,10711,"one thousand, nine hundred and ninety-seven.twelve.twenty-four","twenty-four thousand, one hundred and eighty",sixty,403.0,C
+7189,10728,"one thousand, nine hundred and ninety-six.three.twenty-one","one hundred and fifty-four thousand, six hundred and fifty-six",forty-eight,3222.0,C
+7192,10738,"one thousand, nine hundred and ninety-four.twelve.twenty-one","one hundred and fifteen thousand, nine hundred and ninety-two",thirty-six,3222.0,A
+7194,10762,"one thousand, nine hundred and ninety-six.nine.seventeen","sixty-eight thousand, eight hundred and thirty-two",thirty-six,1912.0,C
+7195,10774,"one thousand, nine hundred and ninety-eight.four.twenty-three","three hundred and thirty-nine thousand, one hundred and sixty-eight",forty-eight,7066.0,C
+7198,10788,"one thousand, nine hundred and ninety-four.eight.twenty-three","forty-five thousand, seven hundred and sixty-eight",twelve,3814.0,A
+7199,10789,"one thousand, nine hundred and ninety-seven.twelve.nine","forty-five thousand, seven hundred and sixty-eight",twelve,3814.0,A
+7200,10799,"one thousand, nine hundred and ninety-eight.seven.eleven","thirty-one thousand, one hundred and forty",sixty,519.0,C
+7201,10807,"one thousand, nine hundred and ninety-seven.three.seven","sixty-seven thousand, four hundred and sixty-four",twelve,5622.0,A
+7202,10812,"one thousand, nine hundred and ninety-eight.five.twenty-nine","one hundred and forty thousand, six hundred and eighty-eight",forty-eight,2931.0,C
+7209,10857,"one thousand, nine hundred and ninety-seven.eleven.thirty","three hundred and eighty-five thousand, five hundred and sixty",sixty,6426.0,D
+7213,10884,"one thousand, nine hundred and ninety-six.two.thirteen","one hundred and thirteen thousand, five hundred and forty-four",thirty-six,3154.0,C
+7219,10905,"one thousand, nine hundred and ninety-seven.eight.twenty-three","fifty-seven thousand, one hundred and twenty",forty-eight,1190.0,C
+7220,10911,"one thousand, nine hundred and ninety-four.seven.twenty-eight","one hundred and thirty-one thousand, two hundred and ninety-two",thirty-six,3647.0,A
+7221,10915,"one thousand, nine hundred and ninety-eight.six.eleven","one hundred and fifty-two thousand, four hundred and sixty",sixty,2541.0,C
+7226,10940,"one thousand, nine hundred and ninety-four.two.twenty-three","one hundred and ninety-seven thousand, seven hundred and forty-eight",thirty-six,5493.0,A
+7227,10942,"one thousand, nine hundred and ninety-five.ten.two","three hundred and fourteen thousand, five hundred and twenty",sixty,5242.0,C
+7230,10954,"one thousand, nine hundred and ninety-seven.four.two","eighteen thousand, seven hundred and twenty",sixty,312.0,C
+7233,10963,"one thousand, nine hundred and ninety-six.twelve.twenty-five","one hundred and fifteen thousand, eight hundred and twelve",thirty-six,3217.0,C
+7235,10973,"one thousand, nine hundred and ninety-three.ten.thirteen","one hundred and fifty-four thousand, four hundred and sixteen",forty-eight,3217.0,A
+7240,11013,"one thousand, nine hundred and ninety-three.nine.six","two hundred and seventy-four thousand, seven hundred and forty",sixty,4579.0,A
+7241,11021,"one thousand, nine hundred and ninety-five.three.four","one hundred and sixty-eight thousand, nine hundred and eighty-four",twenty-four,7041.0,B
+7242,11027,"one thousand, nine hundred and ninety-seven.ten.twenty-three",forty-eight thousand and ninety-six,twenty-four,2004.0,C
+7243,11042,"one thousand, nine hundred and ninety-five.twelve.four","two hundred and seventeen thousand, one hundred and fifty-two",thirty-six,6032.0,A
+7246,11054,"one thousand, nine hundred and ninety-six.eight.twenty","one hundred and forty-eight thousand, nine hundred and twenty",sixty,2482.0,C
+7249,11065,"one thousand, nine hundred and ninety-four.six.twelve","sixty-nine thousand, three hundred and sixty",forty-eight,1445.0,A
+7250,11069,"one thousand, nine hundred and ninety-seven.three.four","one hundred and nineteen thousand, one hundred and thirty-six",forty-eight,2482.0,C
+7253,11079,"one thousand, nine hundred and ninety-seven.four.twenty-six","ninety-eight thousand, three hundred and four",twelve,8192.0,A
+7255,11096,"one thousand, nine hundred and ninety-seven.six.nine","two hundred and thirteen thousand, three hundred",sixty,3555.0,C
+7259,11111,"one thousand, nine hundred and ninety-four.one.thirty-one","one hundred and eight thousand, one hundred and forty-four",thirty-six,3004.0,A
+7262,11135,"one thousand, nine hundred and ninety-four.three.one","one hundred and eighty-two thousand, six hundred and twenty-eight",thirty-six,5073.0,A
+7263,11138,"one thousand, nine hundred and ninety-six.one.nineteen","eighty-nine thousand, eight hundred and eighty",twenty-four,3745.0,A
+7264,11141,"one thousand, nine hundred and ninety-seven.ten.seven","forty-four thousand, nine hundred and forty",twelve,3745.0,A
+7271,11186,"one thousand, nine hundred and ninety-six.ten.two","three hundred and ninety-two thousand, four hundred and sixty",sixty,6541.0,C
+7277,11231,"one thousand, nine hundred and ninety-seven.ten.twenty-four","eighty-nine thousand, two hundred and eighty",twelve,7440.0,A
+7279,11244,"one thousand, nine hundred and ninety-seven.twelve.eleven","one hundred and fifty-five thousand, seven hundred and sixty",twenty-four,6490.0,C
+7284,11265,"one thousand, nine hundred and ninety-three.nine.fifteen","fifty-two thousand, seven hundred and eighty-eight",twelve,4399.0,A
+7286,11271,"one thousand, nine hundred and ninety-seven.one.thirty-one","sixty-seven thousand, three hundred and twenty",thirty-six,1870.0,C
+7292,11317,"one thousand, nine hundred and ninety-eight.eleven.twenty-two","three hundred and seventeen thousand, four hundred and sixty",sixty,5291.0,C
+7294,11327,"one thousand, nine hundred and ninety-eight.nine.twenty-seven","thirty-nine thousand, one hundred and sixty-eight",twenty-four,1632.0,C
+7295,11328,"one thousand, nine hundred and ninety-eight.seven.eighteen","two hundred and eighty thousand, four hundred and forty",sixty,4674.0,C
+7304,11349,"one thousand, nine hundred and ninety-five.ten.twenty-nine","four hundred and nineteen thousand, eight hundred and eighty",sixty,6998.0,C
+7305,11359,"one thousand, nine hundred and ninety-six.eight.six",fifty-four thousand and twenty-four,twelve,4502.0,A
+7308,11362,"one thousand, nine hundred and ninety-six.twelve.twenty-seven","one hundred and twenty-nine thousand, four hundred and eight",twenty-four,5392.0,A

@@ -1,0 +1,892 @@
+id,draftYear,draftRound,draftSelection,draftOverall,tmID,firstName,lastName,suffixName,playerID,draftFrom,lgID
+450,1970,0,0,0,FLO,John,Hummer,,hummejo01,Princeton,ABA
+394,1969,0,0,0,NOB,Dave,Nash,,,Kansas,ABA
+353,1969,0,0,0,KEN,Dan,Sadlier,,,Dayton,ABA
+920,1972,0,0,0,SDA,Art,Becker,,beckear01,Denver,ABA
+452,1970,0,0,0,FLO,Clarence,Ellis,,,Albany State (GA),ABA
+635,1971,0,0,0,DLC,William,Chatman,,,Baylor,ABA
+820,1972,0,0,0,DLC,Rhea,Taylor,,,Arizona State,ABA
+29,1967,0,0,0,DLC,Jamie,Thompson,,,Wichita State,ABA
+265,1968,0,0,0,NYA,Joe,Allen,,,Bradley,ABA
+777,1972,0,0,0,CAR,Wilbur,Loftin,,,Southwestern Louisiana,ABA
+155,1968,0,0,0,DLC,Gene,Jones,,,Missouri,ABA
+357,1969,0,0,0,LAS,John,Baum,,baumjo01,Temple,ABA
+33,1967,0,0,0,DLC,Duane,Heckman,,,Dickinson,ABA
+556,1970,0,0,0,UTS,Kevin,Wilson,,,Ashland (CO),ABA
+91,1967,0,0,0,NJA,Dan,Hansard,,,St. Thomas (MN),ABA
+16,1967,0,0,0,DNR,Gary,Keller,,kellega01,Florida,ABA
+651,1971,0,0,0,FLO,Bill,Drozdiak,,,Oregon,ABA
+178,1968,0,0,0,INA,Bob,Quick,,quickbo01,Xavier,ABA
+552,1970,0,0,0,UTS,Virgil,Frederich,,,Drury,ABA
+351,1969,0,0,0,KEN,Dick,Garrett,,,Southern Illinois,ABA
+207,1968,0,0,0,KEN,Bo,Wyenandt,,,Vanderbilt,ABA
+535,1970,0,0,0,TEX,Stan,Love,,lovest01,Oregon,ABA
+608,1971,0,0,0,DNR,George,Faerber,,,Purdue,ABA
+571,1970,0,0,0,VIR,Paul,Ruffner,,ruffnpa01,Brigham Young,ABA
+805,1972,0,0,0,DNR,Andy,Knowles,,,Louisiana Tech,ABA
+149,1968,0,0,0,DLC,Wally,Anderzunas,,anderwa01,Creighton,ABA
+338,1969,0,0,0,INA,Bill,Deher,,,Indiana,ABA
+425,1970,0,0,0,CAR,Greg,McDivit,,,Ohio University,ABA
+1614,1948,0,0,0,STB,Dan,London,,,Washington U. (MO),NBA
+747,1971,0,0,0,PTC,Harry,James,,,Montclair State,ABA
+899,1972,0,0,0,NYA,Ken,Bradley,,,Nazarene,ABA
+602,1971,0,0,0,DNR,Al,Smith,,smithal01,Bradley,ABA
+572,1970,0,0,0,VIR,Will,Teague,,,Youngstown,ABA
+797,1972,0,0,0,DNR,Gary,Stewart,,,Canisius,ABA
+746,1971,0,0,0,PTC,Russell,Golden,,,Jackson State (redshirt),ABA
+162,1968,0,0,0,HSM,John,Godfrey,,,Abilene Christian,ABA
+243,1968,0,0,0,MNP,Nick,Pino,,,Kansas State,ABA
+130,1968,0,0,0,DNR,Tom,Boerwinkle,,boerwto01,Tennessee,ABA
+567,1970,0,0,0,VIR,Charlie,Scott,,scottch01,North Carolina,ABA
+405,1969,0,0,0,NYA,Norm,Van,,,St. Francis (PA),ABA
+404,1969,0,0,0,NYA,Chris,Thomford,,,Princeton,ABA
+803,1972,0,0,0,DNR,Dave,Hullman,,,Arizona State,ABA
+429,1970,0,0,0,CAR,Earnest,Killum,,killuea01,Stetson,ABA
+9000,2011,2,27,57,DAL,Tanguy,Ngombo,,,Al Rayyan (Qatar),NBA
+764,1971,0,0,0,VIR,Bill,Gerry,,,Virginia,ABA
+238,1968,0,0,0,MMF,Terry,Porter,,,St. Cloud (MN),ABA
+15,1967,0,0,0,DNR,Bob,Rule,,rulebo01,Colorado State University,ABA
+262,1968,0,0,0,NOB,Lee,Davis,,davisle01,North Carolina College,ABA
+565,1970,0,0,0,VIR,George,Irvine,,irvinge01,Washington,ABA
+573,1970,0,0,0,VIR,Charles,Bloodworth,,,Northwest Louisiana State,ABA
+47,1967,0,0,0,HSM,Jerry,Pettway,,pettwje01,Northwood Institute,ABA
+479,1970,0,0,0,KEN,Joe,Bergman,,,Creighton,ABA
+525,1970,0,0,0,PTC,Robert,Kornegay,,,Hampton Institute,ABA
+699,1971,0,0,0,MMP,Danny,Davis,,,Henderson,ABA
+294,1968,0,0,0,OAK,Art,Harris,,harriar01,Stanford,ABA
+741,1971,0,0,0,PTC,Rayford,McCambray,,,Miles,ABA
+1027,1973,1,0,0,NYA,Doug,Collins,,collido01,Illinois State,ABA
+884,1972,0,0,0,NYA,Jim,Chones,,choneji01,Marquette,ABA
+50,1967,0,0,0,INA,Jim,Dawson,,dawsoja01,Illinois,ABA
+424,1970,0,0,0,CAR,Pete,Maravich,,maravpe01,Louisiana State,ABA
+291,1968,0,0,0,OAK,John,Trapp,,trappjo01,Nevada Southern,ABA
+432,1970,0,0,0,CAR,Norvis,Anderson,,,Stephen F. Austin,ABA
+280,1968,0,0,0,OAK,Warren,Armstrong,,,Wichita,ABA
+696,1971,0,0,0,MMP,James,Douglas,,,Memphis State,ABA
+1652,1949,0,0,0,BOS,Russ,Washburn,,,Colby,NBA
+460,1970,0,0,0,INA,Dennis,Awtrey,,awtrede01,Santa Clara,ABA
+726,1971,0,0,0,NYA,Calvin,Oliver,,,Pan American,ABA
+342,1969,0,0,0,INA,Ron,Peret,,,Texas A&M,ABA
+150,1968,0,0,0,DLC,Ron,Boone,,boonero01,Idaho State,ABA
+467,1970,0,0,0,INA,Jerry,Kroll,,,Davidson,ABA
+671,1971,0,0,0,INA,Bob,Bissant,,,Loyola (LA),ABA
+889,1972,0,0,0,NYA,Art,White,,,Georgetown,ABA
+365,1969,0,0,0,LAS,Dan,Obrovac,,,Dayton,ABA
+58,1967,0,0,0,INA,Ed,McKee,,,Rockburst,ABA
+248,1968,0,0,0,MNP,Keith,Hochstein,,,Holy Cross,ABA
+866,1972,0,0,0,KEN,Mike,Bowling,,,Arizona State,ABA
+118,1967,0,0,0,PTP,Cliff,Anderson,,andercl01,St. Joseph's (PA),ABA
+154,1968,0,0,0,DLC,Billy,Arnold,,,Texas,ABA
+8066,1996,1,3,3,VAN,Shareef,AbdurRahim,,abdursh01,California,NBA
+276,1968,0,0,0,NYA,Anthony,Koski,,koskito01,Providence,ABA
+766,1971,0,0,0,VIR,Hector,Blondet,,,Murray State,ABA
+527,1970,0,0,0,PTC,Willie,Watson,,,Oklahoma City,ABA
+719,1971,0,0,0,NYA,Blain,Henry,,,Marshall,ABA
+224,1968,0,0,0,LAS,Cary,Smith,,,California State-Los Angeles,ABA
+600,1971,0,0,0,DNR,Marv,Roberts,,roberma01,Utah State,ABA
+895,1972,0,0,0,NYA,Quinas,Brower,,,Hofstra,ABA
+562,1970,0,0,0,VIR,Gary,Freeman,,freemga01,Oregon State,ABA
+675,1971,0,0,0,KEN,John,Roche,,rochejo01,South Carolina,ABA
+363,1969,0,0,0,LAS,Mike,Davis,,,Colorado State,ABA
+622,1971,0,0,0,DLC,Walt,Szczerbiak,,szczewa01,George Washington,ABA
+761,1971,0,0,0,VIR,Willie,Sojourner,,sojouwi01,Weber State,ABA
+134,1968,0,0,0,DNR,Harry,Hollines,,,Denver,ABA
+525,1970,0,0,0,PTC,Robert,Kornegay,,,Hampton Institute,ABA
+678,1971,0,0,0,KEN,James,Welch,,,Houston,ABA
+515,1970,0,0,0,PTC,Vic,Bartolome,,bartovi01,Oregon State,ABA
+778,1972,0,0,0,CAR,Charles,Dudley,,dudlech01,Washington,ABA
+549,1970,0,0,0,UTS,Dave,Sorensen,,sorenda01,Ohio State,ABA
+589,1971,0,0,0,CAR,Gregg,Love,,,Ohio University,ABA
+587,1971,0,0,0,CAR,Kendall,Mayfield,,mayfike01,Tuskegee,ABA
+17,1967,0,0,0,DNR,Byron,Beck,,beckby01,Denver,ABA
+281,1968,0,0,0,OAK,Jim,Eakins,,eakinji01,Brigham Young,ABA
+478,1970,0,0,0,KEN,Howard,Wright,,wrighho01,Austin Peay,ABA
+244,1968,0,0,0,MNP,Sam,Williams,,willisa01,Iowa,ABA
+87,1967,0,0,0,NJA,George,Stone,,stonege01,Marshall,ABA
+151,1968,0,0,0,DLC,Glen,Combs,,combsgl01,Virginia Tech,ABA
+595,1971,0,0,0,CAR,Cliff,Harris,,,Hardin-Simmons,ABA
+806,1972,0,0,0,DNR,John,Belcher,,,Arkansas State,ABA
+647,1971,0,0,0,FLO,Jackie,Ridgle,,ridglja01,California,ABA
+171,1968,0,0,0,HSM,Warren,Chapman,,,Duke,ABA
+729,1971,0,0,0,PTC,Jim,OBrien,,obrieji01,Boston College,ABA
+401,1969,0,0,0,NYA,Terry,Driscoll,,driscte01,Boston College,ABA
+349,1969,0,0,0,KEN,Gene,Williams,,willige01,Kansas State,ABA
+846,1972,0,0,0,INA,George,Adams,,adamsge01,Gardner-Webb,ABA
+241,1968,0,0,0,MNP,Larry,Newbold,,,Long Island,ABA
+712,1971,0,0,0,NYA,Dick,Gibbs,,gibbsdi01,Texas-El Paso,ABA
+409,1969,0,0,0,NYA,Jess,Claypool,,,Grove City (PA),ABA
+344,1969,0,0,0,INA,Jim,Stephenson,,,Maine,ABA
+160,1968,0,0,0,HSM,Art,Beatty,,,American University,ABA
+645,1971,0,0,0,FLO,Gerald,Lockett,,,Arkansas AM&N,ABA
+10,1967,0,0,0,ANA,Malcolm,Strong,,,Seattle,ABA
+240,1968,0,0,0,MNP,Bill,Hosket,,hoskebi01,Ohio State,ABA
+82,1967,0,0,0,MNM,Lindberg,Moody,,,South Carolina State,ABA
+532,1970,0,0,0,TEX,Bob,Croft,,croftbo01,Tennessee,ABA
+720,1971,0,0,0,NYA,Don,Ward,,,Colgate,ABA
+540,1970,0,0,0,TEX,Steve,Patterson,,pattest01,UCLA,ABA
+229,1968,0,0,0,MMF,Dallas,Thornton,,thornda01,Kentucky Wesleyan,ABA
+175,1968,0,0,0,INA,Don,Dee,,deedo01,St. Marys of the Plains,ABA
+610,1971,0,0,0,DNR,Gary,Brell,,,Marquette,ABA
+210,1968,0,0,0,LAS,Larry,Miller,,millela01,North Carolina,ABA
+181,1968,0,0,0,INA,Rudy,Bogad,,,St. John's,ABA
+787,1972,0,0,0,DNR,Claude,Terry,,terrycl01,Stanford,ABA
+2,1967,0,0,0,ANA,Bob,Krulish,,,Pacific,ABA
+406,1969,0,0,0,NYA,Bill,Evans,,evansbi01,Boston College,ABA
+689,1971,0,0,0,MMP,Jim,Rose,,,Western Kentucky,ABA
+75,1967,0,0,0,MNM,Bob,Lloyd,,lloydbo01,Rutgers,ABA
+603,1971,0,0,0,DNR,Dave,Robisch,,robisda01,Kansas,ABA
+613,1971,0,0,0,DNR,Richard,Dixon,,,Loyola (CA),ABA
+583,1971,0,0,0,CAR,Ron,Rippicoe,,,David Lipscomb,ABA
+172,1968,0,0,0,HSM,Bill,Gaines,,gainebi01,East Texas State,ABA
+459,1970,0,0,0,FLO,Rubin,Daniels,,,Cheyney State,ABA
+531,1970,0,0,0,TEX,Immanual,Cannon,,,Grambling,ABA
+441,1970,0,0,0,DNR,Dan,Hester,,hesteda01,Louisiana State,ABA
+769,1972,0,0,0,CAR,Dennis,Wuycik,,wuycide01,North Carolina,ABA
+574,1970,0,0,0,VIR,Leon,Edmund,,,Portland,ABA
+11,1967,0,0,0,ANA,Gary,Williams,,,Oklahoma State,ABA
+101,1967,0,0,0,NOB,Carl,Head,,,West Virginia,ABA
+260,1968,0,0,0,NOB,Charles,Alford,,,Eastern Carolina,ABA
+705,1971,0,0,0,MMP,Haywood,Hill,,,Oral Roberts,ABA
+403,1969,0,0,0,NYA,Ed,Siudet,,,Holy Cross,ABA
+216,1968,0,0,0,LAS,Bob,Warren,,warrebo01,Vanderbilt,ABA
+49,1967,0,0,0,INA,Charles,Beasley,,beaslch01,Southern Methodist,ABA
+772,1972,0,0,0,CAR,Steve,Bracey,,bracest01,Tulsa,ABA
+639,1971,0,0,0,FLO,Rich,Rinaldi,,rinalri01,St. Peters (NJ),ABA
+204,1968,0,0,0,KEN,Kermit,Meystedt,,,Southeast Missouri,ABA
+284,1968,0,0,0,OAK,Stuart,Lantz,,lantzst01,Nebraska,ABA
+770,1972,0,0,0,CAR,Bill,Chamberlain,,chambbi01,North Carolina,ABA
+310,1969,0,0,0,DNR,Bob,Presley,,,California,ABA
+843,1972,0,0,0,INA,Ed,Ratleff,,ratleed01,Long Beach State,ABA
+521,1970,0,0,0,PTC,Cornell,Warner,,warneco01,Jackson State,ABA
+214,1968,0,0,0,LAS,Ed,Leggett,,,Rocky Mountain,ABA
+159,1968,0,0,0,DLC,Willie,Worsley,,worslwi01,Texas-El Paso,ABA
+632,1971,0,0,0,DLC,Willie,Hart,,,Grambling,ABA
+196,1968,0,0,0,KEN,Manny,Leaks,,leaksma01,Niagara,ABA
+36,1967,0,0,0,DLC,Tom,Storm,,,Montana State,ABA
+582,1971,0,0,0,CAR,Luke,Adams,,,Lamar Tech,ABA
+48,1967,0,0,0,HSM,Dale,Schlueter,,schluda01,Colorado State,ABA
+848,1972,0,0,0,INA,Cavin,Anderson,,,Valley City,ABA
+230,1968,0,0,0,MMF,Ken,Barnett,,,Delaware,ABA
+816,1972,0,0,0,DLC,Jerry,Zelinski,,,Northern Illinois,ABA
+311,1969,0,0,0,DNR,Bob,Portman,,portmbo01,Creighton,ABA
+158,1968,0,0,0,DLC,Calvin,Pettit,,,Central Missouri,ABA
+266,1968,0,0,0,NYA,Dick,Cunningham,,cunnidi01,Murray State,ABA
+219,1968,0,0,0,LAS,Brian,Brunkhorst,,brunkbr01,Marquette,ABA
+63,1967,0,0,0,KEN,Dwight,Smith,,,Western Kentucky,ABA
+493,1970,0,0,0,MMP,Coby,Dietrick,,dietrco01,San Jose State,ABA
+681,1971,0,0,0,KEN,Mike,OBrien,,,St. Leo College (FL),ABA
+71,1967,0,0,0,KEN,Randy,Mahaffey,,mahafra01,Clemson,ABA
+42,1967,0,0,0,HSM,Don,Carlos,,,Otterbein,ABA
+657,1971,0,0,0,INA,Jim,Cleamons,,cleamji01,Ohio State,ABA
+526,1970,0,0,0,PTC,Boyd,Lynch,,,Eastern Kentucky,ABA
+721,1971,0,0,0,NYA,Skip,Young,,,Florida State,ABA
+208,1968,0,0,0,LAS,Mervin,Jackson,,jacksme01,Utah,ABA
+669,1971,0,0,0,INA,Tom,Bush,,,Drake,ABA
+80,1967,0,0,0,MNM,Erv,Inniger,,,Indiana,ABA
+434,1970,0,0,0,CAR,Chuck,Lloyd,,lloydch01,Yankon,ABA
+320,1969,0,0,0,DNR,Jim,Healey,,,Rockhurst (MO),ABA
+570,1970,0,0,0,VIR,Curtis,Perry,,perrycu01,Southwest Missouri State,ABA
+43,1967,0,0,0,HSM,Hal,Hale,,haleha01,Utah State,ABA
+588,1971,0,0,0,CAR,Robert,McKenney,,,Pepperdine,ABA
+301,1969,0,0,0,CAR,Jesse,Price,,,Milliken,ABA
+859,1972,0,0,0,KEN,Ernest,Pettis,,,Western Michigan,ABA
+894,1972,0,0,0,NYA,Randy,Noll,,,Marshall (redshirt),ABA
+786,1972,0,0,0,DNR,Bud,Stallworth,,,Kansas,ABA
+3294,1965,16,1,105,BAL,Bunk,Adams,,,Ohio,NBA
+800,1972,0,0,0,DNR,John,Tschogl,,tschojo01,Santa Barbara,ABA
+278,1968,0,0,0,NYA,Art,Stephenson,,,Rhode Island,ABA
+195,1968,0,0,0,KEN,Joe,Kennedy,,kennejo01,Duke,ABA
+918,1972,0,0,0,SDA,Stew,Johnson,,johnsst01,Carolina,ABA
+222,1968,0,0,0,LAS,Lloyd,Higgins,,,Pasadena,ABA
+173,1968,0,0,0,HSM,Jim,Jones,,,Beloit,ABA
+897,1972,0,0,0,NYA,Kelly,Utley,,,Shaw,ABA
+3,1967,0,0,0,ANA,Bob,Lewis,,lewisbo01,North Carolina,ABA
+246,1968,0,0,0,MNP,Clarence,Brookins,,brookcl01,Temple,ABA
+328,1969,0,0,0,DLC,Butch,Beard,,beardbu01,Louisville,ABA
+4,1967,0,0,0,ANA,Mike,Lynn,,lynnmi01,UCLA,ABA
+380,1969,0,0,0,MMF,Ed,Szczesny,,,LaSalle,ABA
+707,1971,0,0,0,MMP,Billy,Barnes,,,Southern State,ABA
+471,1970,0,0,0,INA,Seaburn,Hill,,,Arizona State,ABA
+373,1969,0,0,0,MMF,Wilbert,Jones,,joneswi02,Albany State (GA),ABA
+795,1972,0,0,0,DNR,Bernie,Fryer,,fryerbe01,Brigham Young,ABA
+660,1971,0,0,0,INA,Dean,Meminger,,meminde01,Marquette,ABA
+343,1969,0,0,0,INA,John,Jamerson,,,Fairmont State (WV),ABA
+529,1970,0,0,0,PTC,Billy,Zopf,,zopfbi01,Duquesne,ABA
+70,1967,0,0,0,KEN,Gwendell,MacSwain,,,Valdosta State,ABA
+346,1969,0,0,0,KEN,Herm,Gilliam,,gillihe01,Purdue,ABA
+472,1970,0,0,0,INA,Ted,Hillery,,,St. Joseph's (IN),ABA
+259,1968,0,0,0,NOB,Ron,Williams,,williro01,West Virginia,ABA
+92,1967,0,0,0,NJA,Frank,Holloendoner,,,Georgetown,ABA
+423,1970,0,0,0,CAR,Bob,Leinhard,,,Georgia,ABA
+641,1971,0,0,0,FLO,Gregg,Starrick,,,Southern Illinois,ABA
+845,1972,0,0,0,INA,Oscar,Evans,,,Butler,ABA
+340,1969,0,0,0,INA,Bill,Keller,,kellebi01,Purdue,ABA
+189,1968,0,0,0,KEN,Wayne,Chapman,,chapmwa01,Western Kentucky,ABA
+176,1968,0,0,0,INA,Mike,Lewis,,lewismi01,Duke,ABA
+252,1968,0,0,0,MNP,Billy,Jones,,,Fairfield,ABA
+730,1971,0,0,0,PTC,Howard,Porter,,porteho01,Villanova,ABA
+545,1970,0,0,0,UTS,Jim,Collins,,colliji01,New Mexico State,ABA
+355,1969,0,0,0,KEN,Doug,Brittelle,,,Rutgers,ABA
+694,1971,0,0,0,MMP,Fred,Hilton,,hiltofr01,Grambling,ABA
+317,1969,0,0,0,DNR,Bill,Justus,,,Tennessee,ABA
+136,1968,0,0,0,DNR,Vernon,Payne,,,Indiana,ABA
+485,1970,0,0,0,KEN,Perry,Wallace,,,Vanderbilt,ABA
+79,1967,0,0,0,MNM,Gary,Gregor,,gregoga01,South Carolina,ABA
+628,1971,0,0,0,DLC,Curtis,Rowe,,rowecu01,UCLA,ABA
+153,1968,0,0,0,DLC,Roy,Manning,,,Lane College,ABA
+123,1967,0,0,0,PTP,Frank,Card,,cardfr01,North Carolina A&T,ABA
+56,1967,0,0,0,INA,Ron,Kozlicki,,kozliro01,Northwestern,ABA
+289,1968,0,0,0,OAK,Rusty,Parker,,,Miami (FL),ABA
+102,1967,0,0,0,NOB,Allan,Parris,,,Utah,ABA
+725,1971,0,0,0,NYA,Bobby,Doyle,,,Texas-El Paso,ABA
+792,1972,0,0,0,DNR,Sam,Sibert,,sibersa01,Kentucky State,ABA
+551,1970,0,0,0,UTS,Stan,Dodds,,,Wyoming,ABA
+550,1970,0,0,0,UTS,Rudy,Tomjanovich,,tomjaru01,Michigan,ABA
+218,1968,0,0,0,LAS,Rick,Adelman,,adelmri01,Loyola (CA),ABA
+457,1970,0,0,0,FLO,Dan,Sager,,,Kentucky State,ABA
+156,1968,0,0,0,DLC,Gene,Littles,,littlge01,High Point (NC),ABA
+194,1968,0,0,0,KEN,Joe,Gallagher,,,Pembroke,ABA
+93,1967,0,0,0,NJA,Harry,Laurie,,lauriha01,St. Peters (NJ),ABA
+318,1969,0,0,0,DNR,Larry,Jeffries,,,Trinity (TX),ABA
+408,1969,0,0,0,NYA,Rob,Washington,,,New York University,ABA
+98,1967,0,0,0,NOB,Ron,Widby,,widbyro01,Tennessee.,ABA
+687,1971,0,0,0,KEN,Willie,Cherry,,,Denver,ABA
+673,1971,0,0,0,INA,Slick,Pinkham,,,DePauw (redshirt),ABA
+186,1968,0,0,0,INA,Bob,Hooper,,hoopebo01,Dayton,ABA
+330,1969,0,0,0,DLC,Jud,Roberts,,,Mercer (GA),ABA
+369,1969,0,0,0,MMF,Bill,Bunting,,buntibi02,North Carolina,ABA
+95,1967,0,0,0,NOB,John,Dickson,,dicksjo01,Arkansas State,ABA
+697,1971,0,0,0,MMP,Henry,Smith,,,Missouri,ABA
+749,1971,0,0,0,UTS,Rick,Fisher,,fisheri01,Colorado State (redshirt),ABA
+864,1972,0,0,0,KEN,Tom,Parker,,,Kentucky,ABA
+621,1971,0,0,0,DLC,Garry,Nelson,,,Duquesne,ABA
+773,1972,0,0,0,CAR,Don,Holcomb,,,Memphis State,ABA
+484,1970,0,0,0,KEN,Skip,Hess,,,Toledo,ABA
+370,1969,0,0,0,MMF,Larry,Cannon,,cannola01,LaSalle,ABA
+206,1968,0,0,0,KEN,Butch,Kaufman,,,Western Kentucky,ABA
+2545,1958,4,2,25,CIN,Phil,Murrell,,,Drake,NBA
+524,1970,0,0,0,PTC,Bill,Jankins,,,Long Beach State,ABA
+655,1971,0,0,0,INA,Darnell,Hillman,,hillmda01,San Jose State,ABA
+100,1967,0,0,0,NOB,George,Carter,,cartege01,St. Bonaventure,ABA
+213,1968,0,0,0,LAS,Carl,Fuller,,fulleca01,Bethune-Cookman,ABA
+790,1972,0,0,0,DNR,Dave,Bustion,,,Denver,ABA
+644,1971,0,0,0,FLO,Doug,Rex,,,Santa Barbara,ABA
+547,1970,0,0,0,UTS,Fred,Davis,,,Howard Payne,ABA
+167,1968,0,0,0,HSM,Calvin,Martin,,,Texas Southern,ABA
+22,1967,0,0,0,DNR,John,Morrison,,morrijo01,Canisius,ABA
+3711,1968,11,5,139,CIN,James,Robinson,,,Bowling Green,NBA
+45,1967,0,0,0,HSM,Jim,Monahan,,,Notre Dame,ABA
+898,1972,0,0,0,NYA,Paul,Hoffman,,,St. Bonaventure,ABA
+755,1971,0,0,0,UTS,Jim,Day,,,Morehead State,ABA
+256,1968,0,0,0,NOB,Richard,Johnson,,johnsri01,Grambling,ABA
+677,1971,0,0,0,KEN,Mike,Gale,,galemi01,Elizabeth City (NC),ABA
+68,1967,0,0,0,KEN,Ken,Gibbs,,,Vanderbilt,ABA
+65,1967,0,0,0,KEN,Bob,Verga,,,Duke,ABA
+440,1970,0,0,0,DNR,Greg,Daust,,,Missouri-St. Louis,ABA
+426,1970,0,0,0,CAR,Vann,Williford,,williva01,North Carolina State,ABA
+148,1968,0,0,0,DLC,Jo Jo,White,,whitejo01,Kansas,ABA
+169,1968,0,0,0,HSM,Dan,Smith,,,Howard - Payne,ABA
+722,1971,0,0,0,NYA,George,Sisk,,,Georgia Southern,ABA
+81,1967,0,0,0,MNM,Rich,Jones,,jonesri01,Illinois,ABA
+371,1969,0,0,0,MMF,Bob,Greacen,,greacbo01,Rutgers,ABA
+378,1969,0,0,0,MMF,Larry,Lewis,,,St. Francis (PA),ABA
+129,1967,0,0,0,PTP,Jim,Southerland,,,Clemson,ABA
+893,1972,0,0,0,NYA,Ed,Czernota,,,Sacred Heart,ABA
+38,1967,0,0,0,HSM,Tony,Eatmon,,,Pan-American,ABA
+6,1967,0,0,0,ANA,Jim,Connolly,,,Virginia,ABA
+366,1969,0,0,0,LAS,Leroy,Winfield,,winfile01,North Texas State,ABA
+609,1971,0,0,0,DNR,John,Ribock,,,South Carolina,ABA
+710,1971,0,0,0,NYA,Bob,Kissane,,,Holy Cross,ABA
+7851,1992,1,8,8,MIL,Todd,Day,,dayto01,Arkansas,NBA
+615,1971,0,0,0,DNR,Paul,Botts,,,Central Michigan,ABA
+374,1969,0,0,0,MMF,Jim,Smith,,,Northern Illinois,ABA
+302,1969,0,0,0,CAR,Neal,Walk,,walkne01,Florida,ABA
+597,1971,0,0,0,CAR,Phil,Chenier,,cheniph01,California,ABA
+886,1972,0,0,0,NYA,Joby,Wright,,wrighjo01,Indiana,ABA
+135,1968,0,0,0,DNR,Charley,Parks,,parksch01,Idaho State,ABA
+724,1971,0,0,0,NYA,Ollie,Sherman,,,Minnesota,ABA
+854,1972,0,0,0,INA,Nate,Williams,,willina01,Utah State,ABA
+700,1971,0,0,0,MMP,Gary,Reist,,,Rice,ABA
+35,1967,0,0,0,DLC,Jerry,Southwood,,,Vanderbilt,ABA
+703,1971,0,0,0,MMP,Rod,Behrens,,,Stanford,ABA
+187,1968,0,0,0,INA,Harry,Joyner,,joyneha01,Indiana,ABA
+431,1970,0,0,0,CAR,Don,Adams,,adamsdo01,Northwestern,ABA
+856,1972,0,0,0,KEN,Matt,Gantt,,,St. Bonaventure,ABA
+453,1970,0,0,0,FLO,Levi,Fontaine,,fontale01,Maryland State,ABA
+7318,1986,2,11,35,DAL,Milt,Wagner,,wagnemi01,Louisville,NBA
+202,1968,0,0,0,KEN,Reggie,Lacefield,,lacefre01,Western Michigan,ABA
+2566,1958,6,7,46,STL,John,Crawford,,,Iowa State,NBA
+733,1971,0,0,0,PTC,Bill,Smith,,smithwi01,Syracuse,ABA
+55,1967,0,0,0,INA,Jerry,Jones,,,Iowa,ABA
+890,1972,0,0,0,NYA,Ron,Harris,,,Wichita State,ABA
+292,1968,0,0,0,OAK,Russ,Critchfield,,critcru01,California,ABA
+308,1969,0,0,0,CAR,Phil,Argento,,,Kentucky,ABA
+307,1969,0,0,0,CAR,Justus,Thigpen,,thigpju01,Weber State,ABA
+345,1969,0,0,0,KEN,Bob,Dandridge,,dandrbo01,Norfolk State (VA),ABA
+760,1971,0,0,0,VIR,Dana,Lewis,,,Tulsa (redshirt),ABA
+887,1972,0,0,0,NYA,Bob,Lackey,,lackebo01,Marquette,ABA
+666,1971,0,0,0,INA,Rick,Katherman,,,Duke,ABA
+177,1968,0,0,0,INA,Don,May,,maydo01,Dayton,ABA
+519,1970,0,0,0,PTC,Calvin,Murphy,,murphca01,Niagara,ABA
+465,1970,0,0,0,INA,Rick,Erickson,,,Washington State,ABA
+620,1971,0,0,0,DLC,Stan,Love,,lovest01,Oregon,ABA
+633,1971,0,0,0,DLC,Goo,Kennedy,,kennego01,Texas Christian,ABA
+7,1967,0,0,0,ANA,Denny,Holman,,holmade01,Southern Methodist,ABA
+116,1967,0,0,0,OAK,Bill,Morgan,,,New Mexico,ABA
+807,1972,0,0,0,DLC,LaRue,Martin,,martila01,Loyola (IL),ABA
+686,1971,0,0,0,KEN,Jerome,Perry,,,Western Kentucky,ABA
+537,1970,0,0,0,TEX,Bill,Cain,,,Iowa State,ABA
+26,1967,0,0,0,DLC,Jim,Burns,,burnsji01,Northwestern,ABA
+561,1970,0,0,0,UTS,Lou,Small,,,Nevada-Las Vegas,ABA
+329,1969,0,0,0,DLC,Jake,Ford,,fordja01,Maryland State,ABA
+282,1968,0,0,0,OAK,Skip,Harlicka,,harlisk01,South Carolina,ABA
+654,1971,0,0,0,FLO,Pat,Biber,,,Tampa,ABA
+611,1971,0,0,0,DNR,Glen,Richels,,,Wisconsin,ABA
+765,1971,0,0,0,VIR,Gilbert,McGregor,,mcgregi01,Wake Forest,ABA
+242,1968,0,0,0,MNP,Dave,Newmark,,newmada01,Columbia,ABA
+659,1971,0,0,0,INA,Jeff,Halliburton,,hallije01,Drake,ABA
+44,1967,0,0,0,HSM,Guy,Manning,,mannigu01,Prairie View,ABA
+543,1970,0,0,0,TEX,Ron,Pitts,,,Wiley,ABA
+287,1968,0,0,0,OAK,Jim,McKean,,,Washington State,ABA
+272,1968,0,0,0,NYA,Pete,ODea,,,St. Peter's,ABA
+96,1967,0,0,0,NOB,James,Jones,,jonesji01,Grambling,ABA
+399,1969,0,0,0,NOB,James,Wyatt,,,Northwestern Louisiana,ABA
+24,1967,0,0,0,DNR,Bill,Turner,,turnebi01,Akron,ABA
+227,1968,0,0,0,MMF,Don,Sidle,,sidledo01,Oklahoma,ABA
+127,1967,0,0,0,PTP,John,Schroeder,,,Ohio University,ABA
+435,1970,0,0,0,CAR,Jim,Signorile,,,New York University,ABA
+692,1971,0,0,0,MMP,Amos,Thomas,,,Southwest Oklahoma,ABA
+451,1970,0,0,0,FLO,Sam,Robinson,,robinsa01,Long Beach State,ABA
+674,1971,0,0,0,KEN,Artis,Gilmore,,gilmoar01,Jacksonville,ABA
+393,1969,0,0,0,NOB,Rusty,Clark,,,North Carolina,ABA
+146,1968,0,0,0,DLC,Bob,Lewis,,,South Carolina State,ABA
+30,1967,0,0,0,DLC,Paul,Brateris,,,Tennessee Wesleyan,ABA
+437,1970,0,0,0,DNR,John,Vallely,,vallejo01,UCLA,ABA
+350,1969,0,0,0,KEN,Chris,Ellis,,,Virginia Tech,ABA
+732,1971,0,0,0,PTC,Bubba,Jones,,,Ashland,ABA
+679,1971,0,0,0,KEN,Larry,Steele,,steella01,Kentucky,ABA
+533,1970,0,0,0,TEX,Joe,Hamilton,,hamiljo01,North Texas State,ABA
+808,1972,0,0,0,DLC,Mike,Ratliff,,,Eau Claire State,ABA
+2253,1955,0,0,0,FTW,Tom,Mock,,,Colorado,NBA
+3157,1964,8,9,70,BOS,Jeff,Blue,,,Butler,NBA
+83,1967,0,0,0,MNM,Errol,Palmer,,palmeer01,DePaul,ABA
+892,1972,0,0,0,NYA,Wally,Jones,,,Long Island,ABA
+37,1967,0,0,0,HSM,Bob,Benfield,,,West Virginia,ABA
+590,1971,0,0,0,CAR,Bob,Wenzel,,,Rutgers,ABA
+7325,1986,2,18,42,ATL,Ron,Kellogg,,,Kansas,NBA
+275,1968,0,0,0,NYA,John,Chamberlain,,,C. W. Post,ABA
+182,1968,0,0,0,INA,Jerry,Newsom,,,Indiana State,ABA
+119,1967,0,0,0,PTP,Barry,Liebowitz,,lieboba01,Long Island,ABA
+683,1971,0,0,0,KEN,Sid,Catlett,,catlesi01,Notre Dame,ABA
+290,1968,0,0,0,OAK,Loy,Peterson,,,Oregon State,ABA
+174,1968,0,0,0,HSM,Frank,Standard,,,South Carolina,ABA
+813,1972,0,0,0,DLC,Frank,Schade,,schadfr01,Eau Claire State,ABA
+799,1972,0,0,0,DNR,John,Burks,,,San Francisco,ABA
+211,1968,0,0,0,LAS,George,Stone,,stonege01,Marshall,ABA
+313,1969,0,0,0,DNR,Greg,Wittman,,wittmgr01,Western Carolina,ABA
+410,1969,0,0,0,NYA,Marv,Lewis,,,Southhampton (NY),ABA
+368,1969,0,0,0,LAS,Floyd,Kerr,,,Colorado State,ABA
+372,1969,0,0,0,MMF,John,Jones,,,Villanova,ABA
+255,1968,0,0,0,NOB,Mike,Butler,,,Memphis State,ABA
+809,1972,0,0,0,DLC,Bob,Morse,,,Penn,ABA
+232,1968,0,0,0,MMF,Darryl,Jones,,,St. Benedict (KS),ABA
+819,1972,0,0,0,DLC,Don,Wiese,,,Ripon,ABA
+104,1967,0,0,0,NOB,Bob,Seagren,,,Southern California,ABA
+226,1968,0,0,0,MMF,Ron,Nelson,,nelsoro01,New Mexico,ABA
+215,1968,0,0,0,LAS,Lou,Shepherd,,,Southwest Missouri State,ABA
+8243,1999,1,7,7,WAS,Richard,Hamilton,,hamilri01,Connecticut,NBA
+165,1968,0,0,0,HSM,Martin,Baietti,,,Manhattan,ABA
+695,1971,0,0,0,MMP,Loyd,King,,kinglo01,Virginia Tech,ABA
+769,1972,0,0,0,CAR,Dennis,Wuycik,,wuycide01,North Carolina,ABA
+797,1972,0,0,0,DNR,Gary,Stewart,,,Canisius,ABA
+67,1967,0,0,0,KEN,Mel,Cox,,,Central Washington,ABA
+325,1969,0,0,0,DLC,Tom,Hagan,,haganto01,Vanderbilt,ABA
+751,1971,0,0,0,UTS,Mo,Layton,,laytomo01,Southern California,ABA
+66,1967,0,0,0,KEN,Earl,Beecham,,,Midwestern University,ABA
+76,1967,0,0,0,MNM,Tim,Powers,,,Creighton,ABA
+704,1971,0,0,0,MMP,Don,Johnson,,,Tennessee,ABA
+143,1968,0,0,0,DNR,Oscar,Smith,,,Elizabeth City (NC),ABA
+474,1970,0,0,0,KEN,Pete,Cross,,crosspe01,San Francisco,ABA
+377,1969,0,0,0,MMF,Luther,Green,,greenlu01,Long Island,ABA
+444,1970,0,0,0,DNR,Joe,McBride,,,Augusta,ABA
+34,1967,0,0,0,DLC,Gilbert,McDowell,,,Tennessee Wesleyan,ABA
+77,1967,0,0,0,MNM,Sam,Smith,,smithsa01,Kentucky Western,ABA
+601,1971,0,0,0,DNR,Mike,Newlin,,newlimi01,Utah,ABA
+336,1969,0,0,0,INA,Tony,Masiello,,,Canisius,ABA
+395,1969,0,0,0,NOB,Harley,Swift,,swiftsk01,East Tennessee State,ABA
+166,1968,0,0,0,HSM,Rich,Dumas,,dumasri01,Northeast Oklahoma,ABA
+9,1967,0,0,0,ANA,Les,Powell,,,Utah State,ABA
+115,1967,0,0,0,OAK,Ron,Franz,,franzro01,Kansas,ABA
+456,1970,0,0,0,FLO,Fran,OHanlon,,,Villanova,ABA
+717,1971,0,0,0,NYA,Jarrett,Durham,,durhaja01,Duquesne,ABA
+642,1971,0,0,0,FLO,Tom,Lee,,,Arizona,ABA
+728,1971,0,0,0,NYA,Ed,Leftwich,,,North Carolina State,ABA
+251,1968,0,0,0,MNP,Greg,Morris,,,Cornell,ABA
+8,1967,0,0,0,ANA,Edgar,Lacy,,lacyed01,UCLA,ABA
+534,1970,0,0,0,TEX,John,Johnson,,johnsjo01,Iowa,ABA
+919,1972,0,0,0,SDA,George,Johnson,,johnsge02,Dallas,ABA
+630,1971,0,0,0,DLC,Gene,Knolle,,,Texas Tech,ABA
+623,1971,0,0,0,DLC,Sidney,Wicks,,wickssi01,UCLA,ABA
+198,1968,0,0,0,KEN,Greg,Smith,,smithgr01,Western Kentucky,ABA
+718,1971,0,0,0,NYA,Bill,Warner,,,Arizona,ABA
+461,1970,0,0,0,INA,Vince,Fritz,,,Oregon State,ABA
+85,1967,0,0,0,NJA,Sonny,Dove,,doveso01,St. John's,ABA
+359,1969,0,0,0,LAS,Bobby,Smith,,,Tulsa,ABA
+212,1968,0,0,0,LAS,Mike,Warren,,,UCLA,ABA
+442,1970,0,0,0,DNR,John,Marren,,,Manhattan,ABA
+35,1967,0,0,0,DLC,Jerry,Southwood,,,Vanderbilt,ABA
+239,1968,0,0,0,MMF,Jim,Sterkin,,,Detroit,ABA
+90,1967,0,0,0,NJA,Tim,Edwards,,,Amherst,ABA
+865,1972,0,0,0,KEN,Jerry,Dunn,,,Western Kentucky,ABA
+476,1970,0,0,0,KEN,Mike,Pratt,,prattmi01,Kentucky,ABA
+72,1967,0,0,0,KEN,John,Smith,,,Kent State,ABA
+569,1970,0,0,0,VIR,Tom,Everette,,,Carson - Newman,ABA
+94,1967,0,0,0,NOB,Robert,Allen,,,Arkansas AM&N,ABA
+578,1971,0,0,0,CAR,Ted,McClain,,mcclate01,Tennessee State,ABA
+258,1968,0,0,0,NOB,Charles,Paulk,,paulkch01,Northeast Oklahoma,ABA
+193,1968,0,0,0,KEN,Westley,Unseld,,unselwe01,Louisville,ABA
+847,1972,0,0,0,INA,Rich,Garner,,,Manhattan,ABA
+397,1969,0,0,0,NOB,Sammy,Little,,littlsa01,Delta State (MS),ABA
+447,1970,0,0,0,DNR,Mike,Price,,pricemi01,Illinois,ABA
+4486,1972,1,1,1,POR,LaRue,Martin,,martila01,Loyola (IL),NBA
+237,1968,0,0,0,MMF,Willie,Iverson,,iverswi01,Central Michigan,ABA
+247,1968,0,0,0,MNP,John,Haarlow,,,Princeton,ABA
+788,1972,0,0,0,DNR,Paul,Westphal,,westppa01,Southern California,ABA
+264,1968,0,0,0,NOB,Jasper,Wilson,,wilsoja01,Southern University,ABA
+804,1972,0,0,0,DNR,Harold,Little,,,New Mexico,ABA
+568,1970,0,0,0,VIR,Tommy,Carter,,,Paul Quinn,ABA
+7901,1993,1,4,4,DAL,Jamal,Mashburn,,mashbja01,Kentucky,NBA
+483,1970,0,0,0,KEN,Al,Williams,,willial01,Drake,ABA
+298,1969,0,0,0,CAR,Mel,Coleman,,,Stout (WI),ABA
+54,1967,0,0,0,INA,Frank,Gaidjunes,,,Villanova,ABA
+596,1971,0,0,0,CAR,Steve,Bilsky,,,Pennsylvania,ABA
+821,1972,0,0,0,DLC,Ron,Williams,,,Murray State (KY),ABA
+851,1972,0,0,0,INA,Bill,Burton,,,Eastern Kentucky,ABA
+249,1968,0,0,0,MNP,Jeff,Ockel,,,Utah,ABA
+723,1971,0,0,0,NYA,Brian,Mahoney,,mahonbr01,Manhattan,ABA
+132,1968,0,0,0,DNR,Bill,Hewitt,,hewitbi01,Southern California,ABA
+536,1970,0,0,0,TEX,Michael,Bernard,,,Kentucky State,ABA
+184,1968,0,0,0,INA,Jack,Thompson,,thompja01,South Carolina,ABA
+190,1968,0,0,0,KEN,Willie,Davis,,daviswi01,North Texas State,ABA
+233,1968,0,0,0,MMF,Al,Knott,,,Cedarville (OH),ABA
+592,1971,0,0,0,CAR,Hank,Commodore,,,Northwest Oklahoma,ABA
+649,1971,0,0,0,FLO,Ken,May,,,Dayton,ABA
+617,1971,0,0,0,DNR,Bobby,Jones,,,Drake,ABA
+793,1972,0,0,0,DNR,Ron,Riley,,rileyro01,Southern California,ABA
+69,1967,0,0,0,KEN,Pres,Judy,,,Georgia Tech,ABA
+810,1972,0,0,0,DLC,Bill,Walton,,waltobi01,UCLA,ABA
+891,1972,0,0,0,NYA,Hank,Siemiontkowski,,,Villanova,ABA
+693,1971,0,0,0,MMP,Ken,McIntosh,,mcintke01,Eastern Michigan,ABA
+544,1970,0,0,0,UTS,Carl,Ashley,,,Wyoming,ABA
+285,1968,0,0,0,OAK,Henry,Logan,,loganhe01,Western Carolina,ABA
+740,1971,0,0,0,PTC,Eric,Hill,,,Minnesota,ABA
+684,1971,0,0,0,KEN,James,Dinwiddle,,,Kentucky,ABA
+739,1971,0,0,0,PTC,James,Flemming,,,Alcorn A&M,ABA
+546,1970,0,0,0,UTS,Dave,Cowens,,cowenda01,Florida State,ABA
+5965,1979,8,15,162,DEN,Matt,Teahan,,,Denver,NBA
+356,1969,0,0,0,KEN,Gary,Major,,,Duquesne,ABA
+850,1972,0,0,0,INA,Jolly,Spight,,,Santa Clara,ABA
+304,1969,0,0,0,CAR,Gene,Ford,,,Western Michigan,ABA
+108,1967,0,0,0,OAK,Richie,Moore,,mooreri01,Hiram Scott,ABA
+522,1970,0,0,0,PTC,Lou,Herndon,,,Jackson State,ABA
+661,1971,0,0,0,INA,Ken,Booker,,,UCLA,ABA
+607,1971,0,0,0,DNR,Mike,Childress,,,Colorado State,ABA
+347,1969,0,0,0,KEN,Mike,Grosso,,grossmi01,Louisville,ABA
+6093,1980,4,19,88,PHO,Leroy,Stampley,,,Loyola (IL),NBA
+360,1969,0,0,0,LAS,Dennis,Stewart,,stewade01,Michigan,ABA
+605,1971,0,0,0,DNR,Ken,Gardner,,gardnke01,Utah,ABA
+708,1971,0,0,0,MMP,Alan,Dalton,,,Suffolk (MA),ABA
+775,1972,0,0,0,CAR,Jerry,Crocker,,,Guilford,ABA
+759,1971,0,0,0,VIR,Ken,Durrett,,durreke01,LaSalle,ABA
+497,1970,0,0,0,MMP,Ron,Coleman,,,Mississippi,ABA
+736,1971,0,0,0,PTC,John,Sutter,,,Tulane,ABA
+236,1968,0,0,0,MMF,Jim,Barza,,,Detroit Tech,ABA
+858,1972,0,0,0,KEN,Terry,Benton,,,Wichita State,ABA
+566,1970,0,0,0,VIR,Bill,Paultz,,paultbi01,St. John's,ABA
+305,1969,0,0,0,CAR,Gene,Littles,,littlge01,High Point (NC),ABA
+405,1969,0,0,0,NYA,Norm,Van,,,St. Francis (PA),ABA
+392,1969,0,0,0,NOB,John,Arthurs,,arthujo01,Tulane,ABA
+612,1971,0,0,0,DNR,Jerry,Hyder,,,East New Mexico,ABA
+714,1971,0,0,0,NYA,Mike,Necaise,,,William Carey,ABA
+743,1971,0,0,0,PTC,Ray,Green,,,Cal State (PA),ABA
+955,1972,0,0,0,VIR,Bill,Franklin,,frankwi01,Purdue,ABA
+487,1970,0,0,0,KEN,Willie,Woods,,,Eastern Kentucky,ABA
+855,1972,0,0,0,KEN,Corky,Calhoun,,calhoco01,Pennsylvania,ABA
+7029,1984,6,20,136,MIL,Mike,Reddick,,,Stetson,NBA
+523,1970,0,0,0,PTC,Lavern,Howard,,,Grambling,ABA
+922,1972,0,0,0,SDA,Les,Hunter,,huntele01,Kentucky,ABA
+191,1968,0,0,0,KEN,Al,Dixon,,,Bowling Green,ABA
+271,1968,0,0,0,NYA,Ron,Gruziak,,,Duquesne,ABA
+888,1972,0,0,0,NYA,Dwayne,Dillard,,dilladu01,Eastern Michigan,ABA
+327,1969,0,0,0,DLC,Ciff,Shegogg,,,Colorado State,ABA
+322,1969,0,0,0,DNR,Al,Cueto,,cuetoal01,Tulsa,ABA
+517,1970,0,0,0,PTC,Mike,Maloy,,maloymi01,Davidson,ABA
+231,1968,0,0,0,MMF,Joe,Franklin,,,Wisconsin,ABA
+170,1968,0,0,0,HSM,Sam,Butler,,,Southern University,ABA
+466,1970,0,0,0,INA,Billy,Jones,,,Louisiana College,ABA
+319,1969,0,0,0,DNR,Harry,Hall,,,Wyoming,ABA
+1211,1973,13,0,0,UTS,Gary,Black,,,Rocky Mountain,ABA
+667,1971,0,0,0,INA,Clarence,Smith,,,Villanova,ABA
+161,1968,0,0,0,HSM,Don,Chaney,,chanedo01,Houston,ABA
+253,1968,0,0,0,MNP,Bob,Redd,,,Marshall,ABA
+758,1971,0,0,0,VIR,Austin,Carr,,carrau01,Notre Dame,ABA
+293,1968,0,0,0,OAK,Hal,Grant,,,Pepperdine,ABA
+334,1969,0,0,0,INA,Bob,Arnzen,,arnzebo01,Notre Dame,ABA
+468,1970,0,0,0,INA,Bob,Reily,,,Mt. St. Mary's,ABA
+715,1971,0,0,0,NYA,Odis,Allison,,allisod01,UNLV,ABA
+279,1968,0,0,0,NYA,Harry,Laurie,,lauriha01,St. Peter's,ABA
+314,1969,0,0,0,DNR,Jerry,King,,,Louisville,ABA
+576,1970,0,0,0,VIR,George,Jerman,,,West New England,ABA
+458,1970,0,0,0,FLO,Gary,Zeller,,zellega01,Drake,ABA
+594,1971,0,0,0,CAR,Dan,Fife,,,Michigan,ABA
+738,1971,0,0,0,PTC,Vincent,White,,,Savannah State,ABA
+117,1967,0,0,0,OAK,Marlbert,Pradd,,praddma01,Dillard,ABA
+277,1968,0,0,0,NYA,Bill,Langheld,,,Fordham,ABA
+62,1967,0,0,0,KEN,Clem,Haskins,,haskicl01,Western Kentucky,ABA
+789,1972,0,0,0,DNR,Doug,Collins,,collido01,Illinois Sate,ABA
+782,1972,0,0,0,CAR,Nathan,Cannady,,,Virginia Union,ABA
+643,1971,0,0,0,FLO,Jim,Haderlein,,,Loyola (CA),ABA
+221,1968,0,0,0,LAS,Phil,Horns,,,Texas-EI Paso,ABA
+586,1971,0,0,0,CAR,Dave,Wohl,,wohlda01,Pennsylvania,ABA
+475,1970,0,0,0,KEN,Dan,Issel,,isselda01,Kentucky,ABA
+593,1971,0,0,0,CAR,Frank,Lorthridge,,,Pan American,ABA
+25,1967,0,0,0,DLC,Matt,Aitch,,aitchma01,Michigan State,ABA
+2015,1952,1,8,8,ROC,Chuck,Darling,,,Iowa,NBA
+331,1969,0,0,0,DLC,Ron,Sanford,,sanforo01,New Mexico,ABA
+489,1970,0,0,0,MMP,George,Johnson,,johnsge01,Stephen F. Austin,ABA
+663,1971,0,0,0,INA,Larry,Weatherford,,,Purdue,ABA
+18,1967,0,0,0,DNR,Vaughn,Harper,,,Syracuse,ABA
+376,1969,0,0,0,MMF,John,Faircloth,,,Biscayne (FL),ABA
+333,1969,0,0,0,DLC,Fred,Carter,,cartefr01,Mt. St. Mary's (MD),ABA
+518,1970,0,0,0,PTC,Rex,Morgan,,morgare01,Jacksonville,ABA
+4487,1972,1,2,2,BUF,Bob,McAdoo,,mcadobo01,North Carolina,NBA
+126,1967,0,0,0,PTP,Mike,Riordan,,riordmi01,Providence,ABA
+209,1968,0,0,0,LAS,Ed,Johnson,,johnsed01,Tennessee State,ABA
+300,1969,0,0,0,CAR,Steve,Mix,,mixst01,Toledo,ABA
+217,1968,0,0,0,LAS,Eldridge,Webb,,,Tulsa,ABA
+555,1970,0,0,0,UTS,Bill,Stricker,,stricbi01,Pacific,ABA
+748,1971,0,0,0,PTC,Stan,Novey,,,Mt. St. Mary's.,ABA
+141,1968,0,0,0,DNR,Julius,Keye,,keyeju01,Alcorn A&M,ABA
+599,1971,0,0,0,DNR,Cliff,Meely,,meelycl01,Colorado,ABA
+407,1969,0,0,0,NYA,Tom,Haggerty,,,Brandeis,ABA
+269,1968,0,0,0,NYA,Steve,Adelman,,,Boston College,ABA
+137,1968,0,0,0,DNR,Willie,Rodgers,,,Oklahoma,ABA
+12,1967,0,0,0,ANA,Mike,Wittman,,,Miami (FL),ABA
+4699,1973,1,16,16,MIL,Swen,Nater,,natersw01,UCLA,NBA
+585,1971,0,0,0,CAR,Kenny,Davis,,,Georgetown (KY),ABA
+1876,1951,5,3,42,INO,Bob,Pierce,,,Nebraska,NBA
+200,1968,0,0,0,KEN,Al,Hairston,,hairsal01,Bowling Green,ABA
+339,1969,0,0,0,INA,Dave,Golden,,,Duke,ABA
+31,1967,0,0,0,DLC,Jeff,Fitch,,,East Texas State,ABA
+754,1971,0,0,0,UTS,Erwin (Chip),Johnson,,,Augusta,ABA
+84,1967,0,0,0,MNM,Ron,Perry,,perryro01,Virginia Poly Institute,ABA
+702,1971,0,0,0,MMP,Ken,Riley,,,Middle Tennessee State,ABA
+823,1972,0,0,0,DLC,Al,Vilchek,,,Louisville,ABA
+861,1972,0,0,0,KEN,Andrew,Pettes,,,Oklahoma,ABA
+113,1967,0,0,0,OAK,Mike,Davis,,davismi01,Virginia Union,ABA
+220,1968,0,0,0,LAS,Ben,Foster,,,Pasadena,ABA
+348,1969,0,0,0,KEN,Dave,Scholz,,scholda01,Illinois,ABA
+257,1968,0,0,0,NOB,Mark,LaMoreaux,,,Lenoir-Rhyne,ABA
+486,1970,0,0,0,KEN,Lou,West,,,Seattle,ABA
+624,1971,0,0,0,DLC,Gene,Phillips,,phillge01,Southern Methodist,ABA
+685,1971,0,0,0,KEN,Pierre,Russell,,russepi01,Kansas,ABA
+14,1967,0,0,0,DNR,Neville,Shedd,,,Texas Western,ABA
+794,1972,0,0,0,DNR,Ted,Martiniuk,,,St. Peter's (NJ),ABA
+762,1971,0,0,0,VIR,Dana,Pagett,,pagetda01,Southern California,ABA
+785,1972,0,0,0,CAR,Paul,Coder,,,North Carolina State,ABA
+59,1967,0,0,0,INA,Bill,Russell,,,Indiana,ABA
+443,1970,0,0,0,DNR,Larry,Mikan,,mikanla01,Minnesota,ABA
+680,1971,0,0,0,KEN,Clarence,Sherrod,,,Wisconsin,ABA
+168,1968,0,0,0,HSM,Mike,Nordholz,,,Alabama,ABA
+1967,1952,0,0,0,MNL,Carl,McNulty,,mcnulca01,Purdue,NBA
+801,1972,0,0,0,DNR,Leon,Huff,,,Drake,ABA
+430,1970,0,0,0,CAR,Wayne,Sokolowski,,,Ashland State,ABA
+61,1967,0,0,0,KEN,Louie,Dampier,,dampilo01,Kentucky,ABA
+6435,1981,10,14,216,CHI,Kenny,Easley,,,UCLA,NBA
+558,1970,0,0,0,UTS,Dennis,Clark,,,Springfield,ABA
+157,1968,0,0,0,DLC,Mickey,McCarty,,,Texas Christian,ABA
+768,1972,0,0,0,CAR,Tom,Riker,,rikerto01,South Carolina,ABA
+727,1971,0,0,0,NYA,Greg,Cluess,,,St. John's (redshirt),ABA
+648,1971,0,0,0,FLO,Pembroke,Burrows,,,Jacksonville,ABA
+78,1967,0,0,0,MNM,Al,Clark,,,Eastern Kentucky,ABA
+691,1971,0,0,0,MMP,Tom,Owens,,owensto01,South Carolina,ABA
+286,1968,0,0,0,OAK,Garfield,Smith,,smithga01,Eastern Kentucky,ABA
+197,1968,0,0,0,KEN,Gene,Moore,,moorege01,St. Louis,ABA
+606,1971,0,0,0,DNR,Tyrone,Marioneaux,,,Loyola (LA),ABA
+354,1969,0,0,0,KEN,Bobby,Washington,,washibo01,Eastern Kentucky,ABA
+796,1972,0,0,0,DNR,Jerry,Pender,,pendeje01,Fresno State,ABA
+495,1970,0,0,0,MMP,Robert,Mabry,,,Rio Grande,ABA
+783,1972,0,0,0,CAR,David,Smith,,,Western Carolina,ABA
+734,1971,0,0,0,PTC,Mike,Jordan,,,Savannah State,ABA
+616,1971,0,0,0,DNR,Ron,Smith,,,Wichita,ABA
+142,1968,0,0,0,DNR,Mickey,Smith,,,Memphis State,ABA
+250,1968,0,0,0,MNP,Willie,Betts,,,Bradley,ABA
+849,1972,0,0,0,INA,Wardell,Dyson,,,Shaw,ABA
+199,1968,0,0,0,KEN,Booker,Brown,,,Middle Tennessee,ABA
+2702,1960,2,2,10,NYK,Dave,Budd,,buddda01,Wake Forest,NBA
+626,1971,0,0,0,DLC,George,Trapp,,trappge01,Long Beach State,ABA
+745,1971,0,0,0,PTC,Lee,McCullough,,,Indiana State (PA),ABA
+857,1972,0,0,0,KEN,Bill,Kennedy,,,Arizona State,ABA
+3353,1966,6,5,55,BAL,Jeff,Newman,,,Penn,NBA
+750,1971,0,0,0,UTS,Jim,McDaniels,,,Western Kentucky,ABA
+352,1969,0,0,0,KEN,Willie,Norwood,,norwowi01,Alcorn A&M,ABA
+604,1971,0,0,0,DNR,William,Graham,,,Kentucky State,ABA
+133,1968,0,0,0,DNR,Hal,Booker,,bookebu01,Cheyney State,ABA
+591,1971,0,0,0,CAR,Ron,Dorsey,,dorsero01,Tennessee State,ABA
+445,1970,0,0,0,DNR,Ron,Becker,,,New Mexico,ABA
+140,1968,0,0,0,DNR,Melvin,Jones,,,Albany (GA) State,ABA
+110,1967,0,0,0,OAK,Al,Tucker,,tuckeal01,Oklahoma Baptist,ABA
+563,1970,0,0,0,VIR,James,Gilbert,,,Adams State (CO),ABA
+362,1969,0,0,0,LAS,Mack,Calvin,,calvima01,Southern California,ABA
+358,1969,0,0,0,LAS,Simmie,Hill,,hillsi01,West Texas State,ABA
+6463,1982,1,21,21,NJN,Eddie,Phillips,,philled01,Alabama,NBA
+163,1968,0,0,0,HSM,Elvin,Hayes,,hayesel01,Houston,ABA
+482,1970,0,0,0,KEN,Charles,Wallace,,,Oklahoma City,ABA
+499,1970,0,0,0,MMP,Andy,Owens,,,Florida,ABA
+637,1971,0,0,0,DLC,Dan,McGhee,,,Howard Payne,ABA
+614,1971,0,0,0,DNR,David,Walls,,,Jackson State,ABA
+316,1969,0,0,0,DNR,Elnardo,Webster,,webstel01,St. Peter's (NJ),ABA
+109,1967,0,0,0,OAK,Al,Salvadori,,salvaal01,South Carolina,ABA
+439,1970,0,0,0,DNR,Ron,St Pierre,,,Hanover,ABA
+598,1971,0,0,0,DNR,Ralph,Simpson,,simpsra01,Michigan State,ABA
+584,1971,0,0,0,CAR,Ed,Kemp,,,Adams State,ABA
+811,1972,0,0,0,DLC,Steve,Hawes,,hawesst01,Washington,ABA
+670,1971,0,0,0,INA,Jim,Irving,,,St. Louis,ABA
+776,1972,0,0,0,CAR,Mike,Collins,,,Seattle,ABA
+8833,2009,1,10,10,MIL,Brandon,Jennings,,jennibr01,Lottomatica Roma (Italy),NBA
+672,1971,0,0,0,INA,Rudy,Benjamin,,,Michigan State,ABA
+188,1968,0,0,0,INA,Tom,Niemier,,,Evansville,ABA
+39,1967,0,0,0,HSM,Bob,Riedy,,riedybo01,Duke,ABA
+400,1969,0,0,0,NYA,Lew,Alcindor,,abdulka01,UCLA,ABA
+398,1969,0,0,0,NOB,Charley,Powell,,,Loyola (LA),ABA
+303,1969,0,0,0,CAR,Howie,Dickerman,,,Central Connecticut,ABA
+273,1968,0,0,0,NYA,Bill,Soens,,,Miami (FL),ABA
+341,1969,0,0,0,INA,Gerald,McKee,,mckeeje01,Ohio,ABA
+619,1971,0,0,0,DLC,Roger,Brown,,,Kansas,ABA
+124,1967,0,0,0,PTP,Ron,Coleman,,,Missouri,ABA
+73,1967,0,0,0,MNM,Mel,Daniels,,danieme01,New Mexico,ABA
+450,1970,0,0,0,FLO,John,Hummer,,hummejo01,Princeton,ABA
+309,1969,0,0,0,CAR,Rudy,Bennett,,,New York Tech,ABA
+480,1970,0,0,0,KEN,Mike,Casey,,,Kentucky,ABA
+735,1971,0,0,0,PTC,Barry,Nelson,,nelsoba01,Duquesne,ABA
+539,1970,0,0,0,TEX,Al,Henry,,henryal01,Wisconsin,ABA
+8492,2003,1,26,26,MIN,Ndudi,Ebi,,ebind01,Westbury Christian HS (TX),NBA
+103,1967,0,0,0,NOB,Jeff,Ramsey,,,Florida,ABA
+581,1971,0,0,0,CAR,Rich,Yunkus,,,Georgia Tech,ABA
+266,1968,0,0,0,NYA,Dick,Cunningham,,cunnidi01,Murray State,ABA
+297,1969,0,0,0,CAR,LC,Bowen,,,Bradley,ABA
+664,1971,0,0,0,INA,James,England,,,Tennessee,ABA
+144,1968,0,0,0,DLC,Shaler,Halimon,,halimsh01,Utah State,ABA
+756,1971,0,0,0,UTS,Willy,Humes,,,Idaho State,ABA
+530,1970,0,0,0,TEX,Nate,Archibald,,archina01,Texas-El Paso,ABA
+682,1971,0,0,0,KEN,Larry,Sanders,,,Duke,ABA
+180,1968,0,0,0,INA,Dave,Benedict,,,Central Washington,ABA
+53,1967,0,0,0,INA,Jim,Walker,,walkeji01,Providence,ABA
+428,1970,0,0,0,CAR,Carl,Johnson,,,Gustavus Adolphus,ABA
+771,1972,0,0,0,CAR,Freddie,Boyd,,boydfr01,Oregon State,ABA
+1,1967,0,0,0,ANA,Darrell,Hardy,,hardyda01,Baylor,ABA
+488,1970,0,0,0,MMP,Garfield,Heard,,heardga01,Oklahoma,ABA
+731,1971,0,0,0,PTC,Levi,Wyatt,,,Alcorn A&M,ABA
+767,1971,0,0,0,VIR,Lou,Grillo,,,Mt. St. Mary's,ABA
+698,1971,0,0,0,MMP,Jim,Gregory,,,E. Carolina,ABA
+818,1972,0,0,0,DLC,Stan,Key,,,Kentucky,ABA
+86,1967,0,0,0,NJA,Mal,Graham,,grahama01,New York University,ABA
+498,1970,0,0,0,MMP,Frank,Lorthridge,,,Pan American,ABA
+706,1971,0,0,0,MMP,Reggie,Wood,,,Steubenville,ABA
+164,1968,0,0,0,HSM,Aaron,Sellers,,,Jackson State,ABA
+737,1971,0,0,0,PTC,Charles,Yelverton,,,Fordham,ABA
+658,1971,0,0,0,INA,Clarence,Glover,,glovecl01,Western Kentucky,ABA
+634,1971,0,0,0,DLC,Bill,Brickhouse,,,Montana State,ABA
+863,1972,0,0,0,KEN,Jerry,Clack,,,Oklahoma State,ABA
+538,1970,0,0,0,TEX,Randall,Causey,,,McMurry College,ABA
+27,1967,0,0,0,DLC,Gary,Gray,,grayga01,Oklahoma City,ABA
+114,1967,0,0,0,OAK,Dave,Fox,,,Pacific,ABA
+662,1971,0,0,0,INA,Tom,Crosswhite,,,Dayton,ABA
+640,1971,0,0,0,FLO,Larry,Holliday,,,Oregon,ABA
+19,1967,0,0,0,DNR,Rick,Dean,,,Syracuse,ABA
+890,1972,0,0,0,NYA,Ron,Harris,,,Wichita State,ABA
+852,1972,0,0,0,INA,Wally,Rice,,,Penn Military,ABA
+624,1971,0,0,0,DLC,Gene,Phillips,,phillge01,Southern Methodist,ABA
+688,1971,0,0,0,MMP,Randy,Denton,,dentora01,Duke,ABA
+337,1969,0,0,0,INA,Willie,McCarter,,mccarwi01,Drake,ABA
+716,1971,0,0,0,NYA,John,Duncan,,,Kentucky Wesleyan,ABA
+128,1967,0,0,0,PTP,Steve,Sullivan,,,Georgetown,ABA
+4982,1974,5,16,88,CHI,Randy,Knowles,,,Texas A&M,NBA
+60,1967,0,0,0,INA,Gene,Washington,,,Michigan State,ABA
+653,1971,0,0,0,FLO,Steve,Sims,,,Pepperdine,ABA
+203,1968,0,0,0,KEN,Bob,Zoretich,,,DePaul,ABA
+5108,1975,2,18,36,PHO,Jimmy,conner,,conneji01,Kentucky,NBA
+296,1968,0,0,0,OAK,Tony,Sapit,,,Carroll (MT),ABA
+668,1971,0,0,0,INA,Rich,Walker,,,Bowling Green,ABA
+638,1971,0,0,0,FLO,Willie,Long,,longwi01,New Mexico,ABA
+51,1967,0,0,0,INA,Craig,Dill,,dillcr01,Michigan,ABA
+711,1971,0,0,0,NYA,Marvin,Stewart;,,,Nebraska,ABA
+553,1970,0,0,0,UTS,Ralph,Ogden,,ogdenra01,Santa Clara,ABA
+1190,1973,9,0,0,UTS,Larry,Davis,,,Centenary,ABA
+896,1972,0,0,0,NYA,Bill,Phillips,,,St. Johns,ABA
+665,1971,0,0,0,INA,Jeff,Smith,,,New Mexico State,ABA
+3046,1963,5,9,44,BOS,WD,Stroud,,,Mississippi State,NBA
+520,1970,0,0,0,PTC,Doug,Ogletree,,,Cincinnati,ABA
+528,1970,0,0,0,PTC,Jimmy,Wilson,,wilsoji01,Cheyney State,ABA
+921,1972,0,0,0,SDA,George,Peeples,,peeplge01,Indiana,ABA
+201,1968,0,0,0,KEN,Thad,Jaracz,,,Kentucky,ABA
+436,1970,0,0,0,DNR,Spencer,Haywood,,haywosp01,Detroit,ABA
+862,1972,0,0,0,KEN,David,Hall,,,Kansas State,ABA
+74,1967,0,0,0,MNM,Phil,Jackson,,jacksph01,North Dakota,ABA
+560,1970,0,0,0,UTS,Robert,Moore,,,Central State (OH),ABA
+235,1968,0,0,0,MMF,Lyndall,Conway,,,Albuquerque,ABA
+625,1971,0,0,0,DLC,Collis,Jones,,jonesco01,Notre Dame,ABA
+446,1970,0,0,0,DNR,Jim,Penix,,,Bowling Green,ABA
+494,1970,0,0,0,MMP,George,Johnson,,johnsge01,Dillard,ABA
+332,1969,0,0,0,DLC,Willie,Scott,,scottwi01,Troy State (AL),ABA
+462,1970,0,0,0,INA,Rick,Mount,,mountri01,Purdue,ABA
+375,1969,0,0,0,MMF,Johnny,Allen,,,Bethune-Cookman,ABA
+844,1972,0,0,0,INA,Nate,Stephens,,,Long Beach State,ABA
+105,1967,0,0,0,NOB,Dexter,Westbrook,,westbde01,Providence,ABA
+379,1969,0,0,0,MMF,Lynn,Shackelford,,shackly01,UCLA,ABA
+288,1968,0,0,0,OAK,Bud,Ogden,,,Santa Clara,ABA
+106,1967,0,0,0,OAK,Wes,Bialosuknia,,bialowe01,Connecticut,ABA
+579,1971,0,0,0,CAR,Gregg,Northington,,,Alabama State,ABA
+492,1970,0,0,0,MMP,Charles,Bishop,,,Louisiana Tech,ABA
+802,1972,0,0,0,DNR,Larry,Morris,,,Tulsa,ABA
+6908,1984,1,15,15,DAL,Terence,Stansbury,,stanste01,Temple,NBA
+463,1970,0,0,0,INA,Surry,Oliver,,,Stephen F. Austin,ABA
+652,1971,0,0,0,FLO,Eddie,Meyers,,,Arizona,ABA
+326,1969,0,0,0,DLC,AW,Holt,,holtaw01,Jackson State (MS),ABA
+121,1967,0,0,0,PTP,Craig,Raymond,,raymocr01,Brigham Young,ABA
+3250,1965,7,8,61,BOS,George,Deehan,,,Lenoir Rhyne,NBA
+5,1967,0,0,0,ANA,Tom,Workman,,workmto01,Seattle,ABA
+469,1970,0,0,0,INA,Heyward,Dotson,,,Columbia,ABA
+120,1967,0,0,0,PTP,Earl,Monroe,,monroea01,Winston-Salem,ABA
+481,1970,0,0,0,KEN,Ted,Rose,,,Northern Michigan,ABA
+306,1969,0,0,0,CAR,Jack,Stenner,,,Missouri at St. Louis,ABA
+454,1970,0,0,0,FLO,Walt,Gilmore,,gilmowa01,Fort Valley State (GA),ABA
+138,1968,0,0,0,DNR,Glynn,Saulters,,saultgl01,Northeast Louisiana,ABA
+496,1970,0,0,0,MMP,Marvin,Winkler,,winklma01,Southwestern Louisiana,ABA
+701,1971,0,0,0,MMP,Edward,Hoskins,,,Lemoyne,ABA
+629,1971,0,0,0,DLC,Jimmy,Guymon,,,E. New Mexico State,ABA
+40,1967,0,0,0,HSM,Frank,Stronczek,,,American International,ABA
+107,1967,0,0,0,OAK,Gordy,Harris,,,Washington,ABA
+223,1968,0,0,0,LAS,Mike,LaRoche,,,Cal Poly-San Luis Obispo,ABA
+473,1970,0,0,0,INA,Jeff,Sewell,,,Marquette,ABA
+784,1972,0,0,0,CAR,Curtis,Pritchett,,,St. Augustine,ABA
+885,1972,0,0,0,NYA,Brian,Taylor,,taylobr01,Princeton,ABA
+676,1971,0,0,0,KEN,Fred,Brown,,brownfr01,Iowa,ABA
+427,1970,0,0,0,CAR,Paul,Adams,,,Central Washington,ABA
+8197,1998,1,19,19,MIL,Pat,Garrity,,garripa01,Notre Dame,NBA
+5033,1974,8,13,139,LAL,Bob,Florence,,,Nevada-Las Vegas,NBA
+299,1969,0,0,0,CAR,Steve,Kuberski,,kuberst01,Bradley,ABA
+4977,1974,5,11,83,GSW,Steve,Erickson,,,Oregon,NBA
+185,1968,0,0,0,INA,Greg,Cisson,,,Rider,ABA
+367,1969,0,0,0,LAS,Vince,Fritz,,,Oregon State,ABA
+781,1972,0,0,0,CAR,Kent,Martens,,,Abilene Christian,ABA
+139,1968,0,0,0,DNR,Ken,Hall,,,Westminster (Utah),ABA
+490,1970,0,0,0,MMP,Sam,Lacey,,laceysa01,New Mexico State,ABA
+122,1967,0,0,0,PTP,Tom,Washington,,washitr01,Cheyney State,ABA
+959,1972,0,0,0,VIR,Mike,Barr,,barrmi01,Duquesne,ABA
+97,1967,0,0,0,NOB,Paul,Long,,longpa01,Wake Forest,ABA
+205,1968,0,0,0,KEN,John,Snipes,,,Elizabeth City (NC),ABA
+822,1972,0,0,0,DLC,Joe,Reddick,,,Albany State (GA),ABA
+32,1967,0,0,0,DLC,Ted,Manning,,,North Carolina A&T,ABA
+335,1969,0,0,0,INA,Dick,Grubar,,,North Carolina,ABA
+753,1971,0,0,0,UTS,Bobby,Fields,,fieldbo01,LaSalle,ABA
+742,1971,0,0,0,PTC,Bunny,Wilson,,,Baltimore,ABA
+557,1970,0,0,0,UTS,Bruce,Chapman,,,Nevada-Las Vegas,ABA
+21,1967,0,0,0,DNR,Dave,Lattin,,lattida01,Texas Western,ABA
+192,1968,0,0,0,KEN,Fred,Foster,,fostefr01,Miami (OH),ABA
+860,1972,0,0,0,KEN,Cleveland,Hill,,,Nichols State,ABA
+28,1967,0,0,0,DLC,Pat,Riley,,rileypa01,Kentucky,ABA
+364,1969,0,0,0,LAS,Roger,Moeler,,,Westmar (IA),ABA
+774,1972,0,0,0,CAR,Henry,Bibby,,bibbyhe01,UCLA,ABA
+52,1967,0,0,0,INA,Bob,Netolicky,,netolbo01,Drake,ABA
+324,1969,0,0,0,DLC,Bobby,Christian,,chrisbo01,Grambling,ABA
+455,1970,0,0,0,FLO,John,McKinney,,,Norfolk State,ABA
+46,1967,0,0,0,HSM,Mike,Nau,,,Oregon State,ABA
+254,1968,0,0,0,MNP,Bill,Tindall,,,Massacusetts,ABA
+548,1970,0,0,0,UTS,Jim,McMillian,,mcmilji01,Columbia,ABA
+402,1969,0,0,0,NYA,Rick,Roberson,,roberri01,Cincinnati,ABA
+798,1972,0,0,0,DNR,Mike,Reid,,,California-Riverside,ABA
+554,1970,0,0,0,UTS,Israel,Oliver,,,Elizabeth City (NC),ABA
+111,1967,0,0,0,OAK,Art,Allen,,,Bethune-Cookman,ABA
+580,1971,0,0,0,CAR,Elmore,Smith,,smithel01,Kentucky State (redshirt),ABA
+744,1971,0,0,0,PTC,Gene,Mumford,,,Scranton,ABA
+261,1968,0,0,0,NOB,Ted,Campbell,,,North Carolina A&T,ABA
+564,1970,0,0,0,VIR,Greg,Howard,,howargr01,New Mexico,ABA
+228,1968,0,0,0,MMF,Dan,Sparks,,sparkda01,Weber State,ABA
+448,1970,0,0,0,DNR,Ken,Warzyski,,,DePaul,ABA
+245,1968,0,0,0,MNP,Roger,Bohnenstiel,,,Kansas,ABA
+449,1970,0,0,0,DNR,Fred,Taylor,,taylofr01,Pan American,ABA
+433,1970,0,0,0,CAR,John,Fultz,,,Rhode Island,ABA
+4325,1971,5,9,77,BAL,Don,Johnson,,,Tennessee,NBA
+89,1967,0,0,0,NJA,Bob,Wolf,,,Marquette,ABA
+234,1968,0,0,0,MMF,Jerry,Waugh,,,Northern Iowa,ABA
+152,1968,0,0,0,DLC,CA,Core,,,Southeastern Louisiana,ABA
+491,1970,0,0,0,MMP,Wendell,Ladner,,ladnewe01,Mississippi Southern,ABA
+6782,1983,5,22,115,LAL,Danny,Dixon,,,Alabama A&M,NBA
+274,1968,0,0,0,NYA,Bill,Butler,,,St. Bonaventure,ABA
+323,1969,0,0,0,DLC,Willie,Brown,,,Middle Tennessee,ABA
+268,1968,0,0,0,NYA,Don,Smith,,abdulza01,Iowa State,ABA
+690,1971,0,0,0,MMP,Thorpe,Weber,,,Vanderbilt,ABA
+4966,1974,4,18,72,MIL,Lionel,Billingly,,billili01,Duquesne,NBA
+179,1968,0,0,0,INA,Phil,Wagner,,wagneph01,Georgia Tech,ABA
+263,1968,0,0,0,NOB,Dave,Williams,,,Mississippi State,ABA
+99,1967,0,0,0,NOB,Al,Andrews,,,Tulane,ABA
+782,1972,0,0,0,CAR,Nathan,Cannady,,,Virginia Union,ABA
+23,1967,0,0,0,DNR,Neil,Roberts,,,Brigham Young,ABA
+646,1971,0,0,0,FLO,Willie,Allen,,allenwi01,Miami (FL),ABA
+763,1971,0,0,0,VIR,Clifford,Ray,,raycl01,Oklahoma:,ABA
+147,1968,0,0,0,DLC,John,Smith,,smithjo01,Southern Colorado State,ABA
+267,1968,0,0,0,NYA,Rodney,Knowles,,knowlro01,Davidson,ABA
+3727,1968,12,8,155,LAL,Reggie,Lacefield,,lacefre01,Guilford,NBA
+780,1972,0,0,0,CAR,Steve,Previs,,previst01,North Carolina,ABA
+559,1970,0,0,0,UTS,Ron,Knight,,knighro01,California State-Los Angeles,ABA
+541,1970,0,0,0,TEX,Glen,Vidnovic,,,Iowa,ABA
+312,1969,0,0,0,DNR,Isiah,King,,,Hiram Scott,ABA
+631,1971,0,0,0,DLC,Al,Shumate,,,No. Texas State,ABA
+57,1967,0,0,0,INA,Hubie,Marshall,,,LaSalle,ABA
+183,1968,0,0,0,INA,Rich,Niemann,,niemari01,St. Louis,ABA
+516,1970,0,0,0,PTC,George,Janky,,,Dayton,ABA
+315,1969,0,0,0,DNR,Bob,Tallent,,,George Washington,ABA
+814,1972,0,0,0,DLC,Ansley,Truitt,,truitan01,California,ABA
+650,1971,0,0,0,FLO,Wayman,Terrell,,,Oklahoma Baptist,ABA
+8132,1997,1,11,11,SAC,Olivier,Saint-Jean,,abdulta01,San Jose State,NBA
+817,1972,0,0,0,DLC,Jeff,Hickman,,,Houston,ABA
+542,1970,0,0,0,TEX,Paul,Brown,,,Arkansas Tech,ABA
+713,1971,0,0,0,NYA,Glen,Summers,,,Gannon,ABA
+853,1972,0,0,0,INA,Lee,Sims,,,Morehead State,ABA
+3685,1968,9,7,113,SFW,Art,Wilmore,,,Syracuse,NBA
+575,1970,0,0,0,VIR,Andy,Jennings,,,Adolphus Broadus,ABA
+295,1968,0,0,0,OAK,Bryan,Phillips,,,Valdosta,ABA
+283,1968,0,0,0,OAK,Bob,Kauffman,,kauffbo01,Guilford,ABA
+464,1970,0,0,0,INA,Don,Curnutt,,,Miami,ABA
+88,1967,0,0,0,NJA,Dick,Pruett,,,Jacksonville,ABA
+815,1972,0,0,0,DLC,Wayne,Grabiec,,,Michigan,ABA
+4174,1970,10,17,170,NYK,Don,Curnutt,,,Miami (FL),NBA
+636,1971,0,0,0,DLC,Harry,Taylor,,,Los Angeles Baptist,ABA
+20,1967,0,0,0,DNR,Neil,Heskin,,,Georgetown,ABA
+270,1968,0,0,0,NYA,Eddie,Biedenbach,,biedeed01,North Carolina State,ABA
+791,1972,0,0,0,DNR,Paul,Stovall,,stovapa01,Arizona State,ABA
+64,1967,0,0,0,KEN,Willie,Wolters,,,Boston College,ABA
+13,1967,0,0,0,DNR,Walt,Frazier,,fraziwa01,Southern Illinois,ABA
+757,1971,0,0,0,UTS,Jake,Jones,,jonesja01,Assumption (MA),ABA
+321,1969,0,0,0,DNR,Roy,Hinton,,,Central (OH) State,ABA
+131,1968,0,0,0,DNR,Walt,Piatkowski,,piatkwa01,Bowling Green,ABA
+627,1971,0,0,0,DLC,Sterling,Quant,,,Central State (Ohio),ABA
+477,1970,0,0,0,KEN,Claude,Virden,,virdecl01,Murray State,ABA
+438,1970,0,0,0,DNR,Greg,Hyder,,hydergr01,Eastern New Mexico,ABA
+752,1971,0,0,0,UTS,Lee,Dedmon,,,North Carolina,ABA
+301,1969,0,0,0,CAR,Jesse,Price,,,Milliken,ABA
+470,1970,0,0,0,INA,Mickey,Foster,,,Arizona,ABA
+145,1968,0,0,0,DLC,Rich,Jones,,jonesri01,Memphis State,ABA
+225,1968,0,0,0,MMF,Tom,Kondla,,kondlto01,Minnesota,ABA
+812,1972,0,0,0,DLC,Jim,Creighton,,creigji01,Colorado,ABA
+396,1969,0,0,0,NOB,Willie,Taylor,,,Temple,ABA
+41,1967,0,0,0,HSM,Keith,Swagerty,,swageke01,Pacific,ABA
+779,1972,0,0,0,CAR,Mike,Sneed,,,Fayetteville State,ABA
+709,1971,0,0,0,NYA,Charles,Davis,,davisch01,Wake Forest,ABA
+618,1971,0,0,0,DNR,Mickey,Davis,,davismi02,Duquesne,ABA
+656,1971,0,0,0,INA,John,Mengelt,,mengejo01,Auburn,ABA
+577,1970,0,0,0,VIR,Scott,Warner,,,Brigham Young,ABA
+125,1967,0,0,0,PTP,Chris,Kefalos,,,Temple,ABA
+361,1969,0,0,0,LAS,Ted,Weirman,,,Washington State,ABA
+112,1967,0,0,0,OAK,Nate,Branch,,,Nebraska,ABA

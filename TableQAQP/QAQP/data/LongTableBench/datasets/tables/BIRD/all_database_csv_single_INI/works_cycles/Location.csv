@@ -1,0 +1,15 @@
+LocationID,Name,CostRate,Availability,ModifiedDate
+one,Tool Crib,0.0,zero point zero,2008-04-30
+two,Sheet Metal Racks,0.0,zero point zero,2008-04-30
+three,Paint Shop,0.0,zero point zero,2008-04-30
+four,Paint Storage,0.0,zero point zero,2008-04-30
+five,Metal Storage,0.0,zero point zero,2008-04-30
+six,Miscellaneous Storage,0.0,zero point zero,2008-04-30
+seven,Finished Goods Storage,0.0,zero point zero,2008-04-30
+ten,Frame Forming,22.5,ninety-six point zero,2008-04-30
+twenty,Frame Welding,25.0,one hundred and eight point zero,2008-04-30
+thirty,Debur and Polish,14.5,one hundred and twenty point zero,2008-04-30
+forty,Paint,15.75,one hundred and twenty point zero,2008-04-30
+forty-five,Specialized Paint,18.0,eighty point zero,2008-04-30
+fifty,Subassembly,12.25,one hundred and twenty point zero,2008-04-30
+sixty,Final Assembly,12.25,one hundred and twenty point zero,2008-04-30

@@ -1,0 +1,521 @@
+Id,PostTypeId,AcceptedAnswerId,CreaionDate,Score,ViewCount,Body,OwnerUserId,LasActivityDate,Title,Tags,AnswerCount,CommentCount,FavoriteCount,LastEditorUserId,LastEditDate,CommunityOwnedDate,ParentId,ClosedDate,OwnerDisplayName,LastEditorDisplayName
+6,1,,2010-07-19 19:14:44.0,152,29229.0,"<p>Last year, I read a blog post from <a href=""http://anyall.org/"">Brendan O'Connor</a> entitled <a href=""http://anyall.org/blog/2008/12/statistics-vs-machine-learning-fight/"">""Statistics vs. Machine Learning, fight!""</a> that discussed some of the differences between the two fields.  <a href=""http://andrewgelman.com/2008/12/machine_learnin/"">Andrew Gelman responded favorably to this</a>:</p>
+
+<p>Simon Blomberg: </p>
+
+<blockquote>
+  <p>From R's fortunes
+  package: To paraphrase provocatively,
+  'machine learning is statistics minus
+  any checking of models and
+  assumptions'.
+  -- Brian D. Ripley (about the difference between machine learning
+  and statistics) useR! 2004, Vienna
+  (May 2004) :-) Season's Greetings!</p>
+</blockquote>
+
+<p>Andrew Gelman:</p>
+
+<blockquote>
+  <p>In that case, maybe we should get rid
+  of checking of models and assumptions
+  more often. Then maybe we'd be able to
+  solve some of the problems that the
+  machine learning people can solve but
+  we can't!</p>
+</blockquote>
+
+<p>There was also the <a href=""http://projecteuclid.org/euclid.ss/1009213726""><strong>""Statistical Modeling: The Two Cultures""</strong> paper</a> by Leo Breiman in 2001 which argued that statisticians rely too heavily on data modeling, and that machine learning techniques are making progress by instead relying on the <em>predictive accuracy</em> of models.</p>
+
+<p>Has the statistics field changed over the last decade in response to these critiques?  Do the <em>two cultures</em> still exist or has statistics grown to embrace machine learning techniques such as neural networks and support vector machines?</p>
+",5.0,2014-05-29 03:54:31.0,The Two Cultures: statistics vs. machine learning?,<machine-learning>,15.0,5,137.0,22047.0,2013-06-07 06:38:10.0,2010-08-09 13:05:50.0,,,,
+3,1,5.0,2010-07-19 19:13:28.0,54,3613.0,"<p>What are some valuable Statistical Analysis open source projects available right now?</p>
+
+<p>Edit: as pointed out by Sharpie, valuable could mean helping you get things done faster or more cheaply.</p>
+",18.0,2013-05-27 14:48:36.0,What are some valuable Statistical Analysis open source projects?,<software><open-source>,19.0,4,36.0,183.0,2011-02-12 05:50:03.0,2010-07-19 19:13:28.0,,,,
+22,1,,2010-07-19 19:25:39.0,102,21916.0,"<p>How would you describe in plain English the characteristics that distinguish Bayesian from Frequentist reasoning?</p>
+",66.0,2014-06-05 02:06:32.0,Bayesian and frequentist reasoning in plain English,<bayesian><frequentist>,15.0,1,67.0,930.0,2011-10-04 07:05:14.0,,,,,
+29,2,,2010-07-19 19:28:15.0,5,,"<p>Contingency table (chi-square). Also Logistic Regression is your friend - use dummy variables. </p>
+",36.0,2010-07-19 19:28:15.0,,,,0,,,,,17.0,,,
+9,2,,2010-07-19 19:16:27.0,13,,"<p><a href=""http://incanter.org/"">Incanter</a> is a Clojure-based, R-like platform (environment + libraries) for statistical computing and graphics. </p>
+",50.0,2010-07-19 19:16:27.0,,,,3,,,,2010-07-19 19:16:27.0,3.0,,,
+12,2,,2010-07-19 19:18:41.0,20,,"<p>See my response to <a href=""http://stackoverflow.com/questions/2252144/datasets-for-running-statistical-analysis-on/2252450#2252450"">""Datasets for Running Statistical Analysis on""</a> in reference to datasets in R.</p>
+",5.0,2010-07-19 19:18:41.0,,,,1,,,,2011-08-12 20:29:33.0,7.0,,,
+19,2,,2010-07-19 19:24:21.0,12,,"<p><a href=""http://www.gapminder.org/data/"">Gapminder</a> has a number (430 at the last look) of datasets, which may or may not be of use to you.</p>
+",55.0,2010-07-19 19:24:21.0,,,,0,,,,2011-08-12 20:29:45.0,7.0,,,
+56,2,,2010-07-19 19:42:28.0,56,,"<p>Here is how I would explain the basic difference to my grandma:</p>
+
+<p>I have misplaced my phone somewhere in the home. I can use the phone locator on the base of the instrument to locate the phone and when I press the phone locator the phone starts beeping.</p>
+
+<p>Problem: Which area of my home should I search?</p>
+
+<p>Frequentist Reasoning: </p>
+
+<p>I can hear the phone beeping. I also have a mental model which helps me identify the area from which the sound is coming from. Therefore, upon hearing the beep, I infer the area of my home I must search to locate the phone.</p>
+
+<p>Bayesian Reasoning:</p>
+
+<p>I can hear the phone beeping. Now, apart from a mental model which helps me identify the area from which the sound is coming from, I also know the locations where I have misplaced the phone in the past. So, I combine my inferences using the beeps and my prior information about the locations I have misplaced the phone in the past to identify an area I must search to locate the phone.</p>
+",,2010-07-19 19:42:28.0,,,,7,,,,,22.0,,user28,
+14,2,,2010-07-19 19:19:03.0,5,,"<p>I second that Jay. Why is R valuable? Here's a short list of reasons. <a href=""http://www.inside-r.org/why-use-r"" rel=""nofollow"">http://www.inside-r.org/why-use-r</a>. Also check out <a href=""http://had.co.nz/ggplot2/"" rel=""nofollow"">ggplot2</a> - a very nice graphics package for R. Some nice tutorials <a href=""http://gettinggeneticsdone.blogspot.com/search/label/ggplot2"" rel=""nofollow"">here</a>.</p>
+",36.0,2010-07-19 19:19:03.0,,,,1,,,,2010-07-19 19:19:03.0,3.0,,,
+1501,1,1503.0,2010-08-10 13:47:10.0,3,210.0,"<p>I'm interested in the process of testing or validating a particular implementation of a statistical method, and what datasets and/or published analysis exist that could be used to do this in practice.</p>
+
+<p>For instance, if I write an algorithm to implement a simple linear regression, I might feed in some numbers and check the result looks good, or I might feed numbers into my code and some other system and compare.  In some cases, people seem to have already done this and then publish the numbers and results which could be defined as reference data.</p>
+
+<p>To start off, the best one I know is the <a href=""http://www.itl.nist.gov/div898/strd/index.html"" rel=""nofollow"">NIST Statistical Reference Datasets</a> page that publishes a wide range of datasets and calculations that covers areas such as Analysis of Variance, Linaear Regression, Markov Chain and Monte Carlo simulation and Non-Linear regression.</p>
+
+<p>Are there any other good / notable ones out there.</p>
+
+<p>Edit: I reworded to make clear that I'm not just looking for open datasets, but I'm interested in datasets and solutions to specific statistical problems that could be used to test an implementation of a technique.</p>
+",114.0,2013-09-11 19:15:32.0,What resources/methods exist for testing/validation or evaluation of Statistical Methods,<dataset><validation><hypothesis-testing>,1.0,8,,22311.0,2013-09-11 19:15:32.0,2010-08-10 13:47:10.0,,,,
+170,1,174.0,2010-07-19 23:29:54.0,56,7733.0,"<p>Are there any free statistical textbooks available? </p>
+",8.0,2014-06-20 00:16:54.0,Free statistical textbooks,<teaching><books>,19.0,1,75.0,69.0,2010-10-27 09:23:26.0,2010-07-21 22:02:27.0,,,,
+3017,4,,2010-09-23 11:14:30.0,0,,Time series are data observed over time (either in continuous time or at discrete time periods).,88.0,2011-03-11 19:39:55.0,,,,0,,919.0,2011-03-11 19:39:55.0,,,,,
+4,1,135.0,2010-07-19 19:13:31.0,13,5224.0,"<p>I have two groups of data.  Each with a different distribution of multiple variables.  I'm trying to determine if these two groups' distributions are different in a statistically significant way.  I have the data in both raw form and binned up in easier to deal with discrete categories with frequency counts in each.  </p>
+
+<p>What tests/procedures/methods should I use to determine whether or not these two groups are significantly different and how do I do that in SAS or R (or Orange)?</p>
+",23.0,2010-09-08 03:00:19.0,Assessing the significance of differences in distributions,<distributions><statistical-significance>,5.0,2,2.0,,,,,,,
+173,1,,2010-07-19 23:37:22.0,15,2519.0,"<p>I recently started working for a tuberculosis clinic.  We meet periodically to discuss the number of TB cases we're currently treating, the number of tests administered, etc.  I'd like to start modeling these counts so that we're not just guessing whether something is unusual or not.  Unfortunately, I've had very little training in time series, and most of my exposure has been to models for very continuous data (stock prices) or very large numbers of counts (influenza).  But we deal with 0-18 cases per month (mean 6.68, median 7, var 12.3), which are distributed like this:</p>
+
+<p><img src=""http://img827.imageshack.us/img827/1927/activetbcases.png"" alt=""alt text"" title=""Cases by month""></p>
+
+<p><img src=""http://img827.imageshack.us/img827/4348/tbcasedistribution.png"" alt=""alt text"" title=""Distribution of counts""></p>
+
+<p>I've found a few articles that address models like this, but I'd greatly appreciate hearing suggestions from you - both for approaches and for R packages that I could use to implement those approaches.</p>
+
+<p><strong>EDIT:</strong>  mbq's answer has forced me to think more carefully about what I'm asking here; I got too hung-up on the monthly counts and lost the actual focus of the question.  What I'd like to know is: does the (fairly visible) decline from, say, 2008 onward reflect a downward trend in the overall number of cases?  It looks to me like the number of cases monthly from 2001-2007 reflects a stable process; maybe some seasonality, but overall stable.  From 2008 through the present, it looks like that process is changing: the overall number of cases is declining, even though the monthly counts might wobble up and down due to randomness and seasonality.  How can I test if there's a real change in the process?  And if I can identify a decline, how could I use that trend and whatever seasonality there might be to estimate the number of cases we might see in the upcoming months?</p>
+
+<p>Whew.  Thanks for bearing with me.</p>
+",71.0,2013-02-21 20:25:38.0,"Time series for count data, with counts < 20",<r><time-series><poisson><count-data><epidemiology>,9.0,0,11.0,71.0,2010-07-21 00:25:04.0,,,,,
+1,1,15.0,2010-07-19 19:12:12.0,23,1278.0,"<p>How should I elicit prior distributions from experts when fitting a Bayesian model?</p>
+",8.0,2010-09-15 21:08:26.0,Eliciting priors from experts,<bayesian><prior><elicitation>,5.0,1,14.0,,,,,,,
+38,2,,2010-07-19 19:32:28.0,2,,"<p>If your mean value for the Poisson is 1500, then you're very close to a normal distribution; you might try using that as an approximation and then modelling the mean and variance separately.</p>
+",61.0,2010-07-19 19:32:28.0,,,,2,,,,,35.0,,,
+1205,1,,2010-08-03 22:56:48.0,4,3157.0,"<p>I want to perform a two-sample T-test to test for a difference between two independent samples which each sample abides by the assumptions of the T-test (each distribution can be assumed to be independent and identically distributed as Normal with equal variance). The only complication from the basic two-sample T-test is that the data is weighted. I am using weighted means and standard deviations, but weighted N's will artificially inflate the size of the sample, hence bias the result. Is it simply a case of replacing the weighted Ns with the unweighted Ns?</p>
+",366.0,2010-08-04 15:57:30.0,Two-sample T-test with weighted data,<t-test>,1.0,2,1.0,,,,,,,
+973,1,1020.0,2010-07-29 12:02:28.0,16,4214.0,"<p>What are the <strong>freely available data set for classification with more than 1000 features</strong> (or sample points if it contains curves)? </p>
+
+<p>There is already a community wiki about free data sets:
+<a href=""http://stats.stackexchange.com/questions/7/locating-freely-available-data-samples/"">http://stats.stackexchange.com/questions/7/locating-freely-available-data-samples/</a></p>
+
+<p>But here, it would be nice to have a <strong>more focused list that can be used more conveniently</strong>, also I propose the following rules:</p>
+
+<ol>
+<li>One post <strong>per dataset</strong> </li>
+<li><strong>No</strong> link to set of dataset </li>
+<li><p>each data set <strong>must</strong> be associated with</p>
+
+<ul>
+<li><p>a <strong>name</strong> (to figure out what it is about)  and a link to the dataset (R datasets can be named with package name)</p></li>
+<li><p>the number of features (let say it is <strong>p</strong>) the size of the dataset (let say it is <strong>n</strong>) and the number of labels/class (let say it is <strong>k</strong>)    </p></li>
+<li><p>a typical <strong>error rate</strong> from your experience (state the used algorithm in to words) or from the litterature (in this last case link the paper) </p></li>
+</ul></li>
+</ol>
+",223.0,2013-07-03 01:34:41.0,Free data set for very high dimensional classification,<machine-learning><classification><dataset><large-data>,5.0,2,12.0,223.0,2010-12-21 13:04:43.0,2010-07-29 12:02:28.0,,,,
+790,1,,2010-07-27 14:46:49.0,3,1540.0,"<p>I am looking at a scientific paper in which a single measurement is calculated using a logarithmic mean</p>
+
+<blockquote>
+  <p>'triplicate spots were combined to
+  produce one signal by taking the
+  logarithmic mean of reliable spots'</p>
+</blockquote>
+
+<p><strong>Why choose the log-mean?</strong></p>
+
+<p>Are the authors making an assumption about the underlying distribution? </p>
+
+<p>That it is what...Log-Normal? </p>
+
+<p>Have they just picked something they thought was reasonable... i.e. between a a mean and a geometric mean?</p>
+
+<p>Any thoughts?</p>
+",228.0,2010-07-27 17:19:27.0,Why (or when) to use the log-mean?,<distributions><logarithm><mean>,2.0,3,,,,,,,,
+856,1,1306.0,2010-07-27 20:24:45.0,8,1655.0,"<p>Does anyone know of a variation of Fisher's Exact Test which takes weights into account? For instance <a href=""http://www.measuredhs.com/help/Datasets/sampling_weights.htm"">sampling weights</a>.<br>
+So instead of the usual 2x2 cross table, every data point has a ""mass"" or ""size"" value weighing the point.</p>
+
+<p>Example data:</p>
+
+<pre><code>A B weight
+N N 1
+N N 3
+Y N 1
+Y N 2
+N Y 6
+N Y 7
+Y Y 1
+Y Y 2
+Y Y 3
+Y Y 4
+</code></pre>
+
+<p>Fisher's Exact Test then uses this 2x2 cross table:</p>
+
+<pre><code>A\\B  N  Y All
+ N   2  2   4
+ Y   2  4   6
+All  4  6  10
+</code></pre>
+
+<p>If we would take the weight as an 'actual' number of data points, this would result in:</p>
+
+<pre><code>A\\B  N  Y All
+ N   4 13  17
+ Y   3 10  13
+All  7 23  30
+</code></pre>
+
+<p>But that would result in much too high a confidence. One data point changing from N/Y to N/N would make a very large difference in the statistic.<br>
+Plus, it wouldn't work if any weight contained fractions.</p>
+",506.0,2011-04-24 08:04:05.0,Fisher's Exact Test with weights?,<hypothesis-testing>,3.0,0,1.0,506.0,2010-07-29 15:21:16.0,,,,,
+54,1,65.0,2010-07-19 19:41:19.0,11,497.0,"<p>As I understand UK Schools teach that the Standard Deviation is found using:</p>
+
+<p><img src=""http://upload.wikimedia.org/math/e/e/4/ee485814ab9e19908f2b39d5d70406d5.png"" alt=""alt text""></p>
+
+<p>whereas US Schools teach:</p>
+
+<p><img src=""http://upload.wikimedia.org/math/8/3/a/83a7338b851dcaafaf5b64353af56596.png"" alt=""alt text""></p>
+
+<p>(at a basic level anyway).</p>
+
+<p>This has caused a number of my students problems in the past as they have searched on the Internet, but found the wrong explanation.</p>
+
+<p>Why the difference?</p>
+
+<p>With simple datasets say 10 values, what degree of error will there be if the wrong method is applied (eg in an exam)?</p>
+",55.0,2012-12-26 19:02:47.0,Why do US and UK Schools Teach Different methods of Calculating the Standard Deviation?,<standard-deviation><error><teaching><unbiased-estimator>,5.0,5,2.0,919.0,2012-12-26 19:02:47.0,,,,,
+23,1,91.0,2010-07-19 19:26:04.0,10,7694.0,"<p>How can I find the PDF (probability density function) of a distribution given the CDF (cumulative distribution function)?</p>
+",69.0,2010-07-20 08:52:27.0,Finding the PDF given the CDF,<distributions><pdf><cdf>,2.0,1,2.0,,,,,,,
+20,2,,2010-07-19 19:24:35.0,3,,"<p>The assumption of normality assumes your data is normally distributed (the bell curve, or gaussian distribution). You can check this by plotting the data or checking the measures for kurtosis (how sharp the peak is) and skewdness (?) (if more than half the data is on one side of the peak).</p>
+",37.0,2010-07-19 19:24:35.0,,,,2,,,,,2.0,,,
+26,1,61.0,2010-07-19 19:27:43.0,18,3476.0,"<p>What is a standard deviation, how is it calculated and what is its use in statistics?</p>
+",75.0,2013-07-30 10:19:04.0,What is a standard deviation?,<standard-deviation><basic-concepts>,8.0,14,7.0,22047.0,2013-07-30 10:19:04.0,,,,,
+1194,1,,2010-08-03 20:19:57.0,29,5877.0,"<p>This question has been bugging me for some time, and I was going to write a blog post about it. However, I think it is better left for discussion in this forum. </p>
+
+<p>Back in April, I attended a talk at the UMD Math Department Statistics group seminar series called ""To Explain or To Predict?"". The talk was given by <a href=""http://www.rhsmith.umd.edu/faculty/gshmueli/web/html/"">Prof. Galit Shmueli</a> who teaches at UMD's Smith Business School. Her talk was based on research she did for a paper titled <a href=""http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1112893"">""Predictive vs. Explanatory Modeling in IS Research""</a>, and a follow up working paper titled <a href=""http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1351252"">""To Explain or To Predict?""</a>. </p>
+
+<p>Dr. Shmueli's argument is that the terms predictive and explanatory in a statistical modeling context have become conflated, and that statistical literature lacks a a thorough discussion of the differences. In the paper, she contrasts both and talks about their practical implications. I encourage you to read the papers. </p>
+
+<p>The question I'd like to pose to the practitioner community is: have you ever fallen into the trap of using one when meaning to use the other? I certainly have. How do you know which one to use? How do you define a predictive excercise vs an exlanatory/descriptive one? It would be useful if you could talk about the specific application. </p>
+",11.0,2014-09-02 19:22:26.0,Practical thoughts on explanatory vs. predictive modeling,<predictive-models>,13.0,17,27.0,11.0,2010-08-03 21:15:08.0,2010-08-04 22:36:49.0,,,,
+539,1,4183.0,2010-07-23 06:17:10.0,34,9369.0,"<p>In answering <a href=""http://stats.stackexchange.com/questions/206/discrete-and-continuous"" rel=""nofollow"">this question on discrete and continuous data</a> I glibly asserted that it rarely makes sense to treat categorical data as continuous.</p>
+
+<p>On the face of it that seems self-evident, but intuition is often a poor guide for statistics, or at least mine is. So now I'm wondering: is it true? Or are there established analyses for which a transform from categorical data to some continuum is actually useful? Would it make a difference if the data were ordinal?</p>
+",174.0,2013-11-02 11:31:09.0,Does it ever make sense to treat categorical data as continuous?,<categorical-data><continuous-data><data-transformation>,8.0,2,15.0,,,,,,,
+64387,4,,2013-07-15 16:27:40.0,0,,"Given a set of bivariate data (x, y), to impute a value of y corresponding to some value of x at which there is no measurement of y is called interpolation, if the value of x is within the range of the measured values of x.",22468.0,2013-07-15 17:16:39.0,,,,0,,22468.0,2013-07-15 17:16:39.0,,,,,
+213,1,532.0,2010-07-20 05:02:33.0,51,9772.0,"<p>Suppose I have a large set of multivariate data with at least three variables. How can I find the outliers? Pairwise scatterplots won't work as it is possible for an outlier to exist in 3 dimensions that is not an outlier in any of the 2 dimensional subspaces.</p>
+
+<p>I am not thinking of a regression problem, but of true multivariate data. So answers involving robust regression or computing leverage are not helpful.</p>
+
+<p>One possibility would be to compute the principal component scores and look for an outlier in the bivariate scatterplot of the first two scores. Would that be guaranteed to work? Are there better approaches?</p>
+",159.0,2013-12-11 18:58:18.0,What is the best way to identify outliers in multivariate data?,<multivariable><outliers>,13.0,3,42.0,159.0,2010-07-20 05:28:56.0,,,,,
+63450,4,,2013-07-05 13:57:24.0,0,,"A census is a study that includes observations for every member of the population being studied, as opposed to a sample from that population. ",686.0,2013-07-05 13:57:24.0,,,,0,,686.0,2013-07-05 13:57:24.0,,,,,
+7,1,18.0,2010-07-19 19:15:59.0,76,5808.0,"<p>I've been working on a new method for analyzing and parsing datasets to identify and isolate subgroups of a population without foreknowledge of any subgroup's characteristics.  While the method works well enough with artificial data samples (i.e. datasets created specifically for the purpose of identifying and segregating subsets of the population), I'd like to try testing it with live data.</p>
+
+<p>What I'm looking for is a freely available (i.e. non-confidential, non-proprietary) data source.  Preferably one containing bimodal or multimodal distributions or being obviously comprised of multiple subsets that cannot be easily pulled apart via traditional means.  Where would I go to find such information?</p>
+",38.0,2013-12-28 06:53:10.0,Locating freely available data samples,<dataset><sample><population><teaching>,24.0,3,79.0,253.0,2013-09-26 21:50:36.0,2010-07-20 20:50:48.0,,,,
+20490,4,,2012-01-02 18:09:27.0,0,,"Structured data files in any format, collected together with the documentation that explains their production or use.",-1.0,2012-01-02 18:17:10.0,,,,0,,,2012-01-02 18:17:10.0,,,,,user7997
+46,2,,2010-07-19 19:35:04.0,0,,"<p>A standard deviation is the square root of the second central moment of a distribution. A central moment is the expected difference from the expected value of the distribution. A first central moment would usually be 0, so we define a second central moment as the expected value of the squared distance of a random variable from its expected value. </p>
+
+<p>To put it on a scale that is more in line with the original observations, we take the square root of that second central moment and call it the standard deviation. </p>
+
+<p>Standard deviation is a property of a population. It measures how much average ""dispersion"" there is to that population. Are all the obsrvations clustered around the mean, or are they widely spread out? </p>
+
+<p>To estimate the standard deviation of a population, we often calculate the standard deviation of a ""sample"" from that population. To do this, you take observations from that population, calculate a mean of those observations, and then calculate the square root of the average squared deviation from that ""sample mean"". </p>
+
+<p>To get an unbiased estimator of the variance, you don't actually calculate the average squared deviation from the sample mean, but instead, you divide by (N-1) where N is the number of observations in your sample. Note that this ""sample standard deviation"" is not an unbiased estimator of the standard deviation, but the square of the ""sample standard deviation"" is an unbiased estimator of the variance of the population. </p>
+",62.0,2010-07-20 02:13:12.0,,,,2,,62.0,2010-07-20 02:13:12.0,,26.0,,,
+8046,4,,2011-03-08 23:41:16.0,0,,A distribution is a mathematical description of probabilities or frequencies.,919.0,2014-05-22 03:02:41.0,,,,0,,7290.0,2014-05-22 03:02:41.0,,,,,
+16,2,,2010-07-19 19:22:31.0,16,,"<p>Two projects spring to mind:</p>
+
+<ol>
+<li><a href=""http://www.mrc-bsu.cam.ac.uk/bugs/"">Bugs</a> - taking (some of) the pain out of Bayesian statistics. It allows the user to focus more on the model and a bit less on MCMC.</li>
+<li><a href=""http://www.bioconductor.org/"">Bioconductor</a> - perhaps the most popular statistical tool in Bioinformatics. I know it's a R repository, but there are a large number of people who want to learn R, just for Bioconductor. The number of packages available for cutting edge analysis, make it second to none.</li>
+</ol>
+",8.0,2010-07-19 20:43:02.0,,,,3,,8.0,2010-07-19 20:43:02.0,2010-07-19 19:22:31.0,3.0,,,
+30,1,55.0,2010-07-19 19:28:34.0,7,705.0,"<p>Which methods are used for testing random variate generation algorithms?</p>
+",69.0,2011-05-12 18:38:27.0,Testing random variate generation algorithms,<algorithms><hypothesis-testing><random-variable><random-generation>,8.0,2,7.0,919.0,2010-08-25 14:12:54.0,,,,,
+62158,4,,2013-06-20 02:40:30.0,0,,"In Bayesian statistics a prior distribution formalizes information or knowledge (often subjective), available before a sample is seen, in the form of a probability distribution. A distribution with large spread is used when little is known about the parameter(s), while a more narrow prior distribution represents a greater degree of information. ",805.0,2013-06-21 00:22:08.0,,,,0,,805.0,2013-06-21 00:22:08.0,,,,,
+577,1,767.0,2010-07-23 20:49:12.0,79,22354.0,"<p>The AIC and BIC are both methods of assessing model fit penalized for the number of estimated parameters.  As I understand it, BIC penalizes models more for free parameters than does AIC.  Beyond a preference based on the stringency of the criteria, are there any other reasons to prefer AIC over BIC or vice versa?</p>
+",196.0,2014-04-11 11:31:10.0,Is there any reason to prefer the AIC or BIC over the other?,<modeling><aic><cross-validation><bic><model-selection>,10.0,2,68.0,196.0,2010-07-25 05:09:18.0,,,,,
+20258,4,,2011-12-27 04:57:30.0,0,,Bayesian inference is a method of statistical inference which uses Bayes' theorem to find probability estimates of parameters or hypotheses.,27581.0,2013-08-28 21:23:39.0,,,,0,,27581.0,2013-08-28 21:23:39.0,,,,,user7997
+87156,4,,2014-02-19 14:52:31.0,0,,"In the frequentist approach to inference, statistical procedures are assessed by their performance over a hypothetical long run of repetitions of a process deemed to have generated the data.",17230.0,2014-02-19 15:12:33.0,,,,0,,919.0,2014-02-19 15:12:33.0,,,,,
+21,1,,2010-07-19 19:24:36.0,4,184.0,"<p>What are some of the ways to forecast demographic census with some validation and calibration techniques?</p>
+
+<p>Some of the concerns:</p>
+
+<ul>
+<li>Census blocks vary in sizes as rural
+areas are a lot larger than condensed
+urban areas. Is there a need to account for the area size difference?</li>
+<li>if let's say I have census data
+dating back to 4 - 5 census periods,
+how far can i forecast it into the
+future?</li>
+<li>if some of the census zone change
+lightly in boundaries, how can i
+account for that change?</li>
+<li>What are the methods to validate
+census forecasts? for example, if i
+have data for existing 5 census
+periods, should I model the first 3
+and test it on the latter two? or is
+there another way?</li>
+<li>what's the state of practice in
+forecasting census data, and what are
+some of the state of the art methods?</li>
+</ul>
+",59.0,2010-09-30 21:14:45.0,Forecasting demographic census,<forecasting><population><census>,1.0,1,1.0,930.0,2010-09-30 21:14:45.0,,,,,
+18,2,,2010-07-19 19:24:18.0,31,,"<p>Also see the UCI machine learning Data Repository.</p>
+
+<p><a href=""http://archive.ics.uci.edu/ml/"">http://archive.ics.uci.edu/ml/</a></p>
+",36.0,2010-07-19 19:24:18.0,,,,1,,,,2011-08-12 20:31:32.0,7.0,,,
+548,1,559.0,2010-07-23 10:51:52.0,5,571.0,"<p>In an answer to <a href=""http://stats.stackexchange.com/questions/539/does-it-ever-make-sense-to-treat-categorical-data-as-continuous"" rel=""nofollow"">this question about treating categorical data as continuous</a>, optimal scaling was mentioned. How does this method work and how is it applied?</p>
+",266.0,2010-07-23 16:30:41.0,How can I use optimal scaling to scale an ordinal categorical variable?,<categorical-data><data-transformation><optimal-scaling>,1.0,0,,190.0,2010-07-23 11:06:32.0,,,,,
+43,2,,2010-07-19 19:33:37.0,7,,"<p>R is great, but I wouldn't really call it ""windows based"" :) That's like saying the cmd prompt is windows based. I guess it is technically in a window...</p>
+
+<p>RapidMiner is far easier to use [1]. It's a free, open-source, multi-platform, GUI. Here's a video on time series forecasting:</p>
+
+<p><a href=""http://rapidminerresources.com/index.php?page=financial-time-series-modelling---part-1"">http://rapidminerresources.com/index.php?page=financial-time-series-modelling---part-1</a></p>
+
+<p>Also, don't forget to read:</p>
+
+<p><a href=""http://www.forecastingprinciples.com/"">http://www.forecastingprinciples.com/</a></p>
+
+<p>[1] No, I don't work for them. </p>
+",74.0,2010-07-19 20:24:23.0,,,,5,,74.0,2010-07-19 20:24:23.0,,25.0,,,
+769,1,,2010-07-27 12:46:48.0,2,247.0,"<p>When does data analysis cease to be statistics ?</p>
+
+<p>Are the following examples all applications of statistics ?: computer vision, face recognition, compressed sensing, lossy data compression, signal processing.</p>
+",327.0,2010-07-27 16:00:22.0,What types of data analysis do not count as statistics?,<theory>,2.0,4,1.0,,,,,,,
+375,1,,2010-07-21 04:34:45.0,7,437.0,"<blockquote>
+  <p><strong>Possible Duplicate:</strong><br>
+  <a href=""http://stats.stackexchange.com/questions/30/testing-random-variate-generation-algorithms"">Testing random variate generation algorithms</a>  </p>
+</blockquote>
+
+
+
+<p>What's a good way to test a series of numbers to see if they're random (or at least psuedo-random)? Is there a good statistical measure of randomness that can be used to determine how random a set is?</p>
+
+<p>More importantly, how can one <em>prove</em> a method of generating numbers is psuedo-random?</p>
+",252.0,2010-07-26 20:12:15.0,Testing (and proving) the randomness of numbers,<random-generation><proof><randomness>,0.0,1,0.0,190.0,2010-07-26 11:26:49.0,,,2013-01-08 20:43:45.0,,
+11,1,1201.0,2010-07-19 19:18:30.0,2,224.0,"<p>Is there a good, modern treatment covering the various methods of multivariate interpolation, including which methodologies are typically best for particular types of problems? I'm interested in a solid statistical treatment including error estimates under various model assumptions.</p>
+
+<p>An example:</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Inverse_distance_weighting"" rel=""nofollow"">Shepard's method</a></p>
+
+<p>Say we're sampling from a multivariate normal distribution with unknown parameters. What can we say about the standard error of the interpolated estimates?</p>
+
+<p>I was hoping for a pointer to a general survey addressing similar questions for the various types of multivariate interpolations in common use. </p>
+",34.0,2010-08-03 21:50:09.0,Multivariate Interpolation Approaches,<multivariable><interpolation>,1.0,2,1.0,34.0,2010-07-28 07:58:52.0,,,,,
+24,2,,2010-07-19 19:26:13.0,17,,"<p>For doing a variety of MCMC tasks in Python, there's <a href=""http://code.google.com/p/pymc/"">PyMC</a>, which I've gotten quite a bit of use out of.  I haven't run across anything that I can do in BUGS that I can't do in PyMC, and the way you specify models and bring in data seems to be a lot more intuitive to me.</p>
+",61.0,2010-07-19 19:26:13.0,,,,0,,,,2010-07-19 19:26:13.0,3.0,,,
+15,2,,2010-07-19 19:19:46.0,13,,"<p>John Cook gives some interesting recommendations. Basically, get percentiles/quantiles (not means or obscure scale parameters!) from the experts, and fit them with the appropriate distribution.</p>
+
+<p><a href=""http://www.johndcook.com/blog/2010/01/31/parameters-from-percentiles/"">http://www.johndcook.com/blog/2010/01/31/parameters-from-percentiles/</a></p>
+",6.0,2010-07-19 19:19:46.0,,,,0,,,,,1.0,,,
+28276,4,,2012-05-11 13:29:08.0,0,,"A sample is a subset of a population. Statistics, in general, is concerned with using samples to make inference about the parameters governing a larger (possibly infinite) population. ",4856.0,2012-05-11 14:33:47.0,,,,0,,4856.0,2012-05-11 14:33:47.0,,,,,
+395,1,,2010-07-21 10:13:25.0,4,174.0,"<p>I have a data set where a series of measurements are being taken each week. In general the data set shows a +/- 1mm change each week with a mean measurement staying at about 0mm. In plotting the data this week it appears that some noticeable movement has occurred at two points and looking back at the data set, it is also possible that movement occurred last week as well. 
+What is the best way of looking at this data set to see how likely it is that the movements that have been seen are real movements rather than just some effect caused by the natural tolerance in the readings.</p>
+
+<p><strong>Edit</strong></p>
+
+<p>Some more information on the data set. Measurements have been taken at 39 locations which should behave in a similar way although only some of the points may show signs of movement. At each point the readings have now been taken 10 times on a bi-weekly basis and up until the most recent set of readings the measurements were between -1mm and 1mm. The measurements can only be taken with mm accuracy so we only receive results to the nearest mm. The results for one of the points showing a movement is 0mm, 1mm, 0mm, -1mm, -1mm, 0mm, -1mm, -1mm, 1mm, 3mm. We are not looking for statistically significant information, just an indicator of what might have occurred. The reason is that if a measurement reaches 5mm in a subsequent week we have a problem and we'd like to be forewarned that this might occur. </p>
+",210.0,2011-02-09 11:30:29.0,How to tell if something happened in a data set which monitors a value over time,<variance><monitoring>,2.0,1,1.0,556.0,2011-02-09 11:30:29.0,,,,,
+222,1,282.0,2010-07-20 05:37:46.0,26,36801.0,"<p>I know this is probably simplistic but what are Principal component scores?</p>
+
+<p>This question originates from my attempt to understand this question <a href=""http://stats.stackexchange.com/questions/213/what-is-the-best-way-to-identify-outliers-in-multivariate-data"" rel=""nofollow"">here</a>.</p>
+",191.0,2014-01-13 11:11:25.0,What are principal component scores?,<pca><scores>,7.0,1,22.0,88.0,2010-08-07 17:55:46.0,,,,,
+2,1,59.0,2010-07-19 19:12:57.0,22,8198.0,"<p>In many different statistical methods there is an ""assumption of normality"".  What is ""normality"" and how do I know if there is normality?</p>
+",24.0,2012-11-12 09:21:54.0,What is normality?,<distributions><normality>,7.0,1,8.0,88.0,2010-08-07 17:56:44.0,,,,,
+1385,1,1404.0,2010-08-07 05:07:27.0,9,1034.0,"<p>My question is directed to techniques to deal with <em>incomplete</em> data during the classifier/model training/fitting.</p>
+
+<p>For instance, in a dataset w/ a few hundred rows, each row having let's say five dimensions and a class label as the last item, most data points will look like this:</p>
+
+<p>[0.74, 0.39, 0.14, 0.33, 0.34, 0]</p>
+
+<p>A few might look something like this:</p>
+
+<p><strong>[0.21, 0.68, ?, 0.82, 0.58, 1]</strong></p>
+
+<p>So it's those types of data points that are the focus of this Question.</p>
+
+<p>My initial reason for asking this question was a problem directly in front of me; however, before posting my Question, i thought it might be more useful if i re-phrased it so the answers would be useful to a larger portion of the Community.</p>
+
+<p>As a simple heuristic, let's divide these data-handling techniques based on when during the processing flow they are employed--before input to the classifier or during (i.e., the technique is inside the classifier).</p>
+
+<p>The best example i can think of for the latter is the clever 'three-way branching' technique used in Decision Trees.</p>
+
+<p>No doubt, the former category is far larger. The techniques i am aware of all fall into one of the groups below. </p>
+
+<p>While recently reviewing my personal notes on ""missing data handling"" i noticed that i had quite an impressive list of techniques. I just maintain these notes for general peace of mind and in case a junior colleague asks me how to deal with missing data. In actual practice, i don't actually use any of them, except for the last one.</p>
+
+<ol>
+<li><p><strong>Imputation</strong>: a broad rubric for a set of techniques which whose common
+denominator (i believe) is that the
+missing data is supplied directly by
+the same data set--substitution
+rather than estimation/prediction.</p></li>
+<li><p><strong>Reconstruction</strong>: estimate the missing data points using an
+auto-associative network (just a
+neural network in which the sizes of
+the input and output layers are
+equal--in other words, the output
+has the same dimension as the
+input); the idea here is to train
+this network on complete data, then
+feed it incomplete patterns, and
+read the missing values from the
+output nodes.</p></li>
+<li><p><strong>Bootstrapping</strong>: (no summary necessary i shouldn't think, given
+it's use elsewhere in statistical
+analysis).</p></li>
+<li><p><strong>Denial</strong>: quietly remove the data points with missing/corrupt elements
+from your training set and pretend
+they never existed.</p></li>
+</ol>
+",438.0,2010-09-16 06:47:49.0,Techniques for Handling Incomplete/Missing Data,<missing-data>,3.0,2,7.0,88.0,2010-09-16 06:47:49.0,,,,,
+886,1,934.0,2010-07-28 11:31:59.0,9,1538.0,"<p>The 'fundamental' idea of statistics for estimating parameters is <a href=""http://en.wikipedia.org/wiki/Maximum_likelihood"">maximum likelihood</a>. I am wondering what is the corresponding idea in machine learning.</p>
+
+<p>Qn 1. Would it be fair to say that the 'fundamental' idea in machine learning for estimating parameters is: 'Loss Functions'</p>
+
+<p>[Note: It is my impression that machine learning algorithms often optimize a loss function and hence the above question.]</p>
+
+<p>Qn 2: Is there any literature that attempts to bridge the gap between statistics and machine learning?</p>
+
+<p>[Note: Perhaps, by way of relating loss functions to maximum likelihood. (e.g., OLS is equivalent to maximum likelihood for normally distributed errors etc)]</p>
+",,2010-08-04 09:07:44.0,What is the 'fundamental' idea of machine learning for estimating parameters?,<machine-learning><maximum-likelihood><loss-functions>,5.0,4,3.0,,,,,,user28,
+10,1,1887.0,2010-07-19 19:17:47.0,23,21925.0,"<p>Many studies in the social sciences use Likert scales.  When is it appropriate to use Likert data as ordinal and when is it appropriate to use it as interval data?</p>
+",24.0,2012-10-23 17:33:41.0,Under what conditions should Likert scales be used as ordinal or interval data?,<scales><measurement><ordinal><interval><likert>,4.0,4,12.0,919.0,2011-03-30 15:31:46.0,,,,,
+1437,1,,2010-08-09 10:37:59.0,1,464.0,"<p>Do you think it can be used instead of k means? I obtained a correlation with the first 2 components as they carry over 90% of the weight. Would you agree on the technique?</p>
+",,2010-08-09 12:45:05.0,Can Principal Component Analysis be used alone to infer major patterns within data instead of k means clustering?,<pca>,2.0,0,2.0,8.0,2010-08-09 10:59:13.0,,,,CLOCK,
+66319,4,,2013-08-02 03:12:15.0,0,,Measurement is the assignment of a number to an observation.,7290.0,2013-08-02 03:12:15.0,,,,0,,7290.0,2013-08-02 03:12:15.0,,,,,
+146,1,149.0,2010-07-19 21:52:51.0,12,4419.0,"<p>A while ago a user on R-help mailing list asked about the soundness of using PCA scores in a regression. The user is trying to use some PC scores to explain variation in another PC (see full discussion <a href=""http://r.789695.n4.nabble.com/PCA-and-Regression-td2280038.html"" rel=""nofollow"">here</a>). The answer was that no, this is not sound because PCs are orthogonal to each other. Can someone explain in a bit more detail why this is so?</p>
+",144.0,2012-01-04 06:55:32.0,PCA scores in multiple regression,<r><pca><scores><regression>,6.0,3,6.0,919.0,2011-12-19 18:45:44.0,,,,,
+25,1,32.0,2010-07-19 19:27:13.0,7,2095.0,"<p>What modern tools (Windows-based) do you suggest for modeling financial time series?</p>
+",69.0,2014-08-13 20:29:48.0,Tools for modeling financial time series,<modeling><time-series><finance><software>,7.0,4,5.0,69.0,2010-07-26 23:38:29.0,2010-07-26 23:38:29.0,,,,
+40526,4,,2012-10-16 14:00:21.0,0,,"PDF stands for Probability Density Function. The PDF of a variable gives the relative probability for each value of a continuous variable. Use this tag when asking about probability functions in general, whether PDFs or discrete probability mass functions.",686.0,2013-07-05 05:10:40.0,,,,0,,805.0,2013-07-05 05:10:40.0,,,,,
+5,2,,2010-07-19 19:14:43.0,81,,"<p>The R-project</p>
+
+<p><a href=""http://www.r-project.org/"">http://www.r-project.org/</a></p>
+
+<p>R is valuable and significant because it was the first widely-accepted Open-Source alternative to big-box packages.  It's mature, well supported, and a standard within many scientific communities.</p>
+
+<ul>
+<li><a href=""http://www.inside-r.org/why-use-r"">Some reasons why it is useful and valuable</a> </li>
+<li>There are some nice tutorials <a href=""http://gettinggeneticsdone.blogspot.com/search/label/ggplot2"">here</a>.</li>
+</ul>
+",23.0,2010-07-19 19:21:15.0,,,,3,,23.0,2010-07-19 19:21:15.0,2010-07-19 19:14:43.0,3.0,,,
+9066,4,,2011-04-01 23:43:56.0,0,,"Methods and principles of building ""computer systems that automatically improve with experience.""",7365.0,2011-12-14 15:30:32.0,,,,0,,919.0,2011-12-14 15:30:32.0,,,,,
+9251,4,,2011-04-06 04:34:48.0,0,,"ANOVA stands for ANalysis Of VAriance, a statistical model and set of procedures for comparing multiple group means. The independent variables in an ANOVA model are categorical, but an ANOVA table can be used to test continuous variables as well.",919.0,2014-08-18 16:20:57.0,,,,0,,7290.0,2014-08-18 16:20:57.0,,,,,
+614,1,,2010-07-25 14:53:50.0,22,2267.0,"<p>There have been a few questions about statistical <a href=""http://stats.stackexchange.com/questions/tagged/textbook"">textbooks</a>, such as the question <a href=""http://stats.stackexchange.com/questions/170/free-statistical-textbooks"">Free statistical textbooks</a>. However, I am looking for textbooks that are Open Source, for example, having an <a href=""http://creativecommons.org/"">Creative Commons</a> license. The reason is that in course material in other domains, you still want to include some text about basic statistics. In this case, it would be interesting to reuse existing material, instead of rewriting that material.</p>
+
+<p>Therefore, what Open Source textbooks on statistics (and perhaps machine learning) are available?</p>
+",107.0,2014-06-20 07:54:48.0,Open Source statistical textbooks?,<books><open-source>,11.0,6,18.0,107.0,2010-07-26 15:31:39.0,2010-07-26 15:31:39.0,,,,
+1289,1,,2010-08-05 10:03:34.0,7,1139.0,"<p>I am having difficulties to select the right way to visualize data. Let's say we have <strong>bookstores</strong> that sells <strong>books</strong>, and every book has at least one <strong>category</strong>.</p>
+
+<p>For a bookstore, if we count all the categories of books, we acquire a histogram that shows the number of books that falls into a specific category for that bookstore.</p>
+
+<p>I want to visualize the bookstore behavior, I want to see if they favor a category over other categories. I don't want to see if they are favoring sci-fi all together, but I want to see if they are treating every category equally or not.</p>
+
+<p>I have ~1M bookstores.</p>
+
+<p>I have thought of 4 methods:</p>
+
+<ol>
+<li><p>Sample the data, show only 500 bookstore's histograms. Show them in 5 separate pages using 10x10 grid. Example of a 4x4 grid:
+<img src=""http://i37.tinypic.com/2aes2uo.jpg2."" alt=""multiple histograms 1""></p></li>
+<li><p>Same as #1. But this time sort x axis values according to their count desc, so if there is a favoring it will be seen easily.</p></li>
+<li><p>Imagine putting the histograms in #2 together like a deck and showing them in 3D. Something like this: <img src=""http://www.statsoft.com/textbook/popups/popup110.gif"" alt=""3D histogram""></p></li>
+<li><p>Instead of using third axis suing color to represent colors, so using a heatmap (2D histogram): <img src=""http://i38.tinypic.com/1ptfrm.png"" alt=""2D histogram"">
+If generally bookstores prefer some categories to others it will be displayed as a nice gradient from left to right.</p></li>
+</ol>
+
+<p>Do you have any other visualization ideas/tools to represent multiple histograms?</p>
+",760.0,2013-05-13 04:49:23.0,"Visualizing multiple ""histograms""",<data-visualization><pca><histogram>,2.0,8,3.0,805.0,2013-05-13 04:49:23.0,,,,,
+17,1,29.0,2010-07-19 19:24:12.0,9,1261.0,"<p>I have four competing models which I use to predict a binary outcome variable (say, employment status after graduating, 1 = employed, 0 = not-employed) for n subjects. A natural metric of model performance is hit rate which is the percentage of correct predictions for each one of the models. </p>
+
+<p>It seems to me that I cannot use ANOVA in this setting as the data violates the assumptions underlying ANOVA. Is there an equivalent procedure I could use instead of ANOVA in the above setting to test for the hypothesis that all four models are equally effective?</p>
+",,2012-01-22 23:34:51.0,How can I adapt ANOVA for binary data?,<anova><chi-squared><generalized-linear-model>,1.0,0,1.0,7972.0,2012-01-22 23:34:51.0,,,,user28,
+13,2,,2010-07-19 19:18:56.0,14,,"<p>Machine Learning seems to have its basis in the pragmatic - a Practical observation or simulation of reality.  Even within statistics, mindless ""checking of models and assumptions"" can lead to discarding methods that are useful.</p>
+
+<p>For example, years ago, the very first commercially available (and working) Bankruptcy model implemented by the credit bureaus was created through a plain old linear regression model targeting a 0-1 outcome.  Technically, that's a bad approach, but practically, it worked.</p>
+",23.0,2010-07-19 19:18:56.0,,,,4,,,,,6.0,,,
+40912,4,,2012-10-21 23:56:00.0,0,,"CDF is an acronym for cumulative distribution function. While the pdf gives the probability density of each value of a random variable, the cdf (often denoted F(x)) gives the probability that the random variable will be less than or equal to a specified value.",686.0,2013-06-09 21:50:45.0,,,,0,,7290.0,2013-06-09 21:50:45.0,,,,,
+31,1,,2010-07-19 19:28:44.0,66,175495.0,"<p>After taking a statistics course and then trying to help fellow students, I noticed one subject that inspires much head-desk banging is interpreting the results of statistical hypothesis tests.  It seems that students easily learn how to perform the calculations required by a given test but get hung up on interpreting the results.  Many computerized tools report test results in terms of ""p values"" or ""t values"".</p>
+
+<p>How would you explain the following points to college students taking their first course in statistics:</p>
+
+<ul>
+<li><p>What does a ""p-value"" mean in relation to the hypothesis being tested?  Are there cases when one should be looking for a high p-value or a low p-value?</p></li>
+<li><p>What is the relationship between a p-value and a t-value?</p></li>
+</ul>
+",13.0,2014-07-19 03:34:11.0,What is the meaning of p values and t values in statistical tests?,<hypothesis-testing><t-test><p-value><interpretation><intuition>,10.0,3,56.0,919.0,2013-10-13 16:33:10.0,,,,,
+298,1,,2010-07-20 13:11:50.0,55,67592.0,"<p>Am I looking for a better behaved distribution for the independent variable in question, or to reduce the effect of outliers, or something else?</p>
+",125.0,2013-04-25 08:25:41.0,"In linear regression, when is it appropriate to use the log of an independent variable instead of the actual values?",<distributions><regression><data-transformation><logarithm>,6.0,4,55.0,919.0,2010-10-12 19:04:00.0,,,,,
+834,1,,2010-07-27 17:46:25.0,3,3981.0,"<p>I've heard that AIC can be used to choose among several models (which regressor to use).</p>
+
+<p>But i would like to understand formally what it is in a kind of ""advanced undergraduated"" level,which i think would be something formal but with intuition arising from the formula.</p>
+
+<p>And is it possible to implement AIC in stata with complex survey data?</p>
+
+<p>Thank you very much in advance!!</p>
+
+<p>Regards!</p>
+",498.0,2011-04-29 00:34:45.0,What is AIC? Looking for a formal but intuitive answer,<stata><aic>,3.0,3,3.0,3911.0,2011-04-29 00:34:45.0,,,,,
+67815,4,,2013-08-20 01:44:34.0,0,,"Refers to the normal distribution, the Gaussian continuous probability distribution.",21599.0,2013-08-20 02:12:01.0,,,,0,,805.0,2013-08-20 02:12:01.0,,,,,
+69287,4,,2013-09-05 11:20:46.0,0,,A population is the entire set of units from which a sample may be drawn. ,26338.0,2013-09-05 11:54:10.0,,,,0,,686.0,2013-09-05 11:54:10.0,,,,,
+715,1,,2010-07-27 04:42:25.0,2,594.0,"<p>I am developing a multi-class perceptron algorithm and was wondering if there are any datasets that could be used to test a multi-class perceptron? - A dataset where the classes are linearly separable and have at least 100 or more instances for training?</p>
+",130.0,2010-08-30 15:13:35.0,Dataset for multi class perceptron,<classification><dataset><multivariable>,1.0,0,,442.0,2010-08-30 15:13:35.0,,,,,
+27,2,,2010-07-19 19:28:12.0,4,,"<p><a href=""http://mathforum.org/workshops/sum96/data.collections/datalibrary/data.set6.html"" rel=""nofollow"">http://mathforum.org/workshops/sum96/data.collections/datalibrary/data.set6.html</a></p>
+",68.0,2010-07-19 19:28:12.0,,,,0,,,,2011-08-12 20:29:55.0,7.0,,,
+372,1,381.0,2010-07-21 04:26:07.0,2,754.0,"<p>What topics in statistics are most useful/relevant to data mining?</p>
+",252.0,2010-09-13 13:16:33.0,What are the key statistical concepts that relate to data mining?,<probability><data-mining><cart>,2.0,5,5.0,509.0,2010-08-12 13:24:12.0,2010-07-21 08:05:16.0,,,,
+1268,1,1393.0,2010-08-04 20:51:04.0,10,2056.0,"<p>I am using Singular Value Decomposition as a dimensionality reduction technique.</p>
+
+<p>Given <code>N</code> vectors of dimension <code>D</code>, the idea is to represent the features in a transformed space of uncorrelated dimensions, which condenses most of the information of the data in the eigenvectors of this space in a decreasing order of importance.</p>
+
+<p>Now I am trying to apply this procedure to time series data. The problem is that not all the sequences have the same length, thus I cant really build the <code>num-by-dim</code> matrix and apply SVD. My first thought was to pad the matrix with zeros by building a <code>num-by-maxDim</code> matrix and filling the empty spaces with zeros, but I'm not so sure if that is the correct way.</p>
+
+<p>My question is how do you the SVD approach of dimensionality reduction to time series of different length? Alternatively are there any other similar methods of eigenspace representation usually used with time series?</p>
+
+<p>Below is a piece of MATLAB code to illustrate the idea:</p>
+
+<pre><code>X = randn(100,4);                       % data matrix of size N-by-dim
+
+X0 = bsxfun(@minus, X, mean(X));        % standarize
+[U S V] = svd(X0,0);                    % SVD
+variances = diag(S).^2 / (size(X,1)-1); % variances along eigenvectors
+
+KEEP = 2;                               % number of dimensions to keep
+newX = U(:,1:KEEP)*S(1:KEEP,1:KEEP);    % reduced and transformed data
+</code></pre>
+
+<p>(I am coding mostly in MATLAB, but I'm comfortable enough to read R/Python/.. as well)</p>
+",170.0,2010-12-17 07:59:12.0,SVD dimensionality reduction for time series of different length,<time-series><machine-learning><pca><data-transformation><multivariate-analysis>,5.0,4,8.0,223.0,2010-12-17 07:59:12.0,,,,,
+28,2,,2010-07-19 19:28:12.0,6,,"<p><a href=""http://www.gnu.org/software/gsl/"" rel=""nofollow"">GSL</a> for those of you who wish to program in C / C++ is a valuable resource as it provides several routines for random generators, linear algebra etc. While GSL is primarily available for Linux there are also ports for Windows. (See: <a href=""http://gladman.plushost.co.uk/oldsite/computing/gnu_scientific_library.php"" rel=""nofollow"">http://gladman.plushost.co.uk/oldsite/computing/gnu_scientific_library.php</a> and <a href=""http://david.geldreich.free.fr/dev.html"" rel=""nofollow"">http://david.geldreich.free.fr/dev.html</a>)</p>
+",,2010-07-19 19:28:12.0,,,,0,,,,2010-07-19 19:28:12.0,3.0,,user28,
+53,1,78.0,2010-07-19 19:39:08.0,40,25962.0,"<p>What are the main differences between performing Principal Components Analysis on a correlation and covariance matrix? Do they give the same results?</p>
+",17.0,2013-06-27 07:10:58.0,PCA on correlation or covariance?,<pca>,4.0,4,20.0,6029.0,2013-06-27 07:10:58.0,,,,,
+77,2,,2010-07-19 19:54:03.0,16,,"<ol>
+<li><p>Sometimes correlation is enough. For example, in car insurance, male drivers are correlated with more accidents, so insurance companies charge them more. There is no way you could actually test this for causation. You cannot change the genders of the drivers experimentally. Google has made hundreds of billions of dollars not caring about causation. </p></li>
+<li><p>To find causation, you generally need experimental data, not observational data. Though, in economics, they often use observed ""shocks"" to the system to test for causation, like if a CEO dies suddenly and the stock price goes up, you can assume causation. </p></li>
+<li><p>Correlation is a necessary but not sufficient condition for causation. To show causation requires a counter-factual.</p></li>
+</ol>
+",74.0,2010-09-09 18:16:59.0,,,,7,,74.0,2010-09-09 18:16:59.0,2010-08-16 13:01:42.0,36.0,,,
+36,1,,2010-07-19 19:31:47.0,41,67396.0,"<p>There is an old saying: ""Correlation does not mean causation"". When I teach, I tend to use the following standard examples to illustrate this point:</p>
+
+<ol>
+<li>number of storks and birth rate in Denmark;</li>
+<li>number of priests in America and alcoholism;</li>
+<li>in the start of the 20th century it was noted that there was a strong correlation between 'Number of radios' and 'Number of people in Insane Asylums'</li>
+<li>and my favorite: <a href=""http://en.wikipedia.org/wiki/File%3aPiratesVsTemp%28en%29.svg"" rel=""nofollow"">pirates cause global warming</a>.</li>
+</ol>
+
+<p>However, I do not have any references for these examples and whilst amusing, they are obviously false.</p>
+
+<p>Does anyone have any other good examples?</p>
+",8.0,2014-05-23 06:31:12.0,Examples for teaching: Correlation does not mean causation,<correlation><teaching>,27.0,7,21.0,43889.0,2014-05-23 06:31:12.0,2010-08-16 13:01:42.0,,,,
+8,1,,2010-07-19 19:16:21.0,0,288.0,"<p>Sorry, but the emptyness was a bit overwhelming. And this has been stuck in my head since it got asked at Area51!</p>
+",37.0,2010-10-18 07:57:31.0,So how many staticians *does* it take to screw in a lightbulb?,<humor>,1.0,2,,449.0,2010-10-18 07:57:31.0,,,2010-07-19 20:19:46.0,,

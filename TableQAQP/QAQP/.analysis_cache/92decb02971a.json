@@ -1,1 +1,0 @@
-{"question_type": "count", "relevant_columns": [], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 24 rows, which is extremely small. A full scan is trivial and more accurate than any sampling. No AQP or sampling is needed."}

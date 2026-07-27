@@ -6,7 +6,7 @@ Usage:
     python experiment_multi.py --benchmark tqa --scale 32k --samples 50
 
     # LongTableBench
-    python experiment_multi.py --benchmark ltb --ltb_root "C:/Users/11326/Desktop/Data agent/LongTableBench" --split single --scale 32k --samples 50
+    python experiment_multi.py --benchmark ltb --ltb_root "data/LongTableBench" --split single --scale 32k --samples 50
 
     # DataBench (requires: pip install datasets)
     python experiment_multi.py --benchmark databench --samples 50
@@ -43,15 +43,15 @@ except Exception:
     pass
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
-PROJECT_ROOT = os.path.dirname(CURRENT_DIR)
-AUTOPREP_PATH = os.path.join(PROJECT_ROOT, 'AutoPrep')
-AQPP_PATH = os.path.join(PROJECT_ROOT, 'aqppp', 'aqppp')
+PACKAGE_PARENT = os.path.dirname(CURRENT_DIR)
+if PACKAGE_PARENT not in sys.path:
+    sys.path.insert(0, PACKAGE_PARENT)
 
-for _p in [AUTOPREP_PATH, PROJECT_ROOT, AQPP_PATH, CURRENT_DIR]:
-    if _p not in sys.path:
-        sys.path.insert(0, _p)
-
-from global_values import LLM_NAME
+from QAQP.global_values import LLM_NAME
+from QAQP.paths import (
+    LONGTABLEBENCH_ROOT, TQABENCH_ROOT, TPCH_DB, TPCH_ROOT,
+    WIKITQ4K_ROOT, WIKITQ_ROOT,
+)
 from QAQP.qaqp import QAQP
 
 # ---------------------------------------------------------------------------
@@ -61,9 +61,8 @@ from QAQP.qaqp import QAQP
 def load_tqabench_tasks(scale='32k', limit=50, qtype_filter=None):
     """Load tasks from TQA-Bench (mirrors experiment.py exactly)."""
     import sqlite3
-    TQABENCH_ROOT = os.path.join(os.path.dirname(PROJECT_ROOT), 'TQA-Bench')
-    task_db_path = os.path.join(TQABENCH_ROOT, 'symDataset', 'tasks', 'TableQA', 'dataset.sqlite')
-    scaled_db_root = os.path.join(TQABENCH_ROOT, 'symDataset', 'scaledDB')
+    task_db_path = os.path.join(str(TQABENCH_ROOT), 'symDataset', 'tasks', 'TableQA', 'dataset.sqlite')
+    scaled_db_root = os.path.join(str(TQABENCH_ROOT), 'symDataset', 'scaledDB')
 
     if not os.path.exists(task_db_path):
         raise FileNotFoundError(f'TQA-Bench task DB not found: {task_db_path}')
@@ -742,7 +741,7 @@ def parse_args():
                    help='Filter by question type (TQA only)')
     # LongTableBench
     p.add_argument('--ltb_root',
-                   default=r'C:/Users/11326/Desktop/Data agent/LongTableBench',
+                   default=str(LONGTABLEBENCH_ROOT),
                    help='Root directory of LongTableBench')
     p.add_argument('--split', default='single', choices=['single', 'multi'],
                    help='LongTableBench split (single/multi table)')
@@ -754,10 +753,10 @@ def parse_args():
                    help='HuggingFace cache dir (optional)')
     # TPC-H
     p.add_argument('--tpch_root',
-                   default=r'C:/Users/11326/Desktop/Data agent/TPCH2GB',
+                   default=str(TPCH_ROOT),
                    help='Root directory of TPC-H (contains table/ and answers/)')
     p.add_argument('--tpch_db',
-                   default=r'C:/Users/11326/Desktop/Data agent/TPCH2GB/tpch2g.db',
+                   default=str(TPCH_DB),
                    help='Path to tpch.db (created by setup_tpch_db)')
     p.add_argument('--force_aqp', action='store_true',
                    help='(TPCH) Force AQP path instead of exact SQL')
@@ -767,13 +766,13 @@ def parse_args():
                    help='(TPCH) Max rows fed to AQP operators (default 500000)')
     # WikiTQ
     p.add_argument('--wikitq_root',
-                   default=r'C:/Users/11326/Desktop/Data agent/ReAcTable/dataset/WikiTableQuestions',
+                   default=str(WIKITQ_ROOT),
                    help='Root directory of WikiTableQuestions')
     p.add_argument('--wikitq_split', default='unseen', choices=['unseen', 'seen'],
                    help='WikiTQ split (unseen/seen tables)')
     # WikiTQ-4k
     p.add_argument('--wikitq4k_root',
-                   default=r'C:/Users/11326/Desktop/Data agent/AixelAsk/dataset/WikiTQ-4k',
+                   default=str(WIKITQ4K_ROOT),
                    help='Root directory of WikiTQ-4k dataset')
     p.add_argument('--wikitq4k_split', default='all',
                    choices=['train', 'valid', 'test', 'test&valid', 'all'],
@@ -792,6 +791,8 @@ def parse_args():
                    help='Random seed for --random_sample (default: 42)')
     p.add_argument('--no-fsm', action='store_true',
                    help='Disable FSM router (use LLM-driven operator selection)')
+    p.add_argument('--validate-only', action='store_true',
+                   help='Validate CLI, dataset access, SQLite input, and QAQP initialization without calling an LLM')
     p.add_argument('--debug', action='store_true')
     p.add_argument('--task_ids_file', default=None,
                    help='Path to a file listing task IDs to run (e.g. both_wrong.txt). '
@@ -893,6 +894,31 @@ if __name__ == '__main__':
     from collections import Counter
     qtypes = Counter(t.get('qtype', 'N/A') for t in tasks)
     print('Question types:', dict(qtypes))
+
+    if args.validate_only:
+        first_task = tasks[0]
+        db_path = first_task.get('db_path')
+        if not db_path or not os.path.isfile(db_path):
+            raise FileNotFoundError(f'First task database not found: {db_path}')
+        import sqlite3 as _sqlite3
+        with _sqlite3.connect(db_path) as _conn:
+            table_count = _conn.execute(
+                "SELECT COUNT(*) FROM sqlite_master WHERE type IN ('table', 'view')"
+            ).fetchone()[0]
+        if table_count < 1:
+            raise RuntimeError(f'No table or view found in task database: {db_path}')
+        QAQP(
+            llm_name=LLM_NAME,
+            logger_root=os.path.join(args.output_dir, 'logs'),
+            logger_file='validation.log',
+            benchmark=first_task.get('benchmark', args.benchmark),
+            use_fsm=use_fsm,
+        )
+        print(
+            f'Validation passed: benchmark={args.benchmark}, '
+            f'tasks={len(tasks)}, tables={table_count}, FSM={"ON" if use_fsm else "OFF"}'
+        )
+        sys.exit(0)
 
     run_experiment(
         tasks,

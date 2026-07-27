@@ -1,0 +1,82 @@
+statusId,status
+66,Fire
+48,Fuel pump
+72,Launch control
+87,Crankshaft
+80,Ignition
+54,Withdrew
+31,Retired
+18,+8 Laps
+39,Technical
+83,Chassis
+56,Engine fire
+30,Driveshaft
+19,+9 Laps
+100,Driver unwell
+10,Electrical
+84,Battery
+79,Drivetrain
+28,Driver Seat
+15,+5 Laps
+71,Fuel rig
+62,Not classified
+59,Tyre puncture
+17,+7 Laps
+60,Out of fuel
+32,Fuel pressure
+34,Water pressure
+11,+1 Lap
+33,Front wing
+35,Refuelling
+81,Did not qualify
+8,Clutch
+55,+12 Laps
+68,Physical
+23,Brakes
+49,Track rod
+61,Wheel nut
+42,Heat shield fire
+65,Rear wing
+22,Suspension
+78,Safety
+69,Fuel system
+70,Oil line
+27,Tyre
+53,+13 Laps
+76,Vibrations
+36,Wheel
+29,Puncture
+13,+3 Laps
+127,+20 Laps
+82,Injury
+63,Pneumatics
+21,Radiator
+44,Oil leak
+25,Overheating
+37,Throttle
+14,+4 Laps
+46,Wheel rim
+24,Differential
+74,Fuel
+113,+25 Laps
+45,+11 Laps
+26,Mechanical
+86,Halfshaft
+47,Water leak
+73,Injured
+12,+2 Laps
+20,Spun off
+75,Power loss
+40,Electronics
+77,107% Rule
+64,Handling
+58,+26 Laps
+50,+17 Laps
+43,Exhaust
+41,Broken wing
+38,Steering
+9,Hydraulics
+67,Wheel bearing
+51,Oil pressure
+85,Stalled
+16,+6 Laps

@@ -1,1 +1,0 @@
-{"question_type": "min", "relevant_columns": ["loser_rank"], "aggregation_column": "loser_rank", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a MIN aggregation over the entire table with no filters. Since the table has only 22 rows, a full scan is trivial and more accurate than sampling. No AQP needed."}

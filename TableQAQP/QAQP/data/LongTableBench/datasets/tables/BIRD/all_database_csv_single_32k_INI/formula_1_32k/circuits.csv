@@ -1,0 +1,73 @@
+circuitId,circuitRef,name,location,country,lat,lng,alt,url
+two,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,two point seven six zero eight three,one hundred and one point seven three eight,zero,http://en.wikipedia.org/wiki/Sepang_International_Circuit
+three,bahrain,Bahrain International Circuit,Sakhir,Bahrain,twenty-six point zero three two five,fifty point five one zero six,zero,http://en.wikipedia.org/wiki/Bahrain_International_Circuit
+four,catalunya,Circuit de Barcelona-Catalunya,Montmeló,Spain,forty-one point five seven,two point two six one one one,zero,http://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya
+five,istanbul,Istanbul Park,Istanbul,Turkey,forty point nine five one seven,twenty-nine point four zero five,zero,http://en.wikipedia.org/wiki/Istanbul_Park
+six,monaco,Circuit de Monaco,Monte-Carlo,Monaco,forty-three point seven three four seven,seven point four two zero five six,zero,http://en.wikipedia.org/wiki/Circuit_de_Monaco
+seven,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,forty-five point five,minus seventy-three point five two two eight,zero,http://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve
+eight,magny_cours,Circuit de Nevers Magny-Cours,Magny Cours,France,forty-six point eight six four two,three point one six three six one,zero,http://en.wikipedia.org/wiki/Circuit_de_Nevers_Magny-Cours
+nine,silverstone,Silverstone Circuit,Silverstone,UK,fifty-two point zero seven eight six,minus one point zero one six nine four,zero,http://en.wikipedia.org/wiki/Silverstone_Circuit
+ten,hockenheimring,Hockenheimring,Hockenheim,Germany,forty-nine point three two seven eight,eight point five six five eight three,zero,http://en.wikipedia.org/wiki/Hockenheimring
+eleven,hungaroring,Hungaroring,Budapest,Hungary,forty-seven point five seven eight nine,nineteen point two four eight six,zero,http://en.wikipedia.org/wiki/Hungaroring
+twelve,valencia,Valencia Street Circuit,Valencia,Spain,thirty-nine point four five eight nine,minus zero point three three one six six seven,zero,http://en.wikipedia.org/wiki/Valencia_Street_Circuit
+thirteen,spa,Circuit de Spa-Francorchamps,Spa,Belgium,fifty point four three seven two,five point nine seven one three nine,zero,http://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps
+fourteen,monza,Autodromo Nazionale di Monza,Monza,Italy,forty-five point six one five six,nine point two eight one one one,zero,http://en.wikipedia.org/wiki/Autodromo_Nazionale_Monza
+fifteen,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,one point two nine one four,one hundred and three point eight six four,zero,http://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit
+sixteen,fuji,Fuji Speedway,Oyama,Japan,thirty-five point three seven one seven,one hundred and thirty-eight point nine two seven,zero,http://en.wikipedia.org/wiki/Fuji_Speedway
+seventeen,shanghai,Shanghai International Circuit,Shanghai,China,thirty-one point three three eight nine,one hundred and twenty-one point two two,zero,http://en.wikipedia.org/wiki/Shanghai_International_Circuit
+eighteen,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,minus twenty-three point seven zero three six,minus forty-six point six nine nine seven,zero,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Jos%C3%A9_Carlos_Pace
+nineteen,indianapolis,Indianapolis Motor Speedway,Indianapolis,USA,thirty-nine point seven nine five,minus eighty-six point two three four seven,zero,http://en.wikipedia.org/wiki/Indianapolis_Motor_Speedway
+twenty,nurburgring,Nürburgring,Nürburg,Germany,fifty point three three five six,six point nine four seven five,zero,http://en.wikipedia.org/wiki/N%C3%BCrburgring
+twenty-one,imola,Autodromo Enzo e Dino Ferrari,Imola,Italy,forty-four point three four three nine,eleven point seven one six seven,zero,http://en.wikipedia.org/wiki/Autodromo_Enzo_e_Dino_Ferrari
+twenty-two,suzuka,Suzuka Circuit,Suzuka,Japan,thirty-four point eight four three one,one hundred and thirty-six point five four one,zero,http://en.wikipedia.org/wiki/Suzuka_Circuit
+twenty-three,osterreichring,A1-Ring,Spielburg,Austria,forty-seven point two one nine seven,fourteen point seven six four seven,zero,http://en.wikipedia.org/wiki/A1-Ring
+twenty-four,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,twenty-four point four six seven two,fifty-four point six zero three one,zero,http://en.wikipedia.org/wiki/Yas_Marina_Circuit
+twenty-five,galvez,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,minus thirty-four point six nine four three,minus fifty-eight point four five nine three,zero,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Oscar_Alfredo_G%C3%A1lvez
+twenty-six,jerez,Circuito de Jerez,Jerez de la Frontera,Spain,thirty-six point seven zero eight three,minus six point zero three four one seven,zero,http://en.wikipedia.org/wiki/Circuito_Permanente_de_Jerez
+twenty-seven,estoril,Autódromo do Estoril,Estoril,Portugal,thirty-eight point seven five zero six,minus nine point three nine four one seven,zero,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_do_Estoril
+twenty-eight,okayama,Okayama International Circuit,Okayama,Japan,thirty-four point nine one five,one hundred and thirty-four point two two one,zero,http://en.wikipedia.org/wiki/TI_Circuit
+twenty-nine,adelaide,Adelaide Street Circuit,Adelaide,Australia,minus thirty-four point nine two seven two,one hundred and thirty-eight point six one seven,zero,http://en.wikipedia.org/wiki/Adelaide_Street_Circuit
+thirty,kyalami,Kyalami,Midrand,South Africa,minus twenty-five point nine eight nine four,twenty-eight point zero seven six seven,zero,http://en.wikipedia.org/wiki/Kyalami
+thirty-one,donington,Donington Park,Castle Donington,UK,fifty-two point eight three zero six,minus one point three seven five two eight,zero,http://en.wikipedia.org/wiki/Donington_Park
+thirty-two,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,nineteen point four zero four two,minus ninety-nine point zero nine zero seven,zero,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez
+thirty-three,phoenix,Phoenix street circuit,Phoenix,USA,thirty-three point four four seven nine,minus one hundred and twelve point zero seven five,zero,http://en.wikipedia.org/wiki/Phoenix_street_circuit
+thirty-four,ricard,Circuit Paul Ricard,Le Castellet,France,forty-three point two five zero six,five point seven nine one six seven,zero,http://en.wikipedia.org/wiki/Paul_Ricard_Circuit
+thirty-five,yeongam,Korean International Circuit,Yeongam County,Korea,thirty-four point seven three three three,one hundred and twenty-six point four one seven,zero,http://en.wikipedia.org/wiki/Korean_International_Circuit
+thirty-six,jacarepagua,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,minus twenty-two point nine seven five six,minus forty-three point three nine five,zero,http://en.wikipedia.org/wiki/Aut%C3%B3dromo_Internacional_Nelson_Piquet
+thirty-seven,detroit,Detroit Street Circuit,Detroit,USA,forty-two point three two nine eight,minus eighty-three point zero four zero one,zero,http://en.wikipedia.org/wiki/Detroit_street_circuit
+thirty-eight,brands_hatch,Brands Hatch,Kent,UK,fifty-one point three five six nine,zero point two six three zero five six,zero,http://en.wikipedia.org/wiki/Brands_Hatch
+thirty-nine,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,fifty-two point three eight eight eight,four point five four zero nine two,zero,http://en.wikipedia.org/wiki/Circuit_Zandvoort
+forty,zolder,Zolder,Heusden-Zolder,Belgium,fifty point nine eight nine four,five point two five six nine four,zero,http://en.wikipedia.org/wiki/Zolder
+forty-one,dijon,Dijon-Prenois,Dijon,France,forty-seven point three six two five,four point eight nine nine one three,zero,http://en.wikipedia.org/wiki/Dijon-Prenois
+forty-two,dallas,Fair Park,Dallas,USA,thirty-two point seven seven seven four,minus ninety-six point seven five eight seven,zero,http://en.wikipedia.org/wiki/Fair_Park
+forty-three,long_beach,Long Beach,California,USA,thirty-three point seven six five one,minus one hundred and eighteen point one eight nine,zero,"http://en.wikipedia.org/wiki/Long_Beach,_California"
+forty-four,las_vegas,Las Vegas Street Circuit,Nevada,USA,thirty-six point one one six two,minus one hundred and fifteen point one seven four,zero,"http://en.wikipedia.org/wiki/Las_Vegas,_Nevada"
+forty-five,jarama,Jarama,Madrid,Spain,forty point six one seven one,minus three point five eight five five eight,zero,http://en.wikipedia.org/wiki/Circuito_Permanente_Del_Jarama
+forty-six,watkins_glen,Watkins Glen,New York State,USA,forty-two point three three six nine,minus seventy-six point nine two seven two,zero,http://en.wikipedia.org/wiki/Watkins_Glen_International
+forty-seven,anderstorp,Scandinavian Raceway,Anderstorp,Sweden,fifty-seven point two six five three,thirteen point six zero four two,zero,http://en.wikipedia.org/wiki/Scandinavian_Raceway
+forty-eight,mosport,Mosport International Raceway,Ontario,Canada,forty-four point zero four eight one,minus seventy-eight point six seven five six,zero,http://en.wikipedia.org/wiki/Mosport
+forty-nine,montjuic,Montjuïc,Barcelona,Spain,forty-one point three six six four,two point one five one six seven,zero,http://en.wikipedia.org/wiki/Montju%C3%AFc_circuit
+fifty,nivelles,Nivelles-Baulers,Brussels,Belgium,fifty point six two one one,four point three two six nine four,zero,http://en.wikipedia.org/wiki/Nivelles-Baulers
+fifty-one,charade,Charade Circuit,Clermont-Ferrand,France,forty-five point seven four seven two,three point zero three eight eight nine,zero,http://en.wikipedia.org/wiki/Charade_Circuit
+fifty-two,tremblant,Circuit Mont-Tremblant,Quebec,Canada,forty-six point one eight seven seven,minus seventy-four point six zero nine nine,zero,http://en.wikipedia.org/wiki/Circuit_Mont-Tremblant
+fifty-three,essarts,Rouen-Les-Essarts,Rouen,France,forty-nine point three three zero six,one point zero zero four five eight,zero,http://en.wikipedia.org/wiki/Rouen-Les-Essarts
+fifty-four,lemans,Le Mans,Le Mans,France,forty-seven point nine five,zero point two two four two three one,zero,http://en.wikipedia.org/wiki/Circuit_de_la_Sarthe#Bugatti_Circuit
+fifty-five,reims,Reims-Gueux,Reims,France,forty-nine point two five four two,three point nine three zero eight three,zero,http://en.wikipedia.org/wiki/Reims-Gueux
+fifty-six,george,Prince George Circuit,Eastern Cape Province,South Africa,minus thirty-three point zero four eight six,twenty-seven point eight seven three six,zero,http://en.wikipedia.org/wiki/Prince_George_Circuit
+fifty-seven,zeltweg,Zeltweg,Styria,Austria,forty-seven point two zero three nine,fourteen point seven four seven eight,zero,http://en.wikipedia.org/wiki/Zeltweg_Airfield
+fifty-eight,aintree,Aintree,Liverpool,UK,fifty-three point four seven six nine,minus two point nine four zero five six,zero,http://en.wikipedia.org/wiki/Aintree_Motor_Racing_Circuit
+fifty-nine,boavista,Circuito da Boavista,Oporto,Portugal,forty-one point one seven zero five,minus eight point six seven three two five,zero,http://en.wikipedia.org/wiki/Circuito_da_Boavista
+sixty,riverside,Riverside International Raceway,California,USA,thirty-three point nine three seven,minus one hundred and seventeen point two seven three,zero,http://en.wikipedia.org/wiki/Riverside_International_Raceway
+sixty-one,avus,AVUS,Berlin,Germany,fifty-two point four eight zero six,thirteen point two five one four,zero,http://en.wikipedia.org/wiki/AVUS
+sixty-two,monsanto,Monsanto Park Circuit,Lisbon,Portugal,thirty-eight point seven one nine seven,minus nine point two zero three zero six,zero,http://en.wikipedia.org/wiki/Monsanto_Park_Circuit
+sixty-three,sebring,Sebring International Raceway,Florida,USA,twenty-seven point four five four seven,minus eighty-one point three four eight three,zero,http://en.wikipedia.org/wiki/Sebring_Raceway
+sixty-four,ain-diab,Ain Diab,Casablanca,Morocco,thirty-three point five seven eight six,minus seven point six eight seven five,zero,http://en.wikipedia.org/wiki/Ain-Diab_Circuit
+sixty-five,pescara,Pescara Circuit,Pescara,Italy,forty-two point four seven five,fourteen point one five zero eight,zero,http://en.wikipedia.org/wiki/Pescara_Circuit
+sixty-six,bremgarten,Circuit Bremgarten,Bern,Switzerland,forty-six point nine five eight nine,seven point four zero one nine four,zero,http://en.wikipedia.org/wiki/Circuit_Bremgarten
+sixty-seven,pedralbes,Circuit de Pedralbes,Barcelona,Spain,forty-one point three nine zero three,two point one one six six seven,zero,http://en.wikipedia.org/wiki/Pedralbes_Circuit
+sixty-eight,buddh,Buddh International Circuit,Uttar Pradesh,India,twenty-eight point three four eight seven,seventy-seven point five three three one,zero,http://en.wikipedia.org/wiki/Buddh_International_Circuit
+sixty-nine,americas,Circuit of the Americas,Austin,USA,thirty point one three two eight,minus ninety-seven point six four one one,zero,http://en.wikipedia.org/wiki/Circuit_of_the_Americas
+seventy,red_bull_ring,Red Bull Ring,Spielburg,Austria,forty-seven point two one nine seven,fourteen point seven six four seven,zero,http://en.wikipedia.org/wiki/Red_Bull_Ring
+seventy-one,sochi,Sochi Autodrom,Sochi,Russia,forty-three point four zero five seven,thirty-nine point nine five seven eight,zero,http://en.wikipedia.org/wiki/Sochi_Autodrom
+seventy-two,port_imperial,Port Imperial Street Circuit,New Jersey,USA,forty point seven seven six nine,minus seventy-four point zero one one one,zero,http://en.wikipedia.org/wiki/Port_Imperial_Street_Circuit
+seventy-three,BAK,Baku City Circuit,Baku,Azerbaijan,forty point three seven two five,forty-nine point eight five three three,zero,http://en.wikipedia.org/wiki/Baku_City_Circuit

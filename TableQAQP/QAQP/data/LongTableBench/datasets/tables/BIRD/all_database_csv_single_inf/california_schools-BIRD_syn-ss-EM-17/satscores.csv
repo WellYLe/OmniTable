@@ -1,0 +1,810 @@
+cds,rtype,sname,dname,cname,enroll12,NumTstTakr,AvgScrRead,AvgScrMath,AvgScrWrite,NumGE1500
+19645681932144,S,Crescenta Valley High,Glendale Unified,Los Angeles,704,507,561.0,599.0,566.0,377.0
+15636770114512,S,California City High,Mojave Unified,Kern,113,41,445.0,431.0,424.0,8.0
+19647331931708,S,Chatsworth Charter High,Los Angeles Unified,Los Angeles,576,238,458.0,455.0,446.0,71.0
+19644690000000,D,,Duarte Unified,Los Angeles,405,147,450.0,463.0,446.0,33.0
+10621661035831,S,Roosevelt High,Fresno Unified,Fresno,435,217,377.0,384.0,379.0,17.0
+19647330124495,S,Communication and Technology at Diego Rivera Learn,Los Angeles Unified,Los Angeles,87,55,384.0,387.0,373.0,3.0
+19642121931880,S,Whitney (Gretchen) High,ABC Unified,Los Angeles,164,154,639.0,687.0,661.0,151.0
+19647330117911,S,New Millennium Secondary,Los Angeles Unified,Los Angeles,67,44,387.0,378.0,388.0,3.0
+19643031930775,S,Bellflower High,Bellflower Unified,Los Angeles,396,147,465.0,482.0,445.0,41.0
+5100580530154,S,Mountain Oaks,Calaveras County Office of Education,Calaveras,67,4,,,,
+15751680000000,D,,El Tejon Unified,Kern,66,19,473.0,469.0,443.0,5.0
+19646341996529,S,City Honors College Preparatory Academy,Inglewood Unified,Los Angeles,102,92,439.0,429.0,442.0,23.0
+19646910000000,D,,Lawndale Elementary,Los Angeles,116,116,443.0,445.0,446.0,26.0
+16638750000000,D,,Armona Union Elementary,Kings,174,3,,,,
+15635291530252,S,Arvin High,Kern High,Kern,517,171,420.0,424.0,417.0,21.0
+19647331935352,S,Los Angeles Senior High,Los Angeles Unified,Los Angeles,311,182,414.0,430.0,410.0,29.0
+1611430122697,S,REALM Charter High,Berkeley Unified,Alameda,76,36,384.0,360.0,386.0,2.0
+1611680132746,S,Emery Secondary,Emery Unified,Alameda,47,23,420.0,433.0,441.0,6.0
+19647331931476,S,Canoga Park Senior High,Los Angeles Unified,Los Angeles,295,124,442.0,429.0,426.0,22.0
+1613090000000,D,,San Lorenzo Unified,Alameda,1068,528,463.0,482.0,459.0,175.0
+19647330102541,S,New Designs Charter,Los Angeles Unified,Los Angeles,63,63,397.0,410.0,411.0,11.0
+10621171030683,S,Clovis East High,Clovis Unified,Fresno,493,264,467.0,471.0,455.0,90.0
+19642871996479,S,Opportunities for Learning - Baldwin Park,Baldwin Park Unified,Los Angeles,317,81,441.0,419.0,447.0,15.0
+9618530932756,S,El Dorado High,El Dorado Union High,El Dorado,305,115,534.0,522.0,516.0,66.0
+4614240437558,S,Pleasant Valley High,Chico Unified,Butte,420,159,526.0,555.0,508.0,100.0
+1612593030772,S,Oakland School for the Arts,Oakland Unified,Alameda,99,80,529.0,470.0,523.0,40.0
+40754570119354,S,Independence High,Paso Robles Joint Unified,San Luis Obispo,37,1,,,,
+19647330111658,S,Alliance Marc & Eva Stern Math and Science,Los Angeles Unified,Los Angeles,143,142,426.0,433.0,439.0,30.0
+1612590106906,S,Bay Area Technology,Oakland Unified,Alameda,25,21,401.0,428.0,390.0,3.0
+1612910137588,S,San Leandro High,San Leandro Unified,Alameda,646,324,461.0,462.0,460.0,104.0
+19642461995406,S,Littlerock High,Antelope Valley Union High,Los Angeles,342,133,423.0,426.0,422.0,24.0
+1612590115238,S,ARISE High,Oakland Unified,Alameda,36,39,359.0,367.0,369.0,1.0
+15635291536606,S,West High,Kern High,Kern,538,146,450.0,455.0,432.0,41.0
+39686760124248,S,Pacific Law Academy,Stockton Unified,San Joaquin,41,0,,,,
+34674473430048,S,Mesa Verde High,San Juan Unified,Sacramento,209,54,457.0,434.0,449.0,14.0
+19647330110304,S,Los Angeles Academy of Arts & Enterprise Charter,Los Angeles Unified,Los Angeles,25,29,385.0,386.0,388.0,3.0
+1611190130625,S,Alternatives in Action,Alameda Unified,Alameda,41,23,352.0,350.0,343.0,1.0
+19643370000000,D,,Burbank Unified,Los Angeles,1678,680,516.0,524.0,509.0,385.0
+44754320000000,D,,Scotts Valley Unified,Santa Cruz,174,121,550.0,551.0,547.0,88.0
+36679340110064,S,University Preparatory,Victor Valley Union High,San Bernardino,165,164,500.0,507.0,500.0,83.0
+19647331932987,S,John H. Francis Polytechnic,Los Angeles Unified,Los Angeles,775,417,437.0,455.0,439.0,99.0
+19647330119685,S,RFK Community Schools-New Open World Academy K-12,Los Angeles Unified,Los Angeles,45,33,402.0,387.0,402.0,2.0
+15637760000000,D,,Southern Kern Unified,Kern,223,51,465.0,471.0,463.0,17.0
+54719930124776,S,Loma Vista Charter,Lindsay Unified,Tulare,24,0,,,,
+10621170118018,S,Clovis Online Charter,Clovis Unified,Fresno,95,9,,,,
+19647330112870,S,Contreras Learning Center-Los Angeles School of Gl,Los Angeles Unified,Los Angeles,83,63,386.0,397.0,378.0,3.0
+14101400121301,S,YouthBuild Charter School of California Central,Inyo County Office of Education,Inyo,71,0,,,,
+17640301732304,S,Clear Lake High,Lakeport Unified,Lake,111,51,500.0,511.0,497.0,28.0
+50755725030259,S,Waterford High,Waterford Unified,Stanislaus,145,57,464.0,481.0,465.0,21.0
+14101400117994,S,YouthBuild Charter School of California,Inyo County Office of Education,Inyo,573,1,,,,
+7617390000000,D,,Martinez Unified,Contra Costa,341,118,518.0,543.0,523.0,70.0
+1612590108944,S,Lighthouse Community Charter High,Oakland Unified,Alameda,53,53,432.0,483.0,447.0,10.0
+3739810330050,S,North Star Independent Study,Amador County Unified,Amador,17,0,,,,
+1612420134668,S,James Logan High,New Haven Unified,Alameda,937,452,499.0,522.0,494.0,229.0
+9618530930081,S,Oak Ridge High,El Dorado Union High,El Dorado,563,386,546.0,570.0,542.0,280.0
+4614400000000,D,,Feather Falls Union Elementary,Butte,14,0,,,,
+19647330107003,S,Northridge Academy High,Los Angeles Unified,Los Angeles,222,152,461.0,463.0,464.0,49.0
+1612590137943,S,Skyline High,Oakland Unified,Alameda,390,179,447.0,446.0,447.0,49.0
+4755070433946,S,Esperanza High (Continuation),Gridley Unified,Butte,13,1,,,,
+1611920138339,S,Tennyson High,Hayward Unified,Alameda,325,114,424.0,425.0,427.0,17.0
+10101080111682,S,Hume Lake Charter,Fresno County Office of Education,Fresno,5,1,,,,
+10625390000000,D,,West Park Elementary,Fresno,107,0,,,,
+6615980000000,D,,Colusa Unified,Colusa,107,38,476.0,502.0,457.0,15.0
+37735690000000,D,,Oceanside Unified,San Diego,1509,510,491.0,509.0,476.0,239.0
+10752340000000,D,,Golden Plains Unified,Fresno,122,55,375.0,402.0,386.0,4.0
+19647330127803,S,Early College Academy-LA Trade Tech College,Los Angeles Unified,Los Angeles,94,2,,,,
+19645920100354,S,Hawthorne Math and Science Academy,Hawthorne,Los Angeles,111,116,493.0,513.0,492.0,58.0
+19647331930064,S,William Tell Aggeler Opportunity High,Los Angeles Unified,Los Angeles,21,0,,,,
+14632891434901,S,Lone Pine High,Lone Pine Unified,Inyo,20,6,,,,
+15636850000000,D,,Muroc Joint Unified,Kern,138,58,498.0,507.0,484.0,27.0
+42767860120402,S,Alta Vista Alternative High,Santa Barbara Unified,Santa Barbara,104,12,568.0,548.0,558.0,10.0
+10767781038306,S,Washington High,Washington Unified,Fresno,218,113,392.0,396.0,394.0,6.0
+19647330122606,S,PUC Lakeview Charter High,Los Angeles Unified,Los Angeles,84,89,380.0,395.0,390.0,6.0
+9618530930214,S,EDUHSD Virtual Academy at Shenandoah,El Dorado Union High,El Dorado,34,6,,,,
+12626870107110,S,Six Rivers Charter High,Northern Humboldt Union High,Humboldt,27,16,531.0,528.0,472.0,6.0
+19647330122374,S,East Los Angeles Renaissance Academy at Esteban E.,Los Angeles Unified,Los Angeles,66,56,404.0,393.0,388.0,5.0
+19101990109942,S,Los Angeles International Charter High,Los Angeles County Office of Education,Los Angeles,61,65,401.0,420.0,428.0,15.0
+7617210733980,S,Liberty High,Liberty Union High,Contra Costa,621,262,479.0,479.0,476.0,103.0
+4615310000000,D,,Paradise Unified,Butte,320,52,526.0,545.0,504.0,32.0
+30665143037348,S,Sunny Hills High,Fullerton Joint Union High,Orange,565,387,538.0,586.0,551.0,281.0
+19647330117754,S,Belmont SH-LA Teacher Preparatory Academy,Los Angeles Unified,Los Angeles,34,32,331.0,359.0,339.0,1.0
+27661592730109,S,Alisal High,Salinas Union High,Monterey,546,224,437.0,449.0,431.0,51.0
+1612590114868,S,Oakland Charter High,Oakland Unified,Alameda,55,56,520.0,583.0,524.0,38.0
+19647331933746,S,Granada Hills Charter High,Los Angeles Unified,Los Angeles,1080,748,539.0,560.0,543.0,505.0
+13632140000000,D,,San Pasqual Valley Unified,Imperial,38,9,,,,
+15635290116400,S,Mira Monte High,Kern High,Kern,463,184,398.0,406.0,403.0,19.0
+1612750000000,D,,Piedmont City Unified,Alameda,229,150,615.0,622.0,619.0,135.0
+13101320000000,D,,Imperial County Office of Education,Imperial,57,0,,,,
+4614570125252,S,Pivot Charter School North Valley,Golden Feather Union Elementary,Butte,11,0,,,,
+19647330126490,S,Augustus F. Hawkins High B Community Health Advoca,Los Angeles Unified,Los Angeles,70,63,356.0,328.0,366.0,2.0
+19647330122382,S,Engineering and Technology Academy at Esteban E. T,Los Angeles Unified,Los Angeles,92,74,402.0,393.0,395.0,12.0
+8618200833004,S,Del Norte High,Del Norte County Unified,Del Norte,215,77,476.0,510.0,464.0,35.0
+15636280000000,D,,Maricopa Unified,Kern,136,4,,,,
+19642121933159,S,Gahr (Richard) High,ABC Unified,Los Angeles,439,234,485.0,509.0,477.0,104.0
+1611190119222,S,Nea Community Learning Center,Alameda Unified,Alameda,12,6,,,,
+7617960000000,D,,West Contra Costa Unified,Contra Costa,2104,1553,407.0,407.0,410.0,278.0
+8618200833004,S,Del Norte High,Del Norte County Unified,Del Norte,215,77,476.0,510.0,464.0,35.0
+19647330111484,S,New Village Girls Academy,Los Angeles Unified,Los Angeles,22,16,370.0,320.0,374.0,0.0
+19642870000000,D,,Baldwin Park Unified,Los Angeles,2113,554,451.0,451.0,444.0,139.0
+19646831930080,S,Agoura High,Las Virgenes Unified,Los Angeles,536,288,571.0,576.0,573.0,236.0
+7617960101477,S,Leadership Public Schools: Richmond,West Contra Costa Unified,Contra Costa,112,102,394.0,413.0,410.0,11.0
+19642791930528,S,Azusa High,Azusa Unified,Los Angeles,372,159,440.0,445.0,431.0,35.0
+6616220000000,D,,Williams Unified,Colusa,101,26,467.0,448.0,474.0,6.0
+19647330119651,S,Sun Valley High,Los Angeles Unified,Los Angeles,106,30,391.0,408.0,385.0,3.0
+11101160130807,S,Conservation Corps of Long Beach Gateway Cities Ch,Glenn County Office of Education,Glenn,83,0,,,,
+1613090137810,S,San Lorenzo High,San Lorenzo Unified,Alameda,357,161,423.0,447.0,426.0,27.0
+19644440000000,D,,Culver City Unified,Los Angeles,550,341,514.0,516.0,502.0,170.0
+15635290110999,S,Frontier High,Kern High,Kern,562,244,486.0,503.0,475.0,102.0
+19644511939164,S,Warren High,Downey Unified,Los Angeles,908,474,467.0,473.0,458.0,144.0
+15635291530344,S,Stockdale High,Kern High,Kern,461,271,524.0,548.0,520.0,157.0
+19644360000000,D,,Covina-Valley Unified,Los Angeles,1157,579,464.0,471.0,456.0,169.0
+19647330114850,S,West Adams Preparatory High,Los Angeles Unified,Los Angeles,356,208,391.0,405.0,385.0,13.0
+13631490000000,D,,Holtville Unified,Imperial,142,67,441.0,451.0,434.0,13.0
+12630320000000,D,,South Bay Union Elementary,Humboldt,36,4,,,,
+30664313030038,S,Cypress High,Anaheim Union High,Orange,681,369,521.0,551.0,513.0,211.0
+19647330109454,S,South East High,Los Angeles Unified,Los Angeles,423,256,433.0,425.0,439.0,59.0
+19645191995661,S,South El Monte High,El Monte Union High,Los Angeles,317,164,436.0,458.0,427.0,38.0
+19645760000000,D,,Glendora Unified,Los Angeles,652,330,534.0,554.0,525.0,217.0
+1612590130146,S,Rudsdale Continuation,Oakland Unified,Alameda,91,1,,,,
+19645190000000,D,,El Monte Union High,Los Angeles,2471,1069,451.0,477.0,449.0,340.0
+1612000133397,S,Granada High,Livermore Valley Joint Unified,Alameda,454,230,544.0,567.0,530.0,158.0
+19647331931864,S,Grover Cleveland Charter High,Los Angeles Unified,Los Angeles,777,428,507.0,507.0,509.0,215.0
+53738330000000,D,,Southern Trinity Joint Unified,Trinity,5,2,,,,
+15637761534957,S,Rosamond High,Southern Kern Unified,Kern,181,51,465.0,471.0,463.0,17.0
+19647250000000,D,,Long Beach Unified,Los Angeles,6767,2878,469.0,470.0,460.0,1018.0
+15101570000000,D,,Kern County Office of Education,Kern,736,71,404.0,410.0,407.0,10.0
+16639251630169,S,Hanford West High,Hanford Joint Union High,Kings,304,108,448.0,454.0,450.0,26.0
+4100410114991,S,CORE Butte Charter,Butte County Office of Education,Butte,100,26,532.0,462.0,485.0,10.0
+1611190000000,D,,Alameda Unified,Alameda,922,544,521.0,546.0,519.0,333.0
+4615150000000,D,,Oroville Union High,Butte,541,102,488.0,504.0,468.0,48.0
+17640710000000,D,,Upper Lake Union High,Lake,95,30,450.0,412.0,436.0,5.0
+19646590000000,D,,La Canada Unified,Los Angeles,362,261,604.0,627.0,605.0,228.0
+10623800000000,D,,Raisin City Elementary,Fresno,291,0,,,,
+19647330106351,S,Ivy Academia,Los Angeles Unified,Los Angeles,49,37,416.0,418.0,431.0,8.0
+10621171030469,S,Enterprise Alternative,Clovis Unified,Fresno,19,0,,,,
+19647330107011,S,International Studies Learning Center at Legacy Hi,Los Angeles Unified,Los Angeles,63,42,453.0,465.0,457.0,14.0
+1611920108670,S,Leadership Public Schools - Hayward,Hayward Unified,Alameda,116,97,439.0,490.0,443.0,27.0
+19645681934082,S,Herbert Hoover High,Glendale Unified,Los Angeles,413,135,505.0,549.0,511.0,72.0
+12626871230705,S,Arcata High,Northern Humboldt Union High,Humboldt,206,97,574.0,555.0,540.0,75.0
+19642461996537,S,Desert Sands Charter,Antelope Valley Union High,Los Angeles,1312,4,,,,
+19647330116509,S,Alliance Media Arts and Entertainment Design High,Los Angeles Unified,Los Angeles,68,70,371.0,384.0,375.0,4.0
+3739810334755,S,Argonaut High,Amador County Unified,Amador,125,27,508.0,492.0,502.0,15.0
+19647251937176,S,Reid High,Long Beach Unified,Los Angeles,203,1,,,,
+1611760134270,S,Irvington High,Fremont Unified,Alameda,500,364,590.0,634.0,606.0,309.0
+19645681933530,S,Glendale High,Glendale Unified,Los Angeles,677,254,502.0,536.0,495.0,136.0
+19647330109322,S,Pacific Boulevard,Los Angeles Unified,Los Angeles,26,0,,,,
+11626461136209,S,Princeton Junior-Senior High,Princeton Joint Unified,Glenn,19,7,,,,
+19643290000000,D,,Bonita Unified,Los Angeles,838,415,496.0,497.0,495.0,194.0
+1612000130393,S,Vineyard Alternative,Livermore Valley Joint Unified,Alameda,39,2,,,,
+10623310124354,S,National University Academy - Orange Center,Orange Center,Fresno,12,0,,,,
+10621170000000,D,,Clovis Unified,Fresno,3103,1582,502.0,511.0,494.0,779.0
+10755981030535,S,Caruthers High,Caruthers Unified,Fresno,143,72,413.0,422.0,397.0,10.0
+1611760134452,S,John F. Kennedy High,Fremont Unified,Alameda,368,179,485.0,509.0,485.0,77.0
+10754080000000,D,,Riverdale Joint Unified,Fresno,130,69,422.0,424.0,429.0,12.0
+19647330111492,S,Alliance Patti And Peter Neuwirth Leadership Acade,Los Angeles Unified,Los Angeles,159,177,378.0,397.0,386.0,9.0
+19647331930296,S,Harris Newmark Continuation,Los Angeles Unified,Los Angeles,85,1,,,,
+19647331931484,S,Mission Continuation,Los Angeles Unified,Los Angeles,38,3,,,,
+10621660108555,S,Design Science Early College High,Fresno Unified,Fresno,81,74,487.0,502.0,468.0,34.0
+14766870119081,S,Bishop Independent Study,Bishop Unified,Inyo,12,0,,,,
+19647330122598,S,PUC Triumph Charter High,Los Angeles Unified,Los Angeles,51,0,,,,
+10621661030675,S,Sunnyside High,Fresno Unified,Fresno,676,421,403.0,411.0,399.0,39.0
+1611920135319,S,Mt. Eden High,Hayward Unified,Alameda,441,214,451.0,471.0,449.0,69.0
+18641620120287,S,New Day Academy,Ravendale-Termo Elementary,Lassen,18,2,,,,
+1612000134536,S,Livermore High,Livermore Valley Joint Unified,Alameda,382,191,543.0,554.0,536.0,134.0
+19647251934470,S,Jordan High,Long Beach Unified,Los Angeles,831,322,392.0,397.0,389.0,23.0
+19647330100776,S,North Valley Military Institute College Preparator,Los Angeles Unified,Los Angeles,11,10,,,,
+12626871235209,S,McKinleyville High,Northern Humboldt Union High,Humboldt,126,52,501.0,500.0,486.0,27.0
+10622570124727,S,Kingsburg Independent Study High,Kingsburg Joint Union High,Fresno,22,0,,,,
+10621251031376,S,Coalinga High,Coalinga-Huron Unified,Fresno,269,72,465.0,446.0,455.0,24.0
+19647330100677,S,High Tech LA,Los Angeles Unified,Los Angeles,81,69,525.0,542.0,508.0,41.0
+19647330126185,S,Academy of Science and Engineering,Los Angeles Unified,Los Angeles,0,4,,,,
+10624140000000,D,,Sanger Unified,Fresno,714,309,437.0,446.0,432.0,65.0
+19647330119727,S,Ramon C. Cortines School of Visual and Performing,Los Angeles Unified,Los Angeles,356,249,451.0,434.0,446.0,73.0
+15635290116392,S,Independence High,Kern High,Kern,459,213,471.0,473.0,463.0,75.0
+9619030937805,S,South Tahoe High,Lake Tahoe Unified,El Dorado,212,107,503.0,502.0,488.0,55.0
+19647330117747,S,RFK Community Schools-Los Angeles High School of t,Los Angeles Unified,Los Angeles,98,58,408.0,411.0,409.0,10.0
+19647330124560,S,Synergy Quantum Academy,Los Angeles Unified,Los Angeles,134,113,425.0,412.0,419.0,24.0
+16639820110205,S,Lemoore Middle College High,Lemoore Union High,Kings,62,55,485.0,468.0,464.0,22.0
+19647330111583,S,Animo Jackie Robinson High,Los Angeles Unified,Los Angeles,139,117,381.0,398.0,377.0,11.0
+15638180000000,D,,Taft Union High,Kern,251,69,464.0,471.0,452.0,18.0
+14766870000000,D,,Bishop Unified,Inyo,182,73,494.0,506.0,476.0,38.0
+19647330121293,S,Alliance Tennenbaum Family Technology High,Los Angeles Unified,Los Angeles,94,79,393.0,407.0,385.0,7.0
+3100330000000,D,,Amador County Office of Education,Amador,16,0,,,,
+7617390730473,S,Briones (Alternative),Martinez Unified,Contra Costa,19,0,,,,
+15635291530112,S,Vista West Continuation High,Kern High,Kern,179,2,,,,
+10751271030493,S,Mendota High,Mendota Unified,Fresno,184,62,385.0,395.0,378.0,4.0
+1611430000000,D,,Berkeley Unified,Alameda,885,490,566.0,562.0,559.0,337.0
+18641391833805,S,Lassen High,Lassen Union High,Lassen,210,70,492.0,507.0,484.0,35.0
+17640551736008,S,Middletown High,Middletown Unified,Lake,106,44,507.0,518.0,489.0,25.0
+7617540737809,S,Ygnacio Valley High,Mt. Diablo Unified,Contra Costa,267,102,458.0,455.0,451.0,33.0
+19647330124487,S,Public Service Community at Diego Rivera Learning,Los Angeles Unified,Los Angeles,96,38,383.0,389.0,406.0,2.0
+3739810330753,S,Amador High,Amador County Unified,Amador,149,70,532.0,523.0,504.0,45.0
+7617960730275,S,North Campus Continuation,West Contra Costa Unified,Contra Costa,111,22,324.0,307.0,328.0,0.0
+19647331933001,S,King/Drew Medical Magnet High,Los Angeles Unified,Los Angeles,315,275,447.0,451.0,458.0,78.0
+16638750121491,S,"National University Academy, Armona",Armona Union Elementary,Kings,73,0,,,,
+19647330106831,S,Animo Venice Charter High,Los Angeles Unified,Los Angeles,150,129,416.0,411.0,414.0,17.0
+19646830000000,D,,Las Virgenes Unified,Los Angeles,1002,526,559.0,563.0,564.0,402.0
+19647330124396,S,Cesar E. Chavez Learning Academies-Academy of Scie,Los Angeles Unified,Los Angeles,98,66,427.0,396.0,413.0,6.0
+3739810000000,D,,Amador County Unified,Amador,317,97,525.0,514.0,503.0,60.0
+19644690128736,S,Opportunities for Learning - Duarte,Duarte Unified,Los Angeles,111,4,,,,
+7617880735407,S,Pittsburg Senior High,Pittsburg Unified,Contra Costa,580,290,446.0,436.0,442.0,64.0
+16639821635606,S,Lemoore High,Lemoore Union High,Kings,448,117,470.0,468.0,459.0,37.0
+19647330124362,S,Valley Academy of Arts and Sciences,Los Angeles Unified,Los Angeles,303,186,447.0,432.0,440.0,39.0
+23655402330900,S,Anderson Valley Junior-Senior High,Anderson Valley Unified,Mendocino,44,18,463.0,526.0,484.0,7.0
+19642121995596,S,ABC Secondary (Alternative),ABC Unified,Los Angeles,71,0,,,,
+1612340000000,D,,Newark Unified,Alameda,512,234,486.0,498.0,487.0,105.0
+10621581032150,S,Fowler High,Fowler Unified,Fresno,172,104,424.0,417.0,423.0,19.0
+19645920000000,D,,Hawthorne,Los Angeles,111,116,493.0,513.0,492.0,58.0
+11101160000000,D,,Glenn County Office of Education,Glenn,139,2,,,,
+18641626010763,S,Long Valley Charter,Ravendale-Termo Elementary,Lassen,39,0,,,,
+19647330101196,S,View Park Preparatory Accelerated High,Los Angeles Unified,Los Angeles,152,105,385.0,374.0,382.0,9.0
+19647331933241,S,Gardena Senior High,Los Angeles Unified,Los Angeles,310,132,421.0,400.0,417.0,18.0
+19647330108894,S,Alliance Judy Ivie Burton Technology Academy High,Los Angeles Unified,Los Angeles,149,131,391.0,413.0,408.0,16.0
+10101080109991,S,Crescent View West Charter,Fresno County Office of Education,Fresno,274,0,,,,
+15739081534155,S,McFarland High,McFarland Unified,Kern,193,100,407.0,420.0,394.0,14.0
+19647330122341,S,East Los Angeles Performing Arts Academy at Esteba,Los Angeles Unified,Los Angeles,127,80,375.0,375.0,378.0,4.0
+1612596114011,S,"Independent Study, Sojourner Truth",Oakland Unified,Alameda,59,4,,,,
+7617540734566,S,Mt. Diablo High,Mt. Diablo Unified,Contra Costa,329,113,437.0,436.0,436.0,25.0
+15637761530377,S,Abraham Lincoln Alternative,Southern Kern Unified,Kern,19,0,,,,
+19647251935758,S,Millikan High,Long Beach Unified,Los Angeles,898,510,472.0,465.0,464.0,173.0
+19642870114397,S,Opportunities For Learning - Baldwin Park II,Baldwin Park Unified,Los Angeles,702,79,434.0,397.0,426.0,7.0
+4614240120394,S,Inspire School of Arts and Sciences,Chico Unified,Butte,86,42,602.0,552.0,562.0,34.0
+13630990000000,D,,Calexico Unified,Imperial,777,216,431.0,432.0,425.0,47.0
+10622650108092,S,Orange Cove High,Kings Canyon Joint Unified,Fresno,121,56,393.0,395.0,405.0,1.0
+16101650000000,D,,Kings County Office of Education,Kings,58,0,,,,
+7616480117218,S,Dozier-Libbey Medical High,Antioch Unified,Contra Costa,131,85,496.0,485.0,495.0,35.0
+4615316112585,S,Hometech Charter,Paradise Unified,Butte,21,0,,,,
+18750361833409,S,Herlong High,Fort Sage Unified,Lassen,21,5,,,,
+19647251995570,S,Educational Partnership High,Long Beach Unified,Los Angeles,785,2,,,,
+19645191930320,S,Arroyo High,El Monte Union High,Los Angeles,567,291,455.0,483.0,457.0,91.0
+15638261536135,S,Tehachapi High,Tehachapi Unified,Kern,259,102,528.0,518.0,501.0,56.0
+19647330126573,S,Academy for Multilingual Arts and Science at Mervy,Los Angeles Unified,Los Angeles,48,28,366.0,350.0,377.0,0.0
+1611680000000,D,,Emery Unified,Alameda,47,23,420.0,433.0,441.0,6.0
+19647330106997,S,Orthopaedic Hospital,Los Angeles Unified,Los Angeles,171,137,448.0,449.0,444.0,35.0
+19101991995869,S,International Polytechnic High,Los Angeles County Office of Education,Los Angeles,129,110,508.0,519.0,495.0,57.0
+19647331933233,S,Sherman Oaks Center for Enriched Studies,Los Angeles Unified,Los Angeles,249,200,517.0,521.0,525.0,117.0
+19647330101675,S,Oscar De La Hoya Animo Charter High,Los Angeles Unified,Los Angeles,148,153,392.0,391.0,398.0,19.0
+4614320000000,D,,Durham Unified,Butte,76,43,498.0,484.0,472.0,19.0
+8618200000000,D,,Del Norte County Unified,Del Norte,257,77,476.0,510.0,464.0,35.0
+19647330111625,S,Animo Watts College Preparatory Academy,Los Angeles Unified,Los Angeles,123,95,371.0,359.0,362.0,3.0
+1100170109835,S,FAME Public Charter,Alameda County Office of Education,Alameda,62,17,503.0,546.0,505.0,9.0
+19647251939875,S,Wilson High,Long Beach Unified,Los Angeles,925,475,494.0,494.0,485.0,222.0
+7100740114470,S,Making Waves Academy,Contra Costa County Office of Education,Contra Costa,80,73,454.0,478.0,452.0,19.0
+1612590115386,S,Civicorps Corpsmember Academy,Oakland Unified,Alameda,80,0,,,,
+15638590000000,D,,Wasco Union High,Kern,385,106,432.0,448.0,433.0,22.0
+19647330122333,S,"Math, Science, & Technology Magnet Academy at Roos",Los Angeles Unified,Los Angeles,82,69,450.0,455.0,447.0,23.0
+4615150435602,S,Oroville High,Oroville Union High,Butte,204,49,464.0,485.0,446.0,16.0
+10621661032911,S,Herbert Hoover High,Fresno Unified,Fresno,379,211,415.0,417.0,401.0,29.0
+19647331930619,S,Harold McAlister High (Opportunity),Los Angeles Unified,Los Angeles,43,2,,,,
+19647330126615,S,Academies of Education and Empowerment at Carson H,Los Angeles Unified,Los Angeles,128,84,410.0,417.0,403.0,8.0
+19647331933118,S,John C. Fremont Senior High,Los Angeles Unified,Los Angeles,460,227,386.0,388.0,383.0,16.0
+13631151333558,S,Desert Oasis High (Continuation),Central Union High,Imperial,56,1,,,,
+9737830121566,S,American River Charter,Black Oak Mine Unified,El Dorado,15,0,,,,
+19643521934926,S,Lawndale High,Centinela Valley Union High,Los Angeles,636,361,428.0,429.0,423.0,62.0
+15635291530708,S,Bakersfield High,Kern High,Kern,677,200,486.0,492.0,457.0,80.0
+19647330120071,S,New Designs Charter School-Watts,Los Angeles Unified,Los Angeles,21,16,393.0,375.0,371.0,0.0
+5615640531509,S,Calaveras High,Calaveras Unified,Calaveras,227,61,513.0,503.0,485.0,33.0
+18641620000000,D,,Ravendale-Termo Elementary,Lassen,58,2,,,,
+10752341037456,S,Tranquillity High,Golden Plains Unified,Fresno,109,55,375.0,402.0,386.0,4.0
+1612590000000,D,,Oakland Unified,Alameda,2971,1509,438.0,445.0,436.0,405.0
+12753821230135,S,Mattole Valley Charter (#159),Mattole Unified,Humboldt,91,4,,,,
+19646341934231,S,Inglewood High,Inglewood Unified,Los Angeles,266,113,387.0,389.0,394.0,9.0
+15635291535392,S,South High,Kern High,Kern,448,176,417.0,420.0,400.0,18.0
+15635291532605,S,Foothill High,Kern High,Kern,429,144,415.0,436.0,410.0,18.0
+43104390000000,D,,Santa Clara County Office of Education,Santa Clara,497,193,481.0,488.0,481.0,76.0
+19647330117622,S,Magnolia Science Academy 4,Los Angeles Unified,Los Angeles,30,24,409.0,407.0,405.0,2.0
+16739321630953,S,Avenal High,Reef-Sunset Unified,Kings,125,82,376.0,357.0,372.0,1.0
+8100820000000,D,,Del Norte County Office of Education,Del Norte,143,4,,,,
+19647330126540,S,"Science, Technology, Engineering, Arts and Mathema",Los Angeles Unified,Los Angeles,29,17,384.0,382.0,383.0,1.0
+1612590100701,S,MetWest High,Oakland Unified,Alameda,38,34,418.0,387.0,385.0,5.0
+43694274332995,S,Andrew P. Hill High,East Side Union High,Santa Clara,526,193,492.0,527.0,493.0,95.0
+19647330124370,S,"Cesar E. Chavez Learning Academies-Arts,Theatre, E",Los Angeles Unified,Los Angeles,104,63,361.0,354.0,369.0,2.0
+1612590110189,S,McClymonds High,Oakland Unified,Alameda,54,44,355.0,350.0,353.0,0.0
+13631151330133,S,Southwest High,Central Union High,Imperial,472,193,476.0,482.0,468.0,70.0
+10621661030279,S,Bullard High,Fresno Unified,Fresno,594,334,473.0,463.0,460.0,107.0
+19643520118521,S,Centinela Valley Independent Study,Centinela Valley Union High,Los Angeles,63,0,,,,
+10621660115196,S,Fresno Academy for Civic and Entrepreneurial Leade,Fresno Unified,Fresno,41,10,,,,
+19642951930700,S,Bassett Senior High,Bassett Unified,Los Angeles,263,100,427.0,436.0,431.0,21.0
+4615310121715,S,Paradise eLearning Academy,Paradise Unified,Butte,19,0,,,,
+19642461995844,S,Lancaster High,Antelope Valley Union High,Los Angeles,564,238,470.0,462.0,449.0,74.0
+19647331930866,S,Bell Senior High,Los Angeles Unified,Los Angeles,845,411,420.0,439.0,420.0,64.0
+19646831931781,S,Calabasas High,Las Virgenes Unified,Los Angeles,455,238,545.0,547.0,554.0,166.0
+15751681530401,S,Frazier Mountain High,El Tejon Unified,Kern,66,19,473.0,469.0,443.0,5.0
+14632971436203,S,Owens Valley High,Owens Valley Unified,Inyo,6,1,,,,
+10624301030758,S,Selma Independent,Selma Unified,Fresno,36,0,,,,
+1612590135905,S,Oakland High,Oakland Unified,Alameda,334,187,414.0,436.0,417.0,32.0
+10624141030766,S,Hallmark Charter,Sanger Unified,Fresno,41,21,475.0,445.0,460.0,7.0
+19647090100602,S,"Lennox Mathematics, Science and Technology Academy",Lennox,Los Angeles,132,119,432.0,426.0,418.0,18.0
+1100170118489,S,Aspire California College Preparatory Academy,Alameda County Office of Education,Alameda,61,0,,,,
+19647330109462,S,Maywood Academy High,Los Angeles Unified,Los Angeles,245,141,421.0,436.0,420.0,29.0
+15635291530385,S,Ridgeview High,Kern High,Kern,555,233,436.0,443.0,421.0,38.0
+19647330102913,S,Middle College High,Los Angeles Unified,Los Angeles,96,90,439.0,434.0,435.0,17.0
+19647330124420,S,School of History and Dramatic Arts at Sonia Sotom,Los Angeles Unified,Los Angeles,104,77,433.0,427.0,430.0,18.0
+15635291532290,S,East Bakersfield High,Kern High,Kern,488,168,425.0,429.0,435.0,34.0
+15635290000000,D,,Kern High,Kern,9227,3182,461.0,468.0,450.0,973.0
+19642611930288,S,Arcadia High,Arcadia Unified,Los Angeles,887,597,578.0,635.0,592.0,509.0
+10624300000000,D,,Selma Unified,Fresno,427,186,434.0,422.0,425.0,32.0
+1612420126763,S,Decoto School for Independent Study,New Haven Unified,Alameda,62,1,,,,
+10625396112387,S,West Park Charter Academy,West Park Elementary,Fresno,107,0,,,,
+15636771534460,S,Mojave Jr./Sr. High,Mojave Unified,Kern,46,9,,,,
+15751680000000,D,,El Tejon Unified,Kern,66,19,473.0,469.0,443.0,5.0
+7617960730291,S,Middle College High,West Contra Costa Unified,Contra Costa,62,68,500.0,526.0,509.0,33.0
+10625470000000,D,,Westside Elementary,Fresno,306,1,,,,
+10622811033950,S,Laton High,Laton Joint Unified,Fresno,47,0,,,,
+16638911632207,S,Corcoran High,Corcoran Joint Unified,Kings,192,71,443.0,446.0,431.0,16.0
+19647330108878,S,CHAMPS - Charter HS of Arts-Multimedia & Performin,Los Angeles Unified,Los Angeles,240,162,501.0,464.0,497.0,69.0
+4614240000000,D,,Chico Unified,Butte,1094,365,542.0,552.0,520.0,246.0
+19647330107755,S,Port of Los Angeles High,Los Angeles Unified,Los Angeles,207,148,483.0,500.0,487.0,63.0
+19647330123141,S,Alliance College-Ready Academy High 16,Los Angeles Unified,Los Angeles,94,92,382.0,387.0,378.0,8.0
+13631070000000,D,,Calipatria Unified,Imperial,73,23,464.0,453.0,446.0,6.0
+19101990000000,D,,Los Angeles County Office of Education,Los Angeles,1543,372,484.0,471.0,487.0,168.0
+19647330109447,S,Santee Education Complex,Los Angeles Unified,Los Angeles,274,172,388.0,371.0,382.0,11.0
+19644690000000,D,,Duarte Unified,Los Angeles,405,147,450.0,463.0,446.0,33.0
+19756971996693,S,School of Arts and Enterprise,SBE - The School of Arts and Enterprise,Los Angeles,97,40,453.0,427.0,473.0,10.0
+19647331931450,S,Jack London Continuation,Los Angeles Unified,Los Angeles,34,1,,,,
+10621661030675,S,Sunnyside High,Fresno Unified,Fresno,676,421,403.0,411.0,399.0,39.0
+19647330121095,S,RFK Community Schools-Ambassador-Global Leadership,Los Angeles Unified,Los Angeles,71,40,419.0,406.0,412.0,9.0
+1612590126748,S,LPS Oakland R & D Campus,Oakland Unified,Alameda,58,0,,,,
+12753740000000,D,,Ferndale Unified,Humboldt,29,18,507.0,520.0,511.0,11.0
+19647330127910,S,Camino Nuevo High No. 2,Los Angeles Unified,Los Angeles,117,0,,,,
+19647330122366,S,Social Justice Leadership Academy at Esteban E. To,Los Angeles Unified,Los Angeles,93,79,364.0,357.0,371.0,1.0
+19647330119966,S,Felicitas and Gonzalo Mendez High,Los Angeles Unified,Los Angeles,142,58,390.0,396.0,382.0,6.0
+1612590130575,S,LIFE Academy,Oakland Unified,Alameda,69,54,378.0,374.0,377.0,4.0
+19647331932250,S,Henry David Thoreau Continuation,Los Angeles Unified,Los Angeles,22,1,,,,
+19647330101659,S,Crenshaw Arts-Technology Charter High,Los Angeles Unified,Los Angeles,72,61,375.0,362.0,381.0,3.0
+1612590130666,S,Aspire Lionel Wilson College Preparatory Academy,Oakland Unified,Alameda,59,52,391.0,416.0,410.0,3.0
+19647330102921,S,Harbor Teacher Preparation Academy,Los Angeles Unified,Los Angeles,97,90,510.0,538.0,509.0,55.0
+18641390000000,D,,Lassen Union High,Lassen,215,70,492.0,507.0,484.0,35.0
+1611190130229,S,Alameda High,Alameda Unified,Alameda,465,325,543.0,573.0,543.0,229.0
+1751010000000,D,,Pleasanton Unified,Alameda,1270,882,591.0,611.0,590.0,736.0
+7618040736504,S,San Ramon Valley High,San Ramon Valley Unified,Contra Costa,562,383,574.0,587.0,567.0,322.0
+10621171031053,S,Clovis High,Clovis Unified,Fresno,758,313,484.0,492.0,477.0,129.0
+1611920000000,D,,Hayward Unified,Alameda,1557,686,437.0,456.0,440.0,168.0
+19642791933449,S,Gladstone High,Azusa Unified,Los Angeles,288,117,445.0,432.0,434.0,19.0
+1750930000000,D,,Dublin Unified,Alameda,498,292,534.0,565.0,533.0,190.0
+10623800000000,D,,Raisin City Elementary,Fresno,291,0,,,,
+19642121930056,S,Cerritos High,ABC Unified,Los Angeles,566,367,535.0,587.0,546.0,263.0
+15635291530476,S,Liberty High,Kern High,Kern,424,208,517.0,531.0,501.0,120.0
+19647331931047,S,Birmingham Community Charter High,Los Angeles Unified,Los Angeles,705,327,433.0,428.0,433.0,60.0
+7617960732941,S,El Cerrito Senior High,West Contra Costa Unified,Contra Costa,302,262,444.0,445.0,439.0,77.0
+9100900000000,D,,El Dorado County Office of Education,El Dorado,163,16,564.0,550.0,527.0,13.0
+13630991332204,S,Calexico High,Calexico Unified,Imperial,711,216,431.0,432.0,425.0,47.0
+19647330112029,S,School of Business and Tourism at Contreras Learni,Los Angeles Unified,Los Angeles,93,75,401.0,400.0,403.0,7.0
+19643371931187,S,Burbank High,Burbank Unified,Los Angeles,651,320,516.0,532.0,513.0,193.0
+14632890000000,D,,Lone Pine Unified,Inyo,24,6,,,,
+10755980000000,D,,Caruthers Unified,Fresno,150,72,413.0,422.0,397.0,10.0
+19101991933399,S,L.A. County High School for the Arts,Los Angeles County Office of Education,Los Angeles,163,129,565.0,509.0,570.0,90.0
+19647331931393,S,Highland Park Continuation,Los Angeles Unified,Los Angeles,16,2,,,,
+19643291937739,S,San Dimas High,Bonita Unified,Los Angeles,298,155,497.0,491.0,487.0,67.0
+19647331930734,S,Angel's Gate (Continuation),Los Angeles Unified,Los Angeles,21,1,,,,
+19647331933852,S,Alexander Hamilton Senior High,Los Angeles Unified,Los Angeles,642,459,482.0,462.0,481.0,176.0
+16739320000000,D,,Reef-Sunset Unified,Kings,140,82,376.0,357.0,372.0,1.0
+10623310000000,D,,Orange Center,Fresno,23,0,,,,
+15636770000000,D,,Mojave Unified,Kern,159,50,450.0,430.0,428.0,9.0
+10621661032507,S,Fresno High,Fresno Unified,Fresno,470,144,424.0,428.0,416.0,23.0
+19642461931732,S,Desert Winds Continuation High,Antelope Valley Union High,Los Angeles,405,1,,,,
+10767781030774,S,W. E. B. DuBois Public Charter,Washington Unified,Fresno,87,1,,,,
+19647330112045,S,Arleta High,Los Angeles Unified,Los Angeles,356,236,390.0,404.0,397.0,21.0
+6616060634758,S,Maxwell Jr/Sr High,Maxwell Unified,Colusa,24,13,466.0,442.0,449.0,4.0
+19642461996537,S,Desert Sands Charter,Antelope Valley Union High,Los Angeles,1312,4,,,,
+19643520128496,S,New Opportunities Charter,Centinela Valley Union High,Los Angeles,209,0,,,,
+19647251995570,S,Educational Partnership High,Long Beach Unified,Los Angeles,785,2,,,,
+13631641335900,S,Imperial High,Imperial Unified,Imperial,225,105,495.0,494.0,474.0,44.0
+11101161130103,S,William Finch,Glenn County Office of Education,Glenn,16,2,,,,
+10767780000000,D,,Washington Unified,Fresno,387,114,391.0,395.0,394.0,6.0
+19647330117762,S,RFK Community Schools- for the Visual Arts and Hum,Los Angeles Unified,Los Angeles,81,71,392.0,416.0,394.0,12.0
+1612590119859,S,Gateway to College at Laney College,Oakland Unified,Alameda,57,0,,,,
+7616480730259,S,Prospects High (Alternative),Antioch Unified,Contra Costa,204,1,,,,
+15636281533843,S,Maricopa High,Maricopa Unified,Kern,16,4,,,,
+13631071332501,S,Calipatria High,Calipatria Unified,Imperial,73,23,464.0,453.0,446.0,6.0
+19647330108936,S,Alliance Collins Family College-Ready High,Los Angeles Unified,Los Angeles,156,161,381.0,408.0,390.0,13.0
+10621661030287,S,J. E. Young Academic Center,Fresno Unified,Fresno,237,0,,,,
+19647330110668,S,Frida Kahlo High,Los Angeles Unified,Los Angeles,39,1,,,,
+10625470127159,S,Opportunities For Learning - Fresno,Westside Elementary,Fresno,1,1,,,,
+10101080000000,D,,Fresno County Office of Education,Fresno,467,6,,,,
+19642461936624,S,Palmdale High,Antelope Valley Union High,Los Angeles,695,218,446.0,427.0,433.0,46.0
+13632141337609,S,San Pasqual Valley High,San Pasqual Valley Unified,Imperial,29,9,,,,
+19647330117069,S,Helen Bernstein High,Los Angeles Unified,Los Angeles,121,49,391.0,389.0,391.0,3.0
+5100580000000,D,,Calaveras County Office of Education,Calaveras,81,4,,,,
+9737830930073,S,Golden Sierra Junior Senior High,Black Oak Mine Unified,El Dorado,100,27,537.0,541.0,514.0,20.0
+19101990127522,S,Optimist Charter,Los Angeles County Office of Education,Los Angeles,17,0,,,,
+7616970737023,S,John Swett High,John Swett Unified,Contra Costa,93,31,477.0,512.0,485.0,14.0
+7617210107797,S,Heritage High,Liberty Union High,Contra Costa,571,324,520.0,510.0,511.0,180.0
+19643520128488,S,Family First Charter,Centinela Valley Union High,Los Angeles,181,0,,,,
+19644441932201,S,Culver City High,Culver City Unified,Los Angeles,510,341,514.0,516.0,502.0,170.0
+1612590125161,S,Castlemont High,Oakland Unified,Alameda,125,69,355.0,348.0,351.0,2.0
+18642040000000,D,,Westwood Unified,Lassen,74,8,,,,
+7616300731125,S,Campolindo High,Acalanes Union High,Contra Costa,301,260,603.0,617.0,616.0,237.0
+15634121531672,S,Delano High,Delano Joint Union High,Kern,390,125,436.0,453.0,422.0,31.0
+12753821230085,S,Mattole Triple Junction High,Mattole Unified,Humboldt,2,2,,,,
+7616630130930,S,Vista Oaks Charter,Byron Union Elementary,Contra Costa,46,0,,,,
+19645351932763,S,El Segundo High,El Segundo Unified,Los Angeles,323,229,523.0,518.0,513.0,126.0
+15635291533538,S,Kern Valley High,Kern High,Kern,108,23,482.0,464.0,467.0,6.0
+19645191932680,S,Mountain View High,El Monte Union High,Los Angeles,370,126,442.0,461.0,444.0,31.0
+10621171031004,S,Gateway High (Continuation),Clovis Unified,Fresno,120,3,,,,
+19647331930924,S,Belmont Senior High,Los Angeles Unified,Los Angeles,244,175,390.0,409.0,401.0,17.0
+19647330112052,S,Panorama High,Los Angeles Unified,Los Angeles,234,103,413.0,421.0,411.0,13.0
+19643941931823,S,Claremont High,Claremont Unified,Los Angeles,588,403,517.0,525.0,519.0,228.0
+10623310130880,S,Academy of Arts and Sciences: Fresno,Orange Center,Fresno,11,0,,,,
+43694274330692,S,Evergreen Valley High,East Side Union High,Santa Clara,652,452,558.0,601.0,565.0,334.0
+19647330124883,S,Animo College Preparatory Academy,Los Angeles Unified,Los Angeles,88,49,350.0,343.0,359.0,1.0
+10767780122473,S,Elm High,Washington Unified,Fresno,76,0,,,,
+1611920113902,S,Impact Academy of Arts & Technology,Hayward Unified,Alameda,105,99,435.0,451.0,444.0,25.0
+19647330106864,S,Alliance Gertz-Ressler Richard Merkin 6-12 Complex,Los Angeles Unified,Los Angeles,105,111,415.0,430.0,436.0,17.0
+19646341996586,S,Animo Inglewood Charter High,Inglewood Unified,Los Angeles,129,85,433.0,466.0,448.0,20.0
+7618040736504,S,San Ramon Valley High,San Ramon Valley Unified,Contra Costa,562,383,574.0,587.0,567.0,322.0
+4614240430199,S,Oakdale,Chico Unified,Butte,38,0,,,,
+19645681996131,S,Anderson W. Clark Magnet High,Glendale Unified,Los Angeles,260,171,523.0,580.0,539.0,119.0
+1612590100065,S,Oakland Unity High,Oakland Unified,Alameda,55,49,384.0,396.0,399.0,5.0
+19647330117622,S,Magnolia Science Academy 4,Los Angeles Unified,Los Angeles,30,24,409.0,407.0,405.0,2.0
+4100410000000,D,,Butte County Office of Education,Butte,162,26,532.0,462.0,485.0,10.0
+10739651030626,S,Central High East Campus,Central Unified,Fresno,877,368,451.0,449.0,449.0,92.0
+19648576119580,S,Guidance Charter,Palmdale Elementary,Los Angeles,19,12,403.0,370.0,407.0,1.0
+16639250000000,D,,Hanford Joint Union High,Kings,962,258,460.0,459.0,449.0,71.0
+49708624930012,S,Casa Grande High,Petaluma Joint Union High,Sonoma,402,201,526.0,549.0,525.0,124.0
+15635290100198,S,Golden Valley High,Kern High,Kern,583,236,431.0,425.0,424.0,39.0
+19647330112508,S,Bright Star Secondary Charter Academy,Los Angeles Unified,Los Angeles,108,108,431.0,443.0,435.0,20.0
+7618040113118,S,Dougherty Valley High,San Ramon Valley Unified,Contra Costa,608,528,604.0,651.0,613.0,457.0
+1612590111856,S,American Indian Public High,Oakland Unified,Alameda,27,30,505.0,603.0,514.0,22.0
+18750360121657,S,Mt. Lassen Charter,Fort Sage Unified,Lassen,17,0,,,,
+19647330101683,S,Renaissance Arts Academy,Los Angeles Unified,Los Angeles,41,39,512.0,499.0,506.0,18.0
+19644691932482,S,Duarte High,Duarte Unified,Los Angeles,257,143,448.0,465.0,446.0,33.0
+10622651035310,S,Reedley High,Kings Canyon Joint Unified,Fresno,449,178,456.0,462.0,448.0,56.0
+6616060000000,D,,Maxwell Unified,Colusa,24,13,466.0,442.0,449.0,4.0
+15101570119669,S,Paramount Academy,Kern County Office of Education,Kern,56,54,373.0,390.0,377.0,4.0
+19647330125963,S,Leadership in Entertainment and Media Arts (LEMA),Los Angeles Unified,Los Angeles,80,33,361.0,346.0,354.0,0.0
+8100820830059,S,Castle Rock,Del Norte County Office of Education,Del Norte,121,4,,,,
+12629270000000,D,,Loleta Union Elementary,Humboldt,22,0,,,,
+11765621133701,S,Hamilton High,Hamilton Unified,Glenn,61,30,456.0,465.0,466.0,11.0
+1612590130179,S,Street Academy (Alternative),Oakland Unified,Alameda,26,3,,,,
+1611430131177,S,Berkeley High,Berkeley Unified,Alameda,741,450,583.0,580.0,574.0,335.0
+19647331931716,S,Valley Alternative Magnet,Los Angeles Unified,Los Angeles,32,19,463.0,469.0,457.0,6.0
+15636851531987,S,Desert Junior-Senior High,Muroc Joint Unified,Kern,95,49,502.0,505.0,489.0,23.0
+18642041838507,S,Westwood High,Westwood Unified,Lassen,23,7,,,,
+19647330126623,S,Academy of Medical Arts at Carson High,Los Angeles Unified,Los Angeles,141,115,417.0,431.0,417.0,15.0
+5615560000000,D,,Bret Harte Union High,Calaveras,182,60,547.0,550.0,541.0,43.0
+19643941931807,S,San Antonio High (Continuation),Claremont Unified,Los Angeles,33,2,,,,
+10754081035575,S,Riverdale High,Riverdale Joint Unified,Fresno,127,69,422.0,424.0,429.0,12.0
+18750360000000,D,,Fort Sage Unified,Lassen,38,5,,,,
+15636280127209,S,California Virtual Academy High @ Maricopa,Maricopa Unified,Kern,120,0,,,,
+10621661031897,S,Edison High,Fresno Unified,Fresno,524,368,471.0,470.0,458.0,140.0
+1612596114011,S,"Independent Study, Sojourner Truth",Oakland Unified,Alameda,59,4,,,,
+19647330124479,S,Dr. Maya Angelou Community High,Los Angeles Unified,Los Angeles,247,92,368.0,345.0,363.0,5.0
+17640220000000,D,,Konocti Unified,Lake,177,40,463.0,457.0,459.0,12.0
+1612590118224,S,Aspire Golden State College Preparatory Academy,Oakland Unified,Alameda,59,57,376.0,371.0,383.0,3.0
+19645681995497,S,Verdugo Academy,Glendale Unified,Los Angeles,17,2,,,,
+10621660114355,S,Sierra Charter,Fresno Unified,Fresno,129,8,,,,
+10739651030386,S,Central Unified Alternative/Opportunity,Central Unified,Fresno,126,0,,,,
+7617540730044,S,Northgate High,Mt. Diablo Unified,Contra Costa,439,180,568.0,586.0,566.0,134.0
+4755070433953,S,Gridley High,Gridley Unified,Butte,150,36,498.0,491.0,497.0,18.0
+19647331932128,S,"Crenshaw Science, Technology, Engineering, Math an",Los Angeles Unified,Los Angeles,267,150,375.0,374.0,368.0,3.0
+48705320000000,D,,Dixon Unified,Solano,337,133,489.0,517.0,472.0,65.0
+1611190132878,S,Encinal High,Alameda Unified,Alameda,238,132,483.0,504.0,476.0,56.0
+19643110000000,D,,Beverly Hills Unified,Los Angeles,456,219,574.0,589.0,588.0,173.0
+19647331935865,S,James Monroe High,Los Angeles Unified,Los Angeles,520,225,438.0,430.0,437.0,55.0
+15638591536440,S,Wasco High,Wasco Union High,Kern,327,106,432.0,448.0,433.0,22.0
+19647331931526,S,Carson Senior High,Los Angeles Unified,Los Angeles,281,135,438.0,431.0,432.0,28.0
+16638910000000,D,,Corcoran Joint Unified,Kings,231,71,443.0,446.0,431.0,16.0
+1750930132704,S,Dublin High,Dublin Unified,Alameda,456,292,534.0,565.0,533.0,190.0
+1612340130054,S,Newark Memorial High,Newark Unified,Alameda,444,234,486.0,498.0,487.0,105.0
+7616480730861,S,Antioch High,Antioch Unified,Contra Costa,410,134,477.0,465.0,463.0,45.0
+19647330124891,S,Alliance Renee and Meyer Luskin Academy High,Los Angeles Unified,Los Angeles,110,92,372.0,402.0,364.0,6.0
+7617960733659,S,Kennedy High,West Contra Costa Unified,Contra Costa,172,134,346.0,345.0,348.0,7.0
+19101991996008,S,Soledad Enrichment Action Charter High,Los Angeles County Office of Education,Los Angeles,240,11,338.0,305.0,335.0,0.0
+43694014330866,S,Branham High,Campbell Union High,Santa Clara,349,216,539.0,543.0,540.0,137.0
+9618530934554,S,Independence Continuation,El Dorado Union High,El Dorado,73,1,,,,
+19642871930601,S,Baldwin Park High,Baldwin Park Unified,Los Angeles,424,179,459.0,473.0,446.0,58.0
+19647331932847,S,Los Angeles Center for Enriched Studies,Los Angeles Unified,Los Angeles,228,207,550.0,579.0,559.0,152.0
+15634120100529,S,Cesar E. Chavez High,Delano Joint Union High,Kern,317,162,439.0,463.0,439.0,37.0
+10622571033695,S,Kingsburg High,Kingsburg Joint Union High,Fresno,258,112,487.0,481.0,471.0,44.0
+12101240115097,S,Northcoast Preparatory and Performing Arts Academy,Humboldt County Office of Education,Humboldt,36,35,620.0,534.0,579.0,32.0
+37681630124271,S,Diego Valley Charter,Julian Union Elementary,San Diego,600,1,,,,
+6615980631259,S,Colusa High,Colusa Unified,Colusa,77,37,472.0,501.0,454.0,14.0
+16639251634401,S,Hanford High,Hanford Joint Union High,Kings,340,86,460.0,449.0,436.0,24.0
+1611190130609,S,Alameda Community Learning Center,Alameda Unified,Alameda,26,20,575.0,593.0,581.0,16.0
+14632481431352,S,Big Pine High,Big Pine Unified,Inyo,9,3,,,,
+19642460108407,S,Eastside High,Antelope Valley Union High,Los Angeles,509,257,420.0,408.0,409.0,34.0
+19647331933381,S,James A. Garfield Senior High,Los Angeles Unified,Los Angeles,642,351,408.0,420.0,404.0,42.0
+19643030000000,D,,Bellflower Unified,Los Angeles,1099,381,481.0,490.0,465.0,140.0
+5615640000000,D,,Calaveras Unified,Calaveras,271,61,513.0,503.0,485.0,33.0
+19645350000000,D,,El Segundo Unified,Los Angeles,336,229,523.0,518.0,513.0,126.0
+19645270000000,D,,El Rancho Unified,Los Angeles,818,391,441.0,458.0,435.0,90.0
+7618040730051,S,California High,San Ramon Valley Unified,Contra Costa,630,435,576.0,606.0,571.0,342.0
+7618040730218,S,Venture (Alternative),San Ramon Valley Unified,Contra Costa,88,16,559.0,539.0,523.0,11.0
+19647330117606,S,Alliance Environmental Science and Technology High,Los Angeles Unified,Los Angeles,146,102,430.0,423.0,444.0,21.0
+19642120000000,D,,ABC Unified,Los Angeles,1781,885,528.0,566.0,534.0,549.0
+27661592734556,S,Salinas High,Salinas Union High,Monterey,595,244,499.0,504.0,487.0,121.0
+1612750136515,S,Piedmont High,Piedmont City Unified,Alameda,198,140,621.0,629.0,625.0,129.0
+12628100108688,S,Academy of the Redwoods,Fortuna Union High,Humboldt,39,25,577.0,542.0,524.0,19.0
+1612590115667,S,Oakland International High,Oakland Unified,Alameda,90,19,308.0,352.0,327.0,0.0
+9618530000000,D,,El Dorado Union High,El Dorado,1684,788,541.0,556.0,530.0,540.0
+19642611995299,S,Rancho Learning Center (Alternative),Arcadia Unified,Los Angeles,38,32,605.0,641.0,601.0,30.0
+19647330112037,S,East Valley Senior High,Los Angeles Unified,Los Angeles,155,82,397.0,404.0,415.0,12.0
+19645841996305,S,Gorman Learning Center,Gorman Elementary,Los Angeles,174,35,516.0,473.0,473.0,16.0
+19647330000000,D,,Los Angeles Unified,Los Angeles,43324,24305,435.0,439.0,435.0,5837.0
+10739990000000,D,,Kerman Unified,Fresno,312,132,434.0,426.0,425.0,21.0
+7617390730549,S,Alhambra Senior High,Martinez Unified,Contra Costa,271,118,518.0,543.0,523.0,70.0
+12628101233402,S,Fortuna Union High,Fortuna Union High,Humboldt,170,67,491.0,493.0,480.0,29.0
+19644510000000,D,,Downey Unified,Los Angeles,2154,929,465.0,464.0,456.0,270.0
+12626870124263,S,Laurel Tree Charter,Northern Humboldt Union High,Humboldt,6,3,,,,
+19643521935048,S,Leuzinger High,Centinela Valley Union High,Los Angeles,337,155,391.0,410.0,391.0,16.0
+1611500000000,D,,Castro Valley Unified,Alameda,755,438,527.0,556.0,524.0,273.0
+19647090000000,D,,Lennox,Los Angeles,258,238,419.0,425.0,417.0,36.0
+33669770000000,D,,Alvord Unified,Riverside,1427,508,459.0,466.0,447.0,150.0
+19647330102434,S,Animo South Los Angeles Charter,Los Angeles Unified,Los Angeles,151,135,387.0,372.0,376.0,9.0
+19645680000000,D,,Glendale Unified,Los Angeles,2322,1071,533.0,574.0,538.0,706.0
+19642460111872,S,SOAR High (Students On Academic Rise),Antelope Valley Union High,Los Angeles,86,87,517.0,513.0,496.0,45.0
+16639820000000,D,,Lemoore Union High,Kings,558,172,475.0,468.0,460.0,59.0
+10624141036086,S,Kings River High (Continuation),Sanger Unified,Fresno,41,1,,,,
+13631640000000,D,,Imperial Unified,Imperial,231,105,495.0,494.0,474.0,44.0
+27659870000000,D,,Carmel Unified,Monterey,202,40,601.0,584.0,575.0,32.0
+19647331933795,S,Ulysses S. Grant Senior High,Los Angeles Unified,Los Angeles,460,167,429.0,430.0,438.0,33.0
+6616140635250,S,Pierce High,Pierce Joint Unified,Colusa,78,27,458.0,443.0,432.0,8.0
+10621661030295,S,Erma Duncan Polytechnical High,Fresno Unified,Fresno,188,104,396.0,418.0,389.0,5.0
+19647330124388,S,Cesar E. Chavez Learning Academies-Social Justice,Los Angeles Unified,Los Angeles,94,90,392.0,387.0,401.0,11.0
+4614080000000,D,,Biggs Unified,Butte,37,11,433.0,429.0,406.0,2.0
+11754810000000,D,,Orland Joint Unified,Glenn,182,38,498.0,480.0,480.0,13.0
+47704664734356,S,Happy Camp High,Siskiyou Union High,Siskiyou,14,7,,,,
+1100170112607,S,Envision Academy for Arts & Technology,Alameda County Office of Education,Alameda,75,71,397.0,387.0,395.0,5.0
+17640550000000,D,,Middletown Unified,Lake,127,44,507.0,518.0,489.0,25.0
+19647330125989,S,STEM Academy at Bernstein High,Los Angeles Unified,Los Angeles,78,68,391.0,392.0,399.0,9.0
+15635291533330,S,Highland High,Kern High,Kern,463,183,470.0,454.0,445.0,52.0
+19647330124511,S,Performing Arts Community at Diego Rivera Learning,Los Angeles Unified,Los Angeles,82,64,353.0,368.0,372.0,2.0
+19647330122721,S,Aspire Pacific Academy,Los Angeles Unified,Los Angeles,126,133,401.0,405.0,394.0,15.0
+4755070000000,D,,Gridley Unified,Butte,163,37,503.0,495.0,502.0,19.0
+7616480730465,S,Deer Valley High,Antioch Unified,Contra Costa,666,248,478.0,477.0,464.0,94.0
+13631151333558,S,Desert Oasis High (Continuation),Central Union High,Imperial,56,1,,,,
+7617960732164,S,De Anza Senior High,West Contra Costa Unified,Contra Costa,242,204,399.0,395.0,409.0,26.0
+6616220637504,S,Williams Junior/Senior High,Williams Unified,Colusa,86,26,467.0,448.0,474.0,6.0
+19643371996099,S,Options for Youth-Burbank Charter,Burbank Unified,Los Angeles,282,22,467.0,439.0,464.0,9.0
+1613090111799,S,East Bay Arts High,San Lorenzo Unified,Alameda,65,34,423.0,422.0,418.0,7.0
+19642871938166,S,Sierra Vista High,Baldwin Park Unified,Los Angeles,423,215,454.0,463.0,448.0,59.0
+1611500132225,S,Castro Valley High,Castro Valley Unified,Alameda,688,438,527.0,556.0,524.0,273.0
+12630320111203,S,Alder Grove Charter,South Bay Union Elementary,Humboldt,36,4,,,,
+1100170000000,D,,Alameda County Office of Education,Alameda,398,88,418.0,418.0,417.0,14.0
+19647330120360,S,Daniel Pearl Journalism & Communications Magnet,Los Angeles Unified,Los Angeles,112,83,489.0,462.0,470.0,30.0
+19647250125153,S,Beach High-Intensive Learning Program,Long Beach Unified,Los Angeles,96,0,,,,
+11754811135656,S,Orland High,Orland Joint Unified,Glenn,173,38,498.0,480.0,480.0,13.0
+15635291534775,S,North High,Kern High,Kern,348,96,467.0,460.0,443.0,29.0
+5615640530055,S,Calaveras Unified Alternative-Sierra Hills Educati,Calaveras Unified,Calaveras,11,0,,,,
+19646340000000,D,,Inglewood Unified,Los Angeles,830,407,406.0,408.0,411.0,56.0
+15638181535905,S,Taft Union High,Taft Union High,Kern,222,69,464.0,471.0,452.0,18.0
+1611760130138,S,Robertson High (Continuation),Fremont Unified,Alameda,119,1,,,,
+19647330126524,S,Linda Esperanza Marquez High B LIBRA Academy,Los Angeles Unified,Los Angeles,111,82,427.0,427.0,410.0,15.0
+4614080430827,S,Biggs High,Biggs Unified,Butte,34,11,433.0,429.0,406.0,2.0
+4614320433201,S,Durham High,Durham Unified,Butte,76,43,498.0,484.0,472.0,19.0
+19647331930650,S,Phineas Banning Senior High,Los Angeles Unified,Los Angeles,428,309,405.0,424.0,408.0,40.0
+4614400121509,S,Ipakanni Early College Charter,Feather Falls Union Elementary,Butte,14,0,,,,
+18642041830132,S,Westwood Charter,Westwood Unified,Lassen,51,1,,,,
+12753820000000,D,,Mattole Unified,Humboldt,93,6,,,,
+1611760138693,S,Washington High,Fremont Unified,Alameda,442,226,546.0,587.0,549.0,164.0
+19643111930981,S,Beverly Hills High,Beverly Hills Unified,Los Angeles,439,219,574.0,589.0,588.0,173.0
+11626610000000,D,,Willows Unified,Glenn,111,30,459.0,473.0,468.0,9.0
+19644361938372,S,South Hills High,Covina-Valley Unified,Los Angeles,460,271,488.0,499.0,476.0,105.0
+10621171030501,S,Buchanan High,Clovis Unified,Fresno,574,330,522.0,524.0,507.0,189.0
+4100410430090,S,Learning Community Charter,Butte County Office of Education,Butte,47,0,,,,
+7617880000000,D,,Pittsburg Unified,Contra Costa,719,290,446.0,436.0,442.0,64.0
+11626611132851,S,Willows High,Willows Unified,Glenn,99,30,459.0,473.0,468.0,9.0
+1612340130484,S,Crossroads High (Alternative),Newark Unified,Alameda,15,0,,,,
+1611270130450,S,Albany High,Albany City Unified,Alameda,273,178,572.0,599.0,574.0,136.0
+14632970000000,D,,Owens Valley Unified,Inyo,6,1,,,,
+15634120000000,D,,Delano Joint Union High,Kern,977,372,439.0,457.0,436.0,87.0
+12755150000000,D,,Eureka City Schools,Humboldt,321,111,517.0,523.0,502.0,57.0
+19647251995539,S,California Academy of Mathematics and Science,Long Beach Unified,Los Angeles,161,155,581.0,602.0,579.0,137.0
+4615150434803,S,Las Plumas High,Oroville Union High,Butte,262,53,511.0,522.0,489.0,32.0
+19647330122358,S,Humanitas Academy of Art and Technology at Esteban,Los Angeles Unified,Los Angeles,100,65,382.0,377.0,386.0,5.0
+1611760000000,D,,Fremont Unified,Alameda,2511,1537,586.0,626.0,599.0,1215.0
+19647330117077,S,APEX Academy,Los Angeles Unified,Los Angeles,125,47,376.0,371.0,368.0,2.0
+19647330118588,S,Alain Leroy Locke College Prep Academy,Los Angeles Unified,Los Angeles,523,281,358.0,377.0,364.0,15.0
+1611760130062,S,American High,Fremont Unified,Alameda,457,309,573.0,608.0,592.0,243.0
+19647251996503,S,Renaissance High School for the Arts,Long Beach Unified,Los Angeles,119,67,506.0,459.0,483.0,24.0
+19642951936491,S,Nueva Vista Continuation High,Bassett Unified,Los Angeles,46,1,,,,
+19647330127795,S,Contreras Learning Center-School of Social Justice,Los Angeles Unified,Los Angeles,89,76,377.0,369.0,383.0,3.0
+10752750000000,D,,Sierra Unified,Fresno,148,50,522.0,500.0,501.0,24.0
+19643291931088,S,Bonita High,Bonita Unified,Los Angeles,469,260,495.0,500.0,500.0,127.0
+7100740731380,S,Clayton Valley Charter High,Contra Costa County Office of Education,Contra Costa,446,240,512.0,508.0,501.0,124.0
+19647330126482,S,Augustus F. Hawkins High A Critical Design and Gam,Los Angeles Unified,Los Angeles,66,50,361.0,356.0,354.0,0.0
+19647331932920,S,Fairfax Senior High,Los Angeles Unified,Los Angeles,469,275,454.0,466.0,450.0,81.0
+19646341934249,S,Inglewood Continuation High,Inglewood Unified,Los Angeles,83,1,,,,
+7617210730572,S,Independence High,Liberty Union High,Contra Costa,212,2,,,,
+12755151232206,S,Eureka Senior High,Eureka City Schools,Humboldt,249,111,517.0,523.0,502.0,57.0
+9619030000000,D,,Lake Tahoe Unified,El Dorado,277,107,503.0,502.0,488.0,55.0
+1611270000000,D,,Albany City Unified,Alameda,289,178,572.0,599.0,574.0,136.0
+1611190134304,S,Island High (Continuation),Alameda Unified,Alameda,100,2,,,,
+10621580000000,D,,Fowler Unified,Fresno,186,104,424.0,417.0,423.0,19.0
+19647330121285,S,Alliance Cindy and Bill Simon Technology Academy H,Los Angeles Unified,Los Angeles,118,97,382.0,395.0,364.0,7.0
+19647331935568,S,John Marshall Senior High,Los Angeles Unified,Los Angeles,601,365,490.0,493.0,485.0,164.0
+10624141030451,S,Taft High,Sanger Unified,Fresno,39,0,,,,
+19647330126516,S,Linda Esperanza Marquez High A Huntington Park Ins,Los Angeles Unified,Los Angeles,101,45,428.0,405.0,431.0,7.0
+1612590100065,S,Oakland Unity High,Oakland Unified,Alameda,55,49,384.0,396.0,399.0,5.0
+18640891831601,S,Big Valley Jr. Sr. High,Big Valley Joint Unified,Lassen,17,2,,,,
+19643781931666,S,Charter Oak High,Charter Oak Unified,Los Angeles,420,262,470.0,485.0,466.0,97.0
+7616300733725,S,Las Lomas High,Acalanes Union High,Contra Costa,373,247,565.0,554.0,560.0,181.0
+19642460115337,S,Los Angeles County Online High,Antelope Valley Union High,Los Angeles,141,6,,,,
+10622570000000,D,,Kingsburg Joint Union High,Fresno,293,112,487.0,481.0,471.0,44.0
+14101400128454,S,College Bridge Academy,Inyo County Office of Education,Inyo,104,0,,,,
+19647251995935,S,Cabrillo High,Long Beach Unified,Los Angeles,610,230,405.0,408.0,388.0,19.0
+13631150000000,D,,Central Union High,Imperial,905,322,473.0,483.0,466.0,116.0
+11101160130724,S,Success One!,Glenn County Office of Education,Glenn,35,0,,,,
+17640221735000,S,Lower Lake High,Konocti Unified,Lake,136,40,463.0,457.0,459.0,12.0
+19647331933043,S,Benjamin Franklin Senior High,Los Angeles Unified,Los Angeles,306,194,440.0,448.0,427.0,51.0
+12629010000000,D,,Klamath-Trinity Joint Unified,Humboldt,63,21,470.0,440.0,442.0,7.0
+19647330124412,S,Los Angeles River at Sonia Sotomayor Learning Acad,Los Angeles Unified,Los Angeles,82,62,390.0,379.0,383.0,4.0
+1766530000000,D,,SBE - Livermore Valley Charter Preparatory High,Alameda,107,75,516.0,523.0,515.0,45.0
+19647331930403,S,Whitney Young Continuation,Los Angeles Unified,Los Angeles,12,1,,,,
+19647331934454,S,David Starr Jordan Senior High,Los Angeles Unified,Los Angeles,128,46,402.0,394.0,389.0,3.0
+15101571530492,S,Valley Oaks Charter,Kern County Office of Education,Kern,63,17,499.0,476.0,502.0,6.0
+1612420000000,D,,New Haven Unified,Alameda,1130,453,499.0,522.0,494.0,229.0
+16638750101717,S,Crossroads Charter,Armona Union Elementary,Kings,43,0,,,,
+19647331931385,S,Albert Einstein Continuation,Los Angeles Unified,Los Angeles,23,1,,,,
+19642461995398,S,Highland High,Antelope Valley Union High,Los Angeles,796,312,471.0,460.0,458.0,99.0
+1613090114421,S,KIPP King Collegiate High,San Lorenzo Unified,Alameda,122,115,482.0,475.0,478.0,42.0
+10622650116640,S,Dunlap Leadership Academy,Kings Canyon Joint Unified,Fresno,30,0,,,,
+19647330111500,S,Alliance Dr. Olga Mohan High,Los Angeles Unified,Los Angeles,104,108,390.0,422.0,407.0,15.0
+19647330115030,S,Magnolia Science Academy 3,Los Angeles Unified,Los Angeles,47,46,407.0,433.0,418.0,6.0
+19647330117051,S,Edward R. Roybal Learning Center,Los Angeles Unified,Los Angeles,277,151,418.0,409.0,408.0,21.0
+15638260000000,D,,Tehachapi Unified,Kern,326,102,528.0,518.0,501.0,56.0
+1612590136051,S,Oakland Technical High,Oakland Unified,Alameda,450,308,515.0,520.0,503.0,168.0
+33736763330032,S,La Familia Continuation High,Coachella Valley Unified,Riverside,76,1,,,,
+19647250000000,D,,Long Beach Unified,Los Angeles,6767,2878,469.0,470.0,460.0,1018.0
+19647330106435,S,Camino Nuevo Charter High,Los Angeles Unified,Los Angeles,0,106,406.0,418.0,413.0,14.0
+19647330122762,S,Los Angeles Big Picture High,Los Angeles Unified,Los Angeles,14,0,,,,
+19647331932623,S,El Camino Real Charter High,Los Angeles Unified,Los Angeles,943,428,517.0,532.0,514.0,246.0
+7617540731646,S,College Park High,Mt. Diablo Unified,Contra Costa,460,235,540.0,558.0,527.0,154.0
+19642950000000,D,,Bassett Unified,Los Angeles,309,101,429.0,435.0,431.0,21.0
+15737420000000,D,,Sierra Sands Unified,Kern,371,116,518.0,536.0,514.0,70.0
+19647330112557,S,Frederick Douglass Academy High,Los Angeles Unified,Los Angeles,69,56,377.0,365.0,378.0,3.0
+19645191932664,S,El Monte High,El Monte Union High,Los Angeles,468,211,434.0,454.0,430.0,56.0
+19643780000000,D,,Charter Oak Unified,Los Angeles,484,262,470.0,485.0,466.0,97.0
+1612000000000,D,,Livermore Valley Joint Unified,Alameda,975,423,544.0,561.0,533.0,294.0
+11626460000000,D,,Princeton Joint Unified,Glenn,19,7,,,,
+15739080000000,D,,McFarland Unified,Kern,203,100,407.0,420.0,394.0,14.0
+19647331935121,S,Abraham Lincoln Senior High,Los Angeles Unified,Los Angeles,305,181,432.0,462.0,425.0,50.0
+19647330127787,S,Humanities and Arts (HARTS) Academy of Los Angeles,Los Angeles Unified,Los Angeles,63,25,446.0,421.0,425.0,2.0
+19647330124941,S,Alliance Margaret M. Bloomfield Technology Academy,Los Angeles Unified,Los Angeles,0,1,,,,
+12629011234004,S,Hoopa Valley High,Klamath-Trinity Joint Unified,Humboldt,47,21,470.0,440.0,442.0,7.0
+7617540730317,S,Horizons Alternative,Mt. Diablo Unified,Contra Costa,55,2,,,,
+19642121930361,S,Artesia High,ABC Unified,Los Angeles,314,130,453.0,466.0,450.0,31.0
+19645761933597,S,Glendora High,Glendora Unified,Los Angeles,591,329,534.0,554.0,525.0,217.0
+19647330119693,S,RFK Community Schools-UCLA Community K-12,Los Angeles Unified,Los Angeles,75,61,384.0,404.0,392.0,6.0
+15634120116384,S,Robert F. Kennedy High,Delano Joint Union High,Kern,223,85,443.0,449.0,449.0,19.0
+19646591934611,S,La Canada High,La Canada Unified,Los Angeles,358,261,604.0,627.0,605.0,228.0
+10623800124982,S,Ambassador Phillip V. Sanchez Public Charter,Raisin City Elementary,Fresno,291,0,,,,
+7616300000000,D,,Acalanes Union High,Contra Costa,1251,961,594.0,601.0,598.0,816.0
+12101240000000,D,,Humboldt County Office of Education,Humboldt,70,35,620.0,534.0,579.0,32.0
+10621660000000,D,,Fresno Unified,Fresno,5057,2216,435.0,438.0,427.0,508.0
+17640141734359,S,Kelseyville High,Kelseyville Unified,Lake,122,42,500.0,468.0,491.0,18.0
+7617540000000,D,,Mt. Diablo Unified,Contra Costa,2236,753,512.0,523.0,506.0,402.0
+12628100000000,D,,Fortuna Union High,Humboldt,254,92,514.0,506.0,492.0,48.0
+7617540731836,S,Concord High,Mt. Diablo Unified,Contra Costa,343,121,491.0,505.0,488.0,56.0
+19647330124529,S,Rancho Dominguez Preparatory,Los Angeles Unified,Los Angeles,187,125,423.0,407.0,420.0,15.0
+19647330124503,S,Green Design at Diego Rivera Learning Complex,Los Angeles Unified,Los Angeles,80,49,370.0,375.0,375.0,1.0
+19642461995844,S,Lancaster High,Antelope Valley Union High,Los Angeles,564,238,470.0,462.0,449.0,74.0
+10621171030196,S,Clovis West High,Clovis Unified,Fresno,538,335,508.0,526.0,507.0,176.0
+19647330122275,S,Academy of Environmental & Social Policy (ESP) at,Los Angeles Unified,Los Angeles,68,45,396.0,386.0,390.0,3.0
+15636851530997,S,Boron Junior-Senior High,Muroc Joint Unified,Kern,43,9,,,,
+19644361936418,S,Northview High,Covina-Valley Unified,Los Angeles,313,158,433.0,431.0,426.0,28.0
+15635291530369,S,Centennial High,Kern High,Kern,433,204,509.0,519.0,489.0,108.0
+9100900930123,S,Charter Community School Home Study Academy,El Dorado County Office of Education,El Dorado,94,16,564.0,550.0,527.0,13.0
+19647331930692,S,Thomas Riley High,Los Angeles Unified,Los Angeles,31,2,,,,
+7616480000000,D,,Antioch Unified,Contra Costa,1681,469,480.0,474.0,469.0,174.0
+19647330117721,S,Contreras Learning Center-Academic Leadership Comm,Los Angeles Unified,Los Angeles,78,57,384.0,412.0,390.0,4.0
+19644361932086,S,Covina High,Covina-Valley Unified,Los Angeles,305,150,454.0,462.0,452.0,36.0
+1751010130583,S,Amador Valley High,Pleasanton Unified,Alameda,650,488,596.0,614.0,592.0,410.0
+10622810000000,D,,Laton Joint Unified,Fresno,47,0,,,,
+1612590130617,S,"Oakland Military Institute, College Preparatory Ac",Oakland Unified,Alameda,74,66,417.0,429.0,418.0,12.0
+9618530936302,S,Ponderosa High,El Dorado Union High,El Dorado,433,205,539.0,564.0,527.0,149.0
+19642460126003,S,Academies of the Antelope Valley,Antelope Valley Union High,Los Angeles,9,3,,,,
+19647330126532,S,Linda Esperanza Marquez High C School of Social Ju,Los Angeles Unified,Los Angeles,84,44,436.0,445.0,423.0,7.0
+10623640000000,D,,Parlier Unified,Fresno,225,78,387.0,398.0,386.0,5.0
+19646911996438,S,Environmental Charter High,Lawndale Elementary,Los Angeles,116,116,443.0,445.0,446.0,26.0
+17640140000000,D,,Kelseyville Unified,Lake,133,42,500.0,468.0,491.0,18.0
+19643940000000,D,,Claremont Unified,Los Angeles,622,405,517.0,524.0,518.0,228.0
+5615560532507,S,Bret Harte Union High,Bret Harte Union High,Calaveras,163,60,547.0,550.0,541.0,43.0
+10625470120535,S,Crescent View South Charter,Westside Elementary,Fresno,305,0,,,,
+19647331934371,S,Thomas Jefferson Senior High,Los Angeles Unified,Los Angeles,242,127,368.0,377.0,373.0,6.0
+49709614930319,S,Orchard View,Twin Hills Union Elementary,Sonoma,25,5,,,,
+10621661034214,S,McLane High,Fresno Unified,Fresno,450,212,370.0,388.0,376.0,8.0
+10621170113555,S,Clovis North High,Clovis Unified,Fresno,493,328,524.0,535.0,519.0,193.0
+37735693731221,S,Pacific View Charter,Oceanside Unified,San Diego,117,5,,,,
+19643520000000,D,,Centinela Valley Union High,Los Angeles,2029,695,416.0,418.0,415.0,104.0
+19647331935519,S,Manual Arts Senior High,Los Angeles Unified,Los Angeles,347,209,373.0,374.0,376.0,10.0
+18640890000000,D,,Big Valley Joint Unified,Lassen,17,2,,,,
+19644511932441,S,Downey High,Downey Unified,Los Angeles,1025,455,464.0,456.0,454.0,126.0
+7616300107524,S,Acalanes Center for Independent Study,Acalanes Union High,Contra Costa,17,2,,,,
+4614240431676,S,Chico High,Chico Unified,Butte,436,164,543.0,549.0,521.0,112.0
+13631151333004,S,Central Union High,Central Union High,Imperial,377,128,468.0,486.0,464.0,46.0
+19647251934678,S,Lakewood High,Long Beach Unified,Los Angeles,873,426,469.0,469.0,454.0,136.0
+19645681933472,S,Daily (Allan F.) High (Continuation),Glendale Unified,Los Angeles,180,2,,,,
+11765620000000,D,,Hamilton Unified,Glenn,68,30,456.0,465.0,466.0,11.0
+7616300730283,S,Acalanes High,Acalanes Union High,Contra Costa,296,234,586.0,604.0,587.0,195.0
+19647330111575,S,Animo Ralph Bunche High,Los Angeles Unified,Los Angeles,126,80,361.0,385.0,387.0,1.0
+1612590130179,S,Street Academy (Alternative),Oakland Unified,Alameda,26,3,,,,
+19101991995257,S,Alternative Opportunity Programs,Los Angeles County Office of Education,Los Angeles,127,0,,,,
+19647331932888,S,Downtown Business High,Los Angeles Unified,Los Angeles,211,195,475.0,505.0,464.0,73.0
+10621250000000,D,,Coalinga-Huron Unified,Fresno,317,72,465.0,446.0,455.0,24.0
+1611760130435,S,Vista Alternative,Fremont Unified,Alameda,23,0,,,,
+19647330109553,S,PUC CA Academy for Liberal Studies Early College H,Los Angeles Unified,Los Angeles,46,53,422.0,435.0,437.0,6.0
+6616140000000,D,,Pierce Joint Unified,Colusa,87,27,458.0,443.0,432.0,8.0
+19642610000000,D,,Arcadia Unified,Los Angeles,925,629,579.0,635.0,592.0,539.0
+12626870000000,D,,Northern Humboldt Union High,Humboldt,419,168,546.0,533.0,515.0,108.0
+19643031935618,S,Mayfair High,Bellflower Unified,Los Angeles,511,234,490.0,495.0,478.0,99.0
+1611760130534,S,Circle of Independent Learning,Fremont Unified,Alameda,44,5,,,,
+19642790000000,D,,Azusa Unified,Los Angeles,767,276,442.0,440.0,432.0,54.0
+19647251936947,S,Polytechnic High,Long Beach Unified,Los Angeles,1139,660,479.0,483.0,473.0,267.0
+7617960730598,S,Hercules High,West Contra Costa Unified,Contra Costa,209,196,451.0,454.0,454.0,57.0
+10623641034990,S,Parlier High,Parlier Unified,Fresno,185,78,387.0,398.0,386.0,5.0
+16639250118919,S,Sierra Pacific High,Hanford Joint Union High,Kings,204,64,481.0,483.0,464.0,21.0
+9618530930164,S,Union Mine High,El Dorado Union High,El Dorado,208,75,533.0,517.0,498.0,40.0
+10738091030121,S,Firebaugh High,Firebaugh-Las Deltas Unified,Fresno,168,84,401.0,373.0,396.0,4.0
+13630811331404,S,Brawley High,Brawley Union High,Imperial,346,156,452.0,451.0,442.0,43.0
+7100740000000,D,,Contra Costa County Office of Education,Contra Costa,629,313,498.0,501.0,490.0,143.0
+19647331934033,S,Hollywood Senior High,Los Angeles Unified,Los Angeles,341,235,448.0,447.0,444.0,57.0
+10621661030840,S,Carter G. Woodson Public Charter,Fresno Unified,Fresno,169,0,,,,
+10624141036094,S,Sanger High,Sanger Unified,Fresno,593,287,434.0,446.0,430.0,58.0
+10624301036672,S,Selma High,Selma Unified,Fresno,375,186,434.0,422.0,425.0,32.0
+19645271932706,S,El Rancho High,El Rancho Unified,Los Angeles,685,391,441.0,458.0,435.0,90.0
+19647330126557,S,Visual and Performing Arts at Legacy High School C,Los Angeles Unified,Los Angeles,30,19,392.0,379.0,386.0,1.0
+19647330117598,S,Alliance Health Services Academy High,Los Angeles Unified,Los Angeles,112,83,380.0,390.0,393.0,10.0
+19647330115253,S,Discovery Charter Preparatory No. 2,Los Angeles Unified,Los Angeles,78,72,365.0,371.0,373.0,3.0
+7616630000000,D,,Byron Union Elementary,Contra Costa,46,0,,,,
+7617210000000,D,,Liberty Union High,Contra Costa,2106,815,493.0,485.0,487.0,353.0
+19647331930940,S,John R. Wooden High,Los Angeles Unified,Los Angeles,49,3,,,,
+1751010130096,S,Foothill High,Pleasanton Unified,Alameda,522,394,585.0,607.0,587.0,326.0
+14101400000000,D,,Inyo County Office of Education,Inyo,993,4,,,,
+10739991033430,S,Kerman High,Kerman Unified,Fresno,292,132,434.0,426.0,425.0,21.0
+55723895530043,S,Theodore Bird High,Sonora Union High,Tuolumne,39,1,,,,
+7616300734244,S,Miramonte High,Acalanes Union High,Contra Costa,253,218,628.0,633.0,633.0,203.0
+4615310437350,S,Paradise Senior High,Paradise Unified,Butte,229,52,526.0,545.0,504.0,32.0
+9737830000000,D,,Black Oak Mine Unified,El Dorado,121,27,537.0,541.0,514.0,20.0
+1611430134924,S,Berkeley Technology Academy,Berkeley Unified,Alameda,59,4,,,,
+7617210730457,S,Freedom High,Liberty Union High,Contra Costa,594,227,470.0,455.0,464.0,70.0
+19642460000000,D,,Antelope Valley Union High,Los Angeles,7334,2044,457.0,448.0,446.0,564.0
+15634120100529,S,Cesar E. Chavez High,Delano Joint Union High,Kern,317,162,439.0,463.0,439.0,37.0
+1611760135244,S,Mission San Jose High,Fremont Unified,Alameda,518,453,653.0,699.0,671.0,421.0
+19647091996313,S,Animo Leadership High,Lennox,Los Angeles,126,119,405.0,424.0,416.0,18.0
+15635291530435,S,Kern Workforce 2000 Academy,Kern High,Kern,213,0,,,,
+10752751036938,S,Sierra High,Sierra Unified,Fresno,132,50,522.0,500.0,501.0,24.0
+12630401237007,S,South Fork Junior - Senior High,Southern Humboldt Joint Unified,Humboldt,46,14,544.0,509.0,499.0,7.0
+19645191937481,S,Rosemead High,El Monte Union High,Los Angeles,448,277,473.0,505.0,469.0,124.0
+16638750112698,S,California Virtual Academy @ Kings,Armona Union Elementary,Kings,58,3,,,,
+19647330111641,S,Alliance Ouchi-O'Donovan 6-12 Complex,Los Angeles Unified,Los Angeles,141,124,388.0,381.0,397.0,12.0
+38684783830353,S,International Studies Academy,San Francisco Unified,San Francisco,40,25,430.0,423.0,409.0,5.0
+10621661030642,S,School of Unlimited Learning,Fresno Unified,Fresno,100,0,,,,
+1611190106401,S,Alameda Science and Technology Institute,Alameda Unified,Alameda,36,36,562.0,590.0,555.0,29.0
+17640300000000,D,,Lakeport Unified,Lake,125,51,500.0,511.0,497.0,28.0
+15635291535087,S,Shafter High,Kern High,Kern,309,79,442.0,464.0,440.0,16.0
+19642461937051,S,Quartz Hill High,Antelope Valley Union High,Los Angeles,780,344,499.0,494.0,486.0,152.0
+19647331932383,S,Susan Miller Dorsey Senior High,Los Angeles Unified,Los Angeles,271,143,374.0,359.0,378.0,6.0
+1613090130849,S,Arroyo High,San Lorenzo Unified,Alameda,415,218,489.0,521.0,479.0,99.0
+19647330126508,S,Augustus F. Hawkins High C Responsible Indigenous,Los Angeles Unified,Los Angeles,55,52,342.0,341.0,346.0,1.0
+19647330100800,S,Central City Value,Los Angeles Unified,Los Angeles,104,109,399.0,395.0,404.0,11.0
+7616480730101,S,Live Oak High (Continuation),Antioch Unified,Contra Costa,109,1,,,,
+15637761530377,S,Abraham Lincoln Alternative,Southern Kern Unified,Kern,19,0,,,,
+19643371931237,S,Burroughs High,Burbank Unified,Los Angeles,610,338,519.0,521.0,509.0,183.0
+1612590112797,S,Coliseum College Prep Academy,Oakland Unified,Alameda,51,38,373.0,374.0,383.0,2.0
+19643521933951,S,Hawthorne High,Centinela Valley Union High,Los Angeles,467,179,412.0,405.0,420.0,26.0
+14632480000000,D,,Big Pine Unified,Inyo,9,3,,,,
+51714640107722,S,River Valley High,Yuba City Unified,Sutter,383,145,488.0,502.0,479.0,64.0
+12753741232909,S,Ferndale High,Ferndale Unified,Humboldt,29,18,507.0,520.0,511.0,11.0
+12630400000000,D,,Southern Humboldt Joint Unified,Humboldt,47,14,544.0,509.0,499.0,7.0
+19642460100081,S,William J. (Pete) Knight High,Antelope Valley Union High,Los Angeles,797,303,441.0,435.0,442.0,77.0
+15737421531367,S,Burroughs High,Sierra Sands Unified,Kern,319,116,518.0,536.0,514.0,70.0
+19647330100750,S,Wallis Annenberg High,Los Angeles Unified,Los Angeles,85,85,414.0,424.0,416.0,11.0
+7617960735316,S,Pinole Valley High,West Contra Costa Unified,Contra Costa,296,246,426.0,417.0,422.0,55.0
+10621660114553,S,University High,Fresno Unified,Fresno,110,113,604.0,587.0,593.0,102.0
+10622651030378,S,Mountain View (Alternative),Kings Canyon Joint Unified,Fresno,99,1,,,,
+19647330106849,S,Animo Pat Brown,Los Angeles Unified,Los Angeles,124,121,386.0,412.0,377.0,14.0
+19647330124370,S,"Cesar E. Chavez Learning Academies-Arts,Theatre, E",Los Angeles Unified,Los Angeles,104,63,361.0,354.0,369.0,2.0
+19647330112862,S,Student Empowerment Academy,Los Angeles Unified,Los Angeles,55,35,360.0,370.0,372.0,1.0
+7617960733253,S,Gompers (Samuel) Continuation,West Contra Costa Unified,Contra Costa,173,19,314.0,289.0,312.0,0.0
+7618040000000,D,,San Ramon Valley Unified,Contra Costa,2441,1724,582.0,612.0,581.0,1403.0
+14766871431600,S,Bishop Union High,Bishop Unified,Inyo,158,73,494.0,506.0,476.0,38.0
+7617960735902,S,Richmond High,West Contra Costa Unified,Contra Costa,335,273,357.0,354.0,358.0,11.0
+19647251930411,S,Avalon K-12,Long Beach Unified,Los Angeles,54,30,501.0,515.0,492.0,15.0
+1612590125716,S,Fremont High,Oakland Unified,Alameda,147,66,399.0,398.0,392.0,6.0
+10622650000000,D,,Kings Canyon Joint Unified,Fresno,754,235,441.0,446.0,437.0,57.0
+10101080119628,S,Big Picture High School - Fresno,Fresno County Office of Education,Fresno,20,5,,,,
+19645840000000,D,,Gorman Elementary,Los Angeles,174,35,516.0,473.0,473.0,16.0
+19647330124404,S,Cesar E. Chavez Learning Academies-Teacher Prepara,Los Angeles Unified,Los Angeles,113,50,402.0,389.0,401.0,4.0
+12629271230150,S,Pacific View Charter,Loleta Union Elementary,Humboldt,22,0,,,,
+45752670000000,D,,Gateway Unified,Shasta,266,47,507.0,493.0,478.0,22.0
+1612910000000,D,,San Leandro Unified,Alameda,752,325,460.0,462.0,460.0,104.0
+10751270000000,D,,Mendota Unified,Fresno,192,62,385.0,395.0,378.0,4.0
+10738090000000,D,,Firebaugh-Las Deltas Unified,Fresno,174,84,401.0,373.0,396.0,4.0
+19646341936046,S,Morningside High,Inglewood Unified,Los Angeles,232,116,380.0,368.0,379.0,4.0
+7618040734368,S,Monte Vista High,San Ramon Valley Unified,Contra Costa,516,362,566.0,591.0,566.0,271.0
+6615980630046,S,Colusa Alternative Home,Colusa Unified,Colusa,14,0,,,,
+7617960730325,S,Vista High (Alternative),West Contra Costa Unified,Contra Costa,65,27,393.0,378.0,404.0,1.0
+19647331932540,S,Eagle Rock High,Los Angeles Unified,Los Angeles,413,288,469.0,471.0,460.0,101.0
+19647331934157,S,Huntington Park Senior High,Los Angeles Unified,Los Angeles,369,185,387.0,391.0,388.0,12.0
+1611920133629,S,Hayward High,Hayward Unified,Alameda,384,162,430.0,440.0,433.0,30.0
+14101400128447,S,The Education Corps,Inyo County Office of Education,Inyo,243,3,,,,
+1612750130286,S,Millennium High Alternative,Piedmont City Unified,Alameda,31,10,,,,
+19642461930213,S,Antelope Valley High,Antelope Valley Union High,Los Angeles,371,138,412.0,400.0,405.0,10.0
+10739650000000,D,,Central Unified,Fresno,1071,368,451.0,449.0,449.0,92.0
+1612910134528,S,Lincoln High (Continuation),San Leandro Unified,Alameda,99,1,,,,
+15635291530047,S,Nueva Continuation High,Kern High,Kern,81,1,,,,
+7616970000000,D,,John Swett Unified,Contra Costa,119,31,477.0,512.0,485.0,14.0
+19647331930429,S,View Park Continuation,Los Angeles Unified,Los Angeles,27,8,,,,
+36678500102830,S,Wilmer Amina Carter High,Rialto Unified,San Bernardino,556,265,429.0,436.0,436.0,48.0
+19647330124933,S,PUC Early College Academy for Leaders and Scholars,Los Angeles Unified,Los Angeles,65,67,383.0,381.0,401.0,8.0
+13631491335306,S,Holtville High,Holtville Unified,Imperial,140,67,441.0,451.0,434.0,13.0
+19645761939677,S,Whitcomb Continuation High,Glendora Unified,Los Angeles,57,1,,,,
+19647330115212,S,Magnolia Science Academy 2,Los Angeles Unified,Los Angeles,29,23,446.0,457.0,427.0,6.0
+27660680000000,D,,South Monterey County Joint Union High,Monterey,476,95,449.0,425.0,442.0,20.0
+4614570000000,D,,Golden Feather Union Elementary,Butte,11,0,,,,
+6615980630012,S,Colusa Alternative High (Continuation),Colusa Unified,Colusa,16,1,,,,
+13630810000000,D,,Brawley Union High,Imperial,470,156,452.0,451.0,442.0,43.0

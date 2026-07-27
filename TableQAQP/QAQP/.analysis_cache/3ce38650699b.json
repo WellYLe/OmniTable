@@ -1,1 +1,0 @@
-{"question_type": "frequency", "relevant_columns": ["RestingECG"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a frequency question asking for the least common category in RestingECG. With only 918 rows, a full scan is efficient and accurate. No sampling or AQP needed."}

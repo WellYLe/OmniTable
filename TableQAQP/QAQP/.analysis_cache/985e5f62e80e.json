@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["MonthlyCharges"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a simple MAX aggregation on MonthlyCharges with no filters. The exact maximum can be found directly via SQL without sampling. No AQP needed."}

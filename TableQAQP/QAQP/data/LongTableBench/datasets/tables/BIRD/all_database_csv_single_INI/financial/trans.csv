@@ -1,0 +1,76 @@
+trans_id,account_id,date,type,operation,amount,balance,k_symbol,bank,account
+2979432,9.87×10^+03,MCMXCIV-X-XV,VYDAJ,VYBER,"five thousand, eight hundred",3.38×10^+04,,zero,zero
+766765,2.62×10^+03,MCMXCV-VII-XVI,VYDAJ,VYBER,"one thousand, seven hundred and sixty",1.93×10^+04,,zero,zero
+3440504,1.06×10^+03,MCMXCVI-VII-XXXI,PRIJEM,,one hundred and forty-four,3.81×10^+04,UROK,zero,zero
+958263,3.26×10^+03,MCMXCVI-XI-VI,VYDAJ,VYBER,eight hundred,2.31×10^+04,,zero,zero
+3609536,2.41×10^+03,MCMXCVI-X-XXXI,PRIJEM,,one hundred and five,2.72×10^+04,UROK,zero,zero
+839867,2.86×10^+03,MCMXCVII-X-XXXI,VYDAJ,VYBER,fifteen,4.00×10^+04,SLUZBY,zero,zero
+1693931,5.74×10^+03,MCMXCVI-X-XXXI,VYDAJ,VYBER,fifteen,1.01×10^+04,SLUZBY,zero,zero
+939430,3.21×10^+03,MCMXCVIII-III-XXXI,VYDAJ,VYBER,fifteen,3.97×10^+04,SLUZBY,zero,zero
+880696,3.00×10^+03,MCMXCV-IX-II,VYDAJ,VYBER,"two thousand, four hundred",3.82×10^+04,,zero,zero
+2789333,9.24×10^+03,MCMXCVII-X-IX,VYDAJ,PREVOD NA UCET,"two thousand, two hundred and seventy-six",8.39×10^+04, ,AB,"ten million, six hundred and ninety-two thousand, four hundred and ninety-five point zero"
+936854,3.20×10^+03,MCMXCVIII-V-XXX,VYDAJ,VYBER,six hundred and sixty,2.80×10^+04,,zero,zero
+1136540,3.88×10^+03,MCMXCVIII-I-XVIII,PRIJEM,VKLAD,seven hundred,5.23×10^+04,,zero,zero
+802620,2.74×10^+03,MCMXCVIII-VI-VII,PRIJEM,VKLAD,"fourteen thousand, one hundred and twelve",3.18×10^+04,,zero,zero
+374531,1.28×10^+03,MCMXCVII-XI-XXX,VYDAJ,VYBER,fifteen,2.47×10^+04,SLUZBY,zero,zero
+522898,1.78×10^+03,MCMXCVIII-VII-XXXI,VYDAJ,VYBER,fifteen,3.81×10^+04,SLUZBY,zero,zero
+576483,1.96×10^+03,MCMXCVI-VIII-I,VYDAJ,VYBER,"ten thousand, one hundred",4.06×10^+04,,zero,zero
+1009468,3.45×10^+03,MCMXCVII-II-X,VYDAJ,VYBER,"two thousand, four hundred",2.38×10^+04,,zero,zero point zero
+1546808,5.26×10^+03,MCMXCVII-V-XIII,PRIJEM,VKLAD,"five thousand, nine hundred and twenty-five",3.70×10^+04,,zero,zero
+3621233,2.74×10^+03,MCMXCVII-V-XXXI,PRIJEM,,one hundred and eighty-nine,4.50×10^+04,UROK,zero,zero
+839731,2.86×10^+03,MCMXCVII-XII-XXV,VYDAJ,VYBER,"eight thousand, one hundred",6.81×10^+04,,zero,zero
+274981,9.42×10^+02,MCMXCVI-IX-XVIII,PRIJEM,VKLAD,six hundred,4.52×10^+04,,zero,zero
+1644451,5.57×10^+03,MCMXCVI-X-I,VYDAJ,VYBER,"eighteen thousand, two hundred",4.29×10^+04,,zero,zero
+1779439,6.03×10^+03,MCMXCVIII-II-XXI,VYDAJ,VYBER,"nine thousand, five hundred",1.19×10^+04,,zero,zero
+35482,1.14×10^+02,MCMXCVIII-XII-XI,PRIJEM,PREVOD Z UCTU,"four thousand, two hundred and thirty-four",2.65×10^+04,DUCHOD,ST,"ninety-four million, seven hundred and sixty-nine thousand, seven hundred and nine point zero"
+553737,1.88×10^+03,MCMXCVII-IV-XV,PRIJEM,VKLAD,six hundred,2.34×10^+04,,zero,zero
+3606033,2.30×10^+03,MCMXCVII-IV-XXX,PRIJEM,,two hundred and forty-three,6.07×10^+04,UROK,zero,zero
+876995,2.99×10^+03,MCMXCV-V-XXXI,VYDAJ,VYBER,fifteen,3.60×10^+04,SLUZBY,zero,zero
+3543801,4.01×10^+02,MCMXCVIII-IV-XXX,PRIJEM,,one hundred and fifteen,3.03×10^+04,UROK,zero,zero
+2893164,9.58×10^+03,MCMXCVIII-XI-XX,PRIJEM,VKLAD,"twenty-nine thousand, nine hundred and eighty-three",1.01×10^+05,,zero,zero
+3518487,1.01×10^+04,MCMXCVII-XI-XXX,PRIJEM,,three hundred and four,6.02×10^+04,UROK,zero,zero
+754578,2.57×10^+03,MCMXCVII-II-XI,PRIJEM,VKLAD,"ten thousand, one hundred",5.14×10^+04,,zero,zero
+220059,7.48×10^+02,MCMXCIV-III-VI,PRIJEM,VKLAD,"nine thousand, seven hundred and thirty-eight",3.38×10^+04,,zero,zero
+3640486,3.32×10^+03,MCMXCVI-IV-XXX,PRIJEM,,seventy,8.17×10^+04,UROK,zero,zero
+1067964,3.65×10^+03,MCMXCVI-V-XI,VYDAJ,PREVOD NA UCET,four,5.14×10^+04, ,ST,"seventeen million, five hundred and sixteen thousand, five hundred and thirty-five point zero"
+981983,3.35×10^+03,MCMXCVIII-XI-XI,PRIJEM,VKLAD,"four thousand, four hundred and eight",2.06×10^+04,,zero,zero
+3599548,2.09×10^+03,MCMXCIV-V-XXXI,PRIJEM,,one hundred and seventeen,2.52×10^+04,UROK,zero,zero
+3655077,3.77×10^+03,MCMXCVII-X-XXXI,PRIJEM,,one hundred and thirteen,2.81×10^+04,UROK,zero,zero
+708163,2.42×10^+03,MCMXCIII-X-IX,VYDAJ,PREVOD NA UCET,"five thousand, nine hundred and thirty-six",1.84×10^+04,SIPO,KL,"sixty-four million, twenty-eight thousand, six hundred and sixty-two point zero"
+1123259,3.84×10^+03,MCMXCVIII-XI-VI,VYDAJ,PREVOD NA UCET,"five thousand, three hundred and eight",4.27×10^+04,POJISTNE,YZ,"thirty-two million, six hundred and eighty-three thousand, four hundred and two point zero"
+1144120,3.91×10^+03,MCMXCVII-X-XXIX,VYDAJ,VYBER,eleven thousand,3.15×10^+04,,zero,zero
+45383,1.51×10^+02,MCMXCVI-IX-XX,VYDAJ,VYBER,"three thousand, four hundred",1.22×10^+04,,zero,zero
+74287,2.45×10^+02,MCMXCV-VI-IX,VYDAJ,VYBER,"one thousand, eight hundred",7.48×10^+03,,zero,zero
+3629097,2.98×10^+03,MCMXCVI-II-XXIX,PRIJEM,,seventy-six,1.90×10^+04,UROK,zero,zero
+3650201,3.63×10^+03,MCMXCVIII-I-XXXI,PRIJEM,,one hundred,1.56×10^+04,UROK,zero,zero
+265688,9.07×10^+02,MCMXCVII-IV-XIX,VYDAJ,VYBER,"three thousand, four hundred",1.62×10^+04,,zero,zero
+46727,1.55×10^+02,MCMXCVI-I-VI,VYDAJ,VYBER,three hundred,2.40×10^+04,,zero,zero
+403251,1.37×10^+03,MCMXCV-XII-VIII,VYDAJ,PREVOD NA UCET,"one thousand, six hundred and twenty-eight",1.80×10^+04,SIPO,MN,"six million, three hundred and forty-eight thousand, three hundred and twenty-four point zero"
+1649443,5.59×10^+03,MCMXCVII-V-XIII,VYDAJ,PREVOD NA UCET,"two thousand, eight hundred and seventy-two",3.25×10^+04, ,UV,"forty-four million, five hundred and twelve thousand and twenty-one point zero"
+559597,1.90×10^+03,MCMXCVII-XI-V,VYDAJ,PREVOD NA UCET,"two thousand, nine hundred and ninety-one",2.66×10^+04,SIPO,WX,"seventy-two million, thirty-six thousand and three point zero"
+3446101,8.49×10^+02,MCMXCVII-VII-XXXI,PRIJEM,,sixty-one,2.29×10^+04,UROK,zero,zero
+3468521,4.10×10^+03,MCMXCVIII-VIII-XXXI,PRIJEM,,three hundred and twenty-eight,3.42×10^+04,UROK,zero,zero
+3578795,1.47×10^+03,MCMXCVII-V-XXXI,PRIJEM,,seventy-seven,1.52×10^+04,UROK,zero,zero
+752380,2.57×10^+03,MCMXCVIII-II-XXVIII,VYDAJ,VYBER,fifteen,1.09×10^+04,SLUZBY,zero,zero
+893441,3.04×10^+03,MCMXCVII-XI-XXIV,VYDAJ,VYBER,"three thousand, two hundred",2.44×10^+04,,zero,zero
+80060,2.68×10^+02,MCMXCVII-VII-XV,VYBER,VYBER,"fifteen thousand, three hundred and twenty-nine",3.68×10^+04,,zero,zero
+1701450,5.77×10^+03,MCMXCVI-V-XXXI,VYDAJ,VYBER,four thousand and eighty,2.43×10^+04,,zero,zero
+3597361,2.02×10^+03,MCMXCVIII-VI-XXX,PRIJEM,,seventy-six,1.85×10^+04,UROK,zero,zero
+3475547,8.49×10^+03,MCMXCVI-IV-XXX,PRIJEM,,one hundred and sixty-one,4.36×10^+04,UROK,zero,zero
+612337,2.09×10^+03,MCMXCVII-III-VII,VYDAJ,VYBER,"twenty-nine thousand, three hundred",5.61×10^+04,,zero,zero
+97077,3.32×10^+02,MCMXCVII-II-XI,PRIJEM,PREVOD Z UCTU,"three thousand, seven hundred and twenty-seven",3.26×10^+04,,CD,"forty-five million, three thousand, two hundred and twenty-nine point zero"
+2733119,9.04×10^+03,MCMXCIV-I-XI,VYDAJ,VYBER,"nineteen thousand, two hundred",1.36×10^+03,,zero,zero
+586036,1.99×10^+03,MCMXCVI-I-XXXI,VYDAJ,VYBER,fifteen,3.61×10^+04,SLUZBY,zero,zero
+710789,2.43×10^+03,MCMXCVIII-IX-XVIII,VYDAJ,VYBER,"five thousand, three hundred",5.11×10^+04,,zero,zero
+602165,2.05×10^+03,MCMXCVII-V-XXX,VYDAJ,VYBER,"two thousand, four hundred",3.22×10^+04,,zero,zero
+3635031,3.16×10^+03,MCMXCVI-VII-XXXI,PRIJEM,,one hundred and ninety-six,8.98×10^+04,UROK,zero,zero
+3579463,1.49×10^+03,MCMXCVIII-IV-XXX,PRIJEM,,seventy-eight,1.75×10^+04,UROK,zero,zero
+525273,1.79×10^+03,MCMXCVI-I-XXV,VYDAJ,VYBER,nine hundred and sixty,1.58×10^+04,,zero,zero
+55093,1.84×10^+02,MCMXCVI-XII-XXVII,VYDAJ,VYBER,nine hundred,4.86×10^+04,,zero,zero
+2305116,7.61×10^+03,MCMXCVIII-VII-XXVII,PRIJEM,VKLAD,"nineteen thousand, six hundred",3.52×10^+04,,zero,zero
+460918,1.57×10^+03,MCMXCVII-IX-XIV,VYDAJ,VYBER,"one thousand, six hundred",3.86×10^+04,,zero,zero
+3526849,1.10×10^+04,MCMXCVI-XII-XXXI,PRIJEM,,two hundred and thirty-one,5.80×10^+04,UROK,zero,zero
+3605046,2.27×10^+03,MCMXCVIII-IV-XXX,PRIJEM,,two hundred and two,4.89×10^+04,UROK,zero,zero
+329199,1.12×10^+03,MCMXCVI-V-XII,PRIJEM,VKLAD,"sixteen thousand, two hundred and thirty",4.91×10^+04,,zero,zero
+340367,1.15×10^+03,MCMXCVIII-X-XXXI,VYDAJ,VYBER,thirty,6.27×10^+04,SLUZBY,zero,zero
+3655648,3.79×10^+03,MCMXCV-III-XXXI,PRIJEM,,one hundred and forty,3.40×10^+04,UROK,zero,zero

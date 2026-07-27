@@ -1,0 +1,26 @@
+id,baseSetSize,block,booster,code,isFoilOnly,isForeignOnly,isNonFoilOnly,isOnlineOnly,isPartialPreview,keyruneCode,mcmId,mcmIdExtras,mcmName,mtgoCode,name,parentCode,releaseDate,tcgplayerGroupId,totalSetSize,type
+538,1.53×10^+02,,zero,WC02,zero,N,N,zero,0.00×10^+00,DEFAULT,,zero,,,World Championship Decks 2002,,MMII-VIII-XIV,,153,memorabilia
+138,5.00×10^+00,Judge Gift Cards,zero,G08,one,N,N,zero,0.00×10^+00,DCI,,zero,,,Judge Gift Cards 2008,,MMVIII-I-I,6.20×10^+01,5,promo
+366,1.00×10^+00,,zero,PLNY,one,N,N,zero,0.00×10^+00,PMEI,,zero,,,2018 Lunar New Year,,MMXVIII-II-XVI,,1,promo
+370,5.00×10^+00,,zero,PM11,zero,N,N,zero,0.00×10^+00,M11,,zero,,,Magic 2011 Promos,M11,MMX-VII-XV,,5,promo
+146,1.33×10^+02,,zero,GK2,zero,N,N,zero,0.00×10^+00,RNA,,zero,,,RNA Guild Kit,,MMXIX-II-XV,2.39×10^+03,133,box
+186,6.20×10^+01,,zero,JVC,zero,N,N,zero,0.00×10^+00,DD2,,zero,,,Duel Decks Anthology: Jace vs. Chandra,,MMXIV-XII-V,,62,duel_deck
+439,2.00×10^+00,,zero,PSUM,one,N,N,zero,0.00×10^+00,10E,,zero,,,Summer of Magic,,MMVII-VII-XXI,,2,promo
+356,0.00×10^+00,,zero,PKHC,one,N,I,zero,0.00×10^+00,KHC,,zero,,,Kaldheim Commander Promos,KHC,MMXXI-II-V,,0,promo
+336,5.00×10^+00,,zero,PGRU,zero,N,I,zero,0.00×10^+00,PGRU,,zero,,,Guru,,MCMXCIX-VII-XII,5.60×10^+01,5,promo
+409,6.00×10^+00,Magic Player Rewards,zero,PR2,zero,N,I,zero,0.00×10^+00,DCI,,zero,,,Magic Player Rewards 2002,,MMII-I-I,,6,promo
+332,8.00×10^+00,,zero,PG08,one,N,N,zero,0.00×10^+00,DCI,,zero,,,Gateway 2008,,MMVIII-I-I,,8,promo
+395,6.00×10^+00,Scars of Mirrodin,zero,PNPH,zero,N,N,zero,0.00×10^+00,NPH,,zero,,,New Phyrexia Promos,NPH,MMXI-V-XII,,6,promo
+551,2.85×10^+02,,"{'arena': {'boosters': [{'contents': {'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'name': 'Zendikar Rising Arena Booster', 'sheets': {'common': {'balanceColors': True, 'cards': {'01d1ef65-cbcd-5b28-85c8-0edeca7e",ZNR,zero,N,N,zero,0.00×10^+00,ZNR,3.40×10^+03,"three thousand, four hundred and seventy-four point zero",Zendikar Rising,ZNR,Zendikar Rising,,MMXX-IX-XXV,2.65×10^+03,392,expansion
+3,3.32×10^+02,,"{'default': {'boosters': [{'contents': {'common': 8, 'dedicatedFoil2xm': 2, 'rareMythic': 2, 'uncommon': 3}, 'weight': 1}], 'boostersTotalWeight': 1, 'sheets': {'common': {'balanceColors': True, 'cards': {'01df4e32-7fe4-5b8d-9460-0f08fa29153e': 1, '032c60",2XM,zero,N,N,zero,0.00×10^+00,2XM,3.20×10^+03,"three thousand, two hundred and nine point zero",Double Masters,2XM,Double Masters,,MMXX-VIII-VII,2.66×10^+03,384,masters
+514,2.60×10^+01,Khans of Tarkir,zero,UGIN,zero,N,I,zero,0.00×10^+00,FRF,,zero,,,Ugin's Fate,FRF,MMXV-I-XVII,1.51×10^+03,26,promo
+389,5.00×10^+00,,zero,PMPS09,zero,I,N,zero,0.00×10^+00,PMPS,,zero,,,Magic Premiere Shop 2009,,MMIX-I-I,,5,promo
+539,1.42×10^+02,,zero,WC03,zero,N,N,zero,0.00×10^+00,DEFAULT,,zero,,,World Championship Decks 2003,,MMIII-VIII-VI,,142,memorabilia
+236,4.50×10^+01,,zero,OARC,zero,N,I,zero,0.00×10^+00,ARC,,zero,,,Archenemy Schemes,ARC,MMX-VI-XVIII,,45,archenemy
+312,1.18×10^+02,,zero,PDOM,zero,N,N,zero,0.00×10^+00,DOM,,zero,,,Dominaria Promos,DOM,MMXVIII-IV-XXVII,,118,promo
+31,2.54×10^+02,,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rareMythic': 1, 'uncommon': 3}, 'weight': 28985}, {'contents': {'basic': 1, 'common': 9, 'foil': 1, 'rareMythic': 1, 'uncommon': 3}, 'weight': 11935}, {'contents': {'basic': 1, 'common': 1",BBD,zero,N,N,zero,0.00×10^+00,BBD,2.11×10^+03,zero,Battlebond,,Battlebond,,MMXVIII-VI-VIII,2.24×10^+03,256,draft_innovation
+530,1.60×10^+01,,zero,V17,one,N,N,zero,0.00×10^+00,V17,1.82×10^+03,zero,From the Vault: Transform,V17,From the Vault: Transform,,MMXVII-XI-XXIV,2.08×10^+03,16,from_the_vault
+384,2.00×10^+00,Lorwyn,zero,PMOR,one,N,N,zero,0.00×10^+00,MOR,,zero,,,Morningtide Promos,MOR,MMVIII-II-I,,2,promo
+447,1.00×10^+00,Tempest,zero,PTMP,zero,N,I,zero,0.00×10^+00,TMP,,zero,,,Tempest Promos,TMP,MCMXCVII-X-XIV,,1,promo
+110,1.20×10^+01,Friday Night Magic,zero,F06,one,N,N,zero,0.00×10^+00,DCI,,zero,,,Friday Night Magic 2006,,MMVI-I-I,,12,promo
+10,3.54×10^+02,Core Set,"{'default': {'boosters': [{'contents': {'basic': 1, 'common': 10, 'rare': 1, 'uncommon': 3}, 'weight': 8556273}, {'contents': {'basic': 1, 'common': 9, 'foilCommon': 1, 'rare': 1, 'uncommon': 3}, 'weight': 950697}, {'contents': {'basic': 1, 'common': 10, ",7ED,zero,N,N,zero,0.00×10^+00,7ED,3.70×10^+01,zero,Seventh Edition,7E,Seventh Edition,,MMI-IV-XI,2.00×10^+00,354,core

@@ -1,1 +1,0 @@
-{"question_type": "distinct_count", "relevant_columns": ["Region"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a distinct count question on a small table (400 rows). A full scan is efficient and accurate. No sampling or AQP needed."}

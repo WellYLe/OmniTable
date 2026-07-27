@@ -1,1 +1,0 @@
-{"question_type": "top_k", "relevant_columns": ["retweets"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a top-2 query requiring the exact maximum values of retweets. With only 491 rows, a full table scan is trivial and guarantees exact results. No sampling or AQP is needed."}

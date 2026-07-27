@@ -1,0 +1,6 @@
+id,date,text,uuid
+6,2008-08-01,"The ability triggers even if the Specter’s damage is being redirected to an opponent. It does not trigger if damage that would have been dealt to the opponent is redirected to a nonopponent player or a creature, or if the damage is prevented.",f39b4446-0ca6-5446-8507-4b1ba37bb3e7
+2,2007-02-01,"If you double a negative life total, you do the real math. A life total of -10 becomes -20.",56f4935b-f6c5-59b9-88bf-9bcce20247ce
+4,2007-07-15,"If a Beacon is countered or doesn’t resolve, it’s put into its owner’s graveyard, not shuffled into the library.",56f4935b-f6c5-59b9-88bf-9bcce20247ce
+3,2007-07-15,"Beacon of Immortality’s effect counts as life gain (or life loss, if the life total was negative) for effects that trigger on or replace life gain (or life loss).",56f4935b-f6c5-59b9-88bf-9bcce20247ce
+5,2010-08-15,The affected creature’s last known existence on the battlefield is checked to determine its toughness.,7fef665c-36a1-5f7a-9299-cf8938708710

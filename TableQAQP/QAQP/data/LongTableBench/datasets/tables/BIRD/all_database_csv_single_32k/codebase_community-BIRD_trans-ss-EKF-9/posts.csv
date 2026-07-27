@@ -1,0 +1,166 @@
+Id,PostTypeId,AcceptedAnswerId,CreaionDate,Score,ViewCount,Body,OwnerUserId,LasActivityDate,Title,Tags,AnswerCount,CommentCount,FavoriteCount,LastEditorUserId,LastEditDate,CommunityOwnedDate,ParentId,ClosedDate,OwnerDisplayName,LastEditorDisplayName,index
+10,1,1887.0,2010-07-19 19:17:47.0,23,21925.0,"<p>Many studies in the social sciences use Likert scales.  When is it appropriate to use Likert data as ordinal and when is it appropriate to use it as interval data?</p>
+",24.0,2012-10-23 17:33:41.0,Under what conditions should Likert scales be used as ordinal or interval data?,<scales><measurement><ordinal><interval><likert>,4.0,4,12.0,919.0,2011-03-30 15:31:46.0,,,,,,9.0
+112827,1,112906.0,2014-08-21 19:39:25.0,4,52.0,"<p>I've been looking for recommendations on whether it's better to use the sample standard deviation (SD) for a binomial distribution or use the analytic SD (or variance). It's for experiments with accuracy data so each subject contributes several binomial (correct or incorrect) responses resulting in an accuracy score between 0 an 1 (Ncorrect / Ntotal). I get the mean across subjects. Assuming each one contributes the same amount should I used the sample SD of the individual accuracy scores or use the analytic equation (<code>sqrt(pq / n</code>) where <code>n</code> is the number of responses / subject)?</p>
+
+<p>This is a query for descriptive purposes only. I could use a multi-level logistic regression to model but I'm just looking for simple descriptives.</p>
+
+<p><strong>Example:</strong> Each subject gets 20 tries at the task and there are 6 subjects with accuracy <code>0.95, 0.80, 0.80, 0.65, 0.90, 0.70</code>. The mean accuracy would be <code>0.8</code> and therefore the analytic SD of that accuracy is <code>sqrt(0.8 * 0.2 / 20) = 0.089</code>. However, the SD of those six numbers calculated on the sample is 0.114. Which is the better SD estimate to use?</p>
+",601.0,2014-08-22 14:12:25.0,Analytic or sample standard deviation with binomial data,<variance><binomial><standard-deviation><standard-error>,3.0,8,,601.0,2014-08-21 22:13:33.0,,,,,,
+18,2,,2010-07-19 19:24:18.0,31,,"<p>Also see the UCI machine learning Data Repository.</p>
+
+<p><a href=""http://archive.ics.uci.edu/ml/"">http://archive.ics.uci.edu/ml/</a></p>
+",36.0,2010-07-19 19:24:18.0,,,,1,,,,2011-08-12 20:31:32.0,7.0,,,,17.0
+16,2,,2010-07-19 19:22:31.0,16,,"<p>Two projects spring to mind:</p>
+
+<ol>
+<li><a href=""http://www.mrc-bsu.cam.ac.uk/bugs/"">Bugs</a> - taking (some of) the pain out of Bayesian statistics. It allows the user to focus more on the model and a bit less on MCMC.</li>
+<li><a href=""http://www.bioconductor.org/"">Bioconductor</a> - perhaps the most popular statistical tool in Bioinformatics. I know it's a R repository, but there are a large number of people who want to learn R, just for Bioconductor. The number of packages available for cutting edge analysis, make it second to none.</li>
+</ol>
+",8.0,2010-07-19 20:43:02.0,,,,3,,8.0,2010-07-19 20:43:02.0,2010-07-19 19:22:31.0,3.0,,,,15.0
+88386,1,,2014-03-01 16:58:13.0,0,63.0,"<p>AFAIK, the model works in a following way:</p>
+
+<p>We have $S$ - all the sentences in our unlabeled copra.</p>
+
+<ol>
+<li>choose $N$ (~100000) most popular words from our unlabeled data = $PW$</li>
+<li>chose the hyperparameters $d_{dim} \\in [50...200]$ - the number of dimensions in our embedding and $w_{size}$ - window size</li>
+<li>initialize the $LT \\in M^{d_{dim} \\times N}$ (lookup table) matrix with the random numbers - it associates every word with it's $d_{dim}$-dimensional embedding.</li>
+<li>define the score function (NN in fact) $score(sentence) = U^T f(W \\times concat([LT(w_i) | w_i \\in sentence]) + b) $, where $w_i \\in sentence$ - every single word in the sentence, $concat$ - is the function that concatenates all vectors given, $f()$ - some nonlinear function (e.g. tanh).</li>
+<li>optimize function : $ L = \\sum \\limits_{sentence \\in S} \\sum \\limits_{s \\in wnds(w_{size}, sentence)} \\sum \\limits_{word \\in PW} max(0, 1-score(s) + score(s^{word}) $
+where $wnds(w, s)$ - all windows of size w in s and $s^{word}$ - corrupted sentence - with central word replaced with $word$.</li>
+</ol>
+
+<p>So we maximize the score of ""good"" (real) sentence pieces over the ""bad"" (corrupted) ones.</p>
+
+<p>The way of optimizing $W, b, U$ - is trivial, just like any other network: backpropagation to whatever - it is written in every paper. </p>
+
+<p>But the question is: in fact we must optimize the $LW$ to get embedding (the LW itself), isn't it? So what should we do to find it? Optimize all those $N$  embedding vectors (${d_{dim} \\times N}$ numbers) together with $W, b$ and $U$ ?</p>
+",41167.0,2014-03-01 17:33:57.0,"How to optimize neural words embedding (Colbert & Weston, 2008) vectors?",<optimization><nlp><deep-learning>,0.0,0,,41167.0,2014-03-01 17:33:57.0,,,,,,
+13,2,,2010-07-19 19:18:56.0,14,,"<p>Machine Learning seems to have its basis in the pragmatic - a Practical observation or simulation of reality.  Even within statistics, mindless ""checking of models and assumptions"" can lead to discarding methods that are useful.</p>
+
+<p>For example, years ago, the very first commercially available (and working) Bankruptcy model implemented by the credit bureaus was created through a plain old linear regression model targeting a 0-1 outcome.  Technically, that's a bad approach, but practically, it worked.</p>
+",23.0,2010-07-19 19:18:56.0,,,,4,,,,,6.0,,,,12.0
+24677,2,,2012-03-15 03:34:22.0,5,,"<p>A two tailed test tests for a difference in either direction. Thus the P value would be the area under the t distribution to the right of t=1.92 PLUS the area under the distribution to the left of t=-1.92. That's twice as much area as the one-tailed test and so the P value is twice as large.</p>
+
+<p>If you use a one tailed test you gain power, but at the potential cost of having to ignore a difference that is in the opposite direction to that hypothesised before the data were obtained. If you got the data before you formalised and recorded the hypothesis you really should use a two tailed test. Similarly, if you would be interested in an effect in either direction you use a two tailed test. In fact, you may wish to use a two-tailed test as your default approach and only use a one-tailed test in the unusual case where an effect can only exist in one direction.</p>
+",1679.0,2012-03-15 03:34:22.0,,,,5,,,,,24676.0,,,,
+15,2,,2010-07-19 19:19:46.0,13,,"<p>John Cook gives some interesting recommendations. Basically, get percentiles/quantiles (not means or obscure scale parameters!) from the experts, and fit them with the appropriate distribution.</p>
+
+<p><a href=""http://www.johndcook.com/blog/2010/01/31/parameters-from-percentiles/"">http://www.johndcook.com/blog/2010/01/31/parameters-from-percentiles/</a></p>
+",6.0,2010-07-19 19:19:46.0,,,,0,,,,,1.0,,,,14.0
+63821,1,,2013-07-09 18:49:23.0,3,61.0,"<p>Given a very-large data set, if our goal is to do probabilistic inference, what are the main advantages of learning a Bayesian network from data and then, use the Bayesian network to compute conditional probabilities? I see that we could also approximate these probabilities directly from the data set by counting. Further, if the data set is large enough, one could also try to use the CLT/WLLN to compute some confidence intervals. Why would it be better to construct a Bayesian network (hard optimization problem) and do inference (message passing algorithms)? Some kind of over-fitting argument?</p>
+
+<p>Thanks!</p>
+",27831.0,2014-08-22 18:16:22.0,why to do structure learning for Bayesian networks?,<bayesian><graphical-model><bayes-network>,1.0,1,,44269.0,2014-08-22 18:16:22.0,,,,,,
+14,2,,2010-07-19 19:19:03.0,5,,"<p>I second that Jay. Why is R valuable? Here's a short list of reasons. <a href=""http://www.inside-r.org/why-use-r"" rel=""nofollow"">http://www.inside-r.org/why-use-r</a>. Also check out <a href=""http://had.co.nz/ggplot2/"" rel=""nofollow"">ggplot2</a> - a very nice graphics package for R. Some nice tutorials <a href=""http://gettinggeneticsdone.blogspot.com/search/label/ggplot2"" rel=""nofollow"">here</a>.</p>
+",36.0,2010-07-19 19:19:03.0,,,,1,,,,2010-07-19 19:19:03.0,3.0,,,,13.0
+48585,2,,2013-01-26 15:12:05.0,1,,"<p>This is a question after my own heart as I am in the middle of developing a neural net based trading system myself, and in the past I have looked at using FANN in GNU Octave via its octave bindings.</p>
+
+<p>Since, as you say in your question, </p>
+
+<blockquote>
+  <p>Basically, I don't know what to do with it now</p>
+</blockquote>
+
+<p>I think the archives of <a href=""http://mechanicalforex.com/2012/12"" rel=""nofollow"">this blog</a>, which I've only recently come across myself, might help. There are several entries dating back a few years where the blogger talks about some of the issues involved in developing a neural net based trading system. Another useful link might be <a href=""http://www.optimaltrader.net/neural_networks.html"" rel=""nofollow"">this one</a>, which links to various academic papers which discuss the use of neural nets in trading. Finally, as an unabashed plug, you might find <a href=""http://dekalogblog.blogspot.com/"" rel=""nofollow"">my blog</a> a source of some inspiration. </p>
+",226.0,2013-01-26 15:12:05.0,,,,0,,,,,48547.0,,,,
+11,1,1201.0,2010-07-19 19:18:30.0,2,224.0,"<p>Is there a good, modern treatment covering the various methods of multivariate interpolation, including which methodologies are typically best for particular types of problems? I'm interested in a solid statistical treatment including error estimates under various model assumptions.</p>
+
+<p>An example:</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Inverse_distance_weighting"" rel=""nofollow"">Shepard's method</a></p>
+
+<p>Say we're sampling from a multivariate normal distribution with unknown parameters. What can we say about the standard error of the interpolated estimates?</p>
+
+<p>I was hoping for a pointer to a general survey addressing similar questions for the various types of multivariate interpolations in common use. </p>
+",34.0,2010-08-03 21:50:09.0,Multivariate Interpolation Approaches,<multivariable><interpolation>,1.0,2,1.0,34.0,2010-07-28 07:58:52.0,,,,,,10.0
+55986,2,,2013-04-13 01:46:31.0,3,,"<blockquote>
+  <p>kernel density estimation for each time series</p>
+</blockquote>
+
+<p>The term you're looking for is probably kernel smoothing; and perhaps kernel regression/local (polynomial) regression. There are other forms of smoothing; you might have spline smoothing for example, and (relatedly), smoothing filters (e.g. Whittaker-Henderson / Hodrick-Prescott type smoothing).</p>
+
+<p>The bandwidth of kernel smoothing will need to partly relate to the smallest features you want to pick up. Note that identification of peaks in smooth curves relates to derivates and optimal bandwidths for the derivative are different from the optimal bandwidth for the original function.</p>
+
+<p>However, because these are time series, the usual assumption of independence will be suspect; take care with that.</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Kernel_smoother"" rel=""nofollow"">http://en.wikipedia.org/wiki/Kernel_smoother</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Kernel_regression"" rel=""nofollow"">http://en.wikipedia.org/wiki/Kernel_regression</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Smoothing_spline"" rel=""nofollow"">http://en.wikipedia.org/wiki/Smoothing_spline</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Hodrick%E2%80%93Prescott_filter"" rel=""nofollow"">http://en.wikipedia.org/wiki/Hodrick%E2%80%93Prescott_filter</a></p>
+
+<p>Also somewhat related:</p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Exponential_smoothing"" rel=""nofollow"">http://en.wikipedia.org/wiki/Exponential_smoothing</a></p>
+
+<p><a href=""http://en.wikipedia.org/wiki/Decomposition_of_time_series"" rel=""nofollow"">http://en.wikipedia.org/wiki/Decomposition_of_time_series</a></p>
+
+<p>--</p>
+
+<p>Edit: I meant to mention when I posted before that there are also ""peak finding"" methods based on fitting what are essentially mixtures of scaled gaussians (or other scaled peaked distributions like say the Cauchy).</p>
+
+<p>If you're contemplating a maximum of two peaks (unimodal vs bimodal), the elimination of the possibility of many peaks makes this a fairly easy one to consider implementing, and it should work fairly well.</p>
+
+<p>--</p>
+
+<p>Do you have the numbers that generated those plots? I may be able to illustrate a couple of these.</p>
+",805.0,2013-04-13 05:08:28.0,,,,2,,805.0,2013-04-13 05:08:28.0,,55980.0,,,,
+17,1,29.0,2010-07-19 19:24:12.0,9,1261.0,"<p>I have four competing models which I use to predict a binary outcome variable (say, employment status after graduating, 1 = employed, 0 = not-employed) for n subjects. A natural metric of model performance is hit rate which is the percentage of correct predictions for each one of the models. </p>
+
+<p>It seems to me that I cannot use ANOVA in this setting as the data violates the assumptions underlying ANOVA. Is there an equivalent procedure I could use instead of ANOVA in the above setting to test for the hypothesis that all four models are equally effective?</p>
+",,2012-01-22 23:34:51.0,How can I adapt ANOVA for binary data?,<anova><chi-squared><generalized-linear-model>,1.0,0,1.0,7972.0,2012-01-22 23:34:51.0,,,,user28,,16.0
+3566,2,,2010-10-13 18:02:06.0,17,,"<p>Both indices are measures of strength of association (i.e. whether any predictor is associated with the outcome, as for an LR test), and can be used to quantify predictive ability or model performance. A single predictor may have a significant effect on the outcome but it might not necessarily be so useful for <em>predicting individual response</em>, hence the need to assess model performance as a whole (wrt. the null model). The Nagelkerke $R^2$ is useful because it has a maximum value of 1.0, as Srikant said. This is just a normalized version of the $R^2$ computed from the likelihood ratio, $R^2_{\\text{LR}}=1-\\exp(-\\text{LR}/n)$, which has connection with the Wald statistic for overall association, as originally proposed by Cox and Snell.
+Other indices of predictive ability are Brier score, the C index (concordance probability or ROC area), or Somers' D, the latter two providing a better measure of predictive discrimination.</p>
+
+<p>The only assumptions made in logistic regression are that of <em>linearity</em> and <em>additivity</em> (+ independence). Although many global goodness-of-fit tests (like the Hosmer &amp; Lemeshow $\\chi^2$ test, but see my <a href=""http://stats.stackexchange.com/questions/3559/logistic-regression-which-pseudo-r-squared-measure-is-the-one-to-report-cox-s/3574#3574"">comment</a> to @onestop) have been proposed, they generally lack power. For assessing model fit, it is better to rely on visual criteria (stratified estimates, nonparametric smoothing) that help to spot local or global departure between predicted and observed outcomes (e.g. non-linearity or interaction), and this is largely detailed in Harrell's <a href=""http://biostat.mc.vanderbilt.edu/twiki/bin/view/Main/RmS"">RMS handout</a>. On a related subject (calibration tests), Steyerberg (<a href=""http://www.clinicalpredictionmodels.org/""><em>Clinical Prediction Models</em></a>, 2009) points to the same approach for assessing the agreement between observed outcomes and predicted probabilities:</p>
+
+<blockquote>
+  <p>Calibration is related to
+  goodness-of-fit, which relates to the
+  ability of a model to fit a given set
+  of data. Typically, there is no single
+  goodness-of-fit test that has good
+  power against all kinds of lack of fit
+  of a prediction model. Examples of
+  lack of fit are missed
+  non-linearities, interactions, or an
+  inappropriate link function between
+  the linear predictor and the outcome.
+  Goodness-of-fit can be tested with a
+  $\\chi^2$ statistic. (p. 274)</p>
+</blockquote>
+
+<p>He also suggests to rely on the absolute difference between smoothed observed outcomes and predicted probabilities either visually, or with the so-called Harrell's E statistic.</p>
+
+<p>More details can be found in Harrell's book, <em>Regression Modeling Strategies</em> (pp. 203-205, 230-244, 247-249). For a more recent discussion, see also</p>
+
+<p>Steyerberg, EW, Vickers, AJ, Cook, NR, Gerds, T, Gonen, M, Obuchowski, N, Pencina, MJ, and Kattan, MW (2010). <a href=""http://www.epibiostat.ucsf.edu/courses/RoadmapK12/SIGS/Steyerberg_Epidemiol_2010.pdf"">Assessing the Performance of Prediction Models, A Framework for Traditional and Novel Measures</a>. <em>Epidemiology</em>, <em>21(1)</em>, 128-138.</p>
+",930.0,2010-10-14 18:14:21.0,,,,3,,930.0,2010-10-14 18:14:21.0,,3559.0,,,,
+58984,2,,2013-05-14 14:03:53.0,5,,"<p>It's a rule of thumb, as you say. </p>
+
+<p>I'd put it whimsically: the intercept doesn't know it's different, so its estimates feel free to misbehave. So yes, the intercept is included. Even more so, the intercept doesn't know if you don't care about it or regard it as uninteresting. </p>
+
+<p>I'd turn it round and ask for more information on your concerns. One thing I've often seen is people estimating an intercept that is far outside the data when re-parameterisation would give a better view. For example, people fit regressions to recent data with time in years as the predictor. Hence the intercept is the level at year 0 and is rarely well determined in that situation. Recasting the model to predicting from (year - 2000), or whatever, means that the intercept is the level at year 2000. It's more interesting and its uncertainty will look more sensible. </p>
+
+<p>Naturally, this may be a long way from what you are doing, but the definition of intercept is more a matter of convention than people often realise. </p>
+",22047.0,2013-05-14 14:12:04.0,,,,0,,22047.0,2013-05-14 14:12:04.0,,58982.0,,,,
+162,2,,2010-07-19 23:13:32.0,14,,"<ol>
+<li><p>If you carved your distribution (histogram) out
+of wood, and tried to balance it on
+your finger, the balance point would
+be the mean, no matter the shape of the distribution.</p></li>
+<li><p>If you put a stick in the middle of
+your scatter plot, and attached the
+stick to each data point with a
+spring, the resting point of the
+stick would be your regression line. [1]</p></li>
+</ol>
+
+<p>[1] this would technically be principal components regression. you would have to force the springs to move only ""vertically"" to be least squares, but the example is illustrative either way. </p>
+",74.0,2012-04-09 08:18:37.0,,,,4,,74.0,2012-04-09 08:18:37.0,2012-08-21 15:17:25.0,155.0,,,,
+12,2,,2010-07-19 19:18:41.0,20,,"<p>See my response to <a href=""http://stackoverflow.com/questions/2252144/datasets-for-running-statistical-analysis-on/2252450#2252450"">""Datasets for Running Statistical Analysis on""</a> in reference to datasets in R.</p>
+",5.0,2010-07-19 19:18:41.0,,,,1,,,,2011-08-12 20:29:33.0,7.0,,,,11.0

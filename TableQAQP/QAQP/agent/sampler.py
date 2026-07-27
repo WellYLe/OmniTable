@@ -3,7 +3,6 @@ QAQPSampler: First agent in the pipeline.
 Analyzes the question, computes column statistics, samples rows, and builds AQP artifacts.
 Works directly on SQLite databases for large tables.
 """
-import sys
 import os
 import json
 import re
@@ -15,16 +14,8 @@ import hashlib
 import pandas as pd
 import numpy as np
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-autoprep_path = os.path.join(current_dir, '../../../AutoPrep')
-if autoprep_path not in sys.path:
-    sys.path.insert(0, autoprep_path)
-aqpp_path = os.path.join(current_dir, '../../../aqppp/aqppp')
-if aqpp_path not in sys.path:
-    sys.path.insert(0, aqpp_path)
-
 from .base_agent import Agent
-from global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
+from ..global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
 
 from .aqp_ops import AQPOperators
 from ..prompt.sampler_prompt import DEMO_SAMPLER, QUERY_SAMPLER

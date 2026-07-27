@@ -1,1 +1,0 @@
-{"question_type": "count_distinct", "relevant_columns": ["month"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "This is a distinct count question checking if there are more than 10 unique months. With only 517 rows total, a full scan is trivial and exact. No sampling or AQP needed."}

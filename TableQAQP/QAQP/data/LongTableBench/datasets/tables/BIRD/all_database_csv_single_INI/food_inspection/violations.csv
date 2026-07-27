@@ -1,0 +1,105 @@
+business_id,date,violation_type_id,risk_category,description
+81277,MMXVI-V-XXIII,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+1700,MMXIV-II-XVIII,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+86765,MMXVI-VII-XXVIII,"one hundred and three thousand, one hundred and thirty-three",Moderate Risk,Foods not protected from contamination
+69520,MMXIV-XI-X,"one hundred and three thousand, one hundred and forty-nine",Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+4935,MMXIV-XII-III,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+4683,MMXVI-II-XXII,"one hundred and three thousand, one hundred and forty-two",Low Risk,Unclean nonfood contact surfaces
+81540,MMXVI-III-XXIII,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+4986,MMXVI-III-XIV,"one hundred and three thousand, one hundred and twenty-one",Moderate Risk,Inadequate procedures or records for time as a public health control
+19002,MMXVI-IX-XXIX,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+7055,MMXVI-V-XXV,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+79923,MMXIV-IX-II,"one hundred and three thousand, one hundred and sixty-one",Low Risk,Low risk vermin infestation
+78501,MMXV-IX-IX,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+2063,MMXV-I-XXIX,"one hundred and three thousand, one hundred and forty-five",Low Risk,Improper storage of equipment utensils or linens
+68890,MMXV-VI-VIII,"one hundred and three thousand, one hundred and forty-five",Low Risk,Improper storage of equipment utensils or linens
+4434,MMXIV-I-XVI,"one hundred and three thousand, one hundred and sixty-one",Low Risk,Low risk vermin infestation
+1000,MMXV-III-XXV,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+4804,MMXV-XI-XIII,"one hundred and three thousand, one hundred and sixteen",Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+68483,MMXIV-IX-XXIX,"one hundred and three thousand, one hundred and fifty-seven",Low Risk,Food safety certificate or food handler card not available
+81906,MMXVI-V-XXV,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+82453,MMXVI-IX-XXIII,"one hundred and three thousand, one hundred and three",High Risk,High risk food holding temperature
+85924,MMXVI-IX-XXIX,"one hundred and three thousand, one hundred and twenty-nine",Moderate Risk,Insufficient hot water or running water
+10625,MMXV-I-XXI,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+984,MMXIV-XI-III,"one hundred and three thousand, one hundred and sixty-one",Low Risk,Low risk vermin infestation
+60825,MMXV-IX-X,"one hundred and three thousand, one hundred and nineteen",Moderate Risk,Inadequate and inaccessible handwashing facilities
+28976,MMXVI-I-XXVII,"one hundred and three thousand, one hundred and fifty-six",Low Risk,Permit license or inspection report not posted
+39810,MMXVI-III-VIII,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+62943,MMXVI-IX-II,"one hundred and three thousand, one hundred and fourteen",High Risk,High risk vermin infestation
+3819,MMXV-VI-X,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+34611,MMXV-XI-IV,"one hundred and three thousand, one hundred and forty-nine",Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+66297,MMXVI-II-XXIX,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+4531,MMXIV-VI-X,"one hundred and three thousand, one hundred and fifty",Low Risk,Improper or defective plumbing
+4434,MMXIV-VIII-XII,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+70216,MMXV-III-XXV,"one hundred and three thousand, one hundred and forty-nine",Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+69752,MMXV-XII-XXIII,"one hundred and three thousand, one hundred and nineteen",Moderate Risk,Inadequate and inaccessible handwashing facilities
+19641,MMXVI-VI-XVI,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+64308,MMXIV-IX-XVII,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+65561,MMXIV-X-XVI,"one hundred and three thousand, one hundred and thirty-nine",Low Risk,Improper food storage
+63258,MMXVI-VI-VII,"one hundred and three thousand, one hundred and fifty-six",Low Risk,Permit license or inspection report not posted
+39295,MMXIV-IX-XV,"one hundred and three thousand, one hundred and fifty-six",Low Risk,Permit license or inspection report not posted
+2360,MMXIV-VII-XXX,"one hundred and three thousand, one hundred and forty-eight",Low Risk,No thermometers or uncalibrated thermometers
+36589,MMXV-V-XXVIII,"one hundred and three thousand, one hundred and nineteen",Moderate Risk,Inadequate and inaccessible handwashing facilities
+62978,MMXIV-I-II,"one hundred and three thousand, one hundred and fifty",Low Risk,Improper or defective plumbing
+38112,MMXIII-X-XXVIII,"one hundred and three thousand, one hundred and twenty-one",Moderate Risk,Inadequate procedures or records for time as a public health control
+27949,MMXIV-VI-XVIII,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+18047,MMXV-IV-XXIX,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+68042,MMXVI-II-XXIV,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+2004,MMXVI-VI-II,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+39608,MMXIV-IV-XVIII,"one hundred and three thousand, one hundred and fifty-seven",Low Risk,Food safety certificate or food handler card not available
+66925,MMXVI-VIII-XXIV,"one hundred and three thousand, one hundred and two",High Risk,Unclean hands or improper use of gloves
+320,MMXV-IV-XXIX,"one hundred and three thousand, one hundred and forty-five",Low Risk,Improper storage of equipment utensils or linens
+85925,MMXV-XII-XVI,"one hundred and three thousand, one hundred and forty-five",Low Risk,Improper storage of equipment utensils or linens
+2764,MMXV-XII-XVI,"one hundred and three thousand, one hundred and fifty-six",Low Risk,Permit license or inspection report not posted
+20327,MMXV-X-XIV,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+23068,MMXIV-IV-XXVIII,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+4703,MMXVI-IX-XIX,"one hundred and three thousand, one hundred and five",High Risk,Improper cooling methods
+75662,MMXIV-IV-II,"one hundred and three thousand, one hundred and forty-two",Low Risk,Unclean nonfood contact surfaces
+68998,MMXV-III-X,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+7216,MMXVI-IX-XXIV,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+65677,MMXV-I-II,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+77427,MMXIV-IV-I,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+45,MMXIV-IX-IX,"one hundred and three thousand, one hundred and forty-nine",Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+4978,MMXIV-VIII-XXVI,"one hundred and three thousand, one hundred and sixty-one",Low Risk,Low risk vermin infestation
+86350,MMXVI-II-IX,"one hundred and three thousand, one hundred and nineteen",Moderate Risk,Inadequate and inaccessible handwashing facilities
+62064,MMXIV-VII-XI,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+3881,MMXVI-V-XI,"one hundred and three thousand, one hundred and thirty-two",Moderate Risk,Improper thawing methods
+64377,MMXVI-IX-XXII,"one hundred and three thousand, one hundred and fifty",Low Risk,Improper or defective plumbing
+10470,MMXIV-VI-X,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+76545,MMXVI-II-V,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+63663,MMXIV-IV-XXIV,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+77580,MMXV-X-XXIII,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+5038,MMXV-I-XXVI,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+76437,MMXVI-III-XXIX,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+2535,MMXIII-XI-XXVI,"one hundred and three thousand, one hundred and twenty-four",Moderate Risk,Inadequately cleaned or sanitized food contact surfaces
+64835,MMXV-X-XXII,"one hundred and three thousand, one hundred and thirty-one",Moderate Risk,Moderate risk vermin infestation
+54,MMXIII-X-VIII,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+1193,MMXIV-IV-XXII,"one hundred and three thousand, one hundred and forty-two",Low Risk,Unclean nonfood contact surfaces
+80045,MMXVI-VI-VI,"one hundred and three thousand, one hundred and fifty-six",Low Risk,Permit license or inspection report not posted
+33386,MMXVI-V-XII,"one hundred and three thousand, one hundred and nine",High Risk,Unclean or unsanitary food contact surfaces
+36589,MMXIV-III-VI,"one hundred and three thousand, one hundred and thirty-eight",Low Risk,Improper storage use or identification of toxic substances
+18686,MMXVI-VI-XXIII,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+26379,MMXIV-V-XXIX,"one hundred and three thousand, one hundred and thirty-two",Moderate Risk,Improper thawing methods
+79390,MMXV-X-XIX,"one hundred and three thousand, one hundred and five",High Risk,Improper cooling methods
+84394,MMXVI-VIII-XXX,"one hundred and three thousand, one hundred and thirty-three",Moderate Risk,Foods not protected from contamination
+28863,MMXIV-VI-X,"one hundred and three thousand, one hundred and fifty-seven",Low Risk,Food safety certificate or food handler card not available
+38885,MMXIII-XII-III,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature
+65529,MMXV-VI-V,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+2709,MMXVI-II-XVII,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+76725,MMXV-II-XI,"one hundred and three thousand, one hundred and sixteen",Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+38566,MMXVI-III-XIV,"one hundred and three thousand, one hundred and three",High Risk,High risk food holding temperature
+61816,MMXIV-III-XXVII,"one hundred and three thousand, one hundred and forty-two",Low Risk,Unclean nonfood contact surfaces
+34126,MMXVI-V-XXVII,"one hundred and three thousand, one hundred and three",High Risk,High risk food holding temperature
+7488,MMXIV-IV-XXIX,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+84543,MMXV-XI-XVII,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+61514,MMXVI-I-VI,"one hundred and three thousand, one hundred and forty-nine",Low Risk,Wiping cloths not clean or properly stored or inadequate sanitizer
+32654,MMXV-II-XXVI,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+65857,MMXIV-IV-XVIII,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+74722,MMXV-IV-VII,"one hundred and three thousand, one hundred and sixteen",Moderate Risk,Inadequate food safety knowledge or lack of certified food safety manager
+415,MMXIV-I-XXIV,"one hundred and three thousand, one hundred and thirty-nine",Low Risk,Improper food storage
+3536,MMXV-V-XIX,"one hundred and three thousand, one hundred and thirty-nine",Low Risk,Improper food storage
+67371,MMXIII-X-XXIX,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+60544,MMXVI-IX-XXIX,"one hundred and three thousand, one hundred and fifty-seven",Low Risk,Food safety certificate or food handler card not available
+60042,MMXIV-III-III,"one hundred and three thousand, one hundred and fifty-four",Low Risk,Unclean or degraded floors walls or ceilings
+70685,MMXIV-II-XVIII,"one hundred and three thousand, one hundred and forty-four",Low Risk,Unapproved or unmaintained equipment or utensils
+32845,MMXIV-VIII-XIV,"one hundred and three thousand, one hundred and twenty",Moderate Risk,Moderate risk food holding temperature

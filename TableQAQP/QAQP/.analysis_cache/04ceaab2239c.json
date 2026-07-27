@@ -1,1 +1,0 @@
-{"question_type": "aggregate", "relevant_columns": ["Rate"], "aggregation_column": "Rate", "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "full_scan", "explanation": "The table has only 400 rows, which is small enough for a full scan. Computing standard deviation requires all data points for accuracy. No sampling or AQP is needed."}

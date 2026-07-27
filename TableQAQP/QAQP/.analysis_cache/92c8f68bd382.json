@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["Age"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a top-k row retrieval question requiring the exact 5 oldest patients. Sampling would risk missing the true maximum ages. Full table scan is needed for exact ordering."}

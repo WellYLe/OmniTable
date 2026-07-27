@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["Height"], "aggregation_column": null, "filter_columns": [], "filter_hint": null, "needs_aqp": false, "sampling_strategy": "no_sampling", "explanation": "This is a top-k row retrieval question requiring exact values. The dataset is small (1012 rows), so a full scan is efficient and accurate. No sampling or AQP is needed."}

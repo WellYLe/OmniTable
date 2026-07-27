@@ -1,0 +1,345 @@
+ProductID,Description
+184,Telepass
+293,Repair
+243,Toll DEU Daily value
+69,Sl. cel. dek
+110,Super unleaded
+26,Vratné obaly
+195,Storebeld bridge
+175,Toll
+247,Toll-Prepay-AT
+129,Other Accesories(reduced VAT)
+255,Toll Postpay CZ
+313,Extra costs(VAT free)
+5,Natural
+34,Ostatni zbozi
+294,"Towing,Breakdowns"
+68,Mezin. prep.
+189,Tunnel fee (VAT free)
+586,Toll Supplement no VAT
+150,Vehicle repair/maintenance without VAT
+64,Pronáj. nem.
+282,TIS PL Discount
+257,Toll CZ subsequent payment
+254,Toll Prepay CZ
+73,Zprostredk.p
+305,Replacement vehicle
+164,Vehicle Towing Service
+174,Parts(reduced VAT)/Labour
+291,Coordination-Service 24 EuropeNet
+329,Natural special plus
+120,Motor Oil 2
+185,Credit consortium UTA
+302,Transport Insurance (VAT-free)
+156,Parts (reduced VAT)
+167,Insurance (VAT-free)
+276,Border clearance
+264,Accessories for vehicle wash
+288,TIS PL (operational return)
+103,Red diesel
+137,Miscellaneous/service station(VAT-free)
+281,TIS PL toll
+187,Tunnel fee
+312,Extra costs
+306,Replacement vehicle (VAT-free)
+344,Zber odpadu
+135,Miscellaneous/service station
+248,Toll-Postpay-AT
+28,Natural nor.
+324,Nat.Super plus
+31,Natural Spec
+8,Natural +
+109,Super
+230,Toll DEU Credit amount for advance toll payment
+111,Super-Plus
+325,LPG Plyn
+217,UTA BOX
+81,D.z<=3.5-mes
+32,Nafta Spec.
+7,"Oleje,tuky"
+252,Toll-Supplement-AT
+231,Toll DEU(credit note)
+22,LPG
+115,"Super Plus unleaded,Racing"
+196,Bridge fee (reduced VAT)
+204,Credit process ECO-TAG
+36,Autoprísluš.
+234,Toll DEU Correction Reclamation
+82,D.z<=12t-mes
+336,Prev.náplne
+309,Intervention (VAT-free)
+232,Toll DEU(dirrect Acceptance)
+43,Zboží nesp
+17,Ostatni10%DP
+155,Parts
+246,Toll-Exchange-GOBox-AT
+161,Old Parts (VAT-free)
+166,Insurance
+303,Tyres/Breakdown
+79,D.z<=3.5-rok
+285,TIS PL fee (use)
+289,UTA-Box (restraint)
+268,Rental service (reduced VAT)
+67,Odtah vozid.
+54,"Barvy,laky"
+118,Bio oil
+130,Other accessories(red.VAT II)
+169,Vehicle-related Service
+286,TIS PL (discount)
+327,Natural special
+224,Toll DEU (Automatic)
+145,"Tyre Mounting,mobile"
+3,Special
+315,OMV-reduction of operation
+119,Motor oil
+182,Toll Services ITA
+83,D.z<=3.5-7dn
+147,"Parts,Tyres"
+244,Toll DEU Daily value - balance
+159,Parts sales(reduced VAT)
+99,Fee for bank charges
+233,Toll DEU(Terminal Service)
+194,Oresund bridge
+333,RED Diesel
+212,Vignette
+338,AdBlue-stojan
+307,Intervention
+27,Plyn VZV
+117,Natural Gas NPG
+271,Ferry charges - truck/commercial vehicle
+57,Pylový filtr
+176,Toll(reduced Vat)
+138,Miscellaneous/service station(without VA
+11,Nemrz.kapal.
+206,Combination traffic
+203,Road traffic Toll
+65,Pujcovné aut
+92,Map+guide
+245,Toll access-Austria
+39,Kartogr.zb.
+14,Náhrad.díly
+292,Repair/Breakdowns
+340,Umývanie voz
+168,Cooling system service
+267,Vehicle Rental up to 30 days
+72,Zpr.nakupu
+265,"Mobile Telephone,Cardware"
+153,"Other,Garage(reduced VAT)"
+123,AdBlue
+10,Mazadla/Tuky
+273,"Ferry ,Inland waters"
+197,Bridge fee(VAT free)
+104,High performance diesel fuel
+143,"Mounting,Tyres"
+77,Služby BC
+304,Tyres/Breakdown (VAT-free)
+210,Commission of euro vignettes(subj.of tax
+53,Katalyzátor
+162,Cash
+142,"Tyres,delivered (VAT-free)"
+186,Membership fee - consortium
+213,Vignette AUT(without VAT)
+201,Service for road toll
+121,Transmision Oil
+221,UTA BOX-Blocking
+87,Bonus BP diesel
+96,Service charge
+192,Card fee
+237,Toll DEU Correction Credit Serv.Charge
+320,UNI Norm. 91
+341,Umývanie voz
+216,Transport accompaniment
+226,Toll DEU(credit note)
+215,Transport accompaniment
+219,UTA BOX-Replacement
+37,Drobné auto.
+165,Towing (VAT-free)
+326,SETA Diesel
+214,Vignette AUT
+207,Combination traffic(VAT free)
+199,Road toll
+49,Ostatni zbozi
+13,Ost.priprav.
+256,Toll CZ deposit
+16,Obcerstvení
+262,Cleaning
+151,Kilometer accounting
+242,Toll DEU(Hired Vehicle)
+202,Toll CHE
+146,"Tyre Mounting,mobile (Vat-free)"
+330,EKO Diesel
+102,Biodiesel
+61,Práce výrob.
+95,Service charge
+116,Liquid Petrol Gas LPG
+183,Viacard(Prepaid)
+59,"STK,emise"
+38,Lékárna
+298,Kilometer accounting (VAT-free)
+266,"Mobile telephone,Hardware"
+200,Commission of road toll(subject of tax)
+321,UNI Super 95
+80,D.z<=12t-rok
+228,Toll DEU(deposit)
+295,Towing/Breakdowns (VAT-free)
+259,Toll CZ refund of deposit
+290,UTA-Box (blocking)
+181,ViaCard
+24,Provoz.nápl.
+126,tyres at service-stations
+90,Discount Germany
+171,Vehicle-related Service without VAT
+335,"Oleje,Tuky"
+310,Flat fee for Cash service
+284,TIS PL reimbursement
+227,Toll DEU (Prepay)
+236,Toll DEU (Overdue)
+241,Toll DEU(Service Hired Vehicle)
+277,Border clereance(VAT free)
+136,Miscellaneous/service station(red.VAT)
+55,"Barvy,laky"
+205,UTA card ECO-Tag
+223,Toll DEU(reverse charge)
+308,Reduced intervention
+332,Diesel aditiv
+52,Katalyzátor
+78,Služ. BC
+179,Cancellation Caplis Card
+125,Batteries
+86,SAMMEL-GU
+211,Vignette ordering
+33,Maz.oleje-SD
+173,Labour(reduced VAT)
+88,Agency commission
+251,Toll-Creditnote-AT
+334,Nat.Sup.100+
+152,"Other,Garage"
+97,Service charge
+297,Kilometer accounting
+100,Membership-fee Consorcio
+141,"Tyres,delivered"
+29,Ekol.paliva
+56,Mobilní tel.
+331,Natural aditiv
+70,Úcet. služby
+287,TIS PL (operational charge)
+317,Diesel
+127,Vehicle accessories reduced VAT
+6,Mix
+18,Potraviny
+122,Motor oil(without VAT)
+249,Compensation-Toll-AT
+238,Toll DEU Correction Credit Serv.Charge
+178,Caplis Card
+158,Parts sales
+316,Rucné zadanie
+74,Sluz.v zahr.
+128,Other Accesories
+105,Diesel(VAT free)
+191,Credit Mont Blanc-Frejus Card
+319,Super 95
+101,Diesel
+58,Oprava voz.
+44,Zboží nesp.
+188,Tunnel fee (reduced Vat)
+239,Toll DEU Correction Prepayment
+107,Carburator-fuel(without VAT)
+300,Delivery Costs (VAT-free)
+42,Hygien.potr.
+278,Cash delivery
+190,Tunnel fee Mont Blanc-Frejus Card
+85,Kolky
+148,"Parts,Tyres(VAT free)"
+208,Toll Services
+218,UTA BOX-Initialization
+240,Toll DEU(Hired Vehicle)
+113,"super,unleaded E10"
+318,Normal 91-93
+209,Eurovignette
+311,Flat fee for Cash Service(VAT-free)
+94,System fee
+140,Tyres (VAT-free)
+21,PB láhev
+222,Toll DEU
+270,Parking fee
+134,testing services
+235,Toll DEU Correction Credit
+50,Ostatni zbozi
+139,Tyres
+220,UTA BOX-Holder
+47,Dáln.zn.8000
+132,Vehicle cleaning
+93,Disk Dispatch
+279,Cash delivery fee
+261,Toll CZ services
+258,Toll CZ refund Pre-pay
+225,Toll DEU Third Party Invoice
+62,Parkov. sl.
+35,Ostatni zbozi
+314,Advances of replacement VAT
+131,Other Accesories(VAT free)
+172,Labour
+106,Petrol
+112,mixture note: two-stoke mixture
+19,Natural Plus
+45,"Knihy,nov."
+89,Post+documents
+283,TIS PL fee operating company
+253,Toll-List-AT
+274,Ferry charges - bus/motor coach/passenger car
+144,"Mounting,Tyres (VAT-free)"
+177,Toll(VAT free)
+275,"Ferry fee,Inland waters"
+263,Cleaning (VAT-free)
+9,Diesel +
+12,Autokosmet.
+98,Fee for payment transaction
+60,Sber odpadu
+322,Nat.Super
+75,S24-zahr. 0%
+91,Drive & Save
+343,"STK,emisie"
+4,Super
+108,Petrol unleaded
+170,Other service(reduced VAT)
+296,Cash/Emergencies
+272,Ferry fee (VAT free)
+66,Dotank/Valet_park
+71,Sl. telekom.
+260,Toll CZ additional services
+30,Ostatní PHM
+133,Vehicle Services
+40,"Knihy,nov."
+48,Additivum
+323,Eurosuper 96
+157,Parts(reduced VAT)
+269,Rental service(without VAT)
+25,Dalnic.popl.
+20,Nafta Plus
+41,Hygien.potr.
+280,UTA-Box (rent)
+339,Vysavac
+114,"super unleaded,100 octane"
+46,Dáln.zn.4000
+63,Pronáj. nem.
+163,diesel to garage
+198,Entry fee
+342,Oprava voz.
+299,Delivery Costs
+84,D.z<=12t-7dn
+124,AdBlue (jerrycan)
+76,Spropitne
+337,AdBlue-kanystr
+250,Toll-Refund-AT
+149,Vehicle repair/maintenance
+193,Bridge fee
+328,Natural normal
+23,Provoz.nápl.
+160,Parts sales (reduced VAT)
+15,Mytí vozidel
+180,Service supplement Caplis Card
+154,"Other,Garage(VAT free)"
+229,Toll DEU Reclamation Credit
+301,Transport Insurance
+51,Pneumatiky
+481,**Acquirer Event Fee**

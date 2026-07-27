@@ -1,0 +1,135 @@
+statusId,status
+1.00×10^+00,Finished
+2.00×10^+00,Disqualified
+3.00×10^+00,Accident
+4.00×10^+00,Collision
+5.00×10^+00,Engine
+6.00×10^+00,Gearbox
+7.00×10^+00,Transmission
+8.00×10^+00,Clutch
+9.00×10^+00,Hydraulics
+1.00×10^+01,Electrical
+1.10×10^+01,+1 Lap
+1.20×10^+01,+2 Laps
+1.30×10^+01,+3 Laps
+1.40×10^+01,+4 Laps
+1.50×10^+01,+5 Laps
+1.60×10^+01,+6 Laps
+1.70×10^+01,+7 Laps
+1.80×10^+01,+8 Laps
+1.90×10^+01,+9 Laps
+2.00×10^+01,Spun off
+2.10×10^+01,Radiator
+2.20×10^+01,Suspension
+2.30×10^+01,Brakes
+2.40×10^+01,Differential
+2.50×10^+01,Overheating
+2.60×10^+01,Mechanical
+2.70×10^+01,Tyre
+2.80×10^+01,Driver Seat
+2.90×10^+01,Puncture
+3.00×10^+01,Driveshaft
+3.10×10^+01,Retired
+3.20×10^+01,Fuel pressure
+3.30×10^+01,Front wing
+3.40×10^+01,Water pressure
+3.50×10^+01,Refuelling
+3.60×10^+01,Wheel
+3.70×10^+01,Throttle
+3.80×10^+01,Steering
+3.90×10^+01,Technical
+4.00×10^+01,Electronics
+4.10×10^+01,Broken wing
+4.20×10^+01,Heat shield fire
+4.30×10^+01,Exhaust
+4.40×10^+01,Oil leak
+4.50×10^+01,+11 Laps
+4.60×10^+01,Wheel rim
+4.70×10^+01,Water leak
+4.80×10^+01,Fuel pump
+4.90×10^+01,Track rod
+5.00×10^+01,+17 Laps
+5.10×10^+01,Oil pressure
+5.30×10^+01,+13 Laps
+5.40×10^+01,Withdrew
+5.50×10^+01,+12 Laps
+5.60×10^+01,Engine fire
+5.80×10^+01,+26 Laps
+5.90×10^+01,Tyre puncture
+6.00×10^+01,Out of fuel
+6.10×10^+01,Wheel nut
+6.20×10^+01,Not classified
+6.30×10^+01,Pneumatics
+6.40×10^+01,Handling
+6.50×10^+01,Rear wing
+6.60×10^+01,Fire
+6.70×10^+01,Wheel bearing
+6.80×10^+01,Physical
+6.90×10^+01,Fuel system
+7.00×10^+01,Oil line
+7.10×10^+01,Fuel rig
+7.20×10^+01,Launch control
+7.30×10^+01,Injured
+7.40×10^+01,Fuel
+7.50×10^+01,Power loss
+7.60×10^+01,Vibrations
+7.70×10^+01,107% Rule
+7.80×10^+01,Safety
+7.90×10^+01,Drivetrain
+8.00×10^+01,Ignition
+8.10×10^+01,Did not qualify
+8.20×10^+01,Injury
+8.30×10^+01,Chassis
+8.40×10^+01,Battery
+8.50×10^+01,Stalled
+8.60×10^+01,Halfshaft
+8.70×10^+01,Crankshaft
+8.80×10^+01,+10 Laps
+8.90×10^+01,Safety concerns
+9.00×10^+01,Not restarted
+9.10×10^+01,Alternator
+9.20×10^+01,Underweight
+9.30×10^+01,Safety belt
+9.40×10^+01,Oil pump
+9.50×10^+01,Fuel leak
+9.60×10^+01,Excluded
+9.70×10^+01,Did not prequalify
+9.80×10^+01,Injection
+9.90×10^+01,Distributor
+1.00×10^+02,Driver unwell
+1.01×10^+02,Turbo
+1.02×10^+02,CV joint
+1.03×10^+02,Water pump
+1.04×10^+02,Fatal accident
+1.05×10^+02,Spark plugs
+1.06×10^+02,Fuel pipe
+1.07×10^+02,Eye injury
+1.08×10^+02,Oil pipe
+1.09×10^+02,Axle
+1.10×10^+02,Water pipe
+1.11×10^+02,+14 Laps
+1.12×10^+02,+15 Laps
+1.13×10^+02,+25 Laps
+1.14×10^+02,+18 Laps
+1.15×10^+02,+22 Laps
+1.16×10^+02,+16 Laps
+1.17×10^+02,+24 Laps
+1.18×10^+02,+29 Laps
+1.19×10^+02,+23 Laps
+1.20×10^+02,+21 Laps
+1.21×10^+02,Magneto
+1.22×10^+02,+44 Laps
+1.23×10^+02,+30 Laps
+1.24×10^+02,+19 Laps
+1.25×10^+02,+46 Laps
+1.26×10^+02,Supercharger
+1.27×10^+02,+20 Laps
+1.28×10^+02,+42 Laps
+1.29×10^+02,Engine misfire
+1.30×10^+02,Collision damage
+1.31×10^+02,Power Unit
+1.32×10^+02,ERS
+1.33×10^+02,+49 Laps
+1.34×10^+02,+38 Laps
+1.35×10^+02,Brake duct
+1.36×10^+02,Seat

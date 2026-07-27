@@ -1,0 +1,7 @@
+dog_id,owner_id,abandoned_yn,breed_code,size_code,name,age,date_of_birth,gender,weight,date_arrived,date_adopted,date_departed
+X,VI,0.00×10^+00,HUS,MED,Troy,nine,two thousand and twelve.seven.eleven,0,8.96,two thousand and seventeen.twelve.twenty-nine,18/03/2018,25/03/2018
+XII,XII,0.00×10^+00,HUS,MED,Holden,eight,two thousand and nine.four.twelve,0,6.92,two thousand and seventeen.ten.twenty-four,05/03/2018,25/03/2018
+XIV,XIV,1.00×10^+00,ESK,MED,Lyric,four,two thousand and ten.eleven.eleven,0,4.36,two thousand and seventeen.six.eighteen,13/03/2018,24/03/2018
+VI,V,0.00×10^+00,HUS,MED,Merritt,nine,two thousand and fifteen.two.twenty-six,1,9.8,two thousand and seventeen.four.fifteen,08/03/2018,25/03/2018
+VIII,XIV,0.00×10^+00,ESK,SML,George,two,two thousand and thirteen.two.twenty,0,8.95,two thousand and seventeen.ten.sixteen,23/03/2018,25/03/2018
+XIII,VIII,0.00×10^+00,HUS,SML,Jesus,two,two thousand and twelve.five.three,0,5.16,two thousand and eighteen.one.two,21/03/2018,25/03/2018

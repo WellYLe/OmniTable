@@ -1,1 +1,0 @@
-{"question_type": "row_match", "relevant_columns": ["disp_id", "issued"], "aggregation_column": null, "filter_columns": ["disp_id"], "filter_hint": "disp_id = 9333", "needs_aqp": false, "sampling_strategy": "filter_first", "explanation": "This is a row matching question needing a specific row. Filter by disp_id via SQL, then retrieve the issuance date. No AQP needed."}

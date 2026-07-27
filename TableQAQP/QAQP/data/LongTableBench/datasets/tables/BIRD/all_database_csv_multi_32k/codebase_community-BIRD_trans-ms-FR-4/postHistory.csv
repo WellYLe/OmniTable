@@ -1,0 +1,4 @@
+Id,PostHistoryTypeId,PostId,RevisionGUID,CreationDate,UserId,Text,Comment,UserDisplayName
+4,2,2,18bf9150-f1cb-432d-b7b7-26d2f8e33581,2010-07-19 19:12:57.0,24.0,"In many different statistical methods there is an ""assumption of normality"".  What is ""normality"" and how do I know if there is normality?",,
+3,3,1,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,2010-07-19 19:12:12.0,8.0,<bayesian><prior><elicitation>,,
+2,1,1,e58bf7fd-e60f-4c58-a6e4-dfc91cf98a69,2010-07-19 19:12:12.0,8.0,Eliciting priors from experts,,

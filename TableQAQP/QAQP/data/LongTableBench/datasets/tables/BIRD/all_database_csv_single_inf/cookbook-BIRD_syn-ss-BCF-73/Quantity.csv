@@ -1,0 +1,1133 @@
+quantity_id,recipe_id,ingredient_id,max_qty,min_qty,unit,preparation,optional
+391,259.0,1513.0,2.0,2.0,cup(s),thawed,False
+169,234.0,74.0,1.0,1.0,16 oz. can(s),"drained, rinsed, separated",False
+647,289.0,403.0,1.0,1.0,cup(s),diced,False
+3721,1022.0,718.0,2.0,2.0,tablespoon(s),chopped,False
+1222,466.0,1225.0,1.0,1.0,ounce(s),crumbled,False
+711,297.0,1298.0,1.0,1.0,cup(s),washed,False
+555,277.0,3090.0,0.25,0.25,cup(s),,False
+916,426.0,3298.0,3.0,3.0,cup(s),"stems removed, leaves torn",False
+454,266.0,1696.0,0.13,0.13,teaspoon(s),,False
+755,302.0,3649.0,0.5,0.5,cup(s),,False
+501,272.0,3757.0,4.0,4.0,cup(s),"stale, cubed",False
+29,217.0,2019.0,1.0,1.0,teaspoon(s),,False
+2102,563.0,446.0,10.5,10.5,fl. ounce(s),divided,False
+502,272.0,2417.0,1.0,1.0,cup(s),,False
+1108,450.0,397.0,1.0,1.0,whole,,False
+1173,458.0,2196.0,8.0,8.0,ounce(s),,False
+242,243.0,2043.0,2.5,2.5,cup(s),firmly packed,False
+4529,1107.0,2171.0,3.0,3.0,tablespoon(s),,False
+931,428.0,1334.0,0.13,0.13,teaspoon(s),grated,False
+773,304.0,3334.0,2.0,2.0,tablespoon(s),,False
+439,265.0,125.0,2.0,2.0,teaspoon(s),,False
+78,224.0,3640.0,2.0,2.0,tablespoon(s),chopped,False
+497,271.0,3595.0,2.0,2.0,teaspoon(s),,False
+222,240.0,374.0,2.0,2.0,teaspoon(s),,False
+625,288.0,1.0,2.0,2.0,cup(s),,False
+693,296.0,3334.0,0.25,0.25,cup(s),,False
+958,431.0,3021.0,0.5,0.5,teaspoon(s),,False
+864,420.0,3334.0,0.5,0.5,teaspoon(s),,False
+728,299.0,2903.0,0.33,0.33,cup(s),,False
+320,250.0,1351.0,1.0,1.0,teaspoon(s),finely grated,False
+1063,444.0,2523.0,1.0,1.0,tablespoon(s),,False
+1272,472.0,580.0,1.0,1.0,dash(es),,False
+732,299.0,2220.0,3.0,3.0,tablespoon(s),,False
+822,310.0,2788.0,0.5,0.5,cup(s),,False
+199,238.0,3618.0,0.33,0.33,cup(s),,False
+1060,444.0,3220.0,1.0,1.0,pound(s),,False
+6061,1372.0,3649.0,1.0,1.0,cup(s),,False
+522,274.0,758.0,2.0,2.0,whole,,False
+542,276.0,1388.0,1.0,1.0,cup(s),thawed,False
+833,312.0,326.0,4.0,4.0,cup(s),diced,False
+797,307.0,770.0,0.5,0.5,cup(s),shredded,True
+123,229.0,898.0,1.0,1.0,cup(s),uncooked,False
+129,229.0,1684.0,1.0,1.0,teaspoon(s),,False
+568,279.0,1350.0,2.0,2.0,tablespoon(s),,False
+671,293.0,3334.0,0.5,0.5,cup(s),,False
+430,264.0,3334.0,0.5,0.5,cup(s),,False
+845,418.0,2253.0,6.0,6.0,cup(s),"washed, cored, quartered",False
+746,301.0,1643.0,3.0,3.0,drop(s),,True
+195,237.0,2432.0,1.5,1.5,cup(s),,False
+1004,438.0,211.0,2.0,2.0,cup(s),cooked,False
+1139,454.0,1267.0,1.0,1.0,teaspoon(s),,False
+994,436.0,3334.0,0.5,0.5,teaspoon(s),,False
+627,288.0,3595.0,1.0,1.0,teaspoon(s),,False
+993,436.0,3021.0,0.5,0.5,teaspoon(s),,False
+620,287.0,3595.0,1.0,1.0,teaspoon(s),,False
+503,272.0,60.0,0.5,0.5,cup(s),,False
+1236,468.0,733.0,1.0,1.0,bunch(es),coarsely chopped,False
+1212,464.0,1339.0,1.0,1.0,dash(es),,False
+295,248.0,363.0,1.5,1.5,tablespoon(s),,False
+573,280.0,3334.0,0.33,0.33,cup(s),,False
+141,231.0,3334.0,1.25,1.25,cup(s),,False
+939,429.0,638.0,1.5,1.5,cup(s),,False
+926,427.0,1798.0,1.0,1.0,dash(es),to taste,False
+949,430.0,386.0,1.0,1.0,cup(s),,False
+2202,573.0,1714.0,0.13,0.13,teaspoon(s),,False
+1149,456.0,2796.0,1.0,1.0,cup(s),,False
+433,264.0,2459.0,2.0,2.0,teaspoon(s),finely grated,False
+995,437.0,390.0,4.0,4.0,cup(s),shredded,False
+189,237.0,2219.0,1.0,1.0,cup(s),,False
+590,282.0,1351.0,0.5,0.5,teaspoon(s),grated,False
+1218,465.0,3021.0,0.5,0.5,teaspoon(s),,False
+778,305.0,387.0,2.0,2.0,cup(s),,False
+114,227.0,3595.0,0.75,0.75,teaspoon(s),,False
+1185,460.0,374.0,1.0,1.0,tablespoon(s),,False
+1009,438.0,1356.0,1.0,1.0,tablespoon(s),minced,False
+57,221.0,3567.0,1.0,1.0,envelope(s),,False
+519,274.0,3334.0,5.0,5.0,tablespoon(s),,False
+429,264.0,60.0,0.75,0.75,cup(s),or white grape juice or water,False
+225,241.0,3334.0,0.5,0.5,cup(s),,False
+1184,459.0,1339.0,0.5,0.5,teaspoon(s),,False
+1227,467.0,60.0,1.5,1.5,cup(s),,False
+588,282.0,3649.0,0.25,0.25,cup(s),,False
+1000,437.0,2194.0,8.0,8.0,ounce(s),,False
+806,308.0,927.0,0.25,0.25,cup(s),,False
+639,289.0,125.0,0.5,0.5,teaspoon(s),,False
+254,244.0,738.0,1.0,1.0,teaspoon(s),,False
+561,278.0,3595.0,1.0,1.0,teaspoon(s),,False
+642,289.0,1696.0,0.5,0.5,teaspoon(s),,False
+584,281.0,738.0,1.0,1.0,teaspoon(s),,False
+956,431.0,3618.0,1.0,1.0,tablespoon(s),,False
+1206,463.0,1155.0,2.0,2.0,tablespoon(s),,True
+306,249.0,802.0,3.0,3.0,cup(s),,False
+840,416.0,1546.0,3.0,3.0,scoop(s),,False
+1209,464.0,2019.0,1.0,1.0,teaspoon(s),,False
+357,255.0,3586.0,3.0,3.0,teaspoon(s),,False
+1240,468.0,57.0,2.0,2.0,ounce(s),,False
+465,267.0,3595.0,1.0,1.0,dash(es),,False
+2246,577.0,802.0,4.0,4.0,cup(s),,False
+534,275.0,1414.0,1.0,1.0,pint(s),,False
+898,424.0,585.0,1.0,1.0,stalk(s),sliced,False
+35,218.0,30.0,2.0,2.0,tablespoon(s),,False
+108,226.0,3595.0,1.0,1.0,teaspoon(s),,False
+77,224.0,1604.0,0.25,0.25,cup(s),,False
+198,238.0,374.0,1.25,1.25,cup(s),softened,False
+586,281.0,1685.0,0.25,0.25,teaspoon(s),,False
+482,269.0,351.0,0.33,0.33,cup(s),packed,False
+38,218.0,374.0,2.0,2.0,tablespoon(s),softened,False
+5139,1143.0,2523.0,2.0,2.0,tablespoon(s),grated,False
+3031,661.0,4229.0,3.0,3.0,cup(s),,False
+1260,471.0,3334.0,3.0,3.0,cup(s),,False
+1129,453.0,2287.0,12.0,12.0,ounce(s),diced,False
+164,233.0,3595.0,0.5,0.5,teaspoon(s),,False
+100,226.0,363.0,2.0,2.0,tablespoon(s),,False
+150,232.0,3334.0,1.0,1.0,cup(s),,False
+356,255.0,3334.0,1.0,1.0,cup(s),,False
+259,245.0,3334.0,2.0,2.0,tablespoon(s),,False
+1270,472.0,2459.0,2.0,2.0,teaspoon(s),grated,False
+293,248.0,1803.0,1.0,1.0,cup(s),,False
+1230,467.0,585.0,0.25,0.25,cup(s),chopped,False
+600,284.0,60.0,1.5,1.5,cup(s),,False
+977,434.0,2454.0,1.0,1.0,cup(s),,False
+2241,576.0,841.0,2.0,2.0,cup(s),hot,False
+6,214.0,3334.0,0.67,0.67,cup(s),divided,False
+1097,449.0,3413.0,0.5,0.5,cup(s),,False
+970,432.0,2653.0,3.0,3.0,tablespoon(s),"shelled, chopped",False
+453,266.0,1684.0,0.25,0.25,teaspoon(s),,False
+5409,1169.0,2260.0,0.5,0.5,cup(s),thinly sliced,False
+1168,457.0,718.0,0.25,0.25,cup(s),chopped,False
+800,307.0,125.0,0.5,0.5,teaspoon(s),,False
+340,253.0,841.0,0.5,0.5,cup(s),,False
+548,277.0,1696.0,0.75,0.75,teaspoon(s),,False
+870,421.0,370.0,1.0,1.0,tablespoon(s),,False
+269,246.0,3759.0,1.5,1.5,cup(s),,False
+260,245.0,2019.0,2.0,2.0,tablespoon(s),,False
+5,214.0,3567.0,3.0,3.0,teaspoon(s),,False
+1780,534.0,3484.0,0.5,0.5,cup(s),,False
+1237,468.0,660.0,1.0,1.0,quart(s),,False
+102,226.0,2426.0,0.5,0.5,cup(s),broken,False
+4674,739.0,2282.0,1.0,1.0,pound(s),,False
+1036,441.0,585.0,0.5,0.5,cup(s),sliced,False
+744,301.0,2073.0,2.0,2.0,teaspoon(s),grated,False
+49,220.0,3595.0,1.0,1.0,teaspoon(s),,False
+1152,456.0,2194.0,1.0,1.0,cup(s),,False
+874,421.0,219.0,0.13,0.13,teaspoon(s),,False
+1076,446.0,487.0,11.0,11.0,ounce(s),drained,False
+246,243.0,2775.0,2.0,2.0,cup(s),,False
+149,232.0,3118.0,0.5,0.5,cup(s),,False
+60,221.0,1685.0,1.0,1.0,dash(es),,False
+1244,469.0,2442.0,3.0,3.0,tablespoon(s),,False
+823,310.0,406.0,0.5,0.5,pound(s),chopped,False
+232,242.0,738.0,0.5,0.5,teaspoon(s),ground,False
+788,305.0,3567.0,1.0,1.0,envelope(s),,False
+1733,530.0,267.0,1.0,1.0,pound(s),cut in 1/8-inch strips,False
+649,290.0,60.0,0.75,0.75,cup(s),or white grape juice or water,False
+62,222.0,3649.0,0.5,0.5,cup(s),,False
+495,271.0,3021.0,0.25,0.25,teaspoon(s),,False
+523,274.0,738.0,3.0,3.0,stick(s),,False
+846,418.0,3649.0,1.5,1.5,cup(s),,False
+1259,471.0,3322.0,1.5,1.5,cup(s),sliced,False
+1186,460.0,35.0,0.5,0.5,cup(s),slivered,False
+73,223.0,3649.0,2.0,2.0,cup(s),,False
+500,271.0,2653.0,0.5,0.5,cup(s),"chopped, shelled",False
+733,300.0,408.0,1.5,1.5,cup(s),,False
+768,303.0,125.0,1.0,1.0,teaspoon(s),,False
+355,255.0,1267.0,1.5,1.5,cup(s),,False
+229,242.0,1267.0,0.5,0.5,cup(s),,False
+865,420.0,956.0,0.06,0.06,teaspoon(s),,False
+160,232.0,792.0,4.0,4.0,cup(s),,False
+575,281.0,1200.0,1.0,1.0,12 oz. can(s),,False
+791,307.0,1267.0,1.25,1.25,cup(s),divided,False
+435,265.0,3334.0,0.25,0.25,cup(s),,False
+37,218.0,1684.0,0.5,0.5,teaspoon(s),,False
+493,271.0,792.0,1.0,1.0,pound(s),,False
+637,289.0,3334.0,0.75,0.75,cup(s),,False
+6139,1385.0,1098.0,0.75,0.5,teaspoon(s),crushed,False
+655,291.0,1536.0,1.0,1.0,10 oz. package(s),thawed,False
+361,255.0,3595.0,1.0,1.0,tablespoon(s),,False
+1153,456.0,34.0,1.0,1.0,teaspoon(s),,False
+1073,445.0,2459.0,0.25,0.25,teaspoon(s),grated,False
+219,240.0,889.0,1.5,1.5,tablespoon(s),,False
+376,258.0,1373.0,3.0,3.0,cup(s),"thawed and drained, if frozen",False
+989,436.0,967.0,2.0,2.0,cup(s),"peeled, diced",False
+799,307.0,3595.0,1.0,1.0,teaspoon(s),,False
+1107,450.0,2802.0,2.0,2.0,tablespoon(s),,False
+1095,449.0,2788.0,0.5,0.5,cup(s),,False
+2401,592.0,351.0,2.0,2.0,tablespoon(s),,False
+959,431.0,1339.0,0.25,0.25,teaspoon(s),,False
+292,248.0,2432.0,0.5,0.5,cup(s),uncooked,False
+1039,441.0,704.0,1.0,1.0,tablespoon(s),chopped,False
+284,247.0,125.0,1.0,1.0,teaspoon(s),,False
+1023,440.0,3649.0,1.0,1.0,cup(s),boiling,False
+562,278.0,3021.0,0.25,0.25,teaspoon(s),,False
+118,228.0,494.0,4.0,4.0,cup(s),canned or frozen,False
+827,311.0,30.0,2.0,2.0,tablespoon(s),,False
+923,427.0,1780.0,3.0,3.0,tablespoon(s),,False
+5909,293.0,35.0,0.5,0.5,cup(s),chopped,False
+783,305.0,2019.0,1.0,1.0,tablespoon(s),,False
+1042,442.0,1367.0,1.0,1.0,cup(s),sliced,False
+1246,469.0,4295.0,2.0,2.0,teaspoon(s),,False
+122,228.0,34.0,0.5,0.5,teaspoon(s),,False
+889,423.0,2130.0,1.0,1.0,tablespoon(s),,False
+125,229.0,3567.0,3.0,3.0,envelope(s),,False
+615,286.0,3334.0,0.5,0.5,cup(s),,False
+450,266.0,12.0,0.33,0.33,cup(s),scalded,False
+205,238.0,3759.0,0.75,0.75,cup(s),,False
+297,248.0,3649.0,0.25,0.25,cup(s),very warm,False
+658,292.0,2220.0,0.67,0.67,cup(s),,False
+349,254.0,35.0,0.25,0.25,cup(s),"toasted, sliced",False
+945,430.0,1440.0,1.0,1.0,quart(s),,False
+380,258.0,2903.0,0.33,0.33,cup(s),,False
+814,310.0,1267.0,2.0,2.0,cup(s),,False
+835,312.0,1373.0,4.0,4.0,cup(s),rinsed and drained,False
+142,231.0,1746.0,0.25,0.25,cup(s),,False
+55,221.0,3582.0,0.67,0.67,cup(s),,False
+834,312.0,363.0,3.0,3.0,tablespoon(s),,False
+286,247.0,3021.0,0.5,0.5,teaspoon(s),,False
+438,265.0,1267.0,1.75,1.75,cup(s),,False
+219,240.0,889.0,1.5,1.5,tablespoon(s),,False
+785,305.0,316.0,0.5,0.5,cup(s),,False
+3172,703.0,718.0,1.0,1.0,tablespoon(s),snipped,False
+901,424.0,3021.0,1.0,1.0,dash(es),,False
+646,289.0,2260.0,1.0,1.0,cup(s),grated,False
+227,241.0,60.0,0.5,0.5,cup(s),or white grape juice,False
+723,299.0,802.0,2.0,2.0,cup(s),,False
+432,264.0,2454.0,3.0,3.0,tablespoon(s),,False
+184,236.0,1495.0,1.0,1.0,6 oz. can(s),,False
+964,432.0,3340.0,2.0,2.0,pound(s),sliced 1/4-inch thick,False
+1249,469.0,718.0,2.0,2.0,tablespoon(s),chopped,False
+250,244.0,12.0,1.0,1.0,cup(s),,False
+652,290.0,2077.0,0.25,0.25,cup(s),frozen,False
+796,307.0,1373.0,1.0,1.0,cup(s),,False
+1275,473.0,2298.0,2.0,2.0,cup(s),sliced thinly in food processor,False
+667,293.0,30.0,1.0,1.0,cup(s),,False
+690,295.0,3021.0,0.25,0.25,teaspoon(s),,False
+516,273.0,770.0,1.0,1.0,tablespoon(s),flaked,False
+6363,,,,,,,
+294,248.0,3021.0,0.5,0.5,teaspoon(s),,False
+288,247.0,2459.0,1.0,1.0,tablespoon(s),grated,False
+466,267.0,998.0,0.25,0.25,cup(s),,False
+556,278.0,363.0,0.33,0.33,cup(s),,False
+740,300.0,351.0,1.0,1.0,tablespoon(s),packed,False
+902,424.0,219.0,1.0,1.0,dash(es),,False
+53,220.0,2328.0,2.0,2.0,tablespoon(s),shaved,False
+95,225.0,3021.0,0.25,0.25,teaspoon(s),,False
+11,214.0,924.0,0.25,0.25,teaspoon(s),,False
+825,311.0,1373.0,2.0,2.0,cup(s),,False
+313,249.0,374.0,3.0,3.0,tablespoon(s),,False
+685,295.0,2019.0,1.0,1.0,tablespoon(s),,False
+1254,470.0,732.0,0.5,0.5,cup(s),,False
+760,303.0,1004.0,1.0,1.0,cup(s),shredded,False
+771,304.0,2454.0,0.25,0.25,cup(s),,False
+780,305.0,12.0,0.5,0.5,cup(s),,False
+948,430.0,1684.0,1.0,1.0,teaspoon(s),,False
+407,261.0,2978.0,0.5,0.5,teaspoon(s),,False
+1077,446.0,2220.0,1.0,1.0,tablespoon(s),melted,False
+104,226.0,3118.0,0.5,0.5,cup(s),,False
+271,246.0,125.0,1.0,1.0,tablespoon(s),,False
+103,226.0,3021.0,1.0,1.0,teaspoon(s),,False
+942,429.0,3283.0,1.0,1.0,tablespoon(s),,False
+1163,457.0,732.0,2.0,2.0,tablespoon(s),,False
+449,266.0,3334.0,0.33,0.33,cup(s),,False
+1044,442.0,2287.0,0.5,0.5,cup(s),chopped,False
+375,258.0,802.0,3.0,3.0,cup(s),,False
+127,229.0,60.0,4.0,4.0,cup(s),chilled,False
+721,298.0,1810.0,7.0,7.0,pound(s),small,False
+767,303.0,3759.0,1.0,1.0,cup(s),,False
+1156,457.0,3298.0,8.0,8.0,cup(s),"washed, torn in bite-size pieces",False
+924,427.0,2019.0,2.0,2.0,teaspoon(s),,False
+1022,440.0,3021.0,0.5,0.5,teaspoon(s),,False
+230,242.0,3334.0,0.5,0.5,cup(s),,False
+209,238.0,2472.0,2.5,2.5,cup(s),"roasted, chopped",False
+812,309.0,2426.0,0.5,0.5,cup(s),chopped,False
+221,240.0,3649.0,3.0,3.0,tablespoon(s),,False
+1014,438.0,638.0,2.0,2.0,tablespoon(s),,False
+1124,453.0,3731.0,0.25,0.25,cup(s),,False
+1068,445.0,1573.0,1.0,1.0,teaspoon(s),"minced, fresh",False
+1211,464.0,3021.0,0.13,0.13,teaspoon(s),,False
+324,251.0,3074.0,1.0,1.0,ounce(s),,False
+447,266.0,351.0,3.0,3.0,tablespoon(s),firmly packed,False
+128,229.0,3595.0,1.0,1.0,teaspoon(s),,False
+1049,443.0,2298.0,1.5,1.5,pound(s),"yam-type, peeled, sliced 1/4-inch thick",False
+1171,458.0,2127.0,2.0,2.0,cup(s),,False
+1132,453.0,1839.0,12.0,12.0,slice(s),,False
+1138,454.0,2518.0,1.0,1.0,teaspoon(s),,False
+214,239.0,2019.0,2.0,2.0,tablespoon(s),,False
+815,310.0,126.0,1.5,1.5,teaspoon(s),,False
+4708,773.0,2514.0,2.0,2.0,pound(s),,False
+159,232.0,2253.0,1.0,1.0,cup(s),diced peeled,False
+23,216.0,3649.0,0.25,0.25,cup(s),,False
+802,307.0,3021.0,0.25,0.25,teaspoon(s),,False
+1223,466.0,2523.0,2.0,2.0,teaspoon(s),,False
+496,271.0,2327.0,0.25,0.25,cup(s),,False
+1025,440.0,3636.0,1.5,1.5,tablespoon(s),,False
+289,247.0,2327.0,2.0,2.0,tablespoon(s),,False
+72,223.0,2035.0,1.0,1.0,6 oz. can(s),thawed,False
+489,270.0,363.0,5.0,5.0,ounce(s),,False
+976,434.0,1780.0,0.5,0.5,cup(s),,False
+1159,457.0,940.0,1.5,1.5,cup(s),,False
+792,307.0,374.0,0.5,0.5,cup(s),softened,False
+15,215.0,71.0,2.0,2.0,tablespoon(s),,False
+877,422.0,3636.0,0.33,0.33,cup(s),,False
+378,258.0,351.0,3.0,3.0,tablespoon(s),firmly packed,False
+535,275.0,2189.0,3.0,3.0,tablespoon(s),plain,False
+291,247.0,738.0,0.5,0.5,teaspoon(s),,False
+688,295.0,3334.0,0.75,0.75,cup(s),,False
+193,237.0,125.0,2.0,2.0,teaspoon(s),,False
+626,288.0,1388.0,1.5,1.5,cup(s),"thawed, if frozen",False
+762,303.0,249.0,1.0,1.0,cup(s),,False
+364,256.0,1267.0,0.5,0.5,cup(s),,False
+462,267.0,3570.0,3.0,3.0,tablespoon(s),,False
+237,242.0,3334.0,1.0,1.0,tablespoon(s),,False
+1066,445.0,3618.0,1.0,1.0,tablespoon(s),,False
+1226,467.0,3649.0,0.25,0.25,cup(s),,False
+64,222.0,2196.0,0.75,0.75,cup(s),plain,False
+76,224.0,2915.0,0.5,0.5,cup(s),,False
+1058,443.0,1350.0,1.0,1.0,tablespoon(s),,False
+1123,452.0,2019.0,1.0,1.0,teaspoon(s),,False
+1675,525.0,3021.0,0.25,0.25,teaspoon(s),,False
+12,215.0,76.0,1.0,1.0,14 oz. can(s),,False
+1061,444.0,2442.0,0.5,0.5,teaspoon(s),,False
+712,297.0,1297.0,1.0,1.0,cup(s),washed,False
+607,285.0,363.0,0.25,0.25,cup(s),,False
+839,416.0,2454.0,0.5,0.5,cup(s),,False
+238,243.0,1267.0,2.0,2.0,cup(s),sifted,False
+5905,1209.0,1798.0,0.25,0.25,teaspoon(s),,False
+6101,1379.0,1350.0,0.25,0.25,cup(s),,False
+399,260.0,12.0,0.75,0.75,cup(s),,False
+927,428.0,1367.0,1.0,1.0,12 oz. package(s),,False
+91,225.0,1267.0,1.0,1.0,cup(s),,False
+1041,442.0,89.0,2.0,2.0,6 oz. jar(s),coarsely chopped,False
+1216,465.0,2282.0,1.0,1.0,tablespoon(s),grated,False
+2492,602.0,3225.0,3.0,3.0,cup(s),"or boiled ham, cooked and diced",False
+422,263.0,3334.0,1.0,1.0,cup(s),,False
+261,245.0,3595.0,0.25,0.25,teaspoon(s),,False
+1189,460.0,802.0,3.0,3.0,cup(s),(cooked in beef broth),False
+47,220.0,2048.0,4.0,4.0,ounce(s),,False
+135,230.0,35.0,0.25,0.25,cup(s),"chopped, toasted",False
+448,266.0,1043.0,0.67,0.67,cup(s),plumped,False
+1141,455.0,363.0,3.0,3.0,tablespoon(s),,False
+998,437.0,35.0,0.33,0.33,cup(s),sliced,False
+1118,452.0,2130.0,1.0,1.0,cup(s),,False
+1214,465.0,2523.0,2.0,2.0,tablespoon(s),grated,False
+239,243.0,126.0,1.0,1.0,teaspoon(s),,False
+90,225.0,3021.0,0.13,0.13,teaspoon(s),,False
+212,239.0,3649.0,1.0,1.0,cup(s),,False
+275,246.0,3595.0,4.0,4.0,teaspoon(s),,False
+1057,443.0,4289.0,0.5,0.5,cup(s),,False
+668,293.0,3759.0,0.75,0.75,cup(s),,False
+4402,1094.0,718.0,1.0,1.0,tablespoon(s),minced,False
+1166,457.0,590.0,0.75,0.75,teaspoon(s),,False
+721,298.0,1810.0,7.0,7.0,pound(s),small,False
+245,243.0,3595.0,1.0,1.0,teaspoon(s),,False
+414,262.0,3334.0,1.0,1.0,cup(s),,False
+339,252.0,126.0,1.0,1.0,teaspoon(s),,False
+1033,441.0,2384.0,2.0,2.0,teaspoon(s),prepared,False
+531,275.0,758.0,3.0,3.0,whole,,False
+1026,440.0,2282.0,2.0,2.0,teaspoon(s),grated,False
+953,430.0,3813.0,1.0,1.0,cup(s),,False
+1195,461.0,2454.0,0.5,0.5,cup(s),,False
+559,278.0,1199.0,0.75,0.75,cup(s),,False
+918,426.0,2288.0,0.25,0.25,cup(s),thinly sliced,False
+621,287.0,3338.0,3.0,3.0,packet(s),,False
+168,234.0,3021.0,1.0,1.0,dash(es),,False
+774,304.0,889.0,1.0,1.0,tablespoon(s),,False
+300,248.0,1267.0,2.5,2.0,cup(s),,False
+403,261.0,2417.0,1.0,1.0,cup(s),,False
+4369,1091.0,390.0,3.0,3.0,cup(s),cut in 1/2-inch slices,False
+645,289.0,3595.0,1.0,1.0,teaspoon(s),,False
+511,272.0,3595.0,0.5,0.5,teaspoon(s),,False
+247,243.0,936.0,2.0,2.0,cup(s),oven toasted,False
+24,216.0,3334.0,0.67,0.67,cup(s),,False
+137,230.0,2417.0,2.0,2.0,cup(s),,False
+1043,442.0,1648.0,0.5,0.5,cup(s),sliced,False
+1245,469.0,3703.0,3.0,3.0,tablespoon(s),,False
+1067,445.0,2282.0,0.5,0.5,cup(s),chopped,False
+836,312.0,3334.0,0.5,0.5,cup(s),,False
+736,300.0,2259.0,1.0,1.0,cup(s),cubed,False
+418,262.0,1178.0,0.75,0.75,cup(s),"refrigerated or frozen, thawed",False
+4437,1097.0,718.0,3.0,3.0,tablespoon(s),minced,False
+42,219.0,3338.0,3.0,3.0,packet(s),,False
+446,266.0,374.0,2.0,2.0,tablespoon(s),melted,False
+121,228.0,889.0,4.0,3.0,tablespoon(s),,False
+480,269.0,125.0,1.0,1.0,teaspoon(s),,False
+1280,474.0,770.0,2.0,2.0,tablespoon(s),shredded,False
+101,226.0,738.0,0.5,0.5,teaspoon(s),ground,False
+2682,640.0,2260.0,0.75,0.75,cup(s),shredded,False
+888,423.0,2788.0,3.0,3.0,tablespoon(s),,False
+1120,452.0,980.0,1.0,1.0,tablespoon(s),,False
+644,289.0,3618.0,0.5,0.5,cup(s),,False
+441,265.0,2552.0,1.0,1.0,cup(s),sliced,False
+138,230.0,3334.0,0.5,0.5,cup(s),,False
+1096,449.0,1052.0,0.25,0.25,pound(s),,False
+882,422.0,916.0,1.0,1.0,16 oz. can(s),whole berry,False
+5744,1205.0,2282.0,1.0,1.0,tablespoon(s),minced,False
+92,225.0,3334.0,3.0,3.0,tablespoon(s),,False
+112,227.0,889.0,1.5,1.5,teaspoon(s),,False
+860,420.0,3636.0,0.25,0.25,cup(s),,False
+750,301.0,12.0,1.0,1.0,cup(s),,False
+587,282.0,1363.0,2.0,2.0,cup(s),"pitted, halved",False
+381,258.0,3759.0,0.25,0.25,cup(s),,False
+1143,455.0,3486.0,0.5,0.5,cup(s),,False
+1179,459.0,2786.0,0.75,0.75,cup(s),sliced,False
+832,311.0,374.0,3.0,3.0,tablespoon(s),soft,False
+1024,440.0,3649.0,0.75,0.75,cup(s),,False
+266,246.0,61.0,1.0,1.0,tablespoon(s),undiluted,False
+474,268.0,3595.0,1.0,1.0,tablespoon(s),,False
+1221,466.0,1490.0,0.5,0.5,10 oz. package(s),,False
+303,248.0,792.0,0.5,0.5,cup(s),,False
+821,310.0,2948.0,1.0,1.0,cup(s),,False
+910,426.0,2991.0,0.33,0.33,cup(s),,False
+211,239.0,3334.0,0.25,0.25,cup(s),granulated,False
+546,277.0,889.0,2.0,2.0,tablespoon(s),,False
+943,429.0,35.0,0.33,0.33,cup(s),"toasted, slivered",False
+704,296.0,2555.0,0.5,0.25,cup(s),"or apricot preserves, sieved",False
+1190,460.0,1505.0,1.0,1.0,10 oz. package(s),thawed,False
+683,295.0,2880.0,0.5,0.5,cup(s),,False
+183,236.0,3334.0,0.67,0.67,cup(s),,False
+490,270.0,3595.0,1.0,1.0,teaspoon(s),,False
+171,234.0,35.0,2.0,2.0,tablespoon(s),"chopped, blanched",False
+2723,662.0,3701.0,18.0,18.0,ounce(s),"soaked, cooked",False
+51,220.0,2047.0,3.0,3.0,fl. ounce(s),,False
+1003,438.0,848.0,2.0,2.0,cup(s),,False
+427,263.0,3021.0,1.0,1.0,dash(es),,False
+488,270.0,3584.0,4.0,4.0,ounce(s),,False
+938,429.0,1485.0,1.0,1.0,10 oz. package(s),,False
+1029,440.0,3480.0,0.75,0.75,cup(s),"diced, fresh",False
+341,253.0,2342.0,2.0,2.0,ounce(s),,False
+1203,463.0,1860.0,0.5,0.5,teaspoon(s),crushed,False
+969,432.0,1333.0,4.0,4.0,teaspoon(s),minced,False
+1054,443.0,2518.0,0.75,0.75,teaspoon(s),,False
+335,252.0,2046.0,0.5,0.5,cup(s),,False
+186,236.0,889.0,1.5,1.5,tablespoon(s),,False
+536,275.0,1356.0,1.0,1.0,teaspoon(s),chopped,False
+694,296.0,889.0,2.0,2.0,tablespoon(s),,False
+240,243.0,3021.0,1.0,1.0,teaspoon(s),,False
+75,224.0,2537.0,1.0,1.0,ounce(s),shredded,False
+394,260.0,1267.0,1.0,1.0,cup(s),,False
+917,426.0,967.0,2.0,2.0,cup(s),"pared, halved lengthwise, thinly sliced",False
+4750,812.0,347.0,1.0,1.0,cup(s),,False
+268,246.0,3558.0,1.5,1.5,cup(s),,False
+436,265.0,3021.0,0.25,0.25,teaspoon(s),,False
+981,435.0,1436.0,5.0,5.0,cup(s),"washed and dried, packed",False
+41,219.0,3595.0,1.0,1.0,teaspoon(s),,False
+669,293.0,1671.0,2.0,2.0,teaspoon(s),,False
+336,252.0,3021.0,0.5,0.5,teaspoon(s),,False
+281,247.0,363.0,0.5,0.5,cup(s),,False
+787,305.0,3322.0,1.0,1.0,pint(s),rinsed and hulled,False
+538,276.0,391.0,2.0,2.0,cup(s),or other red wine,False
+4726,787.0,3021.0,1.0,1.0,teaspoon(s),,False
+156,232.0,1684.0,1.0,1.0,teaspoon(s),,False
+420,262.0,1440.0,2.0,2.0,cup(s),sliced,False
+1078,446.0,2217.0,1.0,1.0,teaspoon(s),,False
+581,281.0,125.0,0.75,0.75,teaspoon(s),,False
+632,288.0,709.0,1.0,1.0,6 ounce(s),readymade,False
+597,283.0,60.0,0.25,0.25,cup(s),,False
+550,277.0,2454.0,1.0,1.0,tablespoon(s),,False
+628,288.0,3567.0,1.0,1.0,envelope(s),,False
+1164,457.0,3334.0,1.0,1.0,tablespoon(s),,False
+754,302.0,3334.0,1.0,1.0,cup(s),,False
+640,289.0,3021.0,0.5,0.5,teaspoon(s),,False
+719,298.0,2196.0,8.0,8.0,ounce(s),,False
+139,230.0,3595.0,0.5,0.5,teaspoon(s),,False
+343,253.0,3334.0,3.0,3.0,tablespoon(s),,False
+185,236.0,3649.0,0.5,0.5,cup(s),,False
+273,246.0,550.0,0.5,0.5,cup(s),,False
+707,297.0,3021.0,0.25,0.25,teaspoon(s),,False
+759,302.0,1786.0,2.0,2.0,cup(s),diced,False
+99,226.0,3334.0,1.0,1.0,cup(s),,False
+1198,463.0,3480.0,3.0,3.0,pound(s),,False
+325,251.0,2219.0,0.5,0.5,cup(s),,False
+1276,473.0,363.0,2.0,2.0,teaspoon(s),,False
+152,232.0,56.0,0.5,0.5,cup(s),,False
+951,430.0,2019.0,1.5,1.5,tablespoon(s),,False
+416,262.0,2019.0,2.0,2.0,tablespoon(s),,False
+913,426.0,1573.0,0.5,0.5,teaspoon(s),minced,False
+808,309.0,949.0,1.0,1.0,8 oz. can(s),,False
+505,272.0,2788.0,0.25,0.25,cup(s),,False
+1196,461.0,4289.0,0.5,0.5,cup(s),,False
+1200,463.0,2282.0,0.5,0.5,cup(s),chopped,False
+76,224.0,2915.0,0.5,0.5,cup(s),,False
+579,281.0,3595.0,2.0,2.0,teaspoon(s),,False
+612,285.0,1305.0,2.5,2.5,pound(s),"pitted, sliced",False
+670,293.0,126.0,1.0,1.0,teaspoon(s),,False
+401,260.0,351.0,0.5,0.5,cup(s),packed,False
+930,428.0,3283.0,1.5,1.5,tablespoon(s),,False
+826,311.0,351.0,0.33,0.33,cup(s),packed,False
+6174,1394.0,2435.0,0.33,0.33,cup(s),,False
+366,256.0,792.0,1.25,1.25,cup(s),,False
+677,294.0,2845.0,4.0,4.0,cup(s),divided,False
+761,303.0,126.0,0.75,0.75,teaspoon(s),,False
+351,254.0,351.0,2.0,2.0,tablespoon(s),,False
+1162,457.0,2442.0,1.0,1.0,tablespoon(s),,False
+902,424.0,219.0,1.0,1.0,dash(es),,False
+1,214.0,1613.0,2.0,2.0,cup(s),,False
+1087,447.0,1292.0,0.5,0.5,cup(s),chopped,False
+411,262.0,2141.0,2.0,2.0,tablespoon(s),melted,False
+1271,472.0,3021.0,1.0,1.0,teaspoon(s),,False
+1001,437.0,2642.0,6.0,5.0,tablespoon(s),reserved,False
+978,434.0,2459.0,1.0,1.0,tablespoon(s),grated,False
+280,247.0,3334.0,2.0,2.0,tablespoon(s),,False
+1007,438.0,2288.0,0.5,0.5,cup(s),diced,False
+999,437.0,585.0,0.75,0.75,cup(s),sliced,False
+1137,454.0,2019.0,1.0,1.0,teaspoon(s),,False
+859,420.0,3649.0,0.25,0.25,cup(s),,False
+1182,459.0,1025.0,3.0,3.0,tablespoon(s),,False
+684,295.0,2454.0,3.0,3.0,tablespoon(s),,False
+1084,447.0,3640.0,2.0,2.0,tablespoon(s),chopped,False
+1011,438.0,580.0,0.13,0.13,teaspoon(s),,False
+499,271.0,374.0,0.5,0.5,cup(s),,False
+660,292.0,351.0,0.75,0.75,cup(s),packed,False
+576,281.0,1413.0,2.0,2.0,cup(s),cooked,False
+1263,471.0,3640.0,0.33,0.33,cup(s),chopped,False
+798,307.0,2019.0,1.0,1.0,tablespoon(s),,False
+1262,471.0,2019.0,2.0,2.0,tablespoon(s),,False
+470,268.0,60.0,0.25,0.25,cup(s),or orange juice,False
+5688,1199.0,574.0,2.0,2.0,pound(s),diced,False
+157,232.0,1685.0,0.5,0.5,teaspoon(s),,False
+1261,471.0,3649.0,0.25,0.25,cup(s),,False
+310,249.0,1267.0,0.33,0.33,cup(s),divided,False
+362,255.0,3703.0,1.0,1.0,tablespoon(s),,False
+88,225.0,1351.0,1.0,1.0,teaspoon(s),grated,False
+636,289.0,1267.0,1.0,1.0,cup(s),,False
+809,309.0,3334.0,0.5,0.5,cup(s),,False
+967,432.0,142.0,2.0,2.0,teaspoon(s),,False
+486,269.0,1780.0,0.5,0.5,teaspoon(s),,False
+172,234.0,78.0,0.25,0.25,cup(s),,False
+304,248.0,2327.0,2.0,2.0,teaspoon(s),hot,False
+751,301.0,3334.0,0.25,0.25,cup(s),,False
+3901,1040.0,3538.0,1.0,1.0,cup(s),"diced, fully-cooked",False
+3,214.0,2222.0,0.5,0.5,cup(s),melted,False
+1215,465.0,3384.0,0.75,0.75,cup(s),shredded,False
+395,260.0,3334.0,1.0,1.0,cup(s),,False
+492,270.0,792.0,2.0,2.0,pound(s),,False
+663,292.0,125.0,2.0,2.0,teaspoon(s),,False
+4635,1118.0,2260.0,2.0,2.0,cup(s),diagonally sliced,False
+717,298.0,1286.0,1.5,1.5,cup(s),"diced, ripe",False
+390,259.0,3567.0,1.0,1.0,envelope(s),,False
+726,299.0,351.0,0.33,0.33,cup(s),"divided, firmly packed",False
+681,294.0,3595.0,1.0,1.0,teaspoon(s),,False
+483,269.0,3357.0,1.5,1.5,tablespoon(s),melted and cooled,False
+963,432.0,2521.0,6.0,6.0,piece(s),,False
+1046,442.0,1714.0,0.13,0.13,teaspoon(s),,False
+85,225.0,889.0,1.0,1.0,tablespoon(s),,False
+602,284.0,1690.0,0.13,0.13,teaspoon(s),,False
+65,222.0,2460.0,0.5,0.5,teaspoon(s),grated,False
+4484,1102.0,420.0,1.0,1.0,14 oz. can(s),drained,False
+434,265.0,363.0,1.0,1.0,tablespoon(s),,False
+729,299.0,3759.0,0.25,0.25,cup(s),,False
+105,226.0,3334.0,1.0,1.0,cup(s),,False
+1278,474.0,1004.0,0.5,0.5,cup(s),pitted,False
+554,277.0,12.0,1.0,1.0,tablespoon(s),,False
+722,298.0,2947.0,1.0,1.0,cup(s),,False
+215,239.0,1615.0,0.25,0.25,cup(s),,False
+1005,438.0,1492.0,0.75,0.75,cup(s),,False
+982,435.0,2288.0,0.5,0.5,cup(s),sliced thin,False
+161,232.0,374.0,4.0,4.0,tablespoon(s),,False
+543,276.0,2653.0,0.25,0.25,cup(s),"shelled, chopped",False
+464,267.0,351.0,5.0,5.0,tablespoon(s),firmly packed,False
+468,268.0,399.0,1.5,1.5,cup(s),chopped,False
+1239,468.0,2417.0,4.0,4.0,ounce(s),,False
+912,426.0,1086.0,0.5,0.5,teaspoon(s),crumbled,False
+857,420.0,3480.0,2.0,2.0,pound(s),cut in 1/2-inch cubes,False
+679,294.0,3567.0,1.0,1.0,envelope(s),,False
+126,229.0,3649.0,1.0,1.0,cup(s),,False
+867,420.0,1648.0,0.25,0.25,cup(s),sliced,False
+119,228.0,612.0,1.5,1.0,cup(s),,False
+207,238.0,126.0,1.5,1.5,teaspoon(s),,False
+965,432.0,3480.0,2.0,2.0,pound(s),cut into wedges,False
+1180,459.0,1648.0,0.5,0.5,cup(s),sliced,False
+386,259.0,708.0,1.0,1.0,cup(s),in crumbs,False
+947,430.0,2776.0,2.0,2.0,teaspoon(s),,False
+1121,452.0,1577.0,0.25,0.25,teaspoon(s),,False
+412,262.0,2092.0,15.0,15.0,ounce(s),,False
+578,281.0,3334.0,0.75,0.75,cup(s),,False
+950,430.0,3334.0,0.75,0.75,cup(s),,False
+84,225.0,3334.0,0.5,0.33,cup(s),,False
+17,215.0,1286.0,1.0,1.0,cup(s),sliced,False
+1266,472.0,1644.0,1.0,1.0,cup(s),seedless,False
+895,424.0,2220.0,1.0,1.0,tablespoon(s),,False
+1085,447.0,2442.0,2.0,2.0,tablespoon(s),,False
+1030,440.0,967.0,1.0,1.0,cup(s),diced,False
+478,268.0,2579.0,1.5,1.5,cup(s),chopped,False
+365,256.0,3586.0,0.25,0.25,cup(s),,False
+452,266.0,3021.0,0.25,0.25,teaspoon(s),,False
+553,277.0,374.0,2.0,2.0,tablespoon(s),,False
+89,225.0,1684.0,1.0,1.0,teaspoon(s),,False
+1010,438.0,3021.0,0.5,0.5,teaspoon(s),,False
+1106,450.0,1780.0,2.0,2.0,tablespoon(s),,False
+6214,1401.0,2073.0,0.13,0.13,teaspoon(s),grated,False
+36,218.0,351.0,2.0,2.0,tablespoon(s),,False
+585,281.0,1690.0,0.5,0.5,teaspoon(s),,False
+847,418.0,3334.0,0.25,0.25,cup(s),,False
+479,269.0,3759.0,0.67,0.67,cup(s),stone-ground,False
+648,289.0,3640.0,0.5,0.5,cup(s),chopped,False
+638,289.0,126.0,0.75,0.75,teaspoon(s),,False
+249,244.0,2298.0,3.0,3.0,cup(s),grated raw,False
+641,289.0,1684.0,1.5,1.5,teaspoon(s),,False
+2012,554.0,175.0,1.0,1.0,pound(s),,False
+359,255.0,126.0,1.0,1.0,teaspoon(s),,False
+1160,457.0,2537.0,1.0,1.0,cup(s),shredded,False
+372,257.0,3334.0,3.0,3.0,tablespoon(s),,False
+1264,472.0,1363.0,2.0,2.0,cup(s),pitted,False
+941,429.0,889.0,1.0,1.0,tablespoon(s),,False
+3171,703.0,1650.0,0.25,0.25,cup(s),sliced,False
+1169,458.0,1524.0,1.0,1.0,10 oz. package(s),,False
+4126,1064.0,3531.0,2.0,2.0,cup(s),or low sodium chicken bouillon,False
+1071,445.0,3461.0,0.5,0.5,teaspoon(s),crushed,False
+912,426.0,1086.0,0.5,0.5,teaspoon(s),crumbled,False
+992,436.0,1573.0,0.5,0.5,teaspoon(s),powder,False
+659,292.0,3334.0,0.75,0.75,cup(s),,False
+510,272.0,3334.0,2.0,2.0,tablespoon(s),,False
+255,244.0,2428.0,1.0,1.0,teaspoon(s),,False
+93,225.0,125.0,1.5,1.5,teaspoon(s),,False
+352,254.0,738.0,1.0,1.0,teaspoon(s),,False
+566,279.0,3649.0,2.0,2.0,cup(s),,False
+807,309.0,3418.0,1.0,1.0,pound(s),pitted,False
+605,285.0,125.0,1.5,1.5,teaspoon(s),,False
+16,215.0,2196.0,1.0,1.0,cup(s),,False
+1028,440.0,219.0,0.13,0.13,teaspoon(s),,False
+97,225.0,12.0,0.33,0.33,cup(s),,False
+1402,489.0,499.0,16.0,16.0,ounce(s),chilled,False
+235,242.0,374.0,1.0,1.0,tablespoon(s),,False
+743,301.0,3649.0,1.0,1.0,cup(s),,False
+285,247.0,126.0,0.5,0.5,teaspoon(s),,False
+698,296.0,2196.0,1.0,1.0,cup(s),,False
+1273,472.0,2454.0,0.25,0.25,cup(s),,False
+772,304.0,3649.0,0.25,0.25,cup(s),,False
+1242,469.0,338.0,1.5,1.5,cup(s),,False
+177,235.0,2019.0,0.25,0.25,cup(s),,False
+1151,456.0,227.0,1.0,1.0,cup(s),,False
+1210,464.0,1032.0,0.5,0.5,teaspoon(s),,False
+1193,461.0,399.0,0.5,0.5,cup(s),pitted,False
+318,250.0,3334.0,0.5,0.5,cup(s),,False
+192,237.0,3021.0,1.0,1.0,teaspoon(s),,False
+866,420.0,203.0,1.0,1.0,cup(s),cut in 1/4-inch squares,False
+724,299.0,2558.0,1.0,1.0,16 oz. can(s),"drained, cut into small chunks",False
+1002,437.0,3338.0,2.0,1.0,packet(s),lowcal,False
+650,290.0,3334.0,0.5,0.5,cup(s),,False
+1125,453.0,3110.0,0.5,0.5,cup(s),,False
+228,241.0,324.0,3.0,3.0,tablespoon(s),,False
+348,254.0,740.0,1.0,1.0,cup(s),,False
+21,216.0,1286.0,1.0,1.0,pound(s),ripe,False
+525,275.0,1155.0,4.0,4.0,cup(s),,False
+484,269.0,2417.0,0.5,0.5,cup(s),,False
+428,263.0,386.0,2.0,2.0,cup(s),,False
+854,419.0,141.0,0.25,0.25,cup(s),or chicken stock,False
+665,292.0,1305.0,1.5,1.5,cup(s),diced,False
+267,246.0,1684.0,2.0,2.0,teaspoon(s),,False
+875,422.0,2552.0,1.0,1.0,28 oz. can(s),sliced,False
+1070,445.0,2518.0,2.0,2.0,teaspoon(s),,False
+1192,460.0,3415.0,0.25,0.25,teaspoon(s),,False
+932,428.0,3334.0,1.0,1.0,pinch(es),,False
+9,214.0,2196.0,1.0,1.0,cup(s),,False
+552,277.0,2627.0,1.0,1.0,10 oz. package(s),,False
+305,248.0,3595.0,0.25,0.25,teaspoon(s),,False
+56,221.0,3334.0,0.33,0.33,cup(s),,False
+1273,472.0,2454.0,0.25,0.25,cup(s),,False
+946,430.0,2454.0,1.0,1.0,cup(s),,False
+1045,442.0,2523.0,0.25,0.25,cup(s),grated,False
+231,242.0,2204.0,0.25,0.25,teaspoon(s),,False
+784,305.0,2048.0,1.0,1.0,8 oz. package(s),softened,False
+954,431.0,3703.0,2.0,2.0,tablespoon(s),,False
+906,425.0,351.0,0.25,0.25,cup(s),packed,False
+504,272.0,2253.0,4.0,4.0,cup(s),peeled thinly sliced,False
+608,285.0,2327.0,0.25,0.25,cup(s),,False
+944,429.0,2630.0,0.25,0.25,cup(s),chopped,False
+298,248.0,3334.0,1.5,1.5,teaspoon(s),,False
+1256,470.0,3649.0,0.5,0.5,cup(s),,False
+880,422.0,2453.0,2.0,2.0,3 oz. package(s),,False
+467,267.0,998.0,1.0,1.0,tablespoon(s),,False
+224,241.0,60.0,0.75,0.75,cup(s),,False
+155,232.0,3021.0,0.5,0.5,teaspoon(s),,False
+1238,468.0,550.0,1.0,1.0,tablespoon(s),,False
+731,299.0,738.0,1.0,1.0,teaspoon(s),,False
+1130,453.0,1360.0,1.0,1.0,pound(s),,False
+843,417.0,3334.0,1.0,1.0,tablespoon(s),,False
+1040,442.0,841.0,3.0,3.0,cup(s),cooked in chicken broth,False
+350,254.0,2220.0,2.0,2.0,tablespoon(s),soft,False
+1020,439.0,1573.0,0.06,0.06,teaspoon(s),"instant, minced",False
+140,230.0,34.0,0.5,0.5,teaspoon(s),,False
+443,265.0,738.0,1.0,1.0,teaspoon(s),,False
+312,249.0,2948.0,0.25,0.25,cup(s),,False
+354,254.0,2428.0,0.25,0.25,teaspoon(s),ground,False
+1127,453.0,1292.0,0.5,0.5,cup(s),chopped,False
+1079,446.0,2760.0,0.5,0.5,teaspoon(s),,False
+406,261.0,3595.0,0.25,0.25,teaspoon(s),,False
+529,275.0,2459.0,1.0,1.0,tablespoon(s),grated,False
+914,426.0,1135.0,0.25,0.25,teaspoon(s),,False
+1038,441.0,2282.0,0.25,0.25,cup(s),sliced,False
+1274,472.0,2019.0,2.0,2.0,tablespoon(s),,False
+776,304.0,1696.0,0.13,0.13,teaspoon(s),,False
+520,274.0,3649.0,0.5,0.5,cup(s),,False
+50,220.0,3586.0,3.0,3.0,tablespoon(s),,False
+491,270.0,4288.0,1.67,1.67,cup(s),"or canned, drained",False
+332,251.0,2426.0,0.5,0.5,cup(s),chopped,False
+872,421.0,629.0,1.0,1.0,tablespoon(s),,False
+551,277.0,1298.0,6.0,6.0,cup(s),"rinsed, drained",False
+307,249.0,2284.0,2.0,2.0,cup(s),diced peeled,False
+2961,639.0,2237.0,2.0,2.0,cup(s),,False
+616,286.0,3649.0,0.25,0.25,cup(s),,False
+935,429.0,2562.0,3.0,3.0,tablespoon(s),or vegetable oil,False
+323,251.0,3118.0,0.25,0.25,cup(s),,False
+241,243.0,2220.0,0.5,0.5,cup(s),,False
+672,293.0,3118.0,0.5,0.5,cup(s),,False
+261,245.0,3595.0,0.25,0.25,teaspoon(s),,False
+274,246.0,60.0,1.0,1.0,cup(s),,False
+1065,445.0,3480.0,1.5,1.5,pound(s),Florida,False
+708,297.0,3598.0,0.5,0.5,teaspoon(s),,False
+775,304.0,2459.0,0.25,0.25,teaspoon(s),grated,False
+1175,459.0,338.0,2.0,2.0,cup(s),,False
+98,226.0,2253.0,4.0,4.0,cup(s),"sliced, peeled",False
+424,263.0,2019.0,4.5,4.5,teaspoon(s),,False
+4865,903.0,2560.0,4.0,4.0,tablespoon(s),,False
+1213,465.0,1490.0,1.0,1.0,10 oz. package(s),,False
+326,251.0,3595.0,1.0,1.0,teaspoon(s),,False
+891,423.0,1135.0,0.5,0.5,teaspoon(s),,False
+614,286.0,3820.0,0.5,0.5,cup(s),or red wine,False
+940,429.0,3636.0,1.0,1.0,teaspoon(s),,False
+8,214.0,1414.0,1.0,1.0,cup(s),crushed,False
+1199,463.0,3618.0,1.0,1.0,tablespoon(s),,False
+145,231.0,3021.0,0.13,0.13,teaspoon(s),,False
+908,425.0,3649.0,2.0,2.0,tablespoon(s),,False
+196,237.0,2788.0,0.5,0.5,cup(s),,False
+278,246.0,2454.0,0.5,0.5,cup(s),,False
+200,238.0,351.0,1.25,1.25,cup(s),,False
+337,252.0,2220.0,1.0,1.0,tablespoon(s),,False
+1225,467.0,3567.0,1.0,1.0,envelope(s),,False
+856,419.0,718.0,2.0,2.0,tablespoon(s),chopped or green onions,False
+25,216.0,2196.0,2.0,2.0,cup(s),,False
+928,428.0,2270.0,2.0,2.0,teaspoon(s),minced,False
+218,240.0,3334.0,0.25,0.25,cup(s),,False
+692,296.0,2417.0,0.75,0.75,cup(s),,False
+811,309.0,1594.0,1.5,1.5,cup(s),,False
+1088,447.0,1492.0,1.0,1.0,10 oz. package(s),,False
+1148,456.0,3322.0,1.0,1.0,cup(s),sliced,False
+1181,459.0,2196.0,1.0,1.0,cup(s),,False
+1713,528.0,219.0,0.5,0.5,teaspoon(s),,False
+360,255.0,374.0,3.0,3.0,tablespoon(s),,False
+1075,446.0,388.0,2.0,2.0,pound(s),,False
+960,431.0,841.0,3.0,3.0,cup(s),cooled,False
+593,283.0,3649.0,1.0,1.0,cup(s),,False
+1012,438.0,1352.0,3.0,3.0,tablespoon(s),,False
+816,310.0,3021.0,0.5,0.5,teaspoon(s),,False
+482,269.0,351.0,0.33,0.33,cup(s),packed,False
+675,293.0,1042.0,0.75,0.75,cup(s),diced,False
+686,295.0,3567.0,2.0,2.0,envelope(s),,False
+32,218.0,34.0,1.0,1.0,teaspoon(s),,False
+3742,1024.0,1690.0,0.5,0.5,teaspoon(s),,False
+1167,457.0,4289.0,1.5,1.5,cup(s),,False
+1099,449.0,3649.0,2.0,2.0,quart(s),,False
+44,219.0,2960.0,1.0,1.0,cup(s),,False
+1142,455.0,113.0,2.0,2.0,tablespoon(s),,False
+1165,457.0,1577.0,0.75,0.75,teaspoon(s),,False
+635,289.0,3665.0,0.5,0.5,cup(s),,False
+757,302.0,3657.0,4.0,4.0,cup(s),diced,False
+1267,472.0,770.0,0.5,0.5,cup(s),flaked,False
+1013,438.0,3618.0,1.0,1.0,tablespoon(s),,False
+494,271.0,768.0,0.67,0.67,cup(s),,False
+990,436.0,1648.0,3.0,3.0,tablespoon(s),chopped,False
+817,310.0,3334.0,0.5,0.5,cup(s),,False
+143,231.0,882.0,0.25,0.25,cup(s),,False
+654,291.0,3334.0,0.33,0.33,cup(s),,False
+185,236.0,3649.0,0.5,0.5,cup(s),,False
+426,263.0,3595.0,1.5,1.5,teaspoon(s),,False
+574,280.0,3595.0,1.0,1.0,teaspoon(s),,False
+61,222.0,3567.0,2.0,2.0,envelope(s),,False
+392,259.0,2459.0,1.0,1.0,teaspoon(s),grated,False
+417,262.0,2048.0,1.0,1.0,8 oz. package(s),softened,False
+1128,453.0,203.0,12.0,12.0,ounce(s),diced,False
+204,238.0,30.0,1.75,1.75,cup(s),,False
+756,302.0,2456.0,0.33,0.33,cup(s),,False
+595,283.0,2019.0,1.0,1.0,tablespoon(s),,False
+580,281.0,3769.0,0.5,0.5,cup(s),,False
+1056,443.0,219.0,1.0,1.0,dash(es),,False
+837,312.0,12.0,0.5,0.5,cup(s),,False
+175,235.0,3437.0,4.0,4.0,cup(s),,False
+302,248.0,1351.0,1.0,1.0,teaspoon(s),grated,False
+469,268.0,1042.0,0.5,0.5,cup(s),snipped,False
+757,302.0,3657.0,4.0,4.0,cup(s),diced,False
+925,427.0,3090.0,1.0,1.0,teaspoon(s),,False
+58,221.0,2019.0,1.0,1.0,teaspoon(s),,False
+673,293.0,69.0,1.0,1.0,cup(s),,False
+611,285.0,738.0,0.25,0.25,teaspoon(s),,False
+818,310.0,3618.0,0.25,0.25,cup(s),,False
+623,287.0,3672.0,0.25,0.25,cup(s),whipped,False
+2243,577.0,374.0,2.0,2.0,tablespoon(s),,False
+1094,449.0,1066.0,1.0,1.0,pound(s),,False
+319,250.0,1267.0,0.33,0.33,cup(s),,False
+730,299.0,3640.0,0.25,0.25,cup(s),chopped,False
+603,285.0,1267.0,1.0,1.0,cup(s),,False
+153,232.0,30.0,1.5,1.5,cup(s),sifted,False
+314,249.0,2577.0,0.25,0.25,cup(s),chopped,False
+539,276.0,3334.0,0.75,0.75,cup(s),,False
+472,268.0,3334.0,1.0,1.0,cup(s),,False
+869,421.0,3649.0,0.5,0.5,cup(s),,False
+442,265.0,351.0,0.25,0.25,cup(s),,False
+1183,459.0,3021.0,1.0,1.0,teaspoon(s),,False
+3105,682.0,3701.0,0.25,0.25,cup(s),,False
+256,244.0,3021.0,0.25,0.25,teaspoon(s),,False
+115,227.0,34.0,0.25,0.25,teaspoon(s),,False
+748,301.0,924.0,0.5,0.5,teaspoon(s),,False
+1258,471.0,1363.0,3.0,3.0,cup(s),halved and pitted,False
+279,247.0,3334.0,1.0,1.0,cup(s),,False
+1774,533.0,249.0,2.0,2.0,cup(s),,False
+182,236.0,1696.0,0.13,0.13,teaspoon(s),,False
+997,437.0,3072.0,2.0,2.0,cup(s),whole or halved,False
+1122,452.0,3334.0,2.0,2.0,teaspoon(s),,False
+213,239.0,882.0,0.13,0.13,cup(s),light,False
+1257,470.0,2277.0,1.0,1.0,head(s),shredded,False
+953,430.0,3813.0,1.0,1.0,cup(s),,False
+630,288.0,12.0,0.5,0.5,cup(s),,False
+154,232.0,125.0,2.0,2.0,teaspoon(s),,False
+331,251.0,3021.0,0.25,0.25,teaspoon(s),,False
+589,282.0,3334.0,2.0,2.0,tablespoon(s),,False
+510,272.0,3334.0,2.0,2.0,tablespoon(s),,False
+327,251.0,3334.0,0.5,0.5,cup(s),,False
+549,277.0,560.0,0.5,0.5,teaspoon(s),ground,False
+475,268.0,1267.0,1.25,1.25,cup(s),,False
+110,226.0,125.0,2.5,2.5,teaspoon(s),,False
+4,214.0,2797.0,0.25,0.25,cup(s),or water,False
+706,297.0,924.0,0.5,0.5,teaspoon(s),,False
+398,260.0,399.0,1.0,1.0,cup(s),finely chopped,False
+1034,441.0,1788.0,2.0,2.0,teaspoon(s),,False
+34,218.0,770.0,0.25,0.25,cup(s),toasted,False
+962,431.0,1434.0,0.5,0.5,pound(s),julienned,False
+1224,466.0,1339.0,1.0,1.0,dash(es),,False
+405,261.0,1553.0,2.0,2.0,tablespoon(s),,False
+402,260.0,3649.0,1.5,1.5,cup(s),,False
+1188,460.0,2287.0,0.33,0.33,cup(s),chopped,False
+829,311.0,2775.0,1.0,1.0,cup(s),,False
+1017,439.0,1086.0,0.25,0.25,teaspoon(s),"dried, crushed",False
+1202,463.0,3021.0,1.5,1.5,teaspoon(s),,False
+315,249.0,770.0,0.25,0.25,cup(s),flaked,False
+629,288.0,3334.0,0.67,0.67,cup(s),,False
+793,307.0,792.0,0.25,0.25,cup(s),,False
+134,230.0,1043.0,0.75,0.75,cup(s),,False
+369,256.0,374.0,2.0,2.0,tablespoon(s),,False
+203,238.0,3595.0,2.5,2.5,teaspoon(s),,False
+1229,467.0,2853.0,0.5,0.5,cup(s),"halved, seeded",False
+40,219.0,1137.0,3.0,3.0,tablespoon(s),,False
+524,274.0,1350.0,1.0,1.0,tablespoon(s),,False
+968,432.0,219.0,0.25,0.25,teaspoon(s),,False
+1999,552.0,580.0,0.13,0.13,teaspoon(s),,False
+813,309.0,770.0,0.5,0.5,cup(s),shredded,False
+618,287.0,841.0,1.33,1.33,cup(s),,False
+547,277.0,2459.0,1.0,1.0,tablespoon(s),grated,False
+619,287.0,2417.0,0.33,0.33,cup(s),,False
+933,428.0,1648.0,2.0,2.0,tablespoon(s),thinly sliced,False
+517,273.0,2426.0,2.0,2.0,teaspoon(s),chopped,False
+251,244.0,3334.0,0.75,0.75,cup(s),,False
+1208,464.0,374.0,1.0,1.0,teaspoon(s),melted,False
+188,237.0,3118.0,0.5,0.5,cup(s),,False
+545,277.0,351.0,0.5,0.5,cup(s),firmly packed,False
+296,248.0,3792.0,1.0,1.0,package(s),,False
+147,231.0,2472.0,1.0,1.0,cup(s),"toasted, chopped",False
+1217,465.0,327.0,0.25,0.25,cup(s),,False
+1248,469.0,1798.0,0.25,0.25,teaspoon(s),,False
+883,423.0,1520.0,2.0,2.0,tablespoon(s),defrosted,False
+1269,472.0,1780.0,2.0,2.0,tablespoon(s),,False
+1231,468.0,3479.0,1.0,1.0,pound(s),"cleaned, washed, diced",False
+1187,460.0,2282.0,0.5,0.5,cup(s),chopped,False
+972,433.0,987.0,0.5,0.5,pound(s),peeled,False
+353,254.0,2410.0,0.5,0.5,cup(s),vanilla,False
+368,256.0,3595.0,1.0,1.0,tablespoon(s),,False
+194,237.0,12.0,0.25,0.25,cup(s),,False
+456,266.0,3595.0,1.0,1.0,teaspoon(s),,False
+1018,439.0,3021.0,0.25,0.25,teaspoon(s),,False
+820,310.0,386.0,1.0,1.0,cup(s),,False
+333,252.0,2472.0,1.0,1.0,cup(s),chopped,False
+1047,442.0,3703.0,1.5,1.5,tablespoon(s),,False
+223,240.0,2577.0,3.0,3.0,tablespoon(s),"chopped, toasted",False
+94,225.0,1684.0,0.25,0.25,teaspoon(s),,False
+831,311.0,351.0,0.25,0.25,cup(s),packed,False
+664,292.0,2948.0,2.5,2.5,cup(s),,False
+987,436.0,3480.0,2.0,2.0,pound(s),Florida,False
+657,292.0,3595.0,1.5,1.5,teaspoon(s),,False
+606,285.0,3021.0,0.25,0.25,teaspoon(s),,False
+109,226.0,1267.0,2.0,2.0,cup(s),,False
+33,218.0,2948.0,0.25,0.25,cup(s),uncooked,False
+191,237.0,1267.0,1.5,1.5,cup(s),,False
+596,283.0,3595.0,1.0,1.0,teaspoon(s),,False
+781,305.0,3334.0,0.25,0.25,cup(s),,False
+789,305.0,3649.0,0.25,0.25,cup(s),,False
+120,228.0,3334.0,1.0,1.0,cup(s),,False
+1243,469.0,2454.0,0.25,0.25,cup(s),,False
+13,215.0,3567.0,1.0,1.0,envelope(s),,False
+591,282.0,1684.0,0.13,0.13,teaspoon(s),,False
+803,308.0,60.0,0.75,0.75,cup(s),or white grape juice or water,False
+2188,572.0,1684.0,0.25,0.25,teaspoon(s),,False
+338,252.0,3595.0,1.0,1.0,teaspoon(s),,False
+176,235.0,3334.0,1.0,1.0,cup(s),,False
+111,227.0,2417.0,0.5,0.5,cup(s),,False
+557,278.0,3334.0,0.75,0.75,cup(s),,False
+662,292.0,3021.0,1.0,1.0,teaspoon(s),,False
+828,311.0,1684.0,2.0,2.0,teaspoon(s),,False
+330,251.0,125.0,0.25,0.25,teaspoon(s),,False
+144,231.0,3649.0,2.0,2.0,tablespoon(s),,False
+54,221.0,1363.0,3.0,3.0,cup(s),pitted,False
+220,240.0,3021.0,0.0,0.0,dash(es),,False
+400,260.0,374.0,2.0,2.0,tablespoon(s),melted,False
+347,254.0,489.0,32.0,32.0,ounce(s),chunky in juice,False
+158,232.0,1671.0,0.5,0.5,teaspoon(s),,False
+526,275.0,3649.0,1.0,1.0,cup(s),,False
+451,266.0,841.0,1.25,1.25,cup(s),,False
+582,281.0,2060.0,0.25,0.25,teaspoon(s),,False
+385,259.0,2196.0,2.0,2.0,cup(s),,False
+374,257.0,2459.0,1.0,1.0,tablespoon(s),grated,False
+852,419.0,353.0,1.0,1.0,pound(s),halved if large,False
+2963,640.0,1360.0,0.75,0.75,cup(s),sliced,False
+691,295.0,3672.0,1.0,1.0,cup(s),,True
+919,426.0,718.0,0.25,0.25,cup(s),minced,False
+957,431.0,1323.0,2.0,2.0,tablespoon(s),chopped,False
+383,258.0,1684.0,1.0,1.0,teaspoon(s),,False
+1161,457.0,2282.0,1.0,1.0,cup(s),chopped,False
+162,232.0,778.0,5.0,4.0,tablespoon(s),strong,False
+283,247.0,3759.0,2.0,2.0,cup(s),,False
+377,258.0,351.0,0.25,0.25,cup(s),firmly packed,False
+720,298.0,3595.0,1.0,1.0,teaspoon(s),,False
+862,420.0,590.0,1.0,1.0,teaspoon(s),,False
+718,298.0,78.0,1.0,1.0,12 oz. can(s),,False
+4891,929.0,4252.0,4.0,4.0,ounce(s),,False
+1019,439.0,219.0,0.13,0.13,teaspoon(s),,False
+766,303.0,1267.0,1.0,1.0,cup(s),,False
+440,265.0,2327.0,0.25,0.25,cup(s),,False
+1253,470.0,3722.0,1.0,1.0,teaspoon(s),,False
+696,296.0,2019.0,2.0,2.0,tablespoon(s),,False
+920,426.0,2653.0,2.0,2.0,tablespoon(s),"shelled, chopped",True
+4870,908.0,1278.0,4.0,4.0,tablespoon(s),,False
+991,436.0,2881.0,3.0,3.0,tablespoon(s),,False
+564,279.0,2259.0,4.0,4.0,pound(s),almost overripe,False
+861,420.0,3021.0,1.0,1.0,teaspoon(s),,False
+890,423.0,2196.0,0.5,0.5,cup(s),,False
+795,307.0,3334.0,1.0,1.0,cup(s),,False
+165,233.0,3334.0,2.0,2.0,tablespoon(s),,False
+388,259.0,3338.0,3.0,3.0,packet(s),,False
+560,278.0,2298.0,2.0,2.0,cup(s),"not packed in syrup, mashed",False
+31,218.0,614.0,1.0,1.0,21 oz. can(s),,False
+598,283.0,2196.0,1.0,1.0,cup(s),,False
+1098,449.0,3334.0,1.0,1.0,cup(s),,False
+824,311.0,1402.0,6.0,6.0,cup(s),"peeled, sliced",False
+979,434.0,3107.0,0.33,0.33,cup(s),,False
+384,258.0,2220.0,3.0,3.0,tablespoon(s),,False
+2943,635.0,1292.0,0.5,0.5,cup(s),chopped,False
+842,417.0,3649.0,0.75,0.75,cup(s),,False
+739,300.0,2019.0,1.0,1.0,tablespoon(s),,False
+45,219.0,3338.0,3.0,3.0,packet(s),,False
+1126,453.0,2442.0,2.0,2.0,tablespoon(s),,False
+741,301.0,3334.0,0.67,0.67,cup(s),,False
+393,259.0,1363.0,2.0,2.0,cup(s),pitted,False
+769,303.0,2426.0,0.5,0.5,cup(s),chopped,False
+367,256.0,995.0,2.0,2.0,tablespoon(s),,False
+1136,454.0,1367.0,0.25,0.25,pound(s),"cleaned, sliced",False
+610,285.0,889.0,4.0,4.0,teaspoon(s),,False
+86,225.0,1373.0,3.0,3.0,cup(s),"thawed, if frozen",False
+922,427.0,2196.0,0.75,0.75,cup(s),,False
+79,224.0,1684.0,0.5,0.5,teaspoon(s),,False
+1144,455.0,2196.0,0.5,0.5,cup(s),plain,False
+30,217.0,1402.0,2.0,2.0,cup(s),sliced,False
+4124,1064.0,2282.0,0.5,0.5,cup(s),chopped,False
+1228,467.0,2253.0,1.0,1.0,cup(s),"unpared, diced",False
+471,268.0,2976.0,0.25,0.25,cup(s),"brandy, or sherry",False
+1119,452.0,2196.0,0.25,0.25,cup(s),,False
+485,269.0,3595.0,0.25,0.25,teaspoon(s),,False
+1008,438.0,733.0,2.0,2.0,tablespoon(s),minced,False
+415,262.0,30.0,2.0,2.0,tablespoon(s),,False
+745,301.0,2071.0,0.25,0.25,cup(s),,False
+1281,474.0,1546.0,3.0,3.0,scoop(s),,False
+980,434.0,2577.0,1.0,1.0,cup(s),coarsely chopped,False
+299,248.0,351.0,0.33,0.33,cup(s),packed,False
+370,256.0,12.0,0.5,0.5,cup(s),,False
+248,243.0,3640.0,0.5,0.5,cup(s),chopped,False
+2561,608.0,1173.0,1.0,1.0,pound(s),uncooked,False
+873,421.0,1200.0,0.5,0.5,cup(s),,False
+148,232.0,2647.0,1.0,1.0,cup(s),pureed,False
+1134,454.0,1497.0,1.0,1.0,9 oz. package(s),,False
+373,257.0,2454.0,1.0,1.0,cup(s),,False
+571,280.0,3649.0,0.33,0.33,cup(s),,False
+382,258.0,3640.0,0.25,0.25,cup(s),chopped,False
+765,303.0,3021.0,1.0,1.0,teaspoon(s),,False
+988,436.0,4502.0,46.0,46.0,fl. ounce(s),,False
+329,251.0,1267.0,0.5,0.5,cup(s),sifted,False
+133,230.0,3757.0,3.0,3.0,cup(s),"day-old, cubed",False
+594,283.0,1780.0,0.25,0.25,cup(s),,False
+1252,470.0,3334.0,0.25,0.25,cup(s),,False
+2,214.0,3334.0,0.25,0.25,cup(s),,False
+714,298.0,1200.0,1.0,1.0,12 oz. can(s),,False
+777,304.0,3021.0,1.0,1.0,dash(es),,False
+909,425.0,889.0,1.5,1.5,teaspoon(s),,False
+1032,441.0,2196.0,1.0,1.0,cup(s),,False
+666,292.0,2788.0,1.0,1.0,cup(s),,False
+863,420.0,2726.0,0.5,0.5,teaspoon(s),,False
+738,300.0,3684.0,2.0,2.0,tablespoon(s),,False
+986,435.0,2094.0,0.33,0.33,cup(s),,False
+345,253.0,2417.0,1.0,1.0,cup(s),,False
+413,262.0,4289.0,8.0,8.0,ounce(s),,False
+2262,578.0,1798.0,1.0,1.0,teaspoon(s),,False
+287,247.0,2428.0,0.5,0.5,teaspoon(s),,False
+80,224.0,1696.0,0.5,0.5,teaspoon(s),,False
+1204,463.0,1339.0,0.13,0.13,teaspoon(s),,False
+1072,445.0,1222.0,0.5,0.5,teaspoon(s),,False
+507,272.0,1684.0,1.0,1.0,teaspoon(s),,False
+1035,441.0,2286.0,2.0,2.0,cup(s),"cooked, cubed",False
+1201,463.0,1573.0,0.5,0.5,teaspoon(s),minced,False
+396,260.0,3586.0,0.75,0.75,cup(s),,False
+586,281.0,1685.0,0.25,0.25,teaspoon(s),,False
+1051,443.0,2282.0,1.0,1.0,cup(s),chopped,False
+498,271.0,2654.0,0.25,0.25,teaspoon(s),,True
+1147,455.0,603.0,0.5,0.5,cup(s),shredded,False
+270,246.0,3334.0,0.75,0.75,cup(s),,False
+515,273.0,3582.0,1.0,1.0,cup(s),,False
+678,294.0,782.0,0.25,0.25,cup(s),,False
+804,308.0,3334.0,0.5,0.5,cup(s),,False
+63,222.0,1530.0,425.0,425.0,gram(s),,False
+178,235.0,889.0,0.33,0.33,cup(s),,False
+1172,458.0,1032.0,0.5,0.5,teaspoon(s),,False
+709,297.0,3334.0,0.75,0.75,cup(s),sifted,False
+1197,461.0,1806.0,0.5,0.5,cup(s),crushed,False
+1174,459.0,2872.0,2.0,2.0,pound(s),,False
+907,425.0,2978.0,0.75,0.75,teaspoon(s),,False
+929,428.0,638.0,0.25,0.25,cup(s),or water,False
+387,259.0,374.0,2.0,2.0,tablespoon(s),melted,False
+1062,444.0,1351.0,0.5,0.5,teaspoon(s),grated,False
+506,272.0,1351.0,1.0,1.0,teaspoon(s),grated,False
+334,252.0,3334.0,1.0,1.0,cup(s),,False
+309,249.0,351.0,0.5,0.5,cup(s),"divided, packed",False
+764,303.0,2219.0,0.5,0.5,cup(s),,False
+83,224.0,2457.0,3.0,3.0,tablespoon(s),warmed,False
+463,267.0,3586.0,6.0,6.0,tablespoon(s),,False
+1015,439.0,2130.0,0.5,0.5,cup(s),,False
+716,298.0,3334.0,0.75,0.75,cup(s),,False
+308,249.0,1376.0,1.0,1.0,cup(s),chopped,False
+885,423.0,390.0,4.0,4.0,cup(s),shredded,False
+52,220.0,792.0,2.5,2.5,cup(s),,False
+1176,459.0,578.0,2.0,2.0,cup(s),,False
+818,310.0,3618.0,0.25,0.25,cup(s),,False
+570,280.0,76.0,2.0,2.0,16 oz. can(s),drained,False
+838,416.0,399.0,0.5,0.5,cup(s),pitted,False
+344,253.0,3595.0,0.5,0.5,teaspoon(s),,False
+528,275.0,1351.0,1.0,1.0,tablespoon(s),grated,False
+1027,440.0,203.0,2.0,2.0,teaspoon(s),chopped,False
+604,285.0,3334.0,0.75,0.75,cup(s),,False
+565,279.0,3334.0,2.0,2.0,cup(s),,False
+48,220.0,3357.0,3.0,3.0,tablespoon(s),,False
+146,231.0,126.0,1.0,1.0,teaspoon(s),,False
+2635,619.0,2295.0,8.0,8.0,ounce(s),uncooked,False
+876,422.0,3334.0,0.5,0.5,cup(s),,False
+710,297.0,1440.0,1.0,1.0,cup(s),washed,False
+22,216.0,3567.0,1.5,1.5,envelope(s),,False
+1378,487.0,617.0,1.0,1.0,cup(s),halved,False
+206,238.0,768.0,1.0,1.0,cup(s),,False
+265,246.0,3334.0,1.0,1.0,tablespoon(s),,False
+1050,443.0,2220.0,2.0,2.0,tablespoon(s),,False
+1155,457.0,755.0,1.0,1.0,16 oz. can(s),sliced,False
+4766,818.0,3649.0,1.5,1.5,cup(s),,False
+5525,1183.0,3484.0,1.0,1.0,cup(s),,False
+290,247.0,3595.0,1.0,1.0,teaspoon(s),,False
+680,294.0,2196.0,8.0,8.0,ounce(s),,False
+87,225.0,2019.0,4.0,4.0,teaspoon(s),,False
+1055,443.0,3021.0,0.25,0.25,teaspoon(s),,False
+715,298.0,3567.0,1.0,1.0,envelope(s),,False
+521,274.0,752.0,0.75,0.75,cup(s),,False
+174,234.0,1696.0,0.13,0.13,teaspoon(s),,False
+1021,440.0,2070.0,3.0,3.0,ounce(s),,False
+1268,472.0,2400.0,1.0,1.0,8 oz. package(s),softened,False
+508,272.0,1696.0,0.25,0.25,teaspoon(s),,False
+752,301.0,2454.0,2.0,2.0,tablespoon(s),frozen concentrate,False
+6059,1372.0,126.0,1.0,1.0,teaspoon(s),,False
+201,238.0,3334.0,1.25,1.25,cup(s),,False
+801,307.0,738.0,0.5,0.5,teaspoon(s),,False
+257,245.0,3649.0,2.0,2.0,cup(s),,False
+107,226.0,12.0,1.0,1.0,cup(s),,False
+272,246.0,3021.0,0.5,0.5,teaspoon(s),,False
+934,429.0,1814.0,4.0,4.0,whole,baked,False
+358,255.0,3021.0,0.5,0.5,teaspoon(s),,False
+3025,658.0,428.0,1.0,1.0,cup(s),"or pinto beans, rinsed, drained",False
+881,422.0,782.0,1.25,1.25,cup(s),,False
+984,435.0,967.0,1.0,0.75,whole,sliced,False
+682,294.0,3334.0,0.25,0.25,cup(s),superfine,False
+653,291.0,3649.0,1.0,1.0,cup(s),,False
+477,268.0,3021.0,0.5,0.5,teaspoon(s),,False
+3300,697.0,1292.0,1.0,1.0,tablespoon(s),chopped,False
+1016,439.0,2196.0,0.5,0.5,cup(s),,False
+389,259.0,2454.0,3.0,3.0,tablespoon(s),,False
+197,237.0,2426.0,0.5,0.5,cup(s),chopped,False
+410,262.0,1612.0,0.75,0.75,cup(s),crushed,False
+601,284.0,1351.0,1.5,1.5,teaspoon(s),grated,False
+1069,445.0,638.0,3.0,3.0,cup(s),,False
+363,255.0,782.0,1.0,1.0,cup(s),,False
+476,268.0,125.0,1.0,1.0,teaspoon(s),,False
+758,302.0,2259.0,2.0,2.0,cup(s),diced,False
+899,424.0,718.0,2.0,2.0,tablespoon(s),chopped,False
+1279,474.0,2642.0,0.5,0.5,cup(s),,False
+1086,447.0,3110.0,0.25,0.25,cup(s),,False
+1150,456.0,241.0,1.0,1.0,cup(s),,False
+955,431.0,2019.0,1.0,1.0,tablespoon(s),,False
+419,262.0,3595.0,2.5,2.5,teaspoon(s),,False
+810,309.0,611.0,2.0,2.0,3 oz. package(s),,False
+844,417.0,2071.0,1.0,1.0,teaspoon(s),,False
+911,426.0,2019.0,3.0,3.0,tablespoon(s),fresh squeezed,False
+1074,445.0,2286.0,1.5,1.5,cup(s),"diced, peeled",False
+425,263.0,1351.0,0.75,0.75,teaspoon(s),grated,False
+742,301.0,3567.0,1.0,1.0,envelope(s),,False
+879,422.0,758.0,6.0,6.0,whole,,False
+46,219.0,1373.0,2.0,2.0,cup(s),rinsed and drained,False
+3357,654.0,718.0,1.0,1.0,tablespoon(s),chopped,False
+6272,1415.0,236.0,1.0,1.0,cup(s),crumbled,False
+67,222.0,3334.0,0.5,0.5,cup(s),granulated,False
+1284,475.0,3334.0,2.0,2.0,tablespoon(s),,True
+253,244.0,2220.0,2.0,2.0,tablespoon(s),melted,False
+43,219.0,3567.0,1.0,1.0,envelope(s),,False
+397,260.0,125.0,2.0,2.0,teaspoon(s),,False
+871,421.0,2449.0,1.0,1.0,tablespoon(s),,False
+208,238.0,3021.0,0.5,0.5,teaspoon(s),,False
+848,419.0,2224.0,1.0,1.0,tablespoon(s),soft,False
+645,289.0,3595.0,1.0,1.0,teaspoon(s),,False
+173,234.0,889.0,0.5,0.5,teaspoon(s),,False
+830,311.0,1684.0,1.0,1.0,teaspoon(s),,False
+770,304.0,1373.0,2.0,2.0,cup(s),"thawed, if frozen",False
+14,215.0,2019.0,2.0,2.0,tablespoon(s),,False
+583,281.0,363.0,2.0,2.0,tablespoon(s),"melted, or oil",False
+1053,443.0,1029.0,0.75,0.75,teaspoon(s),crushed,False
+59,221.0,1684.0,0.5,0.5,teaspoon(s),,False
+661,292.0,3759.0,1.5,1.5,cup(s),,False
+725,299.0,1298.0,1.0,1.0,cup(s),"or frozen unsweetened, thawed, drained",False
+181,236.0,924.0,0.13,0.13,teaspoon(s),,False
+444,265.0,363.0,1.0,1.0,tablespoon(s),,False
+130,229.0,2796.0,1.0,1.0,pint(s),,False
+28,217.0,792.0,1.0,1.0,tablespoon(s),,False
+996,437.0,505.0,16.0,16.0,ounce(s),drained,False
+1081,446.0,35.0,2.0,2.0,tablespoon(s),"toasted, finely chopped",False
+1277,473.0,351.0,1.0,1.0,tablespoon(s),,False
+697,296.0,1351.0,0.5,0.5,teaspoon(s),grated,False
