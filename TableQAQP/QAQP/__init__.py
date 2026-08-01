@@ -1,1 +1,0 @@
-from .qaqp import QAQP

@@ -1,10 +1,9 @@
-"""Repository-local paths used by QAQP scripts and integrations."""
+"""Repository-local paths used by OmniTable scripts and integrations."""
 
 from pathlib import Path
 
 
 PACKAGE_ROOT = Path(__file__).resolve().parent
-TABLEQAQP_ROOT = PACKAGE_ROOT.parent
 DATA_ROOT = PACKAGE_ROOT / "data"
 TQABENCH_ROOT = DATA_ROOT / "TQA-Bench"
 LONGTABLEBENCH_ROOT = DATA_ROOT / "LongTableBench"

@@ -1,5 +1,5 @@
 """
-Minimal base Agent, GPTPOOL, and Logger for QAQP agents.
+Minimal base Agent, GPTPOOL, and Logger for OmniTable agents.
 Avoids importing from src.tools.utils (which requires dataprep).
 Provides lightweight replacements for utility functions used by the executor.
 """
@@ -176,7 +176,7 @@ class GPTPOOL:
         if not self.key_file:
             raise FileNotFoundError(
                 'No API key configured. Set OPENAI_API_KEY in the environment, '
-                'or point QAQP_KEY_FILE to a credential file outside this repository.'
+                'or point OMNITABLE_KEY_FILE to a credential file outside this repository.'
             )
         candidates = []
         if os.path.isabs(self.key_file):

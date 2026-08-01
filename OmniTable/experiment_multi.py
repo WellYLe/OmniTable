@@ -1,5 +1,5 @@
 """
-Unified QAQP Experiment Script — supports TQA-Bench, LongTableBench, DataBench, and WikiTQ.
+Unified OmniTable experiment script for table question answering benchmarks.
 
 Usage:
     # TQA-Bench (original)
@@ -47,12 +47,12 @@ PACKAGE_PARENT = os.path.dirname(CURRENT_DIR)
 if PACKAGE_PARENT not in sys.path:
     sys.path.insert(0, PACKAGE_PARENT)
 
-from QAQP.global_values import LLM_NAME
-from QAQP.paths import (
+from OmniTable.global_values import LLM_NAME
+from OmniTable.paths import (
     LONGTABLEBENCH_ROOT, TQABENCH_ROOT, TPCH_DB, TPCH_ROOT,
     WIKITQ4K_ROOT, WIKITQ_ROOT,
 )
-from QAQP.qaqp import QAQP
+from OmniTable.omnitable import OmniTable
 
 # ---------------------------------------------------------------------------
 # Benchmark loaders
@@ -131,7 +131,7 @@ def load_ltb_tasks(ltb_root, split='single', scale='32k', limit=50):
         scale: '32k' or '16k'
     """
     sys.path.insert(0, CURRENT_DIR)
-    from QAQP.benchmarks.longtablebench_loader import load_longtablebench_tasks
+    from OmniTable.benchmarks.longtablebench_loader import load_longtablebench_tasks
     return load_longtablebench_tasks(
         ltb_root=ltb_root,
         split=scale,   # loader's 'split' param = scale (32k/16k)
@@ -143,7 +143,7 @@ def load_ltb_tasks(ltb_root, split='single', scale='32k', limit=50):
 def load_db_tasks(split='semeval_dev', limit=50, cache_dir=None):
     """Load tasks from DataBench (HuggingFace cardiffnlp/databench)."""
     sys.path.insert(0, CURRENT_DIR)
-    from QAQP.benchmarks.databench_loader import load_databench_tasks
+    from OmniTable.benchmarks.databench_loader import load_databench_tasks
     return load_databench_tasks(split=split, limit=limit, cache_dir=cache_dir)
 
 
@@ -151,7 +151,7 @@ def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50, force_aqp=False,
                             sample_budget=2000, aqp_max_rows=500000):
     """Load tasks from TPC-H benchmark."""
     sys.path.insert(0, CURRENT_DIR)
-    from QAQP.benchmarks.tpch_loader import load_tpch_tasks
+    from OmniTable.benchmarks.tpch_loader import load_tpch_tasks
     return load_tpch_tasks(tpch_root=tpch_root, db_path=db_path, limit=limit,
                            force_aqp=force_aqp, sample_budget=sample_budget,
                            aqp_max_rows=aqp_max_rows)
@@ -160,14 +160,14 @@ def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50, force_aqp=False,
 def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
     """Load tasks from WikiTableQuestions."""
     sys.path.insert(0, CURRENT_DIR)
-    from QAQP.benchmarks.wikitq_loader import load_wikitq_tasks
+    from OmniTable.benchmarks.wikitq_loader import load_wikitq_tasks
     return load_wikitq_tasks(wikitq_root=wikitq_root, split=split, limit=limit)
 
 
 def load_wikitq4k_tasks_wrapper(wikitq4k_root, split='test', limit=50):
     """Load tasks from WikiTQ-4k (JSONL with inline table_text)."""
     sys.path.insert(0, CURRENT_DIR)
-    from QAQP.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
+    from OmniTable.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
     return load_wikitq4k_tasks(wikitq4k_root=wikitq4k_root, split=split, limit=limit)
 
 
@@ -473,7 +473,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
     jsonl_path = os.path.join(output_dir, f'{name}_results.jsonl')
     summary_path = os.path.join(output_dir, f'{name}_summary.md')
 
-    qaqp = QAQP(llm_name=LLM_NAME,
+    omnitable = OmniTable(llm_name=LLM_NAME,
                 logger_root=os.path.join(output_dir, 'logs'),
                 logger_file=f'{name}.log',
                 benchmark=benchmark_name,
@@ -533,7 +533,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 
         for attempt in range(max_retries):
             try:
-                process_log = qaqp.process(
+                process_log = omnitable.process(
                     db_path=db_path,
                     question=question,
                     choices=choices,
@@ -625,7 +625,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
     valid_acc = correct / valid_total if valid_total > 0 else 0
 
     summary_lines = [
-        f'# QAQP Experiment — {benchmark_name}',
+        f'# OmniTable Experiment — {benchmark_name}',
         f'**Date**: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}',
         f'**LLM**: {LLM_NAME}',
         '',
@@ -731,7 +731,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 # ---------------------------------------------------------------------------
 
 def parse_args():
-    p = argparse.ArgumentParser(description='QAQP unified experiment runner')
+    p = argparse.ArgumentParser(description='OmniTable unified experiment runner')
     p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'wikitq4k', 'tpch'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench
@@ -782,7 +782,7 @@ def parse_args():
                    help='Max number of tasks to run')
     p.add_argument('--offset', type=int, default=0,
                    help='Skip first N tasks (resume from task N+1)')
-    p.add_argument('--output_dir', default='experiments/qaqp_multi',
+    p.add_argument('--output_dir', default='experiments/omnitable_multi',
                    help='Output directory')
     p.add_argument('--random_sample', action='store_true',
                    help='Randomly sample tasks instead of taking first N in order '
@@ -792,7 +792,7 @@ def parse_args():
     p.add_argument('--no-fsm', action='store_true',
                    help='Disable FSM router (use LLM-driven operator selection)')
     p.add_argument('--validate-only', action='store_true',
-                   help='Validate CLI, dataset access, SQLite input, and QAQP initialization without calling an LLM')
+                   help='Validate CLI, dataset access, SQLite input, and OmniTable initialization without calling an LLM')
     p.add_argument('--debug', action='store_true')
     p.add_argument('--task_ids_file', default=None,
                    help='Path to a file listing task IDs to run (e.g. both_wrong.txt). '
@@ -907,7 +907,7 @@ if __name__ == '__main__':
             ).fetchone()[0]
         if table_count < 1:
             raise RuntimeError(f'No table or view found in task database: {db_path}')
-        QAQP(
+        OmniTable(
             llm_name=LLM_NAME,
             logger_root=os.path.join(args.output_dir, 'logs'),
             logger_file='validation.log',

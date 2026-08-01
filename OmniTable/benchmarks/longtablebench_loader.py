@@ -1,8 +1,8 @@
 ﻿"""
-LongTableBench loader for QAQP.
+LongTableBench loader for OmniTable.
 
 Loads questions from LongTableBench JSON files and converts CSV tables to
-temporary SQLite databases compatible with QAQP's process() interface.
+temporary SQLite databases compatible with OmniTable's process() interface.
 
 Table layout in SQLite:
   - Each CSV is loaded as a table with its real filename (sans .csv)
@@ -134,7 +134,7 @@ def load_longtablebench_tasks(
     tmp_dir: Optional[str] = None,
 ) -> list:
     """
-    Load LongTableBench questions as QAQP-compatible task dicts.
+    Load LongTableBench questions as OmniTable-compatible task dicts.
 
     Args:
         ltb_root:      Root of LongTableBench data

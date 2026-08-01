@@ -1,5 +1,5 @@
 """
-QAQPJudge: Evaluates sampling quality (pre-execution) and execution step quality (mid-execution).
+OmniTableJudge: Evaluates sampling quality and execution step quality.
 Combines rule-based checks with LLM assessment.
 """
 import os
@@ -12,8 +12,8 @@ from ..global_values import LLM_NAME, cut_log
 from ..prompt.judge_prompt import DEMO_JUDGE, QUERY_JUDGE, DEMO_EXEC_JUDGE, QUERY_EXEC_JUDGE
 
 
-class QAQPJudge(Agent):
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log'):
+class OmniTableJudge(Agent):
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log'):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='judge')
 
     def _strip_json(self, text):

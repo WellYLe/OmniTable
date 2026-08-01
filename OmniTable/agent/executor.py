@@ -1,5 +1,5 @@
 """
-QAQPExecutor: ReAct loop with expanded operator set.
+OmniTableExecutor: ReAct loop with expanded operator set.
 Executes reasoning plan step-by-step using NL2SQL, NL2Code, AQP, and other operators.
 Matches AutoTQA's Engineer + Executor pattern with AQP extensions.
 """
@@ -419,10 +419,10 @@ def post_process_sql(sql, df, table_name=None):
     return sql, matched_headers
 
 
-class QAQPExecutor(Agent):
+class OmniTableExecutor(Agent):
     MAX_REACT_ROUND = 6
 
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log', benchmark=None):
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log', benchmark=None):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='executor')
         self.benchmark = benchmark
 
@@ -1194,7 +1194,7 @@ class QAQPExecutor(Agent):
             question: The question string
             reasoning_plan: Text plan from Reasoner
             choices: List of choice strings [A, B, C, D]
-            judge: Optional QAQPJudge for mid-execution checks
+            judge: Optional OmniTableJudge for mid-execution checks
 
         Returns:
             execution_result dict

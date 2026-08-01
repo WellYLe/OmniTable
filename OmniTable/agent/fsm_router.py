@@ -1,5 +1,5 @@
 """
-FSM-driven feedback router for QAQP Executor.
+FSM-driven feedback router for the OmniTable executor.
 Replaces the LLM-driven operator selection with a 4-state FSM
 that uses cost-benefit scoring and budget-aware scheduling.
 

@@ -1,11 +1,11 @@
 """
-TPC-H loader for QAQP.
+TPC-H loader for OmniTable.
 
 Workflow:
 1. Import 8 .tbl files into a single SQLite (tpch.db)
 2. Create pre-joined views for each query (view_qN)
 3. Parse answers/*.txt -> gold answers
-4. Return task dicts compatible with QAQP.process()
+4. Return task dicts compatible with OmniTable.process()
 
 Usage:
     # First-time setup (slow, ~1-2 min for 1.1GB data):
@@ -320,7 +320,7 @@ def load_tpch_tasks(
     aqp_max_rows: int = 500000,
 ) -> list:
     """
-    Return QAQP-compatible task dicts for TPC-H.
+    Return OmniTable-compatible task dicts for TPC-H.
     Requires setup_tpch_db() to have been run first.
 
     Args:

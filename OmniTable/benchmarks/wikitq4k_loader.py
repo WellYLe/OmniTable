@@ -1,5 +1,5 @@
 """
-WikiTQ-4k loader for QAQP.
+WikiTQ-4k loader for OmniTable.
 
 Data format (JSONL):
   {"statement": "...", "table_text": [["col1","col2",...], ["v1","v2",...], ...]}
@@ -57,7 +57,7 @@ def load_wikitq4k_tasks(
     tmp_dir: Optional[str] = None,
 ) -> list:
     """
-    Load WikiTQ-4k questions as QAQP-compatible task dicts.
+    Load WikiTQ-4k questions as OmniTable-compatible task dicts.
 
     Args:
         wikitq4k_root: Directory containing train/valid/test.jsonl

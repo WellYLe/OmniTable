@@ -1,5 +1,5 @@
 """
-QAQP: Sampler → Judge → Reasoner → Executor pipeline for large-table TableQA.
+OmniTable: Sampler → Judge → Reasoner → Executor pipeline for large-table QA.
 """
 import os
 import time
@@ -10,14 +10,14 @@ import copy
 from .agent.base_agent import Logger, df_to_cotable_old, cal_tokens
 from .global_values import LLM_NAME, DEFAULT_ROW_CUT, cut_log
 
-from .agent.sampler import QAQPSampler
-from .agent.judge import QAQPJudge
-from .agent.reasoner import QAQPReasoner
-from .agent.executor import QAQPExecutor
+from .agent.sampler import OmniTableSampler
+from .agent.judge import OmniTableJudge
+from .agent.reasoner import OmniTableReasoner
+from .agent.executor import OmniTableExecutor
 from .agent.fsm_stats import FSMStats
 
 
-class QAQP:
+class OmniTable:
     """
     Main pipeline orchestrator.
 
@@ -32,7 +32,7 @@ class QAQP:
     MAX_SAMPLE_RETRIES = 2
     MAX_REASONING_ROUNDS = 4
 
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log',
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log',
                  ci_threshold=None, benchmark=None, use_fsm=True, use_fsm_stats=False):
         self.llm_name = llm_name
         self.benchmark = benchmark
@@ -42,13 +42,13 @@ class QAQP:
         if use_fsm_stats:
             stats_path = os.path.join(logger_root, 'fsm_stats.json')
             self.fsm_stats = FSMStats(stats_path=stats_path)
-        self.sampler = QAQPSampler(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
-        self.judge = QAQPJudge(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
-        self.reasoner = QAQPReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
+        self.sampler = OmniTableSampler(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
+        self.judge = OmniTableJudge(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
+        self.reasoner = OmniTableReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
                                       ci_threshold=ci_threshold, benchmark=benchmark)
-        self.executor = QAQPExecutor(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
+        self.executor = OmniTableExecutor(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
                                       benchmark=benchmark)
-        self.logger = Logger(name='QAQP', root=logger_root, log_file=logger_file)
+        self.logger = Logger(name='OmniTable', root=logger_root, log_file=logger_file)
 
     def process(self, db_path, question, choices=None, table_name=None, answer_type='free_form', skip_sampling=False, budget=None, aqp_max_rows=50000):
         """
@@ -63,7 +63,7 @@ class QAQP:
         Returns:
             process_log dict (matching AutoTQA's structure)
         """
-        self.logger.log_message(msg=f'=== QAQP Processing: {question[:100]} ===')
+        self.logger.log_message(msg=f'=== OmniTable Processing: {question[:100]} ===')
         start_time = time.time()
 
         # Reset usage accumulators for each agent
@@ -293,7 +293,7 @@ class QAQP:
         except Exception as e:
             import traceback as _tb
             self.logger.log_message(level='error',
-                msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in QAQP】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n{_tb.format_exc()}')
+                msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in OmniTable】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n{_tb.format_exc()}')
             final_answer = 'A' if choices else ''
             self.process_log['error'] = str(e)
 

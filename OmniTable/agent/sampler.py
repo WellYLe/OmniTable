@@ -1,5 +1,5 @@
 """
-QAQPSampler: First agent in the pipeline.
+OmniTableSampler: First agent in the pipeline.
 Analyzes the question, computes column statistics, samples rows, and builds AQP artifacts.
 Works directly on SQLite databases for large tables.
 """
@@ -21,8 +21,8 @@ from .aqp_ops import AQPOperators
 from ..prompt.sampler_prompt import DEMO_SAMPLER, QUERY_SAMPLER
 
 
-class QAQPSampler(Agent):
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log'):
+class OmniTableSampler(Agent):
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log'):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='sampler')
 
     def _strip_json(self, response: str) -> str:

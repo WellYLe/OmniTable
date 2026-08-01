@@ -1,5 +1,5 @@
 """
-WikiTableQuestions (WikiTQ) loader for QAQP.
+WikiTableQuestions (WikiTQ) loader for OmniTable.
 
 Loads questions from the pristine-unseen-tables.tsv file and converts
 individual CSV tables to temporary SQLite databases.
@@ -55,7 +55,7 @@ def load_wikitq_tasks(
     tmp_dir: Optional[str] = None,
 ) -> list:
     """
-    Load WikiTQ questions as QAQP-compatible task dicts.
+    Load WikiTQ questions as OmniTable-compatible task dicts.
     """
     split_files = {
         'unseen': 'pristine-unseen-tables.tsv',

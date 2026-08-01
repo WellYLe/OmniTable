@@ -1,5 +1,5 @@
 """
-QAQPReasoner: Creates and revises reasoning plans with operator tags.
+OmniTableReasoner: Creates and revises reasoning plans with operator tags.
 Like AutoTQA's Planner but AQP-aware, with CI-based finalization.
 """
 import os
@@ -17,12 +17,12 @@ from ..prompt.reasoner_prompt import (
 from ..prompt.prompt_dispatch import get_prompts
 
 
-class QAQPReasoner(Agent):
+class OmniTableReasoner(Agent):
     # CI width / |estimate| threshold for finalization
     # 0.15 = 15% relative CI width is tight enough to accept
     DEFAULT_CI_THRESHOLD = 0.15
 
-    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/qaqp_log', logger_file='qaqp.log',
+    def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log',
                  ci_threshold=None, benchmark=None):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='reasoner')
         self.ci_threshold = ci_threshold if ci_threshold is not None else self.DEFAULT_CI_THRESHOLD

@@ -1,9 +1,9 @@
 """
-DataBench loader for QAQP.
+DataBench loader for OmniTable.
 
 Loads QA pairs from the cardiffnlp/databench HuggingFace dataset and
 converts the associated Parquet tables to temporary SQLite databases
-compatible with QAQP's process() interface.
+compatible with OmniTable's process() interface.
 
 Prerequisites:
     pip install datasets huggingface_hub pandas
@@ -127,7 +127,7 @@ def load_databench_tasks(
     cache_dir: Optional[str] = None,
 ) -> list:
     """
-    Load DataBench questions as QAQP-compatible task dicts.
+    Load DataBench questions as OmniTable-compatible task dicts.
 
     Args:
         split:      One of 'train', 'semeval_train', 'semeval_dev', 'semeval_test'
