@@ -29,125 +29,121 @@ class AQPOperators:
     @staticmethod
     def build_artifacts(conn_or_df, table_name, target_col, condition_cols=None,
                         sample_rate=0.1, max_sample_rows=200000, filter_hint=None):
-        """
-        Build AQP artifacts from a SQLite connection or DataFrame.
-        Samples from the full table; filter_hint is unused (conditions handled by AQP engine).
-        """
-        condition_cols = condition_cols or []
-
+        """Build a uniform probability sample separately from the reasoning view."""
+        if not 0 < float(sample_rate) <= 1:
+            raise ValueError('Sample rate must lie in (0, 1]')
+        condition_cols = list(condition_cols or [])
         is_expr = any(op in target_col for op in ('*', '+', '-', '/'))
         target_alias = '__target__' if is_expr else target_col
-
+        cap = min(int(max_sample_rows), 20000)
+        if cap < 2:
+            return None
         if isinstance(conn_or_df, pd.DataFrame):
-            df = conn_or_df
+            population = len(conn_or_df)
+            reservoir = conn_or_df.sample(n=min(cap, population), random_state=42).copy()
             if is_expr:
                 try:
-                    df = df.copy()
-                    df[target_alias] = df.eval(target_col)
+                    reservoir[target_alias] = reservoir.eval(target_col)
                 except Exception:
                     return None
-            full_table_rows = None
         else:
-            if is_expr:
-                target_sql = f'{target_col} AS "{target_alias}"'
-            else:
-                target_sql = f'"{target_col}"'
-            cond_sql = ', '.join([f'"{c}"' for c in condition_cols])
-            cols_sql = target_sql + (f', {cond_sql}' if cond_sql else '')
+            safe_table = str(table_name).replace('"', '""')
+            population = int(conn_or_df.execute(f'SELECT COUNT(*) FROM "{safe_table}"').fetchone()[0])
+            target_sql = target_col if is_expr else '"' + target_col.replace('"', '""') + '"'
+            projection = target_sql + ' AS "' + target_alias.replace('"', '""') + '"'
+            for column in condition_cols:
+                if column != target_alias:
+                    projection += ', "' + column.replace('"', '""') + '"'
             try:
-                total_count_row = pd.read_sql(f'SELECT COUNT(*) as cnt FROM "{table_name}"', conn_or_df)
-                full_table_rows = int(total_count_row['cnt'].iloc[0])
+                reservoir = pd.read_sql(f'SELECT {projection} FROM "{safe_table}" ORDER BY RANDOM() LIMIT {cap}', conn_or_df)
             except Exception:
-                full_table_rows = None
-            # Adaptive sample size: 1% of table, capped for query-time speed
-            AQP_MATRIX_CAP = 20000
-            if full_table_rows:
-                n_sample = min(max_sample_rows, int(full_table_rows * 0.01))
-                n_sample = min(n_sample, AQP_MATRIX_CAP)
-                n_sample = max(n_sample, min(full_table_rows, 2000))
-                try:
-                    df = pd.read_sql(
-                        f'SELECT {cols_sql} FROM "{table_name}" ORDER BY RANDOM() LIMIT {n_sample}',
-                        conn_or_df
-                    )
-                except Exception:
+                return None
+        if population < 2 or target_alias not in reservoir:
+            return None
+        working = pd.DataFrame(index=reservoir.index)
+        numeric = pd.to_numeric(reservoir[target_alias], errors='coerce')
+        if (reservoir[target_alias].notna() & numeric.isna()).any():
+            return None
+        working[target_alias] = numeric.fillna(0.0)
+        dates = []
+        valid_columns = []
+        for column in condition_cols:
+            if column not in reservoir:
+                return None
+            numeric = pd.to_numeric(reservoir[column], errors='coerce')
+            if (reservoir[column].notna() & numeric.isna()).any():
+                converted = pd.to_datetime(reservoir[column], errors='coerce')
+                if (reservoir[column].notna() & converted.isna()).any():
                     return None
-            else:
-                try:
-                    df = pd.read_sql(f'SELECT {cols_sql} FROM "{table_name}"', conn_or_df)
-                except Exception:
-                    return None
-
-        # Convert to numeric
-        if target_alias not in df.columns:
+                numeric = pd.to_numeric(converted.dt.strftime('%Y%m%d'), errors='coerce')
+                dates.append(column)
+            working[column] = numeric
+            valid_columns.append(column)
+        pool = [working[c].astype(float).tolist() for c in [target_alias] + valid_columns]
+        if not np.isfinite(np.asarray(pool[0])).all():
             return None
-        working = pd.DataFrame()
-        working[target_alias] = pd.to_numeric(df[target_alias], errors='coerce')
-        valid_cond_cols = []
-        date_cols = set()  # track which cols were converted from date strings
-        for c in condition_cols:
-            if c in df.columns and c != target_alias:
-                series = pd.to_numeric(df[c], errors='coerce')
-                if series.notna().sum() > 1:
-                    working[c] = series
-                    valid_cond_cols.append(c)
-                else:
-                    # Try date string → YYYYMMDD integer
-                    date_series = pd.to_datetime(df[c], errors='coerce')
-                    if date_series.notna().sum() > 1:
-                        working[c] = date_series.dt.strftime('%Y%m%d').astype(float)
-                        valid_cond_cols.append(c)
-                        date_cols.add(c)
-
-        working = working.dropna().reset_index(drop=True)
-        if len(working) <= 1:
-            return None
-
-        # effective_rate = sampled rows / full table rows
-        scale_base = full_table_rows if (not isinstance(conn_or_df, pd.DataFrame) and full_table_rows) else len(working)
-        effective_rate = len(working) / scale_base if scale_base else 1.0
-
-        # Build column-major matrix
-        matrix = [working[target_alias].astype(float).tolist()]
-        for c in valid_cond_cols:
-            matrix.append(working[c].astype(float).tolist())
-
-        if len(matrix[0]) <= 1:
-            return None
-
-        # Build AQP++ precompute structures when the optional engine exists.
-        mtl_points = None
-        mtl_res = None
-        if AQPP_AVAILABLE:
-            try:
-                mtl_points = Tool.trans_sample(matrix)
-                precompute = Precompute('inmem', 'sample', target_alias, valid_cond_cols)
-                mtl_data, _ = precompute.compute_data_cube_from_table(mtl_points, matrix)
-                mtl_res, _ = precompute.get_prefix_sum_cube(mtl_points, mtl_data)
-            except Exception:
-                mtl_points = None
-                mtl_res = None
-
-        # Build small matrix for search
-        small_n = max(2, int(len(working) * 0.3))
-        small_df = working.sample(n=small_n, random_state=42) if len(working) > small_n else working
-        small_matrix = [small_df[target_alias].astype(float).tolist()]
-        for c in valid_cond_cols:
-            small_matrix.append(small_df[c].astype(float).tolist())
-
-        return {
-            'matrix': matrix,
-            'small_matrix': small_matrix,
-            'mtl_points': mtl_points,
-            'mtl_res': mtl_res,
-            'target_column': target_alias,
-            'target_expr': target_col,
-            'condition_columns': valid_cond_cols,
-            'date_columns': list(date_cols),
-            'sample_rate': max(1e-8, float(effective_rate)),
-            'sample_row_num': len(working),
-            'total_rows': scale_base,
+        size = min(len(working), max(2, int(math.ceil(population * sample_rate))))
+        artifacts = {
+            'target_column': target_alias, 'target_expr': target_col,
+            'condition_columns': valid_columns, 'date_columns': dates,
+            'sampling_design': 'uniform_without_replacement',
+            'total_rows': population, 'max_sample_rows': len(working),
+            '_reservoir_matrix': pool, 'mtl_points': None, 'mtl_res': None,
         }
+        AQPOperators._reveal_sample(artifacts, size)
+        return artifacts
+
+    @staticmethod
+    def _reveal_sample(artifacts, size):
+        artifacts['matrix'] = [column[:size] for column in artifacts['_reservoir_matrix']]
+        artifacts['small_matrix'] = [column[:max(2, size // 3)] for column in artifacts['matrix']]
+        artifacts['sample_row_num'] = size
+        artifacts['sample_rate'] = size / artifacts['total_rows']
+        artifacts['inclusion_probability'] = artifacts['sample_rate']
+
+    @staticmethod
+    def expand_artifacts(artifacts, relative_half_width, epsilon=0.05):
+        if not artifacts or not math.isfinite(relative_half_width) or epsilon <= 0 or relative_half_width <= epsilon:
+            return False
+        size = artifacts['sample_row_num']
+        cap = artifacts['max_sample_rows']
+        target = min(cap, max(size + 1, math.ceil(size * (relative_half_width / epsilon) ** 2)))
+        if target <= size:
+            return False
+        AQPOperators._reveal_sample(artifacts, target)
+        return True
+
+    @staticmethod
+    def _uniform_estimate(artifacts, kind, filter_conditions=None):
+        matrix = np.asarray(artifacts['matrix'], dtype=float)
+        n = matrix.shape[1]
+        population = artifacts['total_rows']
+        if n < 2 or population < n:
+            return None
+        mask = np.ones(n, dtype=bool)
+        columns = artifacts['condition_columns']
+        for condition in filter_conditions or []:
+            if condition.get('column') not in columns:
+                return None
+            values = matrix[1 + columns.index(condition['column'])]
+            mask &= np.isfinite(values) & (values >= float(condition.get('lb', -np.inf))) & (values <= float(condition.get('ub', np.inf)))
+        if not mask.any() and n < population:
+            return None
+        x = mask.astype(float)
+        g = x if kind == 'count' else np.where(mask, matrix[0], 0.0)
+        if kind == 'avg':
+            if x.sum() == 0:
+                return None
+            point = float(g.sum() / x.sum())
+            residual = g - point * x
+            variance = population ** 2 * (1 - n / population) * residual.var(ddof=1) / n
+            se = math.sqrt(max(0, variance)) / (population * x.mean())
+        else:
+            point = float(population * g.mean())
+            variance = population ** 2 * (1 - n / population) * g.var(ddof=1) / n
+            se = math.sqrt(max(0, variance))
+        half_width = AQPOperators.CI_INDEX * se
+        return point, point - half_width, point + half_width
 
     @staticmethod
     def _build_demands(filter_conditions, condition_columns):
@@ -213,6 +209,9 @@ class AQPOperators:
         Estimate SUM using AQP++.
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
+        if artifacts and artifacts.get('sampling_design') == 'uniform_without_replacement':
+            return AQPOperators._uniform_estimate(artifacts, 'sum', filter_conditions)
+
         if not artifacts:
             return None
 
@@ -244,6 +243,9 @@ class AQPOperators:
         Estimate COUNT using sampling with ones-vector.
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
+        if artifacts and artifacts.get('sampling_design') == 'uniform_without_replacement':
+            return AQPOperators._uniform_estimate(artifacts, 'count', filter_conditions)
+
         if not artifacts:
             return None
 
@@ -282,6 +284,9 @@ class AQPOperators:
         Estimate AVG using SUM/COUNT.
         Returns (estimate, ci_lower, ci_upper) or None on error.
         """
+        if artifacts and artifacts.get('sampling_design') == 'uniform_without_replacement':
+            return AQPOperators._uniform_estimate(artifacts, 'avg', filter_conditions)
+
         sum_result = AQPOperators.estimate_sum(artifacts, filter_conditions)
         count_result = AQPOperators.estimate_count(artifacts, filter_conditions)
 

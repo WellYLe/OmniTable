@@ -20,6 +20,7 @@ from ..global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTP
 from .aqp_ops import AQPOperators
 from .fsm_router import FSMRouter, FSMState
 from .fsm_stats import FSMStats
+from .query_runtime import QueryBudgetExceeded, canonical_value, fingerprint
 from ..prompt.executor_prompt import (
     QUERY_EXECUTOR, QUERY_REACT_EXECUTOR,
     QUERY_SQL, QUERY_CODE
@@ -993,104 +994,40 @@ class OmniTableExecutor(Agent):
         return [c for c in clauses if c]
 
     def _extract_filter_from_plan(self, plan_text, aqp_artifacts):
-        """Extract filter conditions from plan text for AQP operators."""
+        """Resolve conjunctions of numeric/date bounds for a known artifact."""
+        text = str(plan_text or '')
+        if re.search(r'\b(OR|NOT|LIKE|IN)\b', text, re.I):
+            return None
+        columns = aqp_artifacts.get('condition_columns', [])
+        dates = set(aqp_artifacts.get('date_columns', []))
+        token = r"(?:'[^']*'|\"[^\"]*\"|[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)"
         filters = []
-        cond_cols = aqp_artifacts.get('condition_columns', [])
-        date_cols = set(aqp_artifacts.get('date_columns', []))
-
-        def date_str_to_int(s):
-            """Convert 'YYYY-MM-DD' to YYYYMMDD integer, return None on failure."""
-            try:
-                import pandas as pd
-                return float(pd.to_datetime(s).strftime('%Y%m%d'))
-            except Exception:
-                return None
-
-        for col in cond_cols:
-            is_date = col in date_cols
-
-            # Range: "column [is] BETWEEN X AND Y" (numeric or date string)
-            range_pattern = rf"{re.escape(col)}\s+(?:is\s+)?between\s+'?([^'\s)]+)'?\s+and\s+'?([^'\s)]+)'?"
-            match = re.search(range_pattern, plan_text, re.IGNORECASE)
-            if match:
-                lb_s, ub_s = match.group(1).strip(), match.group(2).strip()
-                try:
-                    lb = date_str_to_int(lb_s) if is_date else float(lb_s)
-                    ub = date_str_to_int(ub_s) if is_date else float(ub_s)
-                    if lb is not None and ub is not None:
-                        filters.append({'column': col, 'lb': lb, 'ub': ub})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-            # Equality: "column = 'value'" or "column = value"
-            eq_pattern = rf"{re.escape(col)}\s*=\s*['\"]?([^'\"]+)['\"]?"
-            match = re.search(eq_pattern, plan_text, re.IGNORECASE)
-            if match:
-                val = match.group(1).strip()
-                try:
-                    v = date_str_to_int(val) if is_date else float(val)
-                    if v is not None:
-                        filters.append({'column': col, 'lb': v, 'ub': v})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-            # Less-than-or-equal: "column <= value"
-            leq_pattern = rf"{re.escape(col)}\s*<=\s*'?([^'\s),]+)'?"
-            match = re.search(leq_pattern, plan_text, re.IGNORECASE)
-            if match:
-                val = match.group(1).strip()
-                try:
-                    v = date_str_to_int(val) if is_date else float(val)
-                    if v is not None:
-                        filters.append({'column': col, 'lb': float('-inf'), 'ub': v})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-            # Greater-than-or-equal: "column >= value"
-            geq_pattern = rf"{re.escape(col)}\s*>=\s*'?([^'\s),]+)'?"
-            match = re.search(geq_pattern, plan_text, re.IGNORECASE)
-            if match:
-                val = match.group(1).strip()
-                try:
-                    v = date_str_to_int(val) if is_date else float(val)
-                    if v is not None:
-                        filters.append({'column': col, 'lb': v, 'ub': float('inf')})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-            # Strict less-than: "column < value"
-            lt_pattern = rf"{re.escape(col)}\s*<(?!=)\s*'?([^'\s),]+)'?"
-            match = re.search(lt_pattern, plan_text, re.IGNORECASE)
-            if match:
-                val = match.group(1).strip()
-                try:
-                    v = date_str_to_int(val) if is_date else float(val)
-                    if v is not None:
-                        epsilon = 1.0 if v == int(v) else 1e-6
-                        filters.append({'column': col, 'lb': float('-inf'), 'ub': v - epsilon})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-            # Strict greater-than: "column > value"
-            gt_pattern = rf"{re.escape(col)}\s*>(?!=)\s*'?([^'\s),]+)'?"
-            match = re.search(gt_pattern, plan_text, re.IGNORECASE)
-            if match:
-                val = match.group(1).strip()
-                try:
-                    v = date_str_to_int(val) if is_date else float(val)
-                    if v is not None:
-                        epsilon = 1.0 if v == int(v) else 1e-6
-                        filters.append({'column': col, 'lb': v + epsilon, 'ub': float('inf')})
-                        continue
-                except (ValueError, TypeError):
-                    pass
-
-        return filters if filters else None
+        def value(raw, column):
+            raw = raw.strip("'\"")
+            if column in dates:
+                return float(pd.to_datetime(raw).strftime('%Y%m%d'))
+            return float(raw)
+        for column in columns:
+            name = re.escape(column)
+            between = rf"(?<!\w){name}\s+(?:is\s+)?BETWEEN\s+({token})\s+AND\s+({token})"
+            for match in re.finditer(between, text, re.I):
+                filters.append({'column': column, 'lb': value(match[1], column), 'ub': value(match[2], column)})
+            comparison = rf"(?<!\w){name}\s*(<=|>=|=|<|>)\s*({token})"
+            for match in re.finditer(comparison, text, re.I):
+                op, number = match[1], value(match[2], column)
+                lower, upper = -float('inf'), float('inf')
+                if op == '=':
+                    lower = upper = number
+                elif op == '<=':
+                    upper = number
+                elif op == '>=':
+                    lower = number
+                elif op == '<':
+                    upper = float(np.nextafter(number, -np.inf))
+                elif op == '>':
+                    lower = float(np.nextafter(number, np.inf))
+                filters.append({'column': column, 'lb': lower, 'ub': upper})
+        return filters or None
 
     def _extract_answer_from_plan(self, plan_text, choices=None, answer_type='free_form'):
         """Try to extract answer from [FINISH] plan text."""
@@ -1185,7 +1122,8 @@ class OmniTableExecutor(Agent):
             prompt += '\n' + entity_context
         return prompt
 
-    def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None):
+    def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None, query_runtime=None,
+                confidence_threshold=0.80, exploration_coefficient=0.10):
         """
         Main ReAct execution loop.
 
@@ -1279,7 +1217,7 @@ class OmniTableExecutor(Agent):
         # ── Force AQP execution (tpch only, run before main loop) ────
         forced_aqp_result = None
         _bm = (benchmark or self.benchmark or '').lower()
-        if aqp_artifacts and _bm == 'tpch':
+        if aqp_artifacts and _bm == 'tpch' and not use_fsm:
             qa = sampling_package.get('question_analysis', {})
             agg_type = qa.get('question_type', 'sum').lower()
             if agg_type not in ('sum', 'avg', 'count'):
@@ -1361,6 +1299,9 @@ class OmniTableExecutor(Agent):
                 has_choices=bool(choices),
                 llm_client=self.gpt,
                 fsm_stats=fsm_stats,
+                requires_exact=query_runtime.requires_exact if query_runtime else True,
+                confidence_threshold=confidence_threshold,
+                exploration_coefficient=exploration_coefficient,
             )
 
         self.err_raise_cnt = 0
@@ -1369,8 +1310,51 @@ class OmniTableExecutor(Agent):
         force_nl2code = False
         candidate_answer = None
 
+        def direct_answer(*args, **kwargs):
+            try:
+                return self._direct_answer(*args, **kwargs)
+            except QueryBudgetExceeded:
+                if router:
+                    router.state = FSMState.BUDGET_EXIT
+                    router.termination_reason = 'BudgetExit'
+                return None
+
+        def observe_step(record, operator, started, tokens_before, failed=False):
+            if not use_fsm:
+                return
+            tokens_after = self.gpt.get_usage().get('total_tokens', 0)
+            cost = max(0, tokens_after - tokens_before)
+            feedback = dict(record.get('verification_feedback') or {})
+            candidate = record.get('candidate_value')
+            if candidate is not None:
+                feedback['candidate_id'] = fingerprint(candidate)
+                feedback.setdefault('delta_u', 0.25)
+            if query_runtime is not None:
+                progress_key = fingerprint([operator, record.get('action'), candidate])
+                if progress_key in query_runtime.progress_sources:
+                    feedback['delta_u'] = 0.0
+                else:
+                    query_runtime.progress_sources.add(progress_key)
+            feedback.setdefault('confidence', 0.5)
+            feedback['failed'] = failed or str(record.get('action_type', '')).endswith('-FAILED')
+            feedback.setdefault('approximate', bool(record.get('statistical_bound')))
+            if record.get('statistical_bound'):
+                feedback['statistical_bound'] = True
+            record['fsm_state'] = router.state.value
+            record['token_cost'] = cost
+            record['latency_ms'] = (time.perf_counter() - started) * 1000
+            router.transition({'is_error': feedback['failed']},
+                              record.get('error_bound', 1.0), cost, operator,
+                              feedback, record['latency_ms'])
+            record.update(router.step_records[-1])
+            if query_runtime is not None:
+                query_runtime.records.append(dict(record))
+                router.remaining_budget = query_runtime.remaining_tokens
+
         for step in range(self.MAX_REACT_ROUND):
-            if use_fsm and (router.state == FSMState.TERMINAL or router.remaining_budget <= 0):
+            if use_fsm and router.state == FSMState.REFINEMENT:
+                break
+            if use_fsm and (router.state in (FSMState.TERMINAL, FSMState.BUDGET_EXIT) or router.remaining_budget <= 0):
                 break
 
             self.last_log = None
@@ -1379,8 +1363,15 @@ class OmniTableExecutor(Agent):
             error_bound = 1.0 if use_fsm else None
             actual_cost = 0 if use_fsm else None
             attempted_sql = None
+            operator = None
+            step_started = time.perf_counter()
+            tokens_before = self.gpt.get_usage().get('total_tokens', 0)
 
             try:
+                if query_runtime is not None:
+                    query_runtime.begin_step()
+                    if use_fsm:
+                        router.remaining_budget = query_runtime.remaining_tokens
                 # Check token limit
                 if cal_tokens(prompt) > MAX_INPUT_LIMIT - MAX_OUTPUT_LIMIT:
                     self.logger.log_message(msg='Prompt too long, truncating...')
@@ -1398,6 +1389,9 @@ class OmniTableExecutor(Agent):
                         'last_result': last_result,
                         'benchmark': bm,
                         'answer_type': answer_type,
+                        'aggregate_type': sampling_package.get('question_analysis', {}).get('question_type'),
+                        'row_count': sampling_package.get('row_count', 0),
+                        'table_count': len(tables_info) if isinstance(tables_info, dict) else 1,
                     }, reasoning_plan=reasoning_plan)
                     self.logger.log_message(level='debug',
                         msg=f'[FSM] State={router.state.value}, Selected operator={operator}, '
@@ -1515,28 +1509,19 @@ class OmniTableExecutor(Agent):
                         error=str(self.last_log)
                     )
                     if use_fsm:
-                        if working_df.empty:
-                            error_bound = 0.8
-                        elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
-                            error_bound = 0.0
-                        elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.15 if step == 0 else 0.0
-                        else:
-                            error_bound = 0.3  # intermediate result, more steps needed
+                        error_bound = None
                         actual_cost += cal_tokens(sql_out)
 
-                        # Early exit: single scalar result that matches a choice → finalize
-                        if error_bound == 0.0 and choices and len(working_df) == 1 and len(working_df.columns) == 1:
-                            _cell_val = str(working_df.iloc[0, 0])
-                            _match = AQPOperators.match_to_choices(_cell_val, choices)
-                            if _match and _match.get('confidence', 0) >= 0.99:
-                                final_answer = _match['choice_letter']
-                                record['action_type'] = 'SQL'
-                                record['action'] = sql
-                                record['output_table'] = self._get_table_str(working_df)
-                                react_records.append(record)
-                                self.logger.log_message(msg=f'Executor final answer: {final_answer}')
-                                break
+                elif operator == 'LOOKUP':
+                    schema = self._fetch_real_schema(conn, allowed_tables=allowed_tables)
+                    record['action_type'] = 'LOOKUP'
+                    record['action'] = 'Inspect available table schema'
+                    record['result'] = self._format_schema_hint(schema)
+                    record['verification_feedback'] = {'delta_u': 0.25, 'confidence': 1.0}
+                    if not schema:
+                        raise ValueError('No usable schema found')
+                    prev_result = 'Schema resolved: ' + record['result']
+                    prompt += '\n' + prev_result
 
                 elif operator == 'NL2Code':
                     prompt = prompt + f' ```{engineer_plan}```'
@@ -1598,65 +1583,10 @@ class OmniTableExecutor(Agent):
                     operator_timings['code_ms'] += (time.time() - _t0_code) * 1000
                     force_nl2code = False  # NL2Code succeeded, release the lock
 
-                    # If NL2Code produced a non-DataFrame (list, scalar, etc.),
-                    # treat it as the final answer directly
                     if not isinstance(working_df, pd.DataFrame):
                         non_df_result = working_df
-                        # Restore working_df to last valid DataFrame for safety
-                        working_df = code_input_df.copy() if isinstance(code_input_df, pd.DataFrame) else pd.DataFrame()
-                        # Validate: empty or clearly invalid results should not be final
-                        result_str = str(non_df_result).strip()
-                        if result_str and result_str not in ('', 'None', 'nan'):
-                            if step == 0 and use_fsm:
-                                # First round: save candidate, let FSM verify
-                                candidate_answer = result_str
-                                record['action_type'] = 'Python'
-                                record['action'] = code
-                                record['output_table'] = result_str
-                                react_records.append(record)
-                                error_bound = 0.15
-                                actual_cost = cal_tokens(code_out)
-                                router.transition(
-                                    result={'is_error': False},
-                                    error_bound=error_bound,
-                                    actual_cost=actual_cost,
-                                    operator=operator,
-                                )
-                                prev_result = f'Previous answer candidate: {result_str}\nVerify this answer by trying a different approach.'
-                                prompt = prompt + f' ```{code}```\n\n' + QUERY_REACT_EXECUTOR.format(
-                                    prev_result=prev_result,
-                                    error_instruction=_REACT_OK,
-                                    question=question,
-                                    choices=choices_str,
-                                    answer_type=answer_type,
-                                    reasoning_plan=reasoning_plan,
-                                    error=str(self.last_log)
-                                )
-                                continue
-                            else:
-                                final_answer = result_str
-                                record['action_type'] = 'Python'
-                                record['action'] = code
-                                record['output_table'] = result_str
-                                react_records.append(record)
-                                break
-                        else:
-                            # Empty output — don't finalize, let ReAct loop continue
-                            record['action_type'] = 'Python'
-                            record['action'] = code
-                            record['output_table'] = '(empty output)'
-                            react_records.append(record)
-                            prev_result = 'Code produced empty output. Try a different approach.'
-                            prompt = prompt + f' ```{code}```\n\n' + QUERY_REACT_EXECUTOR.format(
-                                prev_result=prev_result,
-                                error_instruction=_REACT_OK,
-                                question=question,
-                                choices=choices_str,
-                                answer_type=answer_type,
-                                reasoning_plan=reasoning_plan,
-                                error=str(self.last_log)
-                            )
-                            continue
+                        candidate_answer = str(non_df_result)
+                        working_df = pd.DataFrame({'answer': [non_df_result]})
 
                     output_tbl_str = self._get_table_str(working_df)
                     self.logger.log_message(line_limit=cut_log, level='debug',
@@ -1678,19 +1608,16 @@ class OmniTableExecutor(Agent):
                         error=str(self.last_log)
                     )
                     if use_fsm:
-                        if working_df.empty:
-                            error_bound = 0.8
-                        elif _is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question) and len(working_df.columns) > 0:
-                            error_bound = 0.0
-                        elif len(working_df) == 1 and len(working_df.columns) == 1:
-                            error_bound = 0.15 if step == 0 else 0.0
-                        else:
-                            error_bound = 0.3  # intermediate DataFrame, more steps needed
+                        error_bound = None
                         actual_cost += cal_tokens(code_out)
 
                 elif operator.startswith('AQP-') and operator != 'AQP-BOOTSTRAP':
                     agg_type = operator.split('-')[1].lower()  # sum, avg, count
-                    filters = self._extract_filter_from_plan(engineer_plan, aqp_artifacts or {})
+                    analysis = sampling_package.get('question_analysis') or {}
+                    filter_text = analysis.get('filter_hint') or reasoning_plan or question
+                    filters = self._extract_filter_from_plan(filter_text, aqp_artifacts or {})
+                    if analysis.get('filter_hint') and not filters:
+                        raise ValueError('Approximate predicate could not be resolved')
 
                     aqp_result = None
                     _t0_aqp = time.time()
@@ -1881,35 +1808,44 @@ class OmniTableExecutor(Agent):
                     if use_fsm:
                         error_bound = 0.0 if final_answer else 0.5
                         actual_cost += 30
-                        # CHOICE-MATCH success → break immediately
-                        if final_answer:
-                            react_records.append(record)
-                            router.transition(
-                                result={'is_error': False},
-                                error_bound=error_bound,
-                                actual_cost=actual_cost,
-                                operator=operator,
-                            )
-                            break
-
                 elif operator == 'VERIFY':
-                    record['action_type'] = 'VERIFY'
-                    record['action'] = 'VERIFY'
-                    record['result'] = 'Verification step (using NL2SQL fallback)'
-
-                    prev_result = 'VERIFY: Please re-compute using NL2SQL to verify the previous result.'
-                    prompt = prompt + f' ```{engineer_plan}```\n\n' + QUERY_REACT_EXECUTOR.format(
-                        prev_result=prev_result,
-                        error_instruction=_REACT_OK,
-                        question=question,
-                        choices=choices_str,
-                        answer_type=answer_type,
-                        reasoning_plan=reasoning_plan,
-                        error='None'
+                    previous = next((r for r in reversed(react_records) if 'candidate_value' in r), None)
+                    if previous is None:
+                        raise ValueError('Verification requires a candidate')
+                    check_prompt = (
+                        'Independently check whether the computation answers the full question. '
+                        'Check requested population, filters, grouping, units, ordering, and whether all '
+                        'required subgoals are complete. A successful execution alone is insufficient. '
+                        'Return JSON only with boolean passed, boolean subgoals_complete, '
+                        'a list of checks, and a reason. Mark passed false if evidence is insufficient.\n'
+                        + 'Question: ' + question + '\nPlan: ' + str(reasoning_plan)
+                        + '\nSchema: ' + self._format_schema_hint(self._fetch_real_schema(conn, allowed_tables=allowed_tables))
+                        + '\nComputation: ' + str(previous.get('action', ''))
+                        + '\nCandidate: ' + str(previous['candidate_value'])
+                        + '\nEvidence: ' + str(previous.get('result') or previous.get('output_table', ''))
                     )
-                    if use_fsm:
-                        error_bound = 0.3  # verification reduces uncertainty
-                        actual_cost += 800
+                    raw_check = self.gpt.query(check_prompt)
+                    match = re.search(r'\{.*\}', raw_check, re.DOTALL)
+                    verdict = json.loads(match.group(0) if match else raw_check)
+                    passed = verdict.get('passed') is True and verdict.get('subgoals_complete') is True
+                    checks = verdict.get('checks')
+                    passed = passed and isinstance(checks, list) and bool(checks)
+                    record['action_type'] = 'VERIFY'
+                    record['action'] = 'Semantic verification'
+                    record['result'] = json.dumps(verdict, ensure_ascii=False)
+                    record['candidate_value'] = previous['candidate_value']
+                    record['verification_feedback'] = {
+                        'agreement': 1.0 if passed else -1.0,
+                        'delta_u': 0.80 if passed else 0.0,
+                        'confidence': 0.80 if passed else 0.5,
+                        'evidence_source': 'semantic:' + fingerprint([previous.get('action'), previous['candidate_value']]),
+                        'subgoals_complete': passed,
+                        'approximate': previous.get('statistical_bound', False),
+                        'statistical_bound': previous.get('statistical_bound', False),
+                    }
+                    error_bound = previous.get('error_bound', 1.0)
+                    prev_result = 'Verification: ' + record['result']
+                    prompt += '\n' + prev_result
 
                 else:
                     raise ValueError(f'Unknown operator: {operator}')
@@ -1919,23 +1855,43 @@ class OmniTableExecutor(Agent):
                 last_error_fingerprint = None
                 same_error_streak = 0
 
-                # ── FSM transition based on execution feedback ─────
                 if use_fsm:
-                    record['fsm_state'] = router.state.value
-                    record['error_bound'] = error_bound
-                    record['token_cost'] = actual_cost
-                    router.transition(
-                        result={'is_error': False},
-                        error_bound=error_bound,
-                        actual_cost=actual_cost,
-                        operator=operator,
-                    )
+                    statistical = operator.startswith('AQP-') and last_result is not None and final_ci is not None
+                    if statistical:
+                        record['statistical_bound'] = True
+                        record['candidate_value'] = last_result.get('estimate')
+                        record['error_bound'] = abs(final_ci[1] - final_ci[0]) / (2 * max(abs(last_result['estimate']), 1e-9))
+                    elif operator in ('NL2SQL', 'NL2Code'):
+                        last_result = None
+                        final_ci = None
+                        if working_df is not None and (working_df.shape == (1, 1) or answer_type == 'list'
+                                or (_is_wikitq_benchmark(bm) and self._wikitq_question_wants_list(question))):
+                            record['candidate_value'] = canonical_value(working_df)
+                    elif operator == 'VERIFY':
+                        record['error_bound'] = error_bound
+                    observe_step(record, operator, step_started, tokens_before)
+                    if statistical and record['error_bound'] > router.target_epsilon:
+                        router.state = FSMState.REFINEMENT
+                        record['recovery_requested'] = 'ExpandOrFallbackExact'
 
+            except QueryBudgetExceeded:
+                if use_fsm:
+                    router.state = FSMState.BUDGET_EXIT
+                    router.termination_reason = 'BudgetExit'
+                if operator is not None:
+                    record['action_type'] = 'BUDGET-EXIT'
+                    observe_step(record, operator, step_started, tokens_before, failed=True)
+                    react_records.append(record)
+                if use_fsm:
+                    router.state = FSMState.BUDGET_EXIT
+                    router.termination_reason = 'BudgetExit'
+                break
             except Exception as e:
                 prompt = comein_prompt
                 self.logger.log_message(level='error', msg=f'Step {step + 1} error: {e}')
                 record['action_type'] = 'ERROR'
                 record['error'] = str(e)
+                observe_step(record, operator, step_started, tokens_before, failed=True)
                 if attempted_sql:
                     record['failed_sql'] = attempted_sql
 
@@ -1987,17 +1943,10 @@ class OmniTableExecutor(Agent):
                     reasoning_plan=reasoning_plan,
                     error=str(e)
                 )
-                # FSM: error → Refinement state
-                if use_fsm:
-                    router.transition(
-                        result={'is_error': True, 'error': str(e)},
-                        error_bound=1.0,
-                        actual_cost=100,
-                        operator=operator,
-                    )
-
             react_records.append(record)
 
+        if use_fsm and last_result and last_result.get('estimate') is not None:
+            final_answer = str(last_result['estimate'])
         # Use candidate_answer from NL2Code scalar path if no final_answer yet
         if final_answer is None and candidate_answer is not None:
             final_answer = candidate_answer
@@ -2005,7 +1954,7 @@ class OmniTableExecutor(Agent):
         # One-shot judge check before final answer extraction
         judge_hint = None
         judge_flagged = False
-        if judge and working_df is not None and len(working_df) > 0 and self._needs_judge(working_df, answer_type):
+        if judge and not use_fsm and working_df is not None and len(working_df) > 0 and self._needs_judge(working_df, answer_type):
             previous_context = str([r.get('action') for r in react_records[-3:]])
             judge_result = judge.judge_execution(
                 step_description='Final answer extraction',
@@ -2043,7 +1992,7 @@ class OmniTableExecutor(Agent):
         # Build final result
         # If judge flagged the result, skip direct extraction and use _direct_answer with hint
         if final_answer is None and judge_flagged and judge_hint:
-            final_answer = self._direct_answer(question, working_df, choices, judge_hint=judge_hint, answer_type=answer_type)
+            final_answer = direct_answer(question, working_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
         if final_answer is None and working_df is not None and len(working_df) > 0:
             if choices:
@@ -2074,7 +2023,7 @@ class OmniTableExecutor(Agent):
             sql_ran = bool(sql_traces)
             working_empty = working_df is None or len(working_df) == 0
             fallback_df = working_df if (not working_empty) else (None if sql_ran else sample_df)
-            final_answer = self._direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
+            final_answer = direct_answer(question, fallback_df, choices, judge_hint=judge_hint, answer_type=answer_type)
 
         # Summarize forced AQP vs SQL results
         if forced_aqp_result:
@@ -2107,9 +2056,21 @@ class OmniTableExecutor(Agent):
 
         # Export FSM stats after case ends
         if use_fsm and router:
-            router.export_stats(total_rounds=len(react_records))
+            execution_result['observations'] = list(router.step_records)
+            execution_result['verification_status'] = 'Verified' if router.state == FSMState.TERMINAL else 'Unverified'
+            execution_result['termination_reason'] = router.termination_reason or 'StepLimit'
+            execution_result['evidence_score'] = router.evidence_score
+            execution_result['status'] = 'ok' if router.state == FSMState.TERMINAL else 'unverified'
+            execution_result['recovery_requested'] = router.state == FSMState.REFINEMENT
+            execution_result['error_bound'] = next((r.get('error_bound') for r in reversed(react_records) if r.get('statistical_bound')), None)
 
         return execution_result
+
+    def _get_estimated_exact_latency(self, sampling_package):
+        from .cost_latency_estimator import CostLatencyEstimator
+        rows = sampling_package.get('row_count', 0)
+        columns = len(sampling_package.get('columns', []))
+        return CostLatencyEstimator().estimate_latency('NL2SQL', (rows, columns))
 
     def _needs_judge(self, working_df, answer_type):
         """Rule-based gate: only invoke LLM judge when result looks suspicious."""

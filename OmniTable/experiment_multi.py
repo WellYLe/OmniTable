@@ -464,7 +464,10 @@ def check_correct(pred, gold, answer_type='choice'):
 # Core experiment runner
 # ---------------------------------------------------------------------------
 
-def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, run_tag=''):
+def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, run_tag='', calibration='continual',
+                   token_budget=10000, max_operator_steps=6, allow_approximate=False,
+                   confidence_threshold=0.80, exploration_coefficient=0.10,
+                   ewma_beta=0.30, prior_strength=5.0):
     os.makedirs(output_dir, exist_ok=True)
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     benchmark_name = tasks[0]['benchmark'] if tasks else 'unknown'
@@ -477,7 +480,12 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
                 logger_root=os.path.join(output_dir, 'logs'),
                 logger_file=f'{name}.log',
                 benchmark=benchmark_name,
-                use_fsm=use_fsm)
+                use_fsm=use_fsm, calibration=calibration,
+                token_budget=token_budget, max_operator_steps=max_operator_steps,
+                allow_approximate=allow_approximate or any(t.get('force_aqp') for t in tasks),
+                confidence_threshold=confidence_threshold,
+                exploration_coefficient=exploration_coefficient,
+                ewma_beta=ewma_beta, prior_strength=prior_strength)
 
     results = []
     correct = 0
@@ -503,33 +511,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
         skip_sampling = task.get('skip_sampling', False)
         force_aqp = task.get('force_aqp', False)
 
-        # For TPCH with force_aqp: also run exact-SQL path to compare timing/tokens
         exact_log = None
-        if force_aqp and benchmark_name == 'tpch':
-            t0 = time.time()
-            try:
-                import sqlite3 as _sqlite3
-                conn = _sqlite3.connect(db_path)
-                # Extract the SQL from the question (starts with "Execute exactly: SELECT ...")
-                sql_match = re.search(r'Execute exactly:\s*(SELECT .+?)(?:\.\s*Return|$)', question, re.DOTALL | re.IGNORECASE)
-                if sql_match:
-                    exact_sql = sql_match.group(1).strip()
-                    cur = conn.cursor()
-                    cur.execute(exact_sql)
-                    exact_result = cur.fetchone()
-                    exact_pred = str(exact_result[0]) if exact_result else ''
-                else:
-                    exact_pred = ''
-                conn.close()
-            except Exception as e:
-                exact_pred = ''
-                if debug:
-                    print(f'  [exact SQL error] {e}')
-            exact_log = {
-                'pred': exact_pred,
-                'elapsed_seconds': round(time.time() - t0, 3),
-                'tokens': 0,  # exact SQL uses no LLM tokens
-            }
 
         for attempt in range(max_retries):
             try:
@@ -586,6 +568,9 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
             'input_tokens': usage.get('total_prompt_tokens', 0),
             'output_tokens': usage.get('total_completion_tokens', 0),
             'usage': usage,
+            'verification_status': process_log.get('verification_status', 'Unverified'),
+            'termination_reason': process_log.get('termination_reason'),
+            'orchestration': process_log.get('orchestration', {}),
             # AQP path detail
             'aqp_path': {
                 'elapsed_seconds': process_log.get('elapsed_seconds'),
@@ -759,7 +744,7 @@ def parse_args():
                    default=str(TPCH_DB),
                    help='Path to tpch.db (created by setup_tpch_db)')
     p.add_argument('--force_aqp', action='store_true',
-                   help='(TPCH) Force AQP path instead of exact SQL')
+                   help='(TPCH) Permit supported approximate operators')
     p.add_argument('--tpch_sample_budget', type=int, default=2000,
                    help='(TPCH) Rows to sample per task (default 2000)')
     p.add_argument('--tpch_aqp_max_rows', type=int, default=500000,
@@ -791,6 +776,14 @@ def parse_args():
                    help='Random seed for --random_sample (default: 42)')
     p.add_argument('--no-fsm', action='store_true',
                    help='Disable FSM router (use LLM-driven operator selection)')
+    p.add_argument('--calibration', choices=['continual', 'reset', 'frozen'], default='continual')
+    p.add_argument('--token-budget', type=int, default=10000)
+    p.add_argument('--max-operator-steps', type=int, default=6)
+    p.add_argument('--allow-approximate', action='store_true')
+    p.add_argument('--confidence-threshold', type=float, default=0.80)
+    p.add_argument('--exploration-coefficient', type=float, default=0.10)
+    p.add_argument('--ewma-beta', type=float, default=0.30)
+    p.add_argument('--prior-strength', type=float, default=5.0)
     p.add_argument('--validate-only', action='store_true',
                    help='Validate CLI, dataset access, SQLite input, and OmniTable initialization without calling an LLM')
     p.add_argument('--debug', action='store_true')
@@ -913,6 +906,10 @@ if __name__ == '__main__':
             logger_file='validation.log',
             benchmark=first_task.get('benchmark', args.benchmark),
             use_fsm=use_fsm,
+            calibration=args.calibration, token_budget=args.token_budget,
+            max_operator_steps=args.max_operator_steps, allow_approximate=args.allow_approximate,
+            confidence_threshold=args.confidence_threshold, exploration_coefficient=args.exploration_coefficient,
+            ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,
         )
         print(
             f'Validation passed: benchmark={args.benchmark}, '
@@ -925,5 +922,10 @@ if __name__ == '__main__':
         output_dir=args.output_dir,
         debug=args.debug,
         use_fsm=use_fsm,
-        run_tag=run_tag,
+        run_tag=run_tag, calibration=args.calibration,
+        token_budget=args.token_budget, max_operator_steps=args.max_operator_steps,
+        allow_approximate=args.allow_approximate,
+        confidence_threshold=args.confidence_threshold,
+        exploration_coefficient=args.exploration_coefficient,
+        ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,
     )

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "q13",
+    "question": "How many customers have an order count of zero?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q13 WHERE c_count=0",
+    "answer_type": "number",
+    "table_name": "view_q13"
+  },
+  {
+    "id": "q6_f",
+    "question": "What is the average of extended price multiplied by discount for line items shipped during 1994, with a discount from 5% through 7% and quantity below 24?",
+    "reference_sql": "SELECT AVG(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q12_c",
+    "question": "Among rows received during 1994, what fraction belong to orders with either urgent or high priority?",
+    "reference_sql": "SELECT COUNT(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 END)*1.0/COUNT(*) FROM view_q12 WHERE l_receiptdate BETWEEN '1994-01-01' AND '1994-12-31'",
+    "answer_type": "number",
+    "table_name": "view_q12"
+  },
+  {
+    "id": "q18_b",
+    "question": "How many distinct high-volume orders are represented in this table?",
+    "reference_sql": "SELECT COUNT(DISTINCT o_orderkey) FROM view_q18",
+    "answer_type": "number",
+    "table_name": "view_q18"
+  },
+  {
+    "id": "q13_c",
+    "question": "Among customers with at least one order, what is the average order count?",
+    "reference_sql": "SELECT AVG(c_count) FROM view_q13 WHERE c_count > 0",
+    "answer_type": "number",
+    "table_name": "view_q13"
+  },
+  {
+    "id": "q6_d",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1994, with a discount from 5% through 7% and quantity below 30?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 30",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q6_b",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1995, with a discount from 5% through 7% and quantity below 24?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1995-01-01' AND '1995-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q12_b",
+    "question": "How many rows were received during 1993 and belong to orders with either urgent or high priority?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q12 WHERE l_receiptdate BETWEEN '1993-01-01' AND '1993-12-31' AND o_orderpriority IN ('1-URGENT','2-HIGH')",
+    "answer_type": "number",
+    "table_name": "view_q12"
+  },
+  {
+    "id": "q6_a",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1993, with a discount from 5% through 7% and quantity below 24?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1993-01-01' AND '1993-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q10_b2",
+    "question": "For orders dated from October through December 1993, what is the average discounted line-item revenue?",
+    "reference_sql": "SELECT AVG(l_extendedprice*(1-l_discount)) FROM view_q10 WHERE o_orderdate BETWEEN '1993-10-01' AND '1993-12-31'",
+    "answer_type": "number",
+    "table_name": "view_q10"
+  },
+  {
+    "id": "q12",
+    "question": "How many distinct orders were received during 1994 and have either urgent or high priority?",
+    "reference_sql": "SELECT COUNT(DISTINCT o_orderkey) FROM view_q12 WHERE l_receiptdate BETWEEN '1994-01-01' AND '1994-12-31' AND o_orderpriority IN ('1-URGENT','2-HIGH')",
+    "answer_type": "number",
+    "table_name": "view_q12"
+  },
+  {
+    "id": "q3_d",
+    "question": "Among rows whose order date is before March 15, 1995 and ship date is after March 15, 1995, what fraction of revenue comes from the BUILDING market segment?",
+    "reference_sql": "SELECT SUM(CASE WHEN c_mktsegment='BUILDING' THEN revenue ELSE 0 END)*1.0/SUM(revenue) FROM view_q3 WHERE o_orderdate<'1995-03-15' AND l_shipdate>'1995-03-15'",
+    "answer_type": "number",
+    "table_name": "view_q3"
+  },
+  {
+    "id": "q3_e",
+    "question": "Among BUILDING-segment rows shipped after March 15, 1995, what fraction of revenue comes from orders dated on or after January 1, 1995?",
+    "reference_sql": "SELECT SUM(CASE WHEN o_orderdate>='1995-01-01' THEN revenue ELSE 0 END)*1.0/SUM(revenue) FROM view_q3 WHERE c_mktsegment='BUILDING' AND l_shipdate>'1995-03-15'",
+    "answer_type": "number",
+    "table_name": "view_q3"
+  },
+  {
+    "id": "q13_a",
+    "question": "What fraction of customers have an order count of zero?",
+    "reference_sql": "SELECT COUNT(CASE WHEN c_count=0 THEN 1 END)*1.0/COUNT(*) FROM view_q13",
+    "answer_type": "number",
+    "table_name": "view_q13"
+  },
+  {
+    "id": "q18_a",
+    "question": "Among the high-volume orders represented in this table, what is the average total order price?",
+    "reference_sql": "SELECT AVG(o_totalprice) FROM view_q18",
+    "answer_type": "number",
+    "table_name": "view_q18"
+  },
+  {
+    "id": "q19",
+    "question": "What is the total discounted sales revenue for rows satisfying at least one of these combinations: Brand#12 with size 1-5 and quantity 1-11; Brand#23 with size 1-10 and quantity 10-20; or Brand#34 with size 1-15 and quantity 20-30?",
+    "reference_sql": "SELECT SUM(l_extendedprice*(1-l_discount)) FROM view_q19 WHERE (p_brand='Brand#12' AND p_size BETWEEN 1 AND 5 AND l_quantity BETWEEN 1 AND 11) OR (p_brand='Brand#23' AND p_size BETWEEN 1 AND 10 AND l_quantity BETWEEN 10 AND 20) OR (p_brand='Brand#34' AND p_size BETWEEN 1 AND 15 AND l_quantity BETWEEN 20 AND 30)",
+    "answer_type": "number",
+    "table_name": "view_q19"
+  },
+  {
+    "id": "q6_g",
+    "question": "How many line items were shipped during 1994 with a discount from 5% through 7% and quantity below 24?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q11_b",
+    "question": "What is the average of the computed value column across all rows?",
+    "reference_sql": "SELECT AVG(value) FROM view_q11",
+    "answer_type": "number",
+    "table_name": "view_q11"
+  },
+  {
+    "id": "q6_e",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1996, with a discount from 6% through 9% and quantity below 20?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1996-01-01' AND '1996-12-31' AND l_discount BETWEEN 0.06 AND 0.09 AND l_quantity < 20",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q14_a",
+    "question": "For shipments in January 1995, what percentage of discounted revenue came from promotional parts?",
+    "reference_sql": "SELECT 100.0*SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/SUM(l_extendedprice*(1-l_discount)) FROM view_q14 WHERE l_shipdate BETWEEN '1995-01-01' AND '1995-01-31'",
+    "answer_type": "number",
+    "table_name": "view_q14"
+  },
+  {
+    "id": "q14_c",
+    "question": "For shipments in June 1994, what percentage of discounted revenue came from promotional parts?",
+    "reference_sql": "SELECT 100.0*SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/SUM(l_extendedprice*(1-l_discount)) FROM view_q14 WHERE l_shipdate BETWEEN '1994-06-01' AND '1994-06-30'",
+    "answer_type": "number",
+    "table_name": "view_q14"
+  },
+  {
+    "id": "q6",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1994, with a discount from 5% through 7% and quantity below 24?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.05 AND 0.07 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q12_d",
+    "question": "Among rows received during 1994, what fraction use MAIL as the shipping mode?",
+    "reference_sql": "SELECT COUNT(CASE WHEN l_shipmode='MAIL' THEN 1 END)*1.0/COUNT(*) FROM view_q12 WHERE l_receiptdate BETWEEN '1994-01-01' AND '1994-12-31'",
+    "answer_type": "number",
+    "table_name": "view_q12"
+  },
+  {
+    "id": "q10_d2",
+    "question": "For orders dated from October through December 1993, what is the total discounted line-item revenue?",
+    "reference_sql": "SELECT SUM(l_extendedprice*(1-l_discount)) FROM view_q10 WHERE o_orderdate BETWEEN '1993-10-01' AND '1993-12-31'",
+    "answer_type": "number",
+    "table_name": "view_q10"
+  },
+  {
+    "id": "q11_c",
+    "question": "How many rows have a computed value greater than 1,000,000?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q11 WHERE value > 1000000",
+    "answer_type": "number",
+    "table_name": "view_q11"
+  },
+  {
+    "id": "q13_b",
+    "question": "What fraction of customers have an order count of at least ten?",
+    "reference_sql": "SELECT COUNT(CASE WHEN c_count>=10 THEN 1 END)*1.0/COUNT(*) FROM view_q13",
+    "answer_type": "number",
+    "table_name": "view_q13"
+  },
+  {
+    "id": "q11_a",
+    "question": "What is the sum of the computed value column across all rows?",
+    "reference_sql": "SELECT SUM(value) FROM view_q11",
+    "answer_type": "number",
+    "table_name": "view_q11"
+  },
+  {
+    "id": "q6_j",
+    "question": "For line items shipped during 1994 with a discount from 5% through 7%, what fraction of the total extended-price-times-discount revenue comes from quantities below 10?",
+    "reference_sql": "SELECT SUM(CASE WHEN l_quantity<10 THEN l_extendedprice*l_discount ELSE 0 END)*1.0/SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.05 AND 0.07",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q14_d",
+    "question": "What is the total discounted revenue from promotional parts shipped during September 1995?",
+    "reference_sql": "SELECT SUM(l_extendedprice*(1-l_discount)) FROM view_q14 WHERE l_shipdate BETWEEN '1995-09-01' AND '1995-09-30' AND p_type LIKE 'PROMO%'",
+    "answer_type": "number",
+    "table_name": "view_q14"
+  },
+  {
+    "id": "q14",
+    "question": "For shipments in September 1995, what percentage of discounted revenue came from promotional parts?",
+    "reference_sql": "SELECT 100.0*SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/SUM(l_extendedprice*(1-l_discount)) FROM view_q14 WHERE l_shipdate BETWEEN '1995-09-01' AND '1995-09-30'",
+    "answer_type": "number",
+    "table_name": "view_q14"
+  },
+  {
+    "id": "q6_c",
+    "question": "What is the total revenue represented by extended price multiplied by discount for line items shipped during 1994, with a discount from 2% through 4% and quantity below 24?",
+    "reference_sql": "SELECT SUM(l_extendedprice*l_discount) FROM view_q6 WHERE l_shipdate BETWEEN '1994-01-01' AND '1994-12-31' AND l_discount BETWEEN 0.02 AND 0.04 AND l_quantity < 24",
+    "answer_type": "number",
+    "table_name": "view_q6"
+  },
+  {
+    "id": "q12_a",
+    "question": "How many rows were received during 1995 and belong to orders with either urgent or high priority?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q12 WHERE l_receiptdate BETWEEN '1995-01-01' AND '1995-12-31' AND o_orderpriority IN ('1-URGENT','2-HIGH')",
+    "answer_type": "number",
+    "table_name": "view_q12"
+  },
+  {
+    "id": "q14_b",
+    "question": "For shipments in March 1996, what percentage of discounted revenue came from promotional parts?",
+    "reference_sql": "SELECT 100.0*SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/SUM(l_extendedprice*(1-l_discount)) FROM view_q14 WHERE l_shipdate BETWEEN '1996-03-01' AND '1996-03-31'",
+    "answer_type": "number",
+    "table_name": "view_q14"
+  },
+  {
+    "id": "q10_c2",
+    "question": "How many rows correspond to orders dated from October through December 1993?",
+    "reference_sql": "SELECT COUNT(*) FROM view_q10 WHERE o_orderdate BETWEEN '1993-10-01' AND '1993-12-31'",
+    "answer_type": "number",
+    "table_name": "view_q10"
+  },
+  {
+    "id": "q18_c",
+    "question": "What is the total line-item quantity across the high-volume orders represented in this table?",
+    "reference_sql": "SELECT SUM(l_quantity) FROM view_q18",
+    "answer_type": "number",
+    "table_name": "view_q18"
+  }
+]

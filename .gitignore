@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.db
+.venv/
+OmniTable/data/
+OmniTable/experiments/
+ALIGNMENT_PROGRESS.md
+test-output.txt
+cli-help.txt
+OmniTable-aligned/

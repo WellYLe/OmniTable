@@ -4,6 +4,7 @@ Analyzes the question, computes column statistics, samples rows, and builds AQP 
 Works directly on SQLite databases for large tables.
 """
 import os
+import time
 import json
 import re
 import sqlite3
@@ -411,8 +412,9 @@ class OmniTableSampler(Agent):
         )
 
     @staticmethod
-    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None):
-        key = f'v2|{db_path}|{table_name}|{agg_col}|{sorted(cond_cols)}'
+    def _aqp_cache_path(db_path, table_name, agg_col, cond_cols, filter_hint=None, max_sample_rows=50000):
+        info = os.stat(db_path)
+        key = f'uniform-v3|{db_path}|{info.st_size}|{info.st_mtime_ns}|{table_name}|{agg_col}|{sorted(cond_cols)}|{max_sample_rows}'
         h = hashlib.md5(key.encode()).hexdigest()[:12]
         cache_dir = os.path.join(os.path.dirname(db_path), '.aqp_cache')
         os.makedirs(cache_dir, exist_ok=True)
@@ -531,7 +533,7 @@ class OmniTableSampler(Agent):
                 col_check = agg_col in col_names or any(c in col_names for c in agg_cols_in_expr)
                 if agg_col and col_check:
                     filter_hint = question_analysis.get('filter_hint')
-                    cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols, filter_hint)
+                    cache_path = self._aqp_cache_path(db_path, main_table, agg_col, cond_cols, filter_hint, aqp_max_rows)
                     if os.path.exists(cache_path):
                         with open(cache_path, 'rb') as f:
                             aqp_artifacts = pickle.load(f)
@@ -627,6 +629,16 @@ class OmniTableSampler(Agent):
         Re-sample based on Judge's suggestion. Rebuilds AQP artifacts if needed.
         Returns updated sampling_package.
         """
+        artifacts = sampling_package.get('aqp_artifacts')
+        if isinstance(suggestion, dict) and suggestion.get('relative_half_width') is not None and artifacts:
+            started = time.perf_counter()
+            expanded = AQPOperators.expand_artifacts(artifacts, suggestion['relative_half_width'], suggestion.get('epsilon', 0.05))
+            sampling_package['last_expansion'] = {
+                'expanded': expanded, 'sample_count': artifacts['sample_row_num'],
+                'latency_ms': (time.perf_counter() - started) * 1000,
+            }
+            return sampling_package
+
         conn = sampling_package['conn']
         table_name = sampling_package['table_name']
         columns = sampling_package['columns']

@@ -1,53 +1,27 @@
 # OmniTable
 
-OmniTable is a compact experimental framework for question answering over large
-tables. It combines sampling, reasoning, execution, and answer verification in
-one pipeline, with an optional finite-state router that selects a suitable
-processing path for each question.
+## Install
 
-The primary experiment suite is self-contained under `OmniTable`: the
-core implementation, benchmark adapters, prompts, local benchmark data, and
-the Python AQP++ backend are bundled together. Runtime paths are derived from
-the repository location, while credentials are supplied only through the
-environment.
-
-## Supported benchmarks
-
-- **TQA-Bench**
-- **LongTableBench**
-- **DataBench**
-- **WikiTableQuestions**
-- **WikiTQ-4k**
-- **TPC-H** (when an external TPC-H dataset is supplied)
-
-## Setup
-
-Python 3.9 or newer is recommended. Starting from the repository root:
+From the repository root:
 
 ```text
 cd OmniTable
-python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Set credentials through the environment. Never add an API key to the
-repository.
+## Configure the model
 
 ```text
 # PowerShell
 $env:OPENAI_API_KEY = "<your-api-key>"
-$env:OMNITABLE_LLM_NAME = "deepseek-chat"
-$env:OPENAI_BASE_URL = "https://api.deepseek.com/v1"
+$env:OMNITABLE_LLM_NAME = "<model-identifier>"
+$env:OPENAI_BASE_URL = "<provider-api-base-url>"
 ```
 
-`OMNITABLE_LLM_NAME` and `OPENAI_BASE_URL` are optional; the values above are
-the defaults. If a separately managed key file is required, set
-`OMNITABLE_KEY_FILE` to its path outside this repository.
+## Run experiments
 
-## Running experiments
-
-The following commands assume the working directory is
-`OmniTable`. All experiments use the same entry point.
+Run the following commands in the `OmniTable` directory with the benchmark data
+in place. Use `python experiment_multi.py --help` to view dataset path options.
 
 ```text
 # TQA-Bench
@@ -57,46 +31,52 @@ python experiment_multi.py --benchmark tqa --scale 32k --samples 50
 python experiment_multi.py --benchmark ltb --split single --scale 32k --samples 50
 
 # DataBench
-python experiment_multi.py --benchmark databench --samples 50
-python experiment_multi.py --benchmark databench --databench_split semeval_dev --samples 100
+python experiment_multi.py --benchmark databench --databench_split semeval_test --samples 50
 
-# WikiTableQuestions
-python experiment_multi.py --benchmark wikitq --samples 50
+# WikiTQ-4k
+python experiment_multi.py --benchmark wikitq4k --samples 50
 
-# Disable the FSM router
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --no-fsm
-```
+# Prepare TPC-H (once, with standard .tbl files)
+python benchmarks/tpch_loader.py --tpch-root "<tpch-data-directory>" --db-path "<tpch-database-path>"
 
-To check the environment, data access, SQLite input, and OmniTable initialization
-without sending an LLM request, add `--validate-only`:
+# Run all 35 TPC-H questions
+python experiment_multi.py --benchmark tpch --tpch_root "<tpch-data-directory>" --tpch_db "<tpch-database-path>" --samples 35 --allow-approximate
 
-```text
+# Calibration modes
+python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration continual
+python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration frozen
+python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration reset
+
+# Use the same random task order across runs
+python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --random_sample --seed 42
+
+# Enable approximate aggregates
+python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --allow-approximate
+
+# Check environment and dataset access
 python experiment_multi.py --benchmark tqa --scale 32k --samples 1 --validate-only
 ```
 
-Experiment outputs are written to `OmniTable/experiments/omnitable_multi`
-relative to the repository root. The runtime directory is ignored by Git.
+## Parameters and outputs
 
-## Repository layout
+| Option | Default |
+|---|---:|
+| `--calibration` | `continual` |
+| `--token-budget` | `10000` |
+| `--max-operator-steps` | `6` |
+| `--confidence-threshold` | `0.80` |
+| `--exploration-coefficient` | `0.10` |
+| `--ewma-beta` | `0.30` |
+| `--prior-strength` | `5.0` |
+
+Outputs are written to `OmniTable/experiments/omnitable_multi`. Use `--output_dir`
+to choose another directory. Results include predictions, accuracy, token usage,
+latency, verification status, and execution traces.
+
+## Local tests
+
+From the repository root:
 
 ```text
-.
-|-- README.md
-`-- OmniTable/
-    |-- agent/               OmniTable agents, FSM router, and AQP operators
-    |-- benchmarks/          Benchmark loaders and answer matching
-    |-- data/                Repository-local benchmark data
-    |-- prompt/              Benchmark-aware prompts
-    |-- third_party/aqppp/   Bundled Python AQP++ implementation
-    |-- experiment_multi.py  Unified experiment entry point
-    |-- omnitable.py         Main OmniTable pipeline
-    |-- global_values.py     Environment-driven configuration
-    `-- paths.py             Repository-relative data paths
+python -m unittest discover -s tests -v
 ```
-
-## Reproducibility and privacy
-
-- All bundled paths are relative to the checked-out repository.
-- API credentials are read from the environment and are never committed.
-- Generated logs, caches, databases, and experiment outputs are ignored.
-- `--seed` controls random task selection when `--random_sample` is used.

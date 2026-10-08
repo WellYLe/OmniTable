@@ -11,6 +11,7 @@ import re
 import logging
 
 from openai import OpenAI
+from .query_runtime import QueryBudgetExceeded
 
 from ..global_values import (
     KEY_FILE, LLM_NAME, OPENAI_BASE_URL,
@@ -141,6 +142,7 @@ class GPTPOOL:
         self.model = model
         self.temp = temp
         self.client = None
+        self.query_runtime = None
         self.root_dir = root_dir
         self.record_log = record_log
         self.log = {}
@@ -220,7 +222,7 @@ class GPTPOOL:
             except Exception as e:
                 last_error = e
                 print(f'Error: {e}')
-                if isinstance(e, FileNotFoundError):
+                if isinstance(e, (FileNotFoundError, QueryBudgetExceeded)):
                     raise
                 if 'maximum context length' in str(e):
                     raise ValueError('E(GPT): Maximum context length exceeded.')
@@ -236,17 +238,18 @@ class GPTPOOL:
 
     def _query(self, ask, post_process=False, get_lower=False):
         key = self.get_key()
-        if self.print_key:
-            print(f'cur_key: {key}')
         os.environ["OPENAI_API_KEY"] = key
         if self.client is None:
             self.client = OpenAI()
+        allowance = MAX_OUTPUT_LIMIT
+        if self.query_runtime is not None:
+            allowance = self.query_runtime.allowance(cal_tokens(ask), MAX_OUTPUT_LIMIT)
         t0 = time.time()
         completion = self.client.chat.completions.create(
             model=self.model,
             messages=[{"role": "user", "content": ask}],
             temperature=self.temp if self.temp != -1 else 1,
-            max_tokens=MAX_OUTPUT_LIMIT,
+            max_tokens=allowance,
         )
         elapsed_ms = (time.time() - t0) * 1000
         # accumulate usage
@@ -256,6 +259,17 @@ class GPTPOOL:
             self._usage['prompt_tokens'] += getattr(completion.usage, 'prompt_tokens', 0) or 0
             self._usage['completion_tokens'] += getattr(completion.usage, 'completion_tokens', 0) or 0
             self._usage['total_tokens'] += getattr(completion.usage, 'total_tokens', 0) or 0
+        if not getattr(completion, 'usage', None):
+            input_tokens = cal_tokens(ask)
+            output_tokens = cal_tokens(completion.choices[0].message.content or '')
+            self._usage['prompt_tokens'] += input_tokens
+            self._usage['completion_tokens'] += output_tokens
+            self._usage['total_tokens'] += input_tokens + output_tokens
+        if self.query_runtime is not None:
+            usage = getattr(completion, 'usage', None)
+            observed = getattr(usage, 'total_tokens', None) if usage else None
+            text = completion.choices[0].message.content or ''
+            self.query_runtime.charge(observed if observed is not None else cal_tokens(ask) + cal_tokens(text))
         ans = completion.choices[0].message.content
         if post_process:
             if get_lower:
@@ -293,8 +307,6 @@ class GPTPOOL:
 
     def _encode(self, ask, dim):
         key = self.get_key()
-        if self.print_key:
-            print(f'cur_key: {key}')
         os.environ["OPENAI_API_KEY"] = key
         if self.client is None:
             self.client = OpenAI()

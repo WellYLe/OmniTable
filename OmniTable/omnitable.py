@@ -15,6 +15,7 @@ from .agent.judge import OmniTableJudge
 from .agent.reasoner import OmniTableReasoner
 from .agent.executor import OmniTableExecutor
 from .agent.fsm_stats import FSMStats
+from .agent.query_runtime import QueryRuntime, QueryBudgetExceeded, values_agree
 
 
 class OmniTable:
@@ -33,15 +34,24 @@ class OmniTable:
     MAX_REASONING_ROUNDS = 4
 
     def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log',
-                 ci_threshold=None, benchmark=None, use_fsm=True, use_fsm_stats=False):
+                 ci_threshold=None, benchmark=None, use_fsm=True, use_fsm_stats=True,
+                 calibration='continual', token_budget=10000, max_operator_steps=6,
+                 confidence_threshold=0.80, exploration_coefficient=0.10,
+                 ewma_beta=0.30, prior_strength=5.0, allow_approximate=False):
         self.llm_name = llm_name
         self.benchmark = benchmark
         self.use_fsm = use_fsm
-        self.use_fsm_stats = use_fsm_stats
-        self.fsm_stats = None
-        if use_fsm_stats:
-            stats_path = os.path.join(logger_root, 'fsm_stats.json')
-            self.fsm_stats = FSMStats(stats_path=stats_path)
+        if calibration not in ('continual', 'reset', 'frozen'):
+            raise ValueError('Unknown calibration mode')
+        self.calibration = calibration
+        self.token_budget = int(token_budget)
+        self.max_operator_steps = int(max_operator_steps)
+        self.confidence_threshold = float(confidence_threshold)
+        self.exploration_coefficient = float(exploration_coefficient)
+        self.allow_approximate = bool(allow_approximate)
+        self.use_fsm_stats = bool(use_fsm and use_fsm_stats)
+        self.fsm_stats = FSMStats(beta=ewma_beta, prior_strength=prior_strength,
+                                  read_only=calibration == 'frozen') if self.use_fsm_stats else None
         self.sampler = OmniTableSampler(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
         self.judge = OmniTableJudge(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file)
         self.reasoner = OmniTableReasoner(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file,
@@ -76,6 +86,13 @@ class OmniTable:
             'choices': choices,
         }
 
+        runtime = QueryRuntime(self.token_budget, self.max_operator_steps,
+                               requires_exact=not self.allow_approximate)
+        if self.calibration == 'reset' and self.fsm_stats:
+            self.fsm_stats.reset()
+        snapshot = self.fsm_stats.snapshot() if self.fsm_stats else None
+        for agent in (self.sampler, self.judge, self.reasoner, self.executor):
+            agent.gpt.query_runtime = runtime
         sampling_package = None
         cur_round = 0
         best_result = None
@@ -222,6 +239,26 @@ class OmniTable:
             reasoning_plan = None
 
             for round_idx in range(self.MAX_REASONING_ROUNDS):
+                if runtime.remaining_tokens <= 0 or runtime.steps >= runtime.step_limit:
+                    runtime.termination_reason = 'BudgetExit'
+                    break
+                if best_result and any(str(r.get('operator', '')).startswith('AQP-') and r.get('failed')
+                                       for r in best_result.get('observations', [])):
+                    sampling_package['aqp_artifacts'] = None
+                    runtime.events.append({'action': 'FallbackExact', 'reason': 'ApproximateExecutionFailed'})
+                if best_result and best_result.get('error_bound') is not None and best_result['error_bound'] > 0.05:
+                    artifacts = sampling_package.get('aqp_artifacts')
+                    available = artifacts and artifacts.get('max_sample_rows', 0) > artifacts.get('sample_row_num', 0)
+                    expansion_ms = max(1, artifacts.get('max_sample_rows', 0) / 1000) if artifacts else float('inf')
+                    exact_ms = self.executor._get_estimated_exact_latency(sampling_package)
+                    if available and expansion_ms < exact_ms:
+                        sampling_package = self.sampler.resample(sampling_package, {
+                            'relative_half_width': best_result['error_bound'], 'epsilon': 0.05})
+                        runtime.events.append({'action': 'Expand', **sampling_package.get('last_expansion', {})})
+                    else:
+                        sampling_package['aqp_artifacts'] = None
+                        runtime.events.append({'action': 'FallbackExact'})
+
                 self.logger.log_message(msg=f'--- Round {round_idx + 1}: Reasoner → Executor ---')
                 cur_round_record = {}
 
@@ -249,9 +286,15 @@ class OmniTable:
                     judge=self.judge,
                     answer_type=answer_type,
                     use_fsm=self.use_fsm,
-                    fsm_stats=self.fsm_stats,
+                    fsm_stats=snapshot,
+                    query_runtime=runtime,
+                    token_budget=runtime.remaining_tokens,
+                    confidence_threshold=self.confidence_threshold,
+                    exploration_coefficient=self.exploration_coefficient,
                 )
 
+                cur_round_record['verification_status'] = execution_result.get('verification_status', 'Unverified')
+                cur_round_record['termination_reason'] = execution_result.get('termination_reason')
                 cur_round_record['react_records'] = execution_result.get('react_records', [])
                 cur_round_record['answer'] = execution_result.get('answer')
                 cur_round_record['status'] = execution_result.get('status')
@@ -266,11 +309,14 @@ class OmniTable:
                 self.process_log[f'round_{round_idx}'] = cur_round_record
 
                 current_answer = execution_result.get('answer')
-                if current_answer:
+                if current_answer is not None and str(current_answer).strip() != '':
                     best_answer = current_answer
                     best_result = execution_result
 
                 # Phase 5: Check finalization
+                if execution_result.get('termination_reason') == 'BudgetExit':
+                    runtime.termination_reason = 'BudgetExit'
+                    break
                 if self.reasoner.should_finalize(execution_result):
                     self.logger.log_message(msg=f'Finalized at round {round_idx + 1}')
                     break
@@ -279,7 +325,7 @@ class OmniTable:
 
             # ========== Format Final Answer ==========
             if best_answer is None:
-                best_answer = 'A' if choices else ''  # Fallback
+                best_answer = ''
 
             final_answer = self._format_final_answer(
                 best_answer,
@@ -290,11 +336,14 @@ class OmniTable:
                 sampling_package=sampling_package,
             )
 
+        except QueryBudgetExceeded:
+            runtime.termination_reason = 'BudgetExit'
+            final_answer = (best_result or {}).get('answer', '')
         except Exception as e:
             import traceback as _tb
             self.logger.log_message(level='error',
                 msg=f'!!!!!!!!!!!!!!!!!!!!!!!!!!!!【Error in OmniTable】: {e}!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n{_tb.format_exc()}')
-            final_answer = 'A' if choices else ''
+            final_answer = ''
             self.process_log['error'] = str(e)
 
         finally:
@@ -335,11 +384,34 @@ class OmniTable:
             'total_elapsed_s': round(elapsed, 2),
         }
 
+        verification_status = (best_result or {}).get('verification_status', 'Unverified')
+        if runtime.termination_reason or self.process_log.get('error'):
+            verification_status = 'Unverified'
+        if verification_status == 'Verified' and not choices and not values_agree(final_answer, best_result.get('answer')):
+            verification_status = 'Unverified'
+            runtime.termination_reason = 'AnswerChangedDuringFormatting'
+        self.process_log['verification_status'] = verification_status
+        self.process_log['termination_reason'] = runtime.termination_reason or (best_result or {}).get('termination_reason', 'NoCandidate')
+        self.process_log['orchestration'] = {
+            'calibration': self.calibration, 'token_budget': runtime.token_limit,
+            'operator_step_limit': runtime.step_limit, 'operator_steps': runtime.steps,
+            'accounted_tokens': runtime.tokens, 'allow_approximate': self.allow_approximate,
+            'confidence_threshold': self.confidence_threshold,
+            'exploration_coefficient': self.exploration_coefficient,
+            'ewma_beta': self.fsm_stats.beta if self.fsm_stats else None,
+            'prior_strength': self.fsm_stats.prior_strength if self.fsm_stats else None,
+            'observations': runtime.records, 'recovery_events': runtime.events,
+        }
         self.process_log['final_answer'] = final_answer
         self.process_log['elapsed_seconds'] = round(elapsed, 2)
         self.process_log['total_rounds'] = cur_round
         self.process_log['usage'] = usage_summary
 
+        if self.fsm_stats:
+            self.fsm_stats.update(runtime.records, verified=verification_status == 'Verified')
+            self.fsm_stats.save()
+        for agent in (self.sampler, self.judge, self.reasoner, self.executor):
+            agent.gpt.query_runtime = None
         return self.process_log
 
     def _build_feedback(self, execution_result):
@@ -348,6 +420,9 @@ class OmniTable:
             return 'Previous execution failed.'
 
         parts = []
+        for record in execution_result.get('react_records', []):
+            if record.get('action_type') == 'VERIFY':
+                parts.append('Verification feedback: ' + str(record.get('result', '')))
         est = execution_result.get('point_estimate')
         ci_lo = execution_result.get('ci_lower')
         ci_hi = execution_result.get('ci_upper')
@@ -363,7 +438,7 @@ class OmniTable:
             parts.append('Execution encountered errors.')
 
         answer = execution_result.get('answer', '')
-        if answer is None or str(answer).strip() in ('', '0', 'None', 'none'):
+        if answer is None or str(answer).strip() in ('', 'None', 'none'):
             parts.append(f'Previous answer was "{answer}" which is likely wrong. Try a different SQL approach: use LOWER() and LIKE for string matching, check column names carefully, and ensure the WHERE condition is correct.')
 
         records = execution_result.get('react_records', [])

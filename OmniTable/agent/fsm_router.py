@@ -7,8 +7,9 @@ States: Exploration -> Hypothesis -> Verification -> Refinement (loop) -> Termin
 """
 from enum import Enum
 import re
+import json
+import math
 from .cost_latency_estimator import CostLatencyEstimator
-from .llm_question_classifier import LLMQuestionClassifier
 from .fsm_stats import FSMStats
 
 
@@ -17,7 +18,8 @@ class FSMState(Enum):
     HYPOTHESIS = "Hypothesis"
     VERIFICATION = "Verification"
     REFINEMENT = "Refinement"
-    TERMINAL = "Terminal"
+    TERMINAL = "VerifiedTerminal"
+    BUDGET_EXIT = "BudgetExit"
 
 
 class FSMRouter:
@@ -33,7 +35,7 @@ class FSMRouter:
 
     # Allowed operators per state
     STATE_OPERATORS = {
-        FSMState.EXPLORATION: ["NL2SQL", "NL2Code"],
+        FSMState.EXPLORATION: ["LOOKUP"],
         FSMState.HYPOTHESIS: [
             "NL2SQL", "NL2Code",
             "AQP-SUM", "AQP-AVG", "AQP-COUNT",
@@ -51,7 +53,10 @@ class FSMRouter:
     BETA = 0.5    # weight for latency
 
     def __init__(self, token_budget, target_epsilon=0.05,
-                 has_aqp=False, has_choices=False, llm_client=None, fsm_stats=None):
+                 has_aqp=False, has_choices=False, llm_client=None, fsm_stats=None, requires_exact=True, confidence_threshold=0.80,
+                 exploration_coefficient=0.10):
+        if not 0 < confidence_threshold <= 1 or exploration_coefficient < 0 or token_budget < 0 or target_epsilon <= 0:
+            raise ValueError('Invalid routing parameters')
         self.state = FSMState.EXPLORATION
         self.remaining_budget = token_budget
         self.target_epsilon = target_epsilon
@@ -66,11 +71,18 @@ class FSMRouter:
 
         # Initialize LLM question classifier (if LLM client provided)
         self.llm_classifier = None
-        if llm_client is not None:
-            self.llm_classifier = LLMQuestionClassifier(llm_client)
 
         # Cross-case statistics
-        self.fsm_stats = fsm_stats  # FSMStats instance or None
+        self.fsm_stats = fsm_stats.snapshot() if fsm_stats else FSMStats(read_only=True)
+        self.requires_exact = requires_exact
+        self.confidence_threshold = float(confidence_threshold)
+        self.exploration_coefficient = float(exploration_coefficient)
+        self.evidence_score = 0.0
+        self.evidence_sources = set()
+        self.candidate_id = None
+        self.conflict = False
+        self.pending_context = None
+        self.termination_reason = None
 
         # Cache for dynamic cost calculation
         self._question_length = 0
@@ -374,124 +386,116 @@ class FSMRouter:
         return min(1.0, gain)
 
     # ── operator selection ─────────────────────────────────────────
+    def context_key(self, query, table_info=None):
+        info = table_info or {}
+        df = info.get('working_df')
+        rows = info.get('row_count', len(df) if df is not None else 0)
+        columns = len(df.columns) if df is not None else 0
+        numeric = len(df.select_dtypes(include=['number']).columns) / max(columns, 1) if df is not None else 0
+        missing = float(df.isna().mean().mean()) if df is not None and columns and len(df) else 0
+        bucket = lambda x: 'low' if x < 0.33 else 'medium' if x < 0.67 else 'high'
+        uncertainty = 'conflicting' if self.conflict else 'bounded' if (info.get('last_result') or {}).get('ci_lower') is not None else 'absent'
+        return json.dumps([self.state.value, self._detect_question_type(query, info),
+                           int(math.log2(1 + max(0, rows))), info.get('table_count', 1),
+                           info.get('header_depth', 1), bucket(numeric), bucket(missing),
+                           uncertainty], separators=(',', ':'))
+
     def select_operator(self, query, table_info=None, reasoning_plan=None):
-        """Pick the highest-scoring affordable operator for current state."""
-        if self.state == FSMState.TERMINAL:
+        if self.state in (FSMState.TERMINAL, FSMState.BUDGET_EXIT):
             return None
-
+        info = table_info or {}
+        self.pending_context = self.context_key(query, info)
         candidates = self.STATE_OPERATORS.get(self.state, [])
-        best_op, best_score = None, -1
-
-        # Hard preference for Python in tasks where SQL loses row order or
-        # requires brittle text/date/number normalization.
-        benchmark = (table_info or {}).get('benchmark') if isinstance(table_info, dict) else None
-        if "NL2Code" in candidates and self._prefers_nl2code(query, reasoning_plan, benchmark=benchmark):
-            cost, _latency = self._estimate_token_cost("NL2Code", query, table_info)
-            if cost <= self.remaining_budget:
-                return "NL2Code"
-
+        if self.state == FSMState.VERIFICATION:
+            candidates = ['VERIFY']
+        self.routing_scores = {}
+        best_op, best_score = None, -math.inf
         for op in candidates:
-            # Skip AQP operators when artifacts unavailable
-            if op.startswith("AQP-") and not self.has_aqp:
+            unsupported_approximation = re.search(r'\b(distinct|unique|fraction|percentage|ratio|maximum|minimum|median|correlation|rank|or)\b|group\s+by', query, re.I)
+            if op.startswith('AQP-') and (not self.has_aqp or self.requires_exact or unsupported_approximation):
                 continue
-            # Skip CHOICE-MATCH when no choices
-            if op == "CHOICE-MATCH" and not self.has_choices:
-                continue
-            # Skip AQP when working_df has multiple rows (not a scalar result yet)
-            if op.startswith("AQP-") and table_info is not None:
-                wdf = table_info.get('working_df')
-                if wdf is not None and hasattr(wdf, '__len__') and len(wdf) > 1:
+            if op.startswith('AQP-'):
+                aggregate = info.get('aggregate_type')
+                if aggregate not in ('sum', 'avg', 'count') or op != 'AQP-' + aggregate.upper():
                     continue
-
-            # Dynamic cost and latency estimation
-            cost, latency = self._estimate_token_cost(op, query, table_info)
-            if cost > self.remaining_budget:
-                continue  # budget pruning
-
-            # Dynamic information gain
-            ig = self._compute_information_gain(op, query, table_info)
-
-            # Boost IG if Reasoner plan recommends this operator
+            if op == 'CHOICE-MATCH' and not self.has_choices:
+                continue
+            token_prior, latency_prior = (0, 1) if op == 'LOOKUP' else self._estimate_token_cost(op, query, info)
+            gain_prior = self._compute_information_gain(op, query, info)
+            if op == 'VERIFY':
+                gain_prior = 0.95
             if reasoning_plan and op.lower() in reasoning_plan.lower():
-                if op == "NL2Code":
-                    ig = min(1.0, ig * 1.8)
-                else:
-                    ig = min(1.0, ig * 1.2)
-
-            # Blend with historical gain if enough samples
-            if self.fsm_stats:
-                hist = self.fsm_stats.get_historical_gain(self.state.value, op)
-                if hist is not None:
-                    ig = 0.6 * ig + 0.4 * hist
-
-            # Cost-benefit score with separate cost and latency weights
-            score = ig / (self.ALPHA * cost + self.BETA * latency)
-
-            # Cross-verification boost: in Verification state, prefer a different operator
-            if self.state == FSMState.VERIFICATION and self.step_records:
-                last_op = self.step_records[-1].get('operator')
-                if last_op == 'NL2SQL' and op == 'NL2Code':
-                    score *= 1.5
-                elif last_op == 'NL2Code' and op == 'NL2SQL':
-                    score *= 1.5
-
+                gain_prior = min(1.0, gain_prior * 1.2)
+            if op == 'NL2Code' and self._prefers_nl2code(query, reasoning_plan, info.get('benchmark')):
+                gain_prior = min(1.0, gain_prior * 1.5)
+            estimates = self.fsm_stats.estimates(self.pending_context, op, {
+                'gain': gain_prior, 'token_cost': token_prior,
+                'latency_ms': latency_prior, 'failure': 0.05})
+            if estimates['token_cost'] > self.remaining_budget:
+                continue
+            bonus = math.sqrt(math.log1p(estimates['context_count']) / (1 + estimates['count']))
+            denominator = estimates['token_cost'] / max(1, self.remaining_budget) + estimates['latency_ms'] / 3000 + 1e-9
+            score = (estimates['gain'] + self.exploration_coefficient * bonus) / denominator - estimates['failure']
+            self.routing_scores[op] = score
             if score > best_score:
-                best_score, best_op = score, op
+                best_op, best_score = op, score
+        if best_op is None:
+            self.state = FSMState.BUDGET_EXIT
+            self.termination_reason = 'NoAffordableOperator'
+        return best_op
 
-        return best_op or "Fallback_to_Direct_Answer"
-
-    # ── state transition ───────────────────────────────────────────
-    def transition(self, result, error_bound, actual_cost, operator=None):
-        """
-        Advance FSM based on execution feedback.
-
-        Args:
-            result: dict with at least 'is_error' key
-            error_bound: relative error (0 = exact, 1 = unknown)
-            actual_cost: tokens consumed by this step
-            operator: operator used in this step (for stats)
-        """
-        prev_error_bound = self.context_memory[-1][2] if self.context_memory else 1.0
-        self.remaining_budget -= actual_cost
+    def transition(self, result, error_bound, actual_cost, operator=None,
+                   feedback=None, latency_ms=0):
+        feedback = feedback or {}
+        state_before = self.state
+        self.remaining_budget -= max(0, actual_cost)
         self.step_count += 1
-        self.context_memory.append((self.state, result, error_bound))
-
-        # Record step for stats export
-        if operator:
-            self.step_records.append({
-                'fsm_state': self.state.value,
-                'operator': operator,
-                'prev_error_bound': prev_error_bound,
-                'error_bound': error_bound,
-                'token_cost': actual_cost,
-            })
-
-        # ── terminal conditions ────────────────────────────────────
-        if error_bound <= self.target_epsilon:
-            self.state = FSMState.TERMINAL
-            return
-        if self.remaining_budget <= 0:
-            self.state = FSMState.TERMINAL
-            return
-
-        # ── error → refinement ─────────────────────────────────────
-        is_error = isinstance(result, dict) and result.get("is_error")
-        if is_error:
+        failed = bool(result.get('is_error')) or bool(feedback.get('failed'))
+        validity = float(not failed)
+        progress = max(0, min(1, float(feedback.get('delta_u', 0))))
+        agreement = float(feedback.get('agreement', 0))
+        statistical = bool(feedback.get('statistical_bound'))
+        penalty = min(1, max(0, error_bound) / self.target_epsilon) if statistical else 0
+        local = 0.30 * validity + 0.25 * progress + 0.20 * agreement - 0.15 * penalty - 0.10 * failed
+        self.step_records.append({
+            'fsm_state': state_before.value, 'context_key': self.pending_context or state_before.value,
+            'operator': operator, 'error_bound': error_bound if statistical else None,
+            'token_cost': actual_cost, 'latency_ms': latency_ms, 'failed': failed,
+            'local_progress': local, 'feedback_confidence': float(feedback.get('confidence', validity * 0.5)),
+            'feedback': feedback,
+        })
+        self.context_memory.append((state_before, result, error_bound))
+        if failed or agreement < 0:
+            self.conflict = True
             self.state = FSMState.REFINEMENT
-            return
+        else:
+            candidate = feedback.get('candidate_id')
+            if candidate is not None and candidate != self.candidate_id:
+                self.candidate_id = candidate
+                self.evidence_score = 0.0
+                self.evidence_sources.clear()
+                self.conflict = False
+            if state_before == FSMState.VERIFICATION:
+                source = feedback.get('evidence_source')
+                if source and source not in self.evidence_sources:
+                    self.evidence_sources.add(source)
+                    self.evidence_score = max(0, min(1, self.evidence_score + agreement * progress))
+                exactness_ok = not feedback.get('approximate', False) or (not self.requires_exact and statistical and error_bound <= self.target_epsilon)
+                precision_ok = statistical and error_bound <= self.target_epsilon
+                complete = bool(feedback.get('subgoals_complete'))
+                if complete and not self.conflict and exactness_ok and (self.evidence_score >= self.confidence_threshold or precision_ok):
+                    self.state = FSMState.TERMINAL
+                    self.termination_reason = 'VerifiedTerminal'
+                    return
+                self.state = FSMState.REFINEMENT
+            elif self.candidate_id is not None:
+                self.state = FSMState.VERIFICATION
+            else:
+                self.state = FSMState.HYPOTHESIS
+        if self.remaining_budget <= 0:
+            self.state = FSMState.BUDGET_EXIT
+            self.termination_reason = 'BudgetExit'
 
-        # ── normal forward transitions ─────────────────────────────
-        forward = {
-            FSMState.EXPLORATION: FSMState.HYPOTHESIS,
-            FSMState.HYPOTHESIS: FSMState.VERIFICATION,
-            FSMState.VERIFICATION: FSMState.HYPOTHESIS,  # loop back for multi-step queries
-            FSMState.REFINEMENT: FSMState.VERIFICATION,
-        }
-        self.state = forward.get(self.state, FSMState.TERMINAL)
-
-    # ── stats export ───────────────────────────────────────────────
-    def export_stats(self, total_rounds, max_rounds=10):
-        """Call after a case ends to update cross-case statistics."""
-        if self.fsm_stats and self.step_records:
-            self.fsm_stats.update(self.step_records, total_rounds, max_rounds)
-            self.fsm_stats.save()
+    def export_stats(self, total_rounds, max_rounds=6):
+        """Return observations; the query owner performs persistent updates."""
+        return list(self.step_records)

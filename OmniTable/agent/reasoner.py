@@ -187,6 +187,8 @@ class OmniTableReasoner(Agent):
         if not isinstance(execution_result, dict):
             return True
 
+        if 'verification_status' in execution_result:
+            return execution_result['verification_status'] == 'Verified'
         status = execution_result.get('status', 'ok')
         if status == 'error':
             return False
