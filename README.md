@@ -1,82 +1,62 @@
 # OmniTable
 
-## Install
+OmniTable is an agentic framework for question answering over tabular data.
+It combines query-aware sampling, reasoning, operator execution, and answer
+verification, with feedback-based routing and calibration across queries.
 
-From the repository root:
+## Benchmarks
+
+- TQA-Bench
+- LongTableBench
+- DataBench
+- WikiTableQuestions / WikiTQ-4k
+- TPC-H
+
+## Repository structure
 
 ```text
-cd OmniTable
-python -m pip install -r requirements.txt
+OmniTable/
+  agent/                 Sampling, reasoning, execution, and FSM routing
+  benchmarks/            Benchmark adapters and 35 TPC-H task definitions
+  prompt/                Agent prompts
+  third_party/aqppp/     AQP backend
+  omnitable.py           Main pipeline
+  experiment_multi.py    Experiment entry point
+  global_values.py       Model configuration
 ```
 
-## Configure the model
+## Model configuration
+
+Set the model and API credentials through the environment:
 
 ```text
 # PowerShell
 $env:OPENAI_API_KEY = "<your-api-key>"
-$env:OMNITABLE_LLM_NAME = "<model-identifier>"
-$env:OPENAI_BASE_URL = "<provider-api-base-url>"
+$env:OMNITABLE_LLM_NAME = "<model-name>"
+$env:OPENAI_BASE_URL = "<api-base-url>"
 ```
 
-## Run experiments
+## Running experiments
 
-Run the following commands in the `OmniTable` directory with the benchmark data
-in place. Use `python experiment_multi.py --help` to view dataset path options.
+Run the following commands from the `OmniTable` directory with the corresponding
+benchmark data in place:
 
 ```text
 # TQA-Bench
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50
+python experiment_multi.py --benchmark tqa --scale 32k
 
 # LongTableBench
-python experiment_multi.py --benchmark ltb --split single --scale 32k --samples 50
+python experiment_multi.py --benchmark ltb --split single --scale 32k
 
 # DataBench
-python experiment_multi.py --benchmark databench --databench_split semeval_test --samples 50
+python experiment_multi.py --benchmark databench
 
 # WikiTQ-4k
-python experiment_multi.py --benchmark wikitq4k --samples 50
+python experiment_multi.py --benchmark wikitq4k
 
-# Prepare TPC-H (once, with standard .tbl files)
-python benchmarks/tpch_loader.py --tpch-root "<tpch-data-directory>" --db-path "<tpch-database-path>"
-
-# Run all 35 TPC-H questions
-python experiment_multi.py --benchmark tpch --tpch_root "<tpch-data-directory>" --tpch_db "<tpch-database-path>" --samples 35 --allow-approximate
-
-# Calibration modes
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration continual
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration frozen
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --calibration reset
-
-# Use the same random task order across runs
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --random_sample --seed 42
-
-# Enable approximate aggregates
-python experiment_multi.py --benchmark tqa --scale 32k --samples 50 --allow-approximate
-
-# Check environment and dataset access
-python experiment_multi.py --benchmark tqa --scale 32k --samples 1 --validate-only
+# TPC-H
+python experiment_multi.py --benchmark tpch --tpch_db "<tpch-database-path>" --allow-approximate
 ```
 
-## Parameters and outputs
-
-| Option | Default |
-|---|---:|
-| `--calibration` | `continual` |
-| `--token-budget` | `10000` |
-| `--max-operator-steps` | `6` |
-| `--confidence-threshold` | `0.80` |
-| `--exploration-coefficient` | `0.10` |
-| `--ewma-beta` | `0.30` |
-| `--prior-strength` | `5.0` |
-
-Outputs are written to `OmniTable/experiments/omnitable_multi`. Use `--output_dir`
-to choose another directory. Results include predictions, accuracy, token usage,
-latency, verification status, and execution traces.
-
-## Local tests
-
-From the repository root:
-
-```text
-python -m unittest discover -s tests -v
-```
+Each benchmark uses the same experiment entry point. Dataset locations and other
+run options can be supplied through the command line.

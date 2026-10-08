@@ -1,8 +1,0 @@
-numpy
-openai
-pandas
-tiktoken
-tqdm
-
-# DataBench loader
-datasets
