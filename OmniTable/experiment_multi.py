@@ -1,5 +1,5 @@
 """
-Unified OmniTable experiment script for table question answering benchmarks.
+Unified OrchTable experiment script for table question answering benchmarks.
 
 Usage:
     # TQA-Bench (original)
@@ -610,7 +610,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
     valid_acc = correct / valid_total if valid_total > 0 else 0
 
     summary_lines = [
-        f'# OmniTable Experiment — {benchmark_name}',
+        f'# OrchTable Experiment — {benchmark_name}',
         f'**Date**: {datetime.now().strftime("%Y-%m-%d %H:%M:%S")}',
         f'**LLM**: {LLM_NAME}',
         '',
@@ -716,7 +716,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
 # ---------------------------------------------------------------------------
 
 def parse_args():
-    p = argparse.ArgumentParser(description='OmniTable unified experiment runner')
+    p = argparse.ArgumentParser(description='OrchTable unified experiment runner')
     p.add_argument('--benchmark', choices=['tqa', 'ltb', 'databench', 'wikitq', 'wikitq4k', 'tpch'], required=True,
                    help='Which benchmark to run')
     # TQA-Bench

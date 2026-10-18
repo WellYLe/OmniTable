@@ -1,8 +1,13 @@
-# OmniTable
+# OrchTable
 
-OmniTable is an agentic framework for question answering over tabular data.
+OrchTable is an agentic framework for question answering over tabular data.
 It combines query-aware sampling, reasoning, operator execution, and answer
 verification, with feedback-based routing and calibration across queries.
+
+This repository contains the implementation for **OrchTable: Self-Tuning Operator
+Orchestration for Question Answering over Heterogeneous Tables**. The implementation
+retains `OmniTable` / `omnitable` in directory names, Python APIs, and environment
+variables; these names refer to the same OrchTable system described in the paper.
 
 ## Benchmarks
 
