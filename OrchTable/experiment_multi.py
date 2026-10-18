@@ -47,12 +47,12 @@ PACKAGE_PARENT = os.path.dirname(CURRENT_DIR)
 if PACKAGE_PARENT not in sys.path:
     sys.path.insert(0, PACKAGE_PARENT)
 
-from OmniTable.global_values import LLM_NAME
-from OmniTable.paths import (
+from OrchTable.global_values import LLM_NAME
+from OrchTable.paths import (
     LONGTABLEBENCH_ROOT, TQABENCH_ROOT, TPCH_DB, TPCH_ROOT,
     WIKITQ4K_ROOT, WIKITQ_ROOT,
 )
-from OmniTable.omnitable import OmniTable
+from OrchTable.omnitable import OmniTable
 
 # ---------------------------------------------------------------------------
 # Benchmark loaders
@@ -131,7 +131,7 @@ def load_ltb_tasks(ltb_root, split='single', scale='32k', limit=50):
         scale: '32k' or '16k'
     """
     sys.path.insert(0, CURRENT_DIR)
-    from OmniTable.benchmarks.longtablebench_loader import load_longtablebench_tasks
+    from OrchTable.benchmarks.longtablebench_loader import load_longtablebench_tasks
     return load_longtablebench_tasks(
         ltb_root=ltb_root,
         split=scale,   # loader's 'split' param = scale (32k/16k)
@@ -143,7 +143,7 @@ def load_ltb_tasks(ltb_root, split='single', scale='32k', limit=50):
 def load_db_tasks(split='semeval_dev', limit=50, cache_dir=None):
     """Load tasks from DataBench (HuggingFace cardiffnlp/databench)."""
     sys.path.insert(0, CURRENT_DIR)
-    from OmniTable.benchmarks.databench_loader import load_databench_tasks
+    from OrchTable.benchmarks.databench_loader import load_databench_tasks
     return load_databench_tasks(split=split, limit=limit, cache_dir=cache_dir)
 
 
@@ -151,7 +151,7 @@ def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50, force_aqp=False,
                             sample_budget=2000, aqp_max_rows=500000):
     """Load tasks from TPC-H benchmark."""
     sys.path.insert(0, CURRENT_DIR)
-    from OmniTable.benchmarks.tpch_loader import load_tpch_tasks
+    from OrchTable.benchmarks.tpch_loader import load_tpch_tasks
     return load_tpch_tasks(tpch_root=tpch_root, db_path=db_path, limit=limit,
                            force_aqp=force_aqp, sample_budget=sample_budget,
                            aqp_max_rows=aqp_max_rows)
@@ -160,14 +160,14 @@ def load_tpch_tasks_wrapper(tpch_root, db_path, limit=50, force_aqp=False,
 def load_wikitq_tasks_wrapper(wikitq_root, split='unseen', limit=50):
     """Load tasks from WikiTableQuestions."""
     sys.path.insert(0, CURRENT_DIR)
-    from OmniTable.benchmarks.wikitq_loader import load_wikitq_tasks
+    from OrchTable.benchmarks.wikitq_loader import load_wikitq_tasks
     return load_wikitq_tasks(wikitq_root=wikitq_root, split=split, limit=limit)
 
 
 def load_wikitq4k_tasks_wrapper(wikitq4k_root, split='test', limit=50):
     """Load tasks from WikiTQ-4k (JSONL with inline table_text)."""
     sys.path.insert(0, CURRENT_DIR)
-    from OmniTable.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
+    from OrchTable.benchmarks.wikitq4k_loader import load_wikitq4k_tasks
     return load_wikitq4k_tasks(wikitq4k_root=wikitq4k_root, split=split, limit=limit)
 
 

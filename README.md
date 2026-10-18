@@ -6,8 +6,8 @@ verification, with feedback-based routing and calibration across queries.
 
 This repository contains the implementation for **OrchTable: Self-Tuning Operator
 Orchestration for Question Answering over Heterogeneous Tables**. The implementation
-retains `OmniTable` / `omnitable` in directory names, Python APIs, and environment
-variables; these names refer to the same OrchTable system described in the paper.
+uses the `OrchTable/` package directory and retains `OmniTable` / `omnitable`
+in Python APIs, module names, and environment variables; these names refer to the same OrchTable system described in the paper.
 
 ## Benchmarks
 
@@ -20,7 +20,7 @@ variables; these names refer to the same OrchTable system described in the paper
 ## Repository structure
 
 ```text
-OmniTable/
+OrchTable/
   agent/                 Sampling, reasoning, execution, and FSM routing
   benchmarks/            Benchmark adapters and 35 TPC-H task definitions
   prompt/                Agent prompts
@@ -43,7 +43,7 @@ $env:OPENAI_BASE_URL = "<api-base-url>"
 
 ## Running experiments
 
-Run the following commands from the `OmniTable` directory with the corresponding
+Run the following commands from the `OrchTable` directory with the corresponding
 benchmark data in place:
 
 ```text
