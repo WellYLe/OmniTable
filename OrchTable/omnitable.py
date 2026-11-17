@@ -38,7 +38,7 @@ class OmniTable:
                  calibration='continual', token_budget=10000, max_operator_steps=6,
                  confidence_threshold=0.80, exploration_coefficient=0.10,
                  ewma_beta=0.30, prior_strength=5.0, allow_approximate=False,
-                 use_fast_path=False):
+                 use_fast_path=False, verification_mode='semantic'):
         self.llm_name = llm_name
         self.benchmark = benchmark
         self.use_fsm = use_fsm
@@ -51,6 +51,9 @@ class OmniTable:
         self.exploration_coefficient = float(exploration_coefficient)
         self.allow_approximate = bool(allow_approximate)
         self.use_fast_path = bool(use_fast_path)
+        if verification_mode not in ('semantic', 'independent_sql'):
+            raise ValueError('Unsupported verification mode')
+        self.verification_mode = verification_mode
         self.use_fsm_stats = bool(use_fsm and use_fsm_stats)
         self.fsm_stats = FSMStats(beta=ewma_beta, prior_strength=prior_strength,
                                   read_only=calibration == 'frozen') if self.use_fsm_stats else None
@@ -294,6 +297,7 @@ class OmniTable:
                     token_budget=runtime.remaining_tokens,
                     confidence_threshold=self.confidence_threshold,
                     exploration_coefficient=self.exploration_coefficient,
+                    verification_mode=self.verification_mode,
                 )
 
                 cur_round_record['verification_status'] = execution_result.get('verification_status', 'Unverified')

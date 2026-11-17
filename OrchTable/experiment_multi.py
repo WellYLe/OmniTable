@@ -468,7 +468,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
                    token_budget=10000, max_operator_steps=6, allow_approximate=False,
                    confidence_threshold=0.80, exploration_coefficient=0.10,
                    ewma_beta=0.30, prior_strength=5.0, use_fast_path=False,
-                   skip_auto_precompute=False):
+                   skip_auto_precompute=False, verification_mode='semantic'):
     os.makedirs(output_dir, exist_ok=True)
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     benchmark_name = tasks[0]['benchmark'] if tasks else 'unknown'
@@ -489,6 +489,7 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
                 use_fsm=use_fsm, calibration=calibration,
                 token_budget=token_budget, max_operator_steps=max_operator_steps,
                 allow_approximate=approximate, use_fast_path=use_fast_path,
+                verification_mode=verification_mode,
                 confidence_threshold=confidence_threshold,
                 exploration_coefficient=exploration_coefficient,
                 ewma_beta=ewma_beta, prior_strength=prior_strength)
@@ -788,6 +789,7 @@ def parse_args():
     p.add_argument('--allow-approximate', action='store_true')
     p.add_argument('--fast-path', action='store_true')
     p.add_argument('--skip-auto-precompute', action='store_true')
+    p.add_argument('--verification-mode', choices=['semantic', 'independent_sql'], default='semantic')
     p.add_argument('--confidence-threshold', type=float, default=0.80)
     p.add_argument('--exploration-coefficient', type=float, default=0.10)
     p.add_argument('--ewma-beta', type=float, default=0.30)
@@ -917,6 +919,7 @@ if __name__ == '__main__':
             calibration=args.calibration, token_budget=args.token_budget,
             max_operator_steps=args.max_operator_steps, allow_approximate=args.allow_approximate,
             use_fast_path=args.fast_path,
+            verification_mode=args.verification_mode,
             confidence_threshold=args.confidence_threshold, exploration_coefficient=args.exploration_coefficient,
             ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,
         )
@@ -935,6 +938,7 @@ if __name__ == '__main__':
         token_budget=args.token_budget, max_operator_steps=args.max_operator_steps,
         allow_approximate=args.allow_approximate,
         use_fast_path=args.fast_path, skip_auto_precompute=args.skip_auto_precompute,
+        verification_mode=args.verification_mode,
         confidence_threshold=args.confidence_threshold,
         exploration_coefficient=args.exploration_coefficient,
         ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,

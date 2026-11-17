@@ -20,7 +20,7 @@ from ..global_values import LLM_NAME, DEFAULT_ROW_CUT, MAX_INPUT_LIMIT, MAX_OUTP
 from .aqp_ops import AQPOperators
 from .fsm_router import FSMRouter, FSMState
 from .fsm_stats import FSMStats
-from .query_runtime import QueryBudgetExceeded, canonical_value, fingerprint
+from .query_runtime import QueryBudgetExceeded, canonical_value, fingerprint, values_agree
 from ..prompt.executor_prompt import (
     QUERY_EXECUTOR, QUERY_REACT_EXECUTOR,
     QUERY_SQL, QUERY_CODE
@@ -1122,8 +1122,58 @@ class OmniTableExecutor(Agent):
             prompt += '\n' + entity_context
         return prompt
 
+    def _independent_sql_verification(self, conn, table_name, allowed_tables,
+                                      question, previous, choices=None):
+        if conn is None:
+            raise ValueError('Independent SQL verification requires a database connection')
+        schema = self._format_schema_hint(self._fetch_real_schema(conn, allowed_tables=allowed_tables))
+        verification_prompt = (
+            'Independently recompute the answer from the original read-only SQLite database. '
+            'Use SQLite-compatible SQL only. Return a single answer column. '
+            'Do not use nonexistent CORR or STDDEV functions; use sums for Pearson correlation. '
+            'SQRT is available. Return only SQL.\n'
+            f'Schema:\n{schema}\nQuestion: {question}'
+        )
+        raw_sql = self.gpt.query(verification_prompt)
+        sql = parse_any_string(raw_sql, code_type='SQL')
+        sql = self._validate_sql_before_execution(sql, conn, table_name, allowed_tables)
+        prior_query_only = conn.execute('PRAGMA query_only').fetchone()[0]
+        started = time.perf_counter()
+        try:
+            conn.execute('PRAGMA query_only=ON')
+            verified_df = self._exe_sql(sql, conn)
+        finally:
+            conn.execute(f'PRAGMA query_only={int(prior_query_only)}')
+        elapsed_ms = (time.perf_counter() - started) * 1000
+        verified_value = canonical_value(verified_df)
+        candidate = previous['candidate_value']
+        candidate_choice = None
+        if choices and isinstance(candidate, str) and len(candidate.strip()) == 1:
+            index = ord(candidate.strip().upper()) - ord('A')
+            if 0 <= index < len(choices):
+                candidate_choice = choices[index]
+        passed = False
+        if not verified_df.empty and len(verified_df.columns) == 1:
+            if previous.get('statistical_bound'):
+                try:
+                    interval = json.loads(previous.get('result') or '{}')
+                    value = float(verified_value)
+                    passed = float(interval['ci_lower']) <= value <= float(interval['ci_upper'])
+                except (TypeError, ValueError, KeyError):
+                    passed = False
+            else:
+                passed = values_agree(candidate, verified_value) or (
+                    candidate_choice is not None and values_agree(candidate_choice, verified_value))
+        return {
+            'sql': sql,
+            'value': verified_value,
+            'passed': passed,
+            'elapsed_ms': elapsed_ms,
+        }
+
     def process(self, sampling_package, question, reasoning_plan, choices=None, judge=None, answer_type='free_form', benchmark=None, token_budget=10000, use_fsm=True, fsm_stats=None, query_runtime=None,
-                confidence_threshold=0.80, exploration_coefficient=0.10):
+                confidence_threshold=0.80, exploration_coefficient=0.10,
+                verification_mode='semantic'):
         """
         Main ReAct execution loop.
 
@@ -1137,6 +1187,8 @@ class OmniTableExecutor(Agent):
         Returns:
             execution_result dict
         """
+        if verification_mode not in ('semantic', 'independent_sql'):
+            raise ValueError('Unsupported verification mode')
         self.logger.log_message(msg=f'Executor starting for: {question}')
 
         db_path = sampling_package.get('db_path')
@@ -1812,33 +1864,51 @@ class OmniTableExecutor(Agent):
                     previous = next((r for r in reversed(react_records) if 'candidate_value' in r), None)
                     if previous is None:
                         raise ValueError('Verification requires a candidate')
-                    check_prompt = (
-                        'Independently check whether the computation answers the full question. '
-                        'Check requested population, filters, grouping, units, ordering, and whether all '
-                        'required subgoals are complete. A successful execution alone is insufficient. '
-                        'Return JSON only with boolean passed, boolean subgoals_complete, '
-                        'a list of checks, and a reason. Mark passed false if evidence is insufficient.\n'
-                        + 'Question: ' + question + '\nPlan: ' + str(reasoning_plan)
-                        + '\nSchema: ' + self._format_schema_hint(self._fetch_real_schema(conn, allowed_tables=allowed_tables))
-                        + '\nComputation: ' + str(previous.get('action', ''))
-                        + '\nCandidate: ' + str(previous['candidate_value'])
-                        + '\nEvidence: ' + str(previous.get('result') or previous.get('output_table', ''))
-                    )
-                    raw_check = self.gpt.query(check_prompt)
-                    match = re.search(r'\{.*\}', raw_check, re.DOTALL)
-                    verdict = json.loads(match.group(0) if match else raw_check)
-                    passed = verdict.get('passed') is True and verdict.get('subgoals_complete') is True
-                    checks = verdict.get('checks')
-                    passed = passed and isinstance(checks, list) and bool(checks)
-                    record['action_type'] = 'VERIFY'
-                    record['action'] = 'Semantic verification'
-                    record['result'] = json.dumps(verdict, ensure_ascii=False)
+                    if verification_mode == 'independent_sql':
+                        check = self._independent_sql_verification(
+                            conn, table_name, allowed_tables, question, previous, choices)
+                        passed = check['passed']
+                        operator_timings['verify_ms'] += check['elapsed_ms']
+                        sql_traces.append({
+                            'sql': check['sql'], 'verification': True,
+                            'is_approximate': False, 'exec_time_ms': check['elapsed_ms'],
+                        })
+                        record['action_type'] = 'VERIFY'
+                        record['action'] = check['sql']
+                        record['result'] = json.dumps({
+                            'passed': passed, 'candidate': previous['candidate_value'],
+                            'recomputed': check['value'],
+                        }, ensure_ascii=False, default=str)
+                        source = 'sql:' + fingerprint(check['sql'])
+                    else:
+                        check_prompt = (
+                            'Independently check whether the computation answers the full question. '
+                            'Check requested population, filters, grouping, units, ordering, and whether all '
+                            'required subgoals are complete. A successful execution alone is insufficient. '
+                            'Return JSON only with boolean passed, boolean subgoals_complete, '
+                            'a list of checks, and a reason. Mark passed false if evidence is insufficient.\n'
+                            + 'Question: ' + question + '\nPlan: ' + str(reasoning_plan)
+                            + '\nSchema: ' + self._format_schema_hint(self._fetch_real_schema(conn, allowed_tables=allowed_tables))
+                            + '\nComputation: ' + str(previous.get('action', ''))
+                            + '\nCandidate: ' + str(previous['candidate_value'])
+                            + '\nEvidence: ' + str(previous.get('result') or previous.get('output_table', ''))
+                        )
+                        raw_check = self.gpt.query(check_prompt)
+                        match = re.search(r'\{.*\}', raw_check, re.DOTALL)
+                        verdict = json.loads(match.group(0) if match else raw_check)
+                        passed = verdict.get('passed') is True and verdict.get('subgoals_complete') is True
+                        checks = verdict.get('checks')
+                        passed = passed and isinstance(checks, list) and bool(checks)
+                        record['action_type'] = 'VERIFY'
+                        record['action'] = 'Semantic verification'
+                        record['result'] = json.dumps(verdict, ensure_ascii=False)
+                        source = 'semantic:' + fingerprint([previous.get('action'), previous['candidate_value']])
                     record['candidate_value'] = previous['candidate_value']
                     record['verification_feedback'] = {
                         'agreement': 1.0 if passed else -1.0,
                         'delta_u': 0.80 if passed else 0.0,
                         'confidence': 0.80 if passed else 0.5,
-                        'evidence_source': 'semantic:' + fingerprint([previous.get('action'), previous['candidate_value']]),
+                        'evidence_source': source,
                         'subgoals_complete': passed,
                         'approximate': previous.get('statistical_bound', False),
                         'statistical_bound': previous.get('statistical_bound', False),
