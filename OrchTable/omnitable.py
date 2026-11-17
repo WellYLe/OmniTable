@@ -37,7 +37,8 @@ class OmniTable:
                  ci_threshold=None, benchmark=None, use_fsm=True, use_fsm_stats=True,
                  calibration='continual', token_budget=10000, max_operator_steps=6,
                  confidence_threshold=0.80, exploration_coefficient=0.10,
-                 ewma_beta=0.30, prior_strength=5.0, allow_approximate=False):
+                 ewma_beta=0.30, prior_strength=5.0, allow_approximate=False,
+                 use_fast_path=False):
         self.llm_name = llm_name
         self.benchmark = benchmark
         self.use_fsm = use_fsm
@@ -49,6 +50,7 @@ class OmniTable:
         self.confidence_threshold = float(confidence_threshold)
         self.exploration_coefficient = float(exploration_coefficient)
         self.allow_approximate = bool(allow_approximate)
+        self.use_fast_path = bool(use_fast_path)
         self.use_fsm_stats = bool(use_fsm and use_fsm_stats)
         self.fsm_stats = FSMStats(beta=ewma_beta, prior_strength=prior_strength,
                                   read_only=calibration == 'frozen') if self.use_fsm_stats else None
@@ -139,14 +141,15 @@ class OmniTable:
             else:
                 # ========== Phase 1: Sampling ==========
                 self.logger.log_message(msg=f'--- Phase 1: Sampling ---')
-                sampling_package = self.sampler.process(
-                    db_path=db_path,
-                    question=question,
-                    table_name=table_name,
-                    budget=budget,
-                    aqp_max_rows=aqp_max_rows,
-                    answer_type=answer_type,
-                )
+                if self.use_fast_path and not self.allow_approximate:
+                    sampling_package = self.sampler.process_fast(
+                        db_path=db_path, question=question, table_name=table_name,
+                        budget=budget, aqp_max_rows=aqp_max_rows, answer_type=answer_type)
+                else:
+                    sampling_package = self.sampler.process(
+                        db_path=db_path, question=question, table_name=table_name,
+                        budget=budget, aqp_max_rows=aqp_max_rows, answer_type=answer_type,
+                        deterministic_analysis=self.use_fast_path)
 
                 self.process_log['table_name'] = sampling_package.get('table_name')
                 self.process_log['row_count'] = sampling_package.get('row_count')

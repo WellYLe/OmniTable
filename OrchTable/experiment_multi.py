@@ -467,7 +467,8 @@ def check_correct(pred, gold, answer_type='choice'):
 def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, run_tag='', calibration='continual',
                    token_budget=10000, max_operator_steps=6, allow_approximate=False,
                    confidence_threshold=0.80, exploration_coefficient=0.10,
-                   ewma_beta=0.30, prior_strength=5.0):
+                   ewma_beta=0.30, prior_strength=5.0, use_fast_path=False,
+                   skip_auto_precompute=False):
     os.makedirs(output_dir, exist_ok=True)
     timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
     benchmark_name = tasks[0]['benchmark'] if tasks else 'unknown'
@@ -476,13 +477,18 @@ def run_experiment(tasks, output_dir, debug=False, max_retries=2, use_fsm=True, 
     jsonl_path = os.path.join(output_dir, f'{name}_results.jsonl')
     summary_path = os.path.join(output_dir, f'{name}_summary.md')
 
+    approximate = allow_approximate or any(t.get('force_aqp') for t in tasks)
+    if use_fast_path and not skip_auto_precompute and not approximate and benchmark_name != 'tpch':
+        from OrchTable.agent.offline_precompute import precompute_tasks
+        precompute_tasks(tasks)
+
     omnitable = OmniTable(llm_name=LLM_NAME,
                 logger_root=os.path.join(output_dir, 'logs'),
                 logger_file=f'{name}.log',
                 benchmark=benchmark_name,
                 use_fsm=use_fsm, calibration=calibration,
                 token_budget=token_budget, max_operator_steps=max_operator_steps,
-                allow_approximate=allow_approximate or any(t.get('force_aqp') for t in tasks),
+                allow_approximate=approximate, use_fast_path=use_fast_path,
                 confidence_threshold=confidence_threshold,
                 exploration_coefficient=exploration_coefficient,
                 ewma_beta=ewma_beta, prior_strength=prior_strength)
@@ -780,6 +786,8 @@ def parse_args():
     p.add_argument('--token-budget', type=int, default=10000)
     p.add_argument('--max-operator-steps', type=int, default=6)
     p.add_argument('--allow-approximate', action='store_true')
+    p.add_argument('--fast-path', action='store_true')
+    p.add_argument('--skip-auto-precompute', action='store_true')
     p.add_argument('--confidence-threshold', type=float, default=0.80)
     p.add_argument('--exploration-coefficient', type=float, default=0.10)
     p.add_argument('--ewma-beta', type=float, default=0.30)
@@ -908,6 +916,7 @@ if __name__ == '__main__':
             use_fsm=use_fsm,
             calibration=args.calibration, token_budget=args.token_budget,
             max_operator_steps=args.max_operator_steps, allow_approximate=args.allow_approximate,
+            use_fast_path=args.fast_path,
             confidence_threshold=args.confidence_threshold, exploration_coefficient=args.exploration_coefficient,
             ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,
         )
@@ -925,6 +934,7 @@ if __name__ == '__main__':
         run_tag=run_tag, calibration=args.calibration,
         token_budget=args.token_budget, max_operator_steps=args.max_operator_steps,
         allow_approximate=args.allow_approximate,
+        use_fast_path=args.fast_path, skip_auto_precompute=args.skip_auto_precompute,
         confidence_threshold=args.confidence_threshold,
         exploration_coefficient=args.exploration_coefficient,
         ewma_beta=args.ewma_beta, prior_strength=args.prior_strength,

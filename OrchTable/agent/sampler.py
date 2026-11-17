@@ -25,6 +25,7 @@ from ..prompt.sampler_prompt import DEMO_SAMPLER, QUERY_SAMPLER
 class OmniTableSampler(Agent):
     def __init__(self, llm_name=LLM_NAME, logger_root='tmp/omnitable_log', logger_file='omnitable.log'):
         super().__init__(llm_name=llm_name, logger_root=logger_root, logger_file=logger_file, agent_name='sampler')
+        self._presam_cache = {}
 
     def _strip_json(self, response: str) -> str:
         if not isinstance(response, str):
@@ -433,7 +434,8 @@ class OmniTableSampler(Agent):
         else:
             return 10_000
 
-    def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000, answer_type='free_form'):
+    def process(self, db_path, question, table_name=None, budget=None, aqp_max_rows=50000,
+                answer_type='free_form', deterministic_analysis=False):
         """
         Main entry point. Analyze question, compute stats, sample rows, build AQP artifacts.
 
@@ -493,7 +495,11 @@ class OmniTableSampler(Agent):
 
             # Build schema string and analyze question
             schema_str = self._build_schema_string(main_table, row_count, columns, column_stats)
-            question_analysis = self._analyze_question(question, schema_str)
+            if deterministic_analysis:
+                from .rule_analyzer import RuleAnalyzer
+                question_analysis = RuleAnalyzer().analyze(question, columns, column_stats, row_count)
+            else:
+                question_analysis = self._analyze_question(question, schema_str)
             self.logger.log_message(msg=f'Question analysis: {json.dumps(question_analysis, ensure_ascii=False)}')
 
             # Dynamic budget based on table size
@@ -682,3 +688,122 @@ class OmniTableSampler(Agent):
                     self.logger.log_message(msg=f'AQP artifacts rebuilt with sample_rate={new_rate:.3f}')
 
         return sampling_package
+
+    def _load_presam(self, db_path, table_name=None, question=None):
+        """Read a question-independent table synopsis, when one is available."""
+        import glob
+
+        db_dir = os.path.dirname(db_path)
+        db_hash = hashlib.md5(os.path.basename(db_path).encode()).hexdigest()[:8]
+        candidates = []
+        if table_name:
+            candidates.append(os.path.join(db_dir, f'{db_hash}_{table_name}.presam.pkl'))
+        else:
+            candidates.extend(glob.glob(os.path.join(db_dir, f'{db_hash}_*.presam.pkl')))
+        available = []
+        for path in sorted(candidates):
+            try:
+                presam = self._presam_cache.get(path)
+                if presam is None:
+                    with open(path, 'rb') as stream:
+                        presam = pickle.load(stream)
+                    self._presam_cache[path] = presam
+                if table_name and presam.get('table_name') != table_name:
+                    continue
+                available.append(presam)
+            except (OSError, ValueError, pickle.UnpicklingError):
+                continue
+        if not available:
+            return None
+        if table_name is None and question and len(available) > 1:
+            words = set(re.findall(r'[a-z0-9]+', question.lower()))
+            def relevance(presam):
+                names = [presam['table_name']] + [name for name, _ in presam['columns']]
+                return sum(len(words & set(re.findall(r'[a-z0-9]+', name.lower()))) for name in names)
+            available.sort(key=relevance, reverse=True)
+        return available[0]
+
+    def _select_from_pool(self, presam, analysis, conn):
+        """Assemble the reasoning view from stored rows and optional query lookups."""
+        table_name = presam['table_name']
+        row_count = presam['row_count']
+        if row_count <= 2000 and presam.get('full_table') is not None:
+            return presam['full_table'].copy()
+
+        strategy = analysis.get('sampling_strategy', 'uniform_sample')
+        if strategy == 'filter_first' and analysis.get('filter_hint'):
+            try:
+                hint = re.sub(r'\s*\([^)]*\)', '', analysis['filter_hint']).strip()
+                escaped = table_name.replace('"', '""')
+                rows = pd.read_sql(f'SELECT * FROM "{escaped}" WHERE {hint} LIMIT 500', conn)
+                if len(rows):
+                    return rows
+            except Exception as error:
+                self.logger.log_message(level='debug', msg=f'Prepared filter lookup failed: {error}')
+
+        sample = presam.get('uniform_sample')
+        if sample is None:
+            escaped = table_name.replace('"', '""')
+            return pd.read_sql(f'SELECT * FROM "{escaped}" LIMIT 200', conn)
+        sample = sample.copy()
+        if analysis.get('question_type') in ('max', 'min', 'top_k'):
+            column = analysis.get('aggregation_column')
+            if column in presam.get('extremes', {}):
+                sample = pd.concat([sample, presam['extremes'][column]], ignore_index=True).drop_duplicates()
+        if strategy == 'stratified_on_filter':
+            for column in analysis.get('filter_columns', []):
+                if column in presam.get('stratified_samples', {}):
+                    sample = pd.concat([sample, presam['stratified_samples'][column]], ignore_index=True).drop_duplicates()
+                    break
+        return sample
+
+    def process_fast(self, db_path, question, table_name=None, answer_type='free_form',
+                     budget=None, aqp_max_rows=50000):
+        """Use an offline synopsis and deterministic question analysis when available."""
+        from .rule_analyzer import RuleAnalyzer
+
+        presam = self._load_presam(db_path, table_name, question)
+        if presam is None:
+            return self.process(db_path, question, table_name=table_name, budget=budget,
+                                aqp_max_rows=aqp_max_rows, answer_type=answer_type,
+                                deterministic_analysis=True)
+
+        main_table = presam['table_name']
+        columns = presam['columns']
+        row_count = presam['row_count']
+        column_stats = presam['column_stats']
+        analysis = RuleAnalyzer().analyze(question, columns, column_stats, row_count)
+        if (analysis.get('question_type') in ('count_distinct', 'mode')
+                or answer_type in ('list', 'number')) and row_count <= 50000:
+            analysis['sampling_strategy'] = 'full_scan'
+
+        conn = sqlite3.connect(db_path)
+        try:
+            if analysis.get('sampling_strategy') == 'full_scan' and row_count <= 50000:
+                escaped = main_table.replace('"', '""')
+                sample_df = pd.read_sql(f'SELECT * FROM "{escaped}"', conn)
+            else:
+                sample_df = self._select_from_pool(presam, analysis, conn)
+            sample_df.columns = [str(c).replace('\n', ' ').replace('\xa0', ' ') for c in sample_df.columns]
+            relevant = analysis.get('relevant_columns')
+            try:
+                entity_context = self._build_entity_context(
+                    conn, main_table, columns, question, analysis,
+                    [c for c in relevant or [] if c in {col[0] for col in columns}])
+            except Exception:
+                entity_context = None
+            package = {
+                'db_path': db_path, 'table_name': main_table, 'conn': conn,
+                'tables_info': presam.get('tables_info', {main_table: {'row_count': row_count, 'columns': columns}}),
+                'row_count': row_count, 'total_rows': row_count, 'columns': columns,
+                'column_stats': column_stats,
+                'column_stats_summary': self._build_column_stats_summary(column_stats),
+                'sample_rows': sample_df,
+                'sample_rows_string': self._build_sample_rows_string(sample_df, relevant_columns=relevant),
+                'question_analysis': analysis, 'aqp_artifacts': None,
+                'entity_context': entity_context,
+            }
+            return package
+        except Exception:
+            conn.close()
+            raise
