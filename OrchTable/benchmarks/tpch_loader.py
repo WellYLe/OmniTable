@@ -19,10 +19,11 @@ _QUESTIONS = {task['id']: task['question'] for task in _TASK_DEFINITIONS}
 _REFERENCE_SQL = {task['id']: task['reference_sql'] for task in _TASK_DEFINITIONS}
 _QTYPES = {task['id']: 'aggregation' for task in _TASK_DEFINITIONS}
 
-def setup_tpch_db(tpch_root: str, db_path: str, chunk_size: int = 200_000) -> None:
+def setup_tpch_db(tpch_root: str, db_path: str, chunk_size: int = 200_000,
+                  materialize_views: bool = True) -> None:
     """
-    Import all .tbl files into a single SQLite and create pre-joined views.
-    Safe to call multiple times — skips tables/views that already exist.
+    Import all .tbl files into SQLite and prepare reusable analytical relations.
+    Existing materialized tables are kept on repeated runs.
     """
     os.makedirs(os.path.dirname(os.path.abspath(db_path)), exist_ok=True)
     table_dir = os.path.join(tpch_root, 'table')
@@ -62,7 +63,7 @@ def setup_tpch_db(tpch_root: str, db_path: str, chunk_size: int = 200_000) -> No
         conn.commit()
         print(f'    done.')
 
-    # Create pre-joined views
+    # Build the shared analytical relations before online query timing.
     for view_name, view_sql in _VIEW_SQLS.items():
         cur = conn.execute(
             "SELECT type FROM sqlite_master WHERE type IN ('view', 'table') AND name=?", (view_name,)
@@ -74,13 +75,16 @@ def setup_tpch_db(tpch_root: str, db_path: str, chunk_size: int = 200_000) -> No
             conn.execute('BEGIN')
             if existing:
                 conn.execute(f'DROP VIEW "{view_name}"')
-            conn.execute(f'CREATE VIEW "{view_name}" AS {view_sql}')
+            if materialize_views:
+                conn.execute(f'CREATE TABLE "{view_name}" AS {view_sql}')
+            else:
+                conn.execute(f'CREATE VIEW "{view_name}" AS {view_sql}')
             conn.commit()
         except Exception:
             conn.rollback()
             conn.close()
             raise
-        print(f'  created view {view_name}')
+        print(f'  created {"table" if materialize_views else "view"} {view_name}')
 
     conn.close()
     print('setup_tpch_db complete.')
@@ -163,5 +167,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Prepare TPC-H tables and analytical views')
     parser.add_argument('--tpch-root', required=True)
     parser.add_argument('--db-path', required=True)
+    parser.add_argument('--virtual-views', action='store_true')
     args = parser.parse_args()
-    setup_tpch_db(args.tpch_root, args.db_path)
+    setup_tpch_db(args.tpch_root, args.db_path, materialize_views=not args.virtual_views)
